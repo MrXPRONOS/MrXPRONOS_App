@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -185,7 +185,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -310,7 +310,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -426,41 +426,39 @@
     "quality_score": 86
   },
   {
-    "slug": "fe3d0fdfbd71bfe7",
-    "title": "L’attaquant Lassine Sinayoko veut «emmener haut le PFC» et «chercher quelque chose de grand» avec le Mali",
-    "summary": "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin. Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur.",
-    "summary_short": "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin. Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur.",
-    "content": "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin. Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur. Il revient sur ses débuts réussis à Paris, son attachement au Mali et ses ambitions avec les Aigles.",
+    "slug": "40bb85964da89e2d",
+    "title": "Arsenal et l’Atlético de Madrid se disputent une nouvelle pépite brésilienne",
+    "summary": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
+    "summary_short": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
+    "content": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
     "paragraphs": [
-      "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin. Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur.",
-      "Il revient sur ses débuts réussis à Paris, son attachement au Mali et ses ambitions avec les Aigles."
+      "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)"
     ],
     "key_points": [
-      "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin.",
-      "Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur.",
-      "Il revient sur ses débuts réussis à Paris, son attachement au Mali et ses ambitions avec les Aigles."
+      "Le football brésilien tient peut-être sa nouvelle sensation offensive.",
+      "Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)"
     ],
-    "telegram_summary": "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261222-l-attaquant-lassine-sinayoko-veut-emmener-haut-le-pfc-et-chercher-quelque-chose-de-grand-avec-le-mali",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261222-l-attaquant-lassine-sinayoko-veut-emmener-haut-le-pfc-et-chercher-quelque-chose-de-grand-avec-le-mali",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe3d0fdfbd71bfe7",
-    "published": "2026-12-22T12:24:02+00:00",
-    "image": "https://s.rfi.fr/media/display/5c22215e-faf5-11f1-8337-216aed18483f/w:1024/p:16x9/AP26305618569276.jpg",
-    "source_image": "https://s.rfi.fr/media/display/5c22215e-faf5-11f1-8337-216aed18483f/w:1024/p:16x9/AP26305618569276.jpg",
+    "telegram_summary": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
+    "link": "https://www.footmercato.net/a1172244558265806074-arsenal-et-latletico-de-madrid-se-disputent-une-nouvelle-pepite-bresilienne",
+    "source_url": "https://www.footmercato.net/a1172244558265806074-arsenal-et-latletico-de-madrid-se-disputent-une-nouvelle-pepite-bresilienne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40bb85964da89e2d",
+    "published": "2026-12-25T12:24:20+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "Foot Mercato"
     ],
-    "quality_score": 90
+    "quality_score": 92
   },
   {
     "slug": "a4eba773d67f20c4",
@@ -622,7 +620,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -747,7 +745,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -981,7 +979,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1112,7 +1110,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1348,7 +1346,7 @@
         "Turkish Super Lig"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1754,7 +1752,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2052,7 +2050,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2112,7 +2110,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2352,7 +2350,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2412,7 +2410,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T12:10:55.086520+00:00"
+      "checked_at": "2026-12-25T12:40:39.382374+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
