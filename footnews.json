@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T22:10:39.045852+00:00"
+      "checked_at": "2026-12-25T22:40:20.260445+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -287,7 +287,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T22:10:39.045852+00:00"
+      "checked_at": "2026-12-25T22:40:20.260445+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -434,41 +434,6 @@
     "quality_score": 92
   },
   {
-    "slug": "388999c9bd4e661d",
-    "title": "Feyenoord annonce l’arrivée de son nouvel entraîneur",
-    "summary": "Le Feyenoord tient son nouvel entraîneur. Onze jours après le départ de Giovanni van Bronckhorst, qui avait présenté sa démission avec effet immédiat suite à une brouille avec son capitaine, le club (…)",
-    "summary_short": "Le Feyenoord tient son nouvel entraîneur. Onze jours après le départ de Giovanni van Bronckhorst, qui avait présenté sa démission avec effet immédiat suite à une brouille avec son capitaine, le club (…)",
-    "content": "Le Feyenoord tient son nouvel entraîneur. Onze jours après le départ de Giovanni van Bronckhorst, qui avait présenté sa démission avec effet immédiat suite à une brouille avec son capitaine, le club (…)",
-    "paragraphs": [
-      "Le Feyenoord tient son nouvel entraîneur. Onze jours après le départ de Giovanni van Bronckhorst, qui avait présenté sa démission avec effet immédiat suite à une brouille avec son capitaine, le club (…)"
-    ],
-    "key_points": [
-      "Le Feyenoord tient son nouvel entraîneur.",
-      "Onze jours après le départ de Giovanni van Bronckhorst, qui avait présenté sa démission avec effet immédiat suite à une brouille avec son capitaine, le club (…)"
-    ],
-    "telegram_summary": "Le Feyenoord tient son nouvel entraîneur. Onze jours après le départ de Giovanni van Bronckhorst, qui avait présenté sa démission avec effet immédiat suite à une brouille avec son capitaine, le club (…)",
-    "link": "https://www.footmercato.net/a7640422800028681072-feyenoord-annonce-larrivee-de-son-nouvel-entraineur",
-    "source_url": "https://www.footmercato.net/a7640422800028681072-feyenoord-annonce-larrivee-de-son-nouvel-entraineur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=388999c9bd4e661d",
-    "published": "2026-12-25T16:54:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree148047-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree148047-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "17093659e04598fb",
     "title": "Norwich City : Atteint d'un cancer du pancréas, Philippe Clement va s'éloigner des terrains pour se soigner (officiel)",
     "summary": "Norwich City a annoncé l'arrivée de Jon Dahl Tomasson pour assurer l’intérim jusqu’à la fin de la saison.",
@@ -551,7 +516,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T22:10:39.045852+00:00"
+      "checked_at": "2026-12-25T22:40:20.260445+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -631,6 +596,120 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "a790be9d78d3fee4",
+    "title": "Dortmund ne regrette pas d’avoir vendu Karim Adeyemi au Barça",
+    "summary": "Depuis son transfert au FC Barcelone, Karim Adeyemi continue de faire parler de lui en Allemagne puisqu’il performe en Espagne. Mais du côté du Borussia Dortmund, la direction assume pleinement sa (…)",
+    "summary_short": "Depuis son transfert au FC Barcelone, Karim Adeyemi continue de faire parler de lui en Allemagne puisqu’il performe en Espagne. Mais du côté du Borussia Dortmund, la direction assume pleinement sa (…)",
+    "content": "Depuis son transfert au FC Barcelone, Karim Adeyemi continue de faire parler de lui en Allemagne puisqu’il performe en Espagne. Mais du côté du Borussia Dortmund, la direction assume pleinement sa (…)",
+    "paragraphs": [
+      "Depuis son transfert au FC Barcelone, Karim Adeyemi continue de faire parler de lui en Allemagne puisqu’il performe en Espagne. Mais du côté du Borussia Dortmund, la direction assume pleinement sa (…)"
+    ],
+    "key_points": [
+      "Depuis son transfert au FC Barcelone, Karim Adeyemi continue de faire parler de lui en Allemagne puisqu’il performe en Espagne.",
+      "Mais du côté du Borussia Dortmund, la direction assume pleinement sa (…)"
+    ],
+    "telegram_summary": "Depuis son transfert au FC Barcelone, Karim Adeyemi continue de faire parler de lui en Allemagne puisqu’il performe en Espagne. Mais du côté du Borussia Dortmund, la direction assume pleinement sa (…)",
+    "link": "https://www.footmercato.net/a4537783584492414782-dortmund-ne-regrette-pas-davoir-vendu-karim-adeyemi-au-barca",
+    "source_url": "https://www.footmercato.net/a4537783584492414782-dortmund-ne-regrette-pas-davoir-vendu-karim-adeyemi-au-barca",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a790be9d78d3fee4",
+    "published": "2026-12-25T22:26:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad222fe851f3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad222fe851f3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "cf16a772ef06f3ce",
+    "title": "Ex-OM : un ancien olympien convoité en Premier League",
+    "summary": "À la recherche d'un attaquant pour janvier, Everton a vu sa première offre pour Luis Suárez repoussée par le Sporting CP. Passé brièvement par l'OM, le Colombien est devenu une machine à buts au Portugal.",
+    "summary_short": "À la recherche d'un attaquant pour janvier, Everton a vu sa première offre pour Luis Suárez repoussée par le Sporting CP. Passé brièvement par l'OM, le Colombien est devenu une machine à buts au Portugal.",
+    "content": "À la recherche d'un attaquant pour janvier, Everton a vu sa première offre pour Luis Suárez repoussée par le Sporting CP. Passé brièvement par l'OM, le Colombien est devenu une machine à buts au Portugal.",
+    "paragraphs": [
+      "À la recherche d'un attaquant pour janvier, Everton a vu sa première offre pour Luis Suárez repoussée par le Sporting CP. Passé brièvement par l'OM, le Colombien est devenu une machine à buts au Portugal."
+    ],
+    "key_points": [
+      "À la recherche d'un attaquant pour janvier, Everton a vu sa première offre pour Luis Suárez repoussée par le Sporting CP.",
+      "Passé brièvement par l'OM, le Colombien est devenu une machine à buts au Portugal."
+    ],
+    "telegram_summary": "À la recherche d'un attaquant pour janvier, Everton a vu sa première offre pour Luis Suárez repoussée par le Sporting CP. Passé brièvement par l'OM, le Colombien est devenu une machine à buts au Portugal.",
+    "link": "https://www.onzemondial.com/premier-league/ex-om-un-ancien-olympien-convoite-en-premier-league-1017389",
+    "source_url": "https://www.onzemondial.com/premier-league/ex-om-un-ancien-olympien-convoite-en-premier-league-1017389",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf16a772ef06f3ce",
+    "published": "2026-12-25T22:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017389/413125/1200-L-ex-om-un-ancien-olympien-convoit-en-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017389/413125/1200-L-ex-om-un-ancien-olympien-convoit-en-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.25,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-25T22:40:20.260445+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "aa38f2c566fbfa02",
@@ -924,7 +1003,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T22:10:39.045852+00:00"
+      "checked_at": "2026-12-25T22:40:20.260445+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1687,40 +1766,6 @@
     "quality_score": 88
   },
   {
-    "slug": "55e1c0b3bd568d1a",
-    "title": "OL : infirmerie, Europe, DNCG... la liste au Père Noël de Carlos Vicens !",
-    "summary": "Comme tout le monde, Carlos Vicens a fait sa liste au Père Noël, et il espère que ses cadeaux feront du bien à l'Olympique Lyonnais.",
-    "summary_short": "Comme tout le monde, Carlos Vicens a fait sa liste au Père Noël, et il espère que ses cadeaux feront du bien à l'Olympique Lyonnais.",
-    "content": "Comme tout le monde, Carlos Vicens a fait sa liste au Père Noël, et il espère que ses cadeaux feront du bien à l'Olympique Lyonnais.",
-    "paragraphs": [
-      "Comme tout le monde, Carlos Vicens a fait sa liste au Père Noël, et il espère que ses cadeaux feront du bien à l'Olympique Lyonnais."
-    ],
-    "key_points": [
-      "Comme tout le monde, Carlos Vicens a fait sa liste au Père Noël, et il espère que ses cadeaux feront du bien à l'Olympique Lyonnais."
-    ],
-    "telegram_summary": "Comme tout le monde, Carlos Vicens a fait sa liste au Père Noël, et il espère que ses cadeaux feront du bien à l'Olympique Lyonnais.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-infirmerie-europe-dncg-la-liste-au-pere-noel-de-carlos-vicens-1014256",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-infirmerie-europe-dncg-la-liste-au-pere-noel-de-carlos-vicens-1014256",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=55e1c0b3bd568d1a",
-    "published": "2026-12-25T15:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014256/412350/1200-L-ol-infirmerie-europe-dncg-la-liste-au-pre-nol-de-carlos-vicens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014256/412350/1200-L-ol-infirmerie-europe-dncg-la-liste-au-pre-nol-de-carlos-vicens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "76df4c1a97b8ea90",
     "title": "PSG : Les fortes confidences de Francesco Totti sur le passage compliqué de Luis Enrique à l'AS Rome",
     "summary": "Francesco Totti, légende de l'AS Roma, s'est exprimé dans un entretien donné à Betsson Sport sur les raisons de l'échec de Luis Enrique au sein du club italien.",
@@ -2081,7 +2126,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T22:10:39.045852+00:00"
+      "checked_at": "2026-12-25T22:40:20.260445+00:00"
     },
     "quality_sources": [
       "France 24",
