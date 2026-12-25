@@ -1,5 +1,74 @@
 [
   {
+    "slug": "5adb213e747e2f58",
+    "title": "Mercato Feyenoord : le nouveau coach a signé (officiel)",
+    "summary": "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal. Le Néerlandais a signé jusqu'en 202......",
+    "summary_short": "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal. Le Néerlandais a signé jusqu'en 202......",
+    "content": "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal. Le Néerlandais a signé jusqu'en 202......",
+    "paragraphs": [
+      "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal. Le Néerlandais a signé jusqu'en 202......"
+    ],
+    "key_points": [
+      "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal.",
+      "Le Néerlandais a signé jusqu'en 202......"
+    ],
+    "telegram_summary": "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal. Le Néerlandais a signé jusqu'en 202......",
+    "link": "https://www.maxifoot.fr/feyenoord/le-nouveau-coach-a-signe-officiel-foot-470238.htm",
+    "source_url": "https://www.maxifoot.fr/feyenoord/le-nouveau-coach-a-signe-officiel-foot-470238.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5adb213e747e2f58",
+    "published": "2026-12-25T17:32:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470238.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470238.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "d9530f19628900c6",
+    "title": "Équipe de France U17 : Shaï Nkeng Etamé, la révélation tricolore qui plaît en France et à l’étranger",
+    "summary": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
+    "summary_short": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
+    "content": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
+    "paragraphs": [
+      "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)"
+    ],
+    "key_points": [
+      "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17."
+    ],
+    "telegram_summary": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
+    "link": "https://www.footmercato.net/a382229986105797164-equipe-de-france-u17-shai-nkeng-etame-la-revelation-tricolore-qui-plait-en-france-et-a-letranger",
+    "source_url": "https://www.footmercato.net/a382229986105797164-equipe-de-france-u17-shai-nkeng-etame-la-revelation-tricolore-qui-plait-en-france-et-a-letranger",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d9530f19628900c6",
+    "published": "2026-12-25T17:20:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-12-16-at-19-04-01-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-12-16-at-19-04-01-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "60c40523963308ae",
     "title": "Middlesbrough : Will Lankshear, le nouvel \"Harry Kane\" du football anglais qui maltraite le Championship",
     "summary": "Meilleur buteur de Championship, Will Lankshear a été vendu cet été par Tottenham du côté de Middlesbrough. Cartonnant dans l’antichambre de la Premier League, il est déjà annoncé dans les meilleurs (…)",
@@ -121,7 +190,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -490,7 +559,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -570,6 +639,108 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "d610db835f1bfe6c",
+    "title": "Onze Mondial numéro 387 : Ibrahim Maza, le présent et le futur du football mondial !",
+    "summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "summary_short": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "content": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "paragraphs": [
+      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
+    ],
+    "key_points": [
+      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
+    ],
+    "telegram_summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "link": "https://kiosque.menlife.fr/common/product-article/352",
+    "source_url": "https://kiosque.menlife.fr/common/product-article/352",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d610db835f1bfe6c",
+    "published": "2026-12-25T17:19:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "c46980fed99cf85e",
+    "title": "EXCLU - Ibrahim Maza : \"Devenir l'un des meilleurs joueurs du monde\"",
+    "summary": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
+    "summary_short": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
+    "content": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
+    "paragraphs": [
+      "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !"
+    ],
+    "key_points": [
+      "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !"
+    ],
+    "telegram_summary": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
+    "link": "https://www.onzemondial.com/can/exclu-ibrahim-maza-devenir-lun-des-meilleurs-joueurs-du-monde-1016033",
+    "source_url": "https://www.onzemondial.com/can/exclu-ibrahim-maza-devenir-lun-des-meilleurs-joueurs-du-monde-1016033",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c46980fed99cf85e",
+    "published": "2026-12-25T17:18:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016033/412798/1200-L-exclu-ibrahim-maza-devenir-l-un-des-meilleurs-joueurs-du-monde.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016033/412798/1200-L-exclu-ibrahim-maza-devenir-l-un-des-meilleurs-joueurs-du-monde.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3c68da219e438a43",
+    "title": "Mercato PSG : Moscardo, Marin, Ayari, Zague, El Hannach... Que deviennent les cinq joueurs prêtés par le PSG cet été ?",
+    "summary": "Lors du dernier mercato estival, le PSG a prêté cinq joueurs.",
+    "summary_short": "Lors du dernier mercato estival, le PSG a prêté cinq joueurs.",
+    "content": "Lors du dernier mercato estival, le PSG a prêté cinq joueurs.",
+    "paragraphs": [
+      "Lors du dernier mercato estival, le PSG a prêté cinq joueurs."
+    ],
+    "key_points": [
+      "Lors du dernier mercato estival, le PSG a prêté cinq joueurs."
+    ],
+    "telegram_summary": "Lors du dernier mercato estival, le PSG a prêté cinq joueurs.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-moscardo-marin-ayari-zague-el-hannach-que-deviennent-les-cinq-joueurs-pretes-par-le-psg-cet-ete-550202.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-moscardo-marin-ayari-zague-el-hannach-que-deviennent-les-cinq-joueurs-pretes-par-le-psg-cet-ete-550202.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c68da219e438a43",
+    "published": "2026-12-25T17:12:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251120091537-7989.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251120091537-7989.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "6a24586269ac0430",
@@ -798,7 +969,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1233,7 +1404,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1551,41 +1722,6 @@
     "quality_score": 80
   },
   {
-    "slug": "40bb85964da89e2d",
-    "title": "Arsenal et l’Atlético de Madrid se disputent une nouvelle pépite brésilienne",
-    "summary": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
-    "summary_short": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
-    "content": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
-    "paragraphs": [
-      "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)"
-    ],
-    "key_points": [
-      "Le football brésilien tient peut-être sa nouvelle sensation offensive.",
-      "Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)"
-    ],
-    "telegram_summary": "Le football brésilien tient peut-être sa nouvelle sensation offensive. Auteur de performances impressionnantes dans les catégories de jeunes de Vasco da Gama, Andrey Fernandes suscite déjà l’intérêt (…)",
-    "link": "https://www.footmercato.net/a1172244558265806074-arsenal-et-latletico-de-madrid-se-disputent-une-nouvelle-pepite-bresilienne",
-    "source_url": "https://www.footmercato.net/a1172244558265806074-arsenal-et-latletico-de-madrid-se-disputent-une-nouvelle-pepite-bresilienne",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40bb85964da89e2d",
-    "published": "2026-12-25T12:24:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "50cf83ed371dd005",
     "title": "66 goals in 10 games - the most remarkable day in English football history?",
     "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
@@ -1710,7 +1846,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1801,7 +1937,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1966,7 +2102,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:10:32.021683+00:00"
+      "checked_at": "2026-12-25T17:40:26.793532+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2011,40 +2147,6 @@
     "quality_score": 80
   },
   {
-    "slug": "13b0007ee3d58d0b",
-    "title": "Mort de Maradona : 6 condamnations pour homicide, 9 ans de prison, comment est mort Maradona ?",
-    "summary": "Le procès de la mort de Diego Maradona ayant rendu son verdict, on en sait plus sur les circonstances ayant amené à son décès.",
-    "summary_short": "Le procès de la mort de Diego Maradona ayant rendu son verdict, on en sait plus sur les circonstances ayant amené à son décès.",
-    "content": "Le procès de la mort de Diego Maradona ayant rendu son verdict, on en sait plus sur les circonstances ayant amené à son décès.",
-    "paragraphs": [
-      "Le procès de la mort de Diego Maradona ayant rendu son verdict, on en sait plus sur les circonstances ayant amené à son décès."
-    ],
-    "key_points": [
-      "Le procès de la mort de Diego Maradona ayant rendu son verdict, on en sait plus sur les circonstances ayant amené à son décès."
-    ],
-    "telegram_summary": "Le procès de la mort de Diego Maradona ayant rendu son verdict, on en sait plus sur les circonstances ayant amené à son décès.",
-    "link": "https://www.onzemondial.com/coupe-du-monde/mort-de-maradona-6-condamnations-pour-homicide-9-ans-de-prison-comment-est-mort-maradona-1017275",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/mort-de-maradona-6-condamnations-pour-homicide-9-ans-de-prison-comment-est-mort-maradona-1017275",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13b0007ee3d58d0b",
-    "published": "2026-12-25T09:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017275/413097/1200-L-mort-de-maradona-6-condamnations-pour-homicide-9-ans-de-prison-comment-est-mort-maradona.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017275/413097/1200-L-mort-de-maradona-6-condamnations-pour-homicide-9-ans-de-prison-comment-est-mort-maradona.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "8fa0e310c71e143c",
     "title": "OL : Corentin Tolisso réclame un cadeau bien particulier à Keito Nakamura pour les fêtes de fin d'année (vidéo)",
     "summary": "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura.",
@@ -2077,40 +2179,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "40818b1e64f709cc",
-    "title": "OM : les 3 cadeaux qui font rêver Bruno Genesio pour Noël !",
-    "summary": "Pendant que les enfants ouvrent leurs cadeaux de Noël, Bruno Genesio, l'entraîneur de l'OM, espère aussi avoir de jolis cadeaux de la part de sa direction.",
-    "summary_short": "Pendant que les enfants ouvrent leurs cadeaux de Noël, Bruno Genesio, l'entraîneur de l'OM, espère aussi avoir de jolis cadeaux de la part de sa direction.",
-    "content": "Pendant que les enfants ouvrent leurs cadeaux de Noël, Bruno Genesio, l'entraîneur de l'OM, espère aussi avoir de jolis cadeaux de la part de sa direction.",
-    "paragraphs": [
-      "Pendant que les enfants ouvrent leurs cadeaux de Noël, Bruno Genesio, l'entraîneur de l'OM, espère aussi avoir de jolis cadeaux de la part de sa direction."
-    ],
-    "key_points": [
-      "Pendant que les enfants ouvrent leurs cadeaux de Noël, Bruno Genesio, l'entraîneur de l'OM, espère aussi avoir de jolis cadeaux de la part de sa direction."
-    ],
-    "telegram_summary": "Pendant que les enfants ouvrent leurs cadeaux de Noël, Bruno Genesio, l'entraîneur de l'OM, espère aussi avoir de jolis cadeaux de la part de sa direction.",
-    "link": "https://www.onzemondial.com/ligue-1/om-les-3-cadeaux-qui-font-rever-bruno-genesio-pour-noel-1014221",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-les-3-cadeaux-qui-font-rever-bruno-genesio-pour-noel-1014221",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40818b1e64f709cc",
-    "published": "2026-12-25T09:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014221/412342/1200-L-om-les-3-cadeaux-qui-font-rver-bruno-genesio-pour-nol.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014221/412342/1200-L-om-les-3-cadeaux-qui-font-rver-bruno-genesio-pour-nol.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "1b602f22277557c9",
@@ -2179,71 +2247,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "ccc746ddd289f79c",
-    "title": "Mercato PSG : Un ancien international français conseille Lucas Chevalier sur le choix à faire pour son avenir",
-    "summary": "Guillaume Warmuz, ancien international français et ex-gardien d'Arsenal, du Borussia Dortmund, de l'AS Monaco et du RC Lens, a donné un précieux conseil à Lucas Chevalier pour le mercato hivernal.",
-    "summary_short": "Guillaume Warmuz, ancien international français et ex-gardien d'Arsenal, du Borussia Dortmund, de l'AS Monaco et du RC Lens, a donné un précieux conseil à Lucas Chevalier pour le mercato hivernal.",
-    "content": "Guillaume Warmuz, ancien international français et ex-gardien d'Arsenal, du Borussia Dortmund, de l'AS Monaco et du RC Lens, a donné un précieux conseil à Lucas Chevalier pour le mercato hivernal.",
-    "paragraphs": [
-      "Guillaume Warmuz, ancien international français et ex-gardien d'Arsenal, du Borussia Dortmund, de l'AS Monaco et du RC Lens, a donné un précieux conseil à Lucas Chevalier pour le mercato hivernal."
-    ],
-    "key_points": [
-      "Guillaume Warmuz, ancien international français et ex-gardien d'Arsenal, du Borussia Dortmund, de l'AS Monaco et du RC Lens, a donné un précieux conseil à Lucas Chevalier pour le mercato hivernal."
-    ],
-    "telegram_summary": "Guillaume Warmuz, ancien international français et ex-gardien d'Arsenal, du Borussia Dortmund, de l'AS Monaco et du RC Lens, a donné un précieux conseil à Lucas Chevalier pour le mercato hivernal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-un-ancien-international-francais-conseille-lucas-chevalier-sur-le-choix-a-faire-pour-son-avenir-550184.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-un-ancien-international-francais-conseille-lucas-chevalier-sur-le-choix-a-faire-pour-son-avenir-550184.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ccc746ddd289f79c",
-    "published": "2026-12-25T08:19:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260428084833-4911.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260428084833-4911.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "920e6dc6fa1d5408",
-    "title": "Joyeux Noël : voici les cadeaux foot qu’on mettrait sous notre sapin",
-    "summary": "Des tonnes de surprises.",
-    "summary_short": "Des tonnes de surprises.",
-    "content": "Des tonnes de surprises.",
-    "paragraphs": [
-      "Des tonnes de surprises."
-    ],
-    "key_points": [],
-    "telegram_summary": "Des tonnes de surprises.",
-    "link": "https://www.sofoot.com/articles/joyeux-noel-voici-les-cadeaux-foot-quon-mettrait-sous-notre-sapin",
-    "source_url": "https://www.sofoot.com/articles/joyeux-noel-voici-les-cadeaux-foot-quon-mettrait-sous-notre-sapin",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=920e6dc6fa1d5408",
-    "published": "2026-12-25T05:00:46+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24173737/ICONSPORT_382624_0073-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24173737/ICONSPORT_382624_0073-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
