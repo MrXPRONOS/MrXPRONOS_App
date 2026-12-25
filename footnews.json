@@ -350,6 +350,74 @@
     "quality_score": 90
   },
   {
+    "slug": "e0847665297b9f02",
+    "title": "Match ce soir : A quelle heure et sur quelle chaîne voir les matchs de foot du jour (25/12/2026) ?",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-25-12-2026-550183.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-25-12-2026-550183.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0847665297b9f02",
+    "published": "2026-12-25T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "8457460d0558494a",
+    "title": "PSG : Ndjantou fait rêver un cador italien, Luis Enrique ferme la porte !",
+    "summary": "Éblouissant en cette fin d'année 2026, Quentin Ndjantou fait tourner des têtes mais Luis Enrique ne compte absolument pas le laisser partir.",
+    "summary_short": "Éblouissant en cette fin d'année 2026, Quentin Ndjantou fait tourner des têtes mais Luis Enrique ne compte absolument pas le laisser partir.",
+    "content": "Éblouissant en cette fin d'année 2026, Quentin Ndjantou fait tourner des têtes mais Luis Enrique ne compte absolument pas le laisser partir.",
+    "paragraphs": [
+      "Éblouissant en cette fin d'année 2026, Quentin Ndjantou fait tourner des têtes mais Luis Enrique ne compte absolument pas le laisser partir."
+    ],
+    "key_points": [
+      "Éblouissant en cette fin d'année 2026, Quentin Ndjantou fait tourner des têtes mais Luis Enrique ne compte absolument pas le laisser partir."
+    ],
+    "telegram_summary": "Éblouissant en cette fin d'année 2026, Quentin Ndjantou fait tourner des têtes mais Luis Enrique ne compte absolument pas le laisser partir.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-ndjantou-fait-rever-un-cador-italien-luis-enrique-ferme-la-porte-1017240",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-ndjantou-fait-rever-un-cador-italien-luis-enrique-ferme-la-porte-1017240",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8457460d0558494a",
+    "published": "2026-12-25T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017240/413088/1200-L-psg-ndjantou-fait-rver-un-cador-italien-luis-enrique-ferme-la-porte.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017240/413088/1200-L-psg-ndjantou-fait-rver-un-cador-italien-luis-enrique-ferme-la-porte.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "920e6dc6fa1d5408",
     "title": "Joyeux Noël : voici les cadeaux foot qu’on mettrait sous notre sapin",
     "summary": "Des tonnes de surprises.",
@@ -571,7 +639,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -631,7 +699,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -871,7 +939,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -931,7 +999,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1231,7 +1299,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1340,40 +1408,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7cda63784e6efea4",
-    "title": "Mercato Rennes : Les dirigeants rennais sur le point de boucler une prolongation majeure avant le mercato hivernal",
-    "summary": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "summary_short": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "content": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "paragraphs": [
-      "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal."
-    ],
-    "key_points": [
-      "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal."
-    ],
-    "telegram_summary": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-550174.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-550174.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7cda63784e6efea4",
-    "published": "2026-12-24T18:16:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012162829-4857.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012162829-4857.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "d8dc3068889f3f1f",
@@ -1499,7 +1533,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1762,7 +1796,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1826,7 +1860,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1889,7 +1923,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T05:41:17.860765+00:00"
+      "checked_at": "2026-12-25T06:10:12.715784+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2171,40 +2205,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "7a5ebef16f83ff9b",
-    "title": "Ex-OM : cannabis, clé USB et téléphone caché en cellule… Joey Barton va passer Noël à l'isolement !",
-    "summary": "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !",
-    "summary_short": "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !",
-    "content": "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !",
-    "paragraphs": [
-      "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !"
-    ],
-    "key_points": [
-      "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !"
-    ],
-    "telegram_summary": "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !",
-    "link": "https://www.onzemondial.com/ligue-1/ex-om-cannabis-cle-usb-et-telephone-cache-en-cellule-joey-barton-va-passer-noel-a-lisolement-1017246",
-    "source_url": "https://www.onzemondial.com/ligue-1/ex-om-cannabis-cle-usb-et-telephone-cache-en-cellule-joey-barton-va-passer-noel-a-lisolement-1017246",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a5ebef16f83ff9b",
-    "published": "2026-12-24T14:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017246/413090/1200-L-ex-om-cannabis-cl-usb-et-tlphone-cach-en-cellule-joey-barton-va-passer-nol-l-isolement.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017246/413090/1200-L-ex-om-cannabis-cl-usb-et-tlphone-cach-en-cellule-joey-barton-va-passer-nol-l-isolement.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "9369eb9bc88302ec",
