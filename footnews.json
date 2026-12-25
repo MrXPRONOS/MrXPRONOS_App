@@ -1,5 +1,74 @@
 [
   {
+    "slug": "e9ccb5827d236b9b",
+    "title": "Barça : un autre joueur exfiltré à Liverpool ?",
+    "summary": "Après Ronald Araújo, Alejandro Baldé pourrait à son tour quitter le FC Barcelone pour Liverpool. Indésirable aux yeux de Hansi Flick, le latéral gauche espagnol veut partir dès janvier, mais le Barça et les Reds ne sont pas encore d'accord sur les modalités du transfert.",
+    "summary_short": "Après Ronald Araújo, Alejandro Baldé pourrait à son tour quitter le FC Barcelone pour Liverpool. Indésirable aux yeux de Hansi Flick, le latéral gauche espagnol veut partir dès janvier, mais le Barça et les Reds ne sont pas encore d'accord sur les modalités du transfert.",
+    "content": "Après Ronald Araújo, Alejandro Baldé pourrait à son tour quitter le FC Barcelone pour Liverpool. Indésirable aux yeux de Hansi Flick, le latéral gauche espagnol veut partir dès janvier, mais le Barça et les Reds ne sont pas encore d'accord sur les modalités du transfert.",
+    "paragraphs": [
+      "Après Ronald Araújo, Alejandro Baldé pourrait à son tour quitter le FC Barcelone pour Liverpool. Indésirable aux yeux de Hansi Flick, le latéral gauche espagnol veut partir dès janvier, mais le Barça et les Reds ne sont pas encore d'accord sur les modalités du transfert."
+    ],
+    "key_points": [
+      "Après Ronald Araújo, Alejandro Baldé pourrait à son tour quitter le FC Barcelone pour Liverpool.",
+      "Indésirable aux yeux de Hansi Flick, le latéral gauche espagnol veut partir dès janvier, mais le Barça et les Reds ne sont pas encore d'accord sur les modalités du transfert."
+    ],
+    "telegram_summary": "Après Ronald Araújo, Alejandro Baldé pourrait à son tour quitter le FC Barcelone pour Liverpool. Indésirable aux yeux de Hansi Flick, le latéral gauche espagnol veut partir dès janvier, mais le Barça et les Reds ne sont pas encore d'accord sur les modalités du transfert.",
+    "link": "https://www.onzemondial.com/liga/barca-un-autre-joueur-exfiltre-a-liverpool-1017375",
+    "source_url": "https://www.onzemondial.com/liga/barca-un-autre-joueur-exfiltre-a-liverpool-1017375",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9ccb5827d236b9b",
+    "published": "2026-12-25T20:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017375/413122/1200-L-bara-un-autre-joueur-exfiltr-liverpool.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017375/413122/1200-L-bara-un-autre-joueur-exfiltr-liverpool.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "684ccb94f51a661d",
+    "title": "Mercato Man Utd : un retour en Italie pour Zirkzee ?",
+    "summary": "A la peine depuis son arrivée à Manchester United en 2024, l'attaquant Joshua Zirkzee (25 ans, 12 apparitions et 1 but en......",
+    "summary_short": "A la peine depuis son arrivée à Manchester United en 2024, l'attaquant Joshua Zirkzee (25 ans, 12 apparitions et 1 but en......",
+    "content": "A la peine depuis son arrivée à Manchester United en 2024, l'attaquant Joshua Zirkzee (25 ans, 12 apparitions et 1 but en......",
+    "paragraphs": [
+      "A la peine depuis son arrivée à Manchester United en 2024, l'attaquant Joshua Zirkzee (25 ans, 12 apparitions et 1 but en......"
+    ],
+    "key_points": [
+      "A la peine depuis son arrivée à Manchester United en 2024, l'attaquant Joshua Zirkzee (25 ans, 12 apparitions et 1 but en......"
+    ],
+    "telegram_summary": "A la peine depuis son arrivée à Manchester United en 2024, l'attaquant Joshua Zirkzee (25 ans, 12 apparitions et 1 but en......",
+    "link": "https://www.maxifoot.fr/man-utd/un-retour-en-italie-pour-zirkzee-foot-470244.htm",
+    "source_url": "https://www.maxifoot.fr/man-utd/un-retour-en-italie-pour-zirkzee-foot-470244.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=684ccb94f51a661d",
+    "published": "2026-12-25T20:16:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470244.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470244.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "778d93ccc2bf87fd",
     "title": "« L’Algérie doit avoir un coach algérien » : Adam Ounas prend position pour le futur de la sélection",
     "summary": "Au Qatar depuis plusieurs saisons, Adam Ounas s’est confié à Foot Mercato sur son quotidien, Bordeaux et les turbulences de la sélection algérienne.De passage à Doha, où il évolue depuis plusieurs (…)",
@@ -88,7 +157,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -183,7 +252,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -416,7 +485,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -645,7 +714,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -777,7 +846,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1233,6 +1302,41 @@
     "quality_score": 88
   },
   {
+    "slug": "789bd2b687d2aad6",
+    "title": "Le TOP 10 des meilleurs transferts de l'été 2026",
+    "summary": "Au terme de l'année 2026, l'heure est aux premiers bilans dans cette saison de Ligue 1. Le temps est venu de juger les recrues estivale...",
+    "summary_short": "Au terme de l'année 2026, l'heure est aux premiers bilans dans cette saison de Ligue 1. Le temps est venu de juger les recrues estivale...",
+    "content": "Au terme de l'année 2026, l'heure est aux premiers bilans dans cette saison de Ligue 1. Le temps est venu de juger les recrues estivale...",
+    "paragraphs": [
+      "Au terme de l'année 2026, l'heure est aux premiers bilans dans cette saison de Ligue 1. Le temps est venu de juger les recrues estivale..."
+    ],
+    "key_points": [
+      "Au terme de l'année 2026, l'heure est aux premiers bilans dans cette saison de Ligue 1.",
+      "Le temps est venu de juger les recrues estivale..."
+    ],
+    "telegram_summary": "Au terme de l'année 2026, l'heure est aux premiers bilans dans cette saison de Ligue 1. Le temps est venu de juger les recrues estivale...",
+    "link": "https://m.maxifoot.fr/football/article-66971.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66971.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=789bd2b687d2aad6",
+    "published": "2026-12-25T17:07:42+00:00",
+    "image": "https://photo.maxifoot.fr/auxerre-archer-paris-fc-sinayoko-nice-wahi-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/auxerre-archer-paris-fc-sinayoko-nice-wahi-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "6a24586269ac0430",
     "title": "Mercato : le onze de rêve des joueurs libres de signer où ils veulent dès le 1er janvier",
     "summary": "Alors que le mercato ouvre bientôt ses portes, il est déjà l'heure de flairer les bons coups pour les clubs car ils vont pouvoir s'activer !",
@@ -1459,7 +1563,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1603,40 +1707,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "342e32829e73d07a",
-    "title": "Mercato - PSG : Chevalier, stop ou encore ?",
-    "summary": "Gardien numéro 2 du Paris Saint-Germain depuis quasiment un an, Lucas Chevalier se trouve à un tournant à l'approche du merca...",
-    "summary_short": "Gardien numéro 2 du Paris Saint-Germain depuis quasiment un an, Lucas Chevalier se trouve à un tournant à l'approche du merca...",
-    "content": "Gardien numéro 2 du Paris Saint-Germain depuis quasiment un an, Lucas Chevalier se trouve à un tournant à l'approche du merca...",
-    "paragraphs": [
-      "Gardien numéro 2 du Paris Saint-Germain depuis quasiment un an, Lucas Chevalier se trouve à un tournant à l'approche du merca..."
-    ],
-    "key_points": [
-      "Gardien numéro 2 du Paris Saint-Germain depuis quasiment un an, Lucas Chevalier se trouve à un tournant à l'approche du merca..."
-    ],
-    "telegram_summary": "Gardien numéro 2 du Paris Saint-Germain depuis quasiment un an, Lucas Chevalier se trouve à un tournant à l'approche du merca...",
-    "link": "https://m.maxifoot.fr/football/article-66969.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66969.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=342e32829e73d07a",
-    "published": "2026-12-25T15:06:22+00:00",
-    "image": "https://photo.maxifoot.fr/chevalier-paris-sg-51.jpg",
-    "source_image": "https://photo.maxifoot.fr/chevalier-paris-sg-51.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "55e1c0b3bd568d1a",
@@ -1911,41 +1981,6 @@
     "quality_score": 88
   },
   {
-    "slug": "0ca882d928107d61",
-    "title": "L'OM et son board, Lens et l'après-Sage... les 5 plus gros flops de l'année 2026 en Ligue 1 !",
-    "summary": "Des crises internes à l'OM aux galères interminables des droits TV, en passant par le naufrage nantais, l'année 2026 n'a épargné personne dans l'élite du football français. Retour sur les cinq plus gros fiascos qui ont marqué les derniers mois en Ligue 1.",
-    "summary_short": "Des crises internes à l'OM aux galères interminables des droits TV, en passant par le naufrage nantais, l'année 2026 n'a épargné personne dans l'élite du football français. Retour sur les cinq plus gros fiascos qui ont marqué les derniers mois en Ligue 1.",
-    "content": "Des crises internes à l'OM aux galères interminables des droits TV, en passant par le naufrage nantais, l'année 2026 n'a épargné personne dans l'élite du football français. Retour sur les cinq plus gros fiascos qui ont marqué les derniers mois en Ligue 1.",
-    "paragraphs": [
-      "Des crises internes à l'OM aux galères interminables des droits TV, en passant par le naufrage nantais, l'année 2026 n'a épargné personne dans l'élite du football français. Retour sur les cinq plus gros fiascos qui ont marqué les derniers mois en Ligue 1."
-    ],
-    "key_points": [
-      "Des crises internes à l'OM aux galères interminables des droits TV, en passant par le naufrage nantais, l'année 2026 n'a épargné personne dans l'élite du football français.",
-      "Retour sur les cinq plus gros fiascos qui ont marqué les derniers mois en Ligue 1."
-    ],
-    "telegram_summary": "Des crises internes à l'OM aux galères interminables des droits TV, en passant par le naufrage nantais, l'année 2026 n'a épargné personne dans l'élite du football français. Retour sur les cinq plus gros fiascos qui ont marqué les derniers mois en Ligue 1.",
-    "link": "https://www.onzemondial.com/ligue-1/l-om-et-son-board-lens-et-l-apres-sage-les-5-plus-gros-flops-de-lannee-2026-en-ligue-1-1014241",
-    "source_url": "https://www.onzemondial.com/ligue-1/l-om-et-son-board-lens-et-l-apres-sage-les-5-plus-gros-flops-de-lannee-2026-en-ligue-1-1014241",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ca882d928107d61",
-    "published": "2026-12-25T13:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014241/412346/1200-L-l-om-et-son-board-lens-et-l-aprs-sage-les-5-plus-gros-flops-de-l-anne-2026-en-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014241/412346/1200-L-l-om-et-son-board-lens-et-l-aprs-sage-les-5-plus-gros-flops-de-l-anne-2026-en-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "50cf83ed371dd005",
     "title": "66 goals in 10 games - the most remarkable day in English football history?",
     "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
@@ -2136,7 +2171,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T20:10:43.703861+00:00"
+      "checked_at": "2026-12-25T20:40:19.519066+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2211,39 +2246,5 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "19ca932c56d82902",
-    "title": "Mercato OM : Marseille a ciblé un secteur de jeu stratégique pour son recrutement hivernal",
-    "summary": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
-    "summary_short": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
-    "content": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
-    "paragraphs": [
-      "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain."
-    ],
-    "key_points": [
-      "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain."
-    ],
-    "telegram_summary": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-a-cible-un-secteur-de-jeu-strategique-pour-son-recrutement-hivernal-550185.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-a-cible-un-secteur-de-jeu-strategique-pour-son-recrutement-hivernal-550185.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=19ca932c56d82902",
-    "published": "2026-12-25T08:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
