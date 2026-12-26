@@ -1,5 +1,74 @@
 [
   {
+    "slug": "893438d88627b326",
+    "title": "Ligue 1 : l’anecdote folle d’Erwan Colas sur Jean-Pierre Papin",
+    "summary": "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin. En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)",
+    "summary_short": "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin. En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)",
+    "content": "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin. En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)",
+    "paragraphs": [
+      "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin. En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)"
+    ],
+    "key_points": [
+      "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin.",
+      "En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)"
+    ],
+    "telegram_summary": "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin. En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)",
+    "link": "https://www.footmercato.net/a3893810391280818869-ligue-1-lanecdote-folle-derwan-colas-sur-jean-pierre-papin",
+    "source_url": "https://www.footmercato.net/a3893810391280818869-ligue-1-lanecdote-folle-derwan-colas-sur-jean-pierre-papin",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=893438d88627b326",
+    "published": "2026-12-26T19:50:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/papin2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/papin2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "990835c6f324f608",
+    "title": "Mercato Barça : Flick bloque le départ de Balde !",
+    "summary": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
+    "summary_short": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
+    "content": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
+    "paragraphs": [
+      "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......"
+    ],
+    "key_points": [
+      "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......"
+    ],
+    "telegram_summary": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
+    "link": "https://www.maxifoot.fr/barca/flick-bloque-le-depart-de-balde-foot-470288.htm",
+    "source_url": "https://www.maxifoot.fr/barca/flick-bloque-le-depart-de-balde-foot-470288.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=990835c6f324f608",
+    "published": "2026-12-26T19:41:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470288.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470288.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "f680efbb23d64494",
     "title": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
     "summary": "L'année 2026 restera, pour sûr, une année dorée pour le Mamelodi Sundowns sur la scène internationale.",
@@ -158,7 +227,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -252,7 +321,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -382,7 +451,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -584,7 +653,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -734,6 +803,109 @@
     "quality_score": 86
   },
   {
+    "slug": "49682e977815060b",
+    "title": "Des salaires XXL à la ruine… comment les footballeurs peuvent protéger leurs millions",
+    "summary": "Ils ont connu les plus grandes soirées européennes, signé des contrats à plusieurs millions et vécu au rythme des projecteurs. Pourtant, pour certains footballeurs, la fortune s’est révélée bien moins (…)",
+    "summary_short": "Ils ont connu les plus grandes soirées européennes, signé des contrats à plusieurs millions et vécu au rythme des projecteurs. Pourtant, pour certains footballeurs, la fortune s’est révélée bien moins (…)",
+    "content": "Ils ont connu les plus grandes soirées européennes, signé des contrats à plusieurs millions et vécu au rythme des projecteurs. Pourtant, pour certains footballeurs, la fortune s’est révélée bien moins (…)",
+    "paragraphs": [
+      "Ils ont connu les plus grandes soirées européennes, signé des contrats à plusieurs millions et vécu au rythme des projecteurs. Pourtant, pour certains footballeurs, la fortune s’est révélée bien moins (…)"
+    ],
+    "key_points": [
+      "Ils ont connu les plus grandes soirées européennes, signé des contrats à plusieurs millions et vécu au rythme des projecteurs.",
+      "Pourtant, pour certains footballeurs, la fortune s’est révélée bien moins (…)"
+    ],
+    "telegram_summary": "Ils ont connu les plus grandes soirées européennes, signé des contrats à plusieurs millions et vécu au rythme des projecteurs. Pourtant, pour certains footballeurs, la fortune s’est révélée bien moins (…)",
+    "link": "https://www.footmercato.net/a4450307997747028421-des-salaires-xxl-a-la-ruine-comment-les-footballeurs-peuvent-proteger-leurs-millions",
+    "source_url": "https://www.footmercato.net/a4450307997747028421-des-salaires-xxl-a-la-ruine-comment-les-footballeurs-peuvent-proteger-leurs-millions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49682e977815060b",
+    "published": "2026-12-26T20:00:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "777c44c7120445d6",
+    "title": "Coupe de France : Le beau geste de l'OM envers l'US Endoume avant son choc face à l'OL",
+    "summary": "D'après les informations de La Provence, l'OM va aider l'US Endoume à organiser la rencontre de Coupe de France face à l'OL, qui se tiendra à Martigues.",
+    "summary_short": "D'après les informations de La Provence, l'OM va aider l'US Endoume à organiser la rencontre de Coupe de France face à l'OL, qui se tiendra à Martigues.",
+    "content": "D'après les informations de La Provence, l'OM va aider l'US Endoume à organiser la rencontre de Coupe de France face à l'OL, qui se tiendra à Martigues.",
+    "paragraphs": [
+      "D'après les informations de La Provence, l'OM va aider l'US Endoume à organiser la rencontre de Coupe de France face à l'OL, qui se tiendra à Martigues."
+    ],
+    "key_points": [
+      "D'après les informations de La Provence, l'OM va aider l'US Endoume à organiser la rencontre de Coupe de France face à l'OL, qui se tiendra à Martigues."
+    ],
+    "telegram_summary": "D'après les informations de La Provence, l'OM va aider l'US Endoume à organiser la rencontre de Coupe de France face à l'OL, qui se tiendra à Martigues.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-beau-geste-de-l-om-envers-l-us-endoume-avant-son-choc-face-a-l-ol-550261.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-beau-geste-de-l-om-envers-l-us-endoume-avant-son-choc-face-a-l-ol-550261.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=777c44c7120445d6",
+    "published": "2026-12-26T19:51:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221121091115-9445.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221121091115-9445.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9983e91d3f42567a",
+    "title": "Mercato PSG : Renato Marin pourrait faire son retour au PSG et prendre la place de Lucas Chevalier !",
+    "summary": "Prêté sans option d'achat au CD Nacional, en première division portugaise, le très performant Renato Marin est toujours suivi de près par le PSG, auquel il appartient.",
+    "summary_short": "Prêté sans option d'achat au CD Nacional, en première division portugaise, le très performant Renato Marin est toujours suivi de près par le PSG, auquel il appartient.",
+    "content": "Prêté sans option d'achat au CD Nacional, en première division portugaise, le très performant Renato Marin est toujours suivi de près par le PSG, auquel il appartient.",
+    "paragraphs": [
+      "Prêté sans option d'achat au CD Nacional, en première division portugaise, le très performant Renato Marin est toujours suivi de près par le PSG, auquel il appartient."
+    ],
+    "key_points": [
+      "Prêté sans option d'achat au CD Nacional, en première division portugaise, le très performant Renato Marin est toujours suivi de près par le PSG, auquel il appartient."
+    ],
+    "telegram_summary": "Prêté sans option d'achat au CD Nacional, en première division portugaise, le très performant Renato Marin est toujours suivi de près par le PSG, auquel il appartient.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-renato-marin-pourrait-faire-son-retour-au-psg-et-prendre-la-place-de-lucas-chevalier-550262.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-renato-marin-pourrait-faire-son-retour-au-psg-et-prendre-la-place-de-lucas-chevalier-550262.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9983e91d3f42567a",
+    "published": "2026-12-26T19:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251120091537-4484.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251120091537-4484.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "35f00b05bfa57184",
     "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
     "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
@@ -824,13 +996,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "f9251cd6355f451b",
+    "title": "Rotherham apologise after music played as fan treated",
+    "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+    "summary_short": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+    "content": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+    "paragraphs": [
+      "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale."
+    ],
+    "key_points": [
+      "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale."
+    ],
+    "telegram_summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9251cd6355f451b",
+    "published": "2026-12-26T19:27:08+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "43c1e74592461953",
@@ -952,13 +1158,106 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
+  },
+  {
+    "slug": "e2641046ff443094",
+    "title": "Premier League : Liverpool accroché à Hull",
+    "summary": "Les Reds paient leur irrégularité...",
+    "summary_short": "Les Reds paient leur irrégularité...",
+    "content": "Les Reds paient leur irrégularité...",
+    "paragraphs": [
+      "Les Reds paient leur irrégularité..."
+    ],
+    "key_points": [
+      "Les Reds paient leur irrégularité..."
+    ],
+    "telegram_summary": "Les Reds paient leur irrégularité...",
+    "link": "https://www.sofoot.com/breves/premier-league-liverpool-accroche-a-hull",
+    "source_url": "https://www.sofoot.com/breves/premier-league-liverpool-accroche-a-hull",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e2641046ff443094",
+    "published": "2026-12-26T19:24:33+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26201123/15658919.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26201123/15658919.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851055",
+      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "published": "2026-12-26T19:26:01Z",
+      "score": 0.364,
+      "matched_terms": [
+        "hull",
+        "league",
+        "liverpool",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "54734e8086a9a8ac",
+    "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+    "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+    "summary_short": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+    "content": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+    "paragraphs": [
+      "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?"
+    ],
+    "key_points": [
+      "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?"
+    ],
+    "telegram_summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54734e8086a9a8ac",
+    "published": "2026-12-26T19:22:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "39796ada90d3615e",
@@ -1029,7 +1328,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1125,40 +1424,6 @@
     "published": "2026-12-26T18:55:02+00:00",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
     "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "8dc8216a58407429",
-    "title": "Ramsey confirms contact over Bristol City role",
-    "summary": "Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City.",
-    "summary_short": "Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City.",
-    "content": "Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City.",
-    "paragraphs": [
-      "Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City."
-    ],
-    "key_points": [
-      "Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City."
-    ],
-    "telegram_summary": "Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8dc8216a58407429",
-    "published": "2026-12-26T18:33:34+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1403,7 +1668,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1462,7 +1727,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1522,7 +1787,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1649,7 +1914,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1725,7 +1990,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1877,7 +2142,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2043,7 +2308,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2103,7 +2368,7 @@
         "UEFA Europa League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2144,41 +2409,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4d04f90647257178",
-    "title": "Mercato : un club de L1 voulait prendre le pari Asencio !",
-    "summary": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
-    "summary_short": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
-    "content": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
-    "paragraphs": [
-      "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol...."
-    ],
-    "key_points": [
-      "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid.",
-      "Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol...."
-    ],
-    "telegram_summary": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
-    "link": "https://m.maxifoot.fr/football/article-66979.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66979.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d04f90647257178",
-    "published": "2026-12-26T15:40:18+00:00",
-    "image": "https://photo.maxifoot.fr/asencio-del-rosario-real-madrid-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/asencio-del-rosario-real-madrid-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "bc53452b73eeec4b",
@@ -2267,48 +2497,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+      "checked_at": "2026-12-26T20:10:24.650764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "75b87cdaa354452b",
-    "title": "FC Barcelone : les 5 pépites de La Masia qui vont briller en 2027",
-    "summary": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devraient pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
-    "summary_short": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devraient pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
-    "content": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devraient pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
-    "paragraphs": [
-      "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devraient pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)"
-    ],
-    "key_points": [
-      "La Masia reste une formidable usine à talents.",
-      "Cette année encore, plusieurs joueurs du Barça Atlètic devraient pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)"
-    ],
-    "telegram_summary": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devraient pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
-    "link": "https://www.footmercato.net/a4644711078618177439-fc-barcelone-les-5-pepites-de-la-masia-qui-vont-briller-en-2027",
-    "source_url": "https://www.footmercato.net/a4644711078618177439-fc-barcelone-les-5-pepites-de-la-masia-qui-vont-briller-en-2027",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75b87cdaa354452b",
-    "published": "2026-12-26T15:05:04+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/masia-barca.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/masia-barca.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "63adb015d55645af",
@@ -2376,293 +2571,6 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3c0777f088a6246c",
-    "title": "Coupe du monde 2030 : une légende du football espagnol tacle son pays et salue le travail du Maroc",
-    "summary": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
-    "summary_short": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
-    "content": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
-    "paragraphs": [
-      "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays."
-    ],
-    "key_points": [
-      "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030.",
-      "Une légende de son football n'a pas manqué de tacler l'attitude de son pays."
-    ],
-    "telegram_summary": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
-    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2030-une-legende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc-1017464",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2030-une-legende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc-1017464",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c0777f088a6246c",
-    "published": "2026-12-26T14:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017464/413144/1200-L-coupe-du-monde-2030-une-lgende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017464/413144/1200-L-coupe-du-monde-2030-une-lgende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5f208743160ce408",
-    "title": "Premier League : Aston Villa frappe fort contre Leeds dès l’ouverture du Boxing Day !",
-    "summary": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie.",
-    "summary_short": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie.",
-    "content": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie. Face à (…)",
-    "paragraphs": [
-      "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie. Face à (…)"
-    ],
-    "key_points": [
-      "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie."
-    ],
-    "telegram_summary": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie.",
-    "link": "https://www.footmercato.net/a8823206007191261757-premier-league-aston-villa-frappe-fort-contre-leeds-des-louverture-du-boxing-day",
-    "source_url": "https://www.footmercato.net/a8823206007191261757-premier-league-aston-villa-frappe-fort-contre-leeds-des-louverture-du-boxing-day",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f208743160ce408",
-    "published": "2026-12-26T14:25:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nicolas-jackson-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nicolas-jackson-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-26T12:12:29Z",
-      "score": 0.231,
-      "matched_terms": [
-        "boxing",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "b552737a5dcdf1a3",
-    "title": "Premier League : Aston Villa lance le Boxing Day par une victoire tranquille face à Leeds United (résumé)",
-    "summary": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
-    "summary_short": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
-    "content": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
-    "paragraphs": [
-      "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League)."
-    ],
-    "key_points": [
-      "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League)."
-    ],
-    "telegram_summary": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-aston-villa-lance-le-boxing-day-par-une-victoire-tranquille-face-a-leeds-united-resume-550241.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-aston-villa-lance-le-boxing-day-par-une-victoire-tranquille-face-a-leeds-united-resume-550241.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b552737a5dcdf1a3",
-    "published": "2026-12-26T14:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014223617-3651.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014223617-3651.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-26T12:12:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "boxing",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "fa25fd34c2a4cbea",
-    "title": "Algérie : Jardim futur sélectionneur, un international émet déjà des doutes",
-    "summary": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
-    "summary_short": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
-    "content": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
-    "paragraphs": [
-      "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien."
-    ],
-    "key_points": [
-      "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie.",
-      "Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien."
-    ],
-    "telegram_summary": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
-    "link": "https://www.onzemondial.com/can/algerie-jardim-futur-selectionneur-un-international-emet-deja-des-doutes-1017450",
-    "source_url": "https://www.onzemondial.com/can/algerie-jardim-futur-selectionneur-un-international-emet-deja-des-doutes-1017450",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa25fd34c2a4cbea",
-    "published": "2026-12-26T14:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017450/413141/1200-L-algrie-jardim-futur-slectionneur-un-international-met-dj-des-doutes.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017450/413141/1200-L-algrie-jardim-futur-slectionneur-un-international-met-dj-des-doutes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "11f8c138390ebe63",
-    "title": "Vidéo : le CSC terrible d'Ilia Gruev lors d'Aston Villa-Leeds",
-    "summary": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
-    "summary_short": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
-    "content": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
-    "paragraphs": [
-      "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day."
-    ],
-    "key_points": [
-      "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day."
-    ],
-    "telegram_summary": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
-    "link": "https://www.onzemondial.com/premier-league/video-le-csc-terrible-dilia-gruev-lors-daston-villa-leeds-1017483",
-    "source_url": "https://www.onzemondial.com/premier-league/video-le-csc-terrible-dilia-gruev-lors-daston-villa-leeds-1017483",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11f8c138390ebe63",
-    "published": "2026-12-26T13:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017483/413148/1200-L-vido-le-csc-terrible-d-ilia-gruev-lors-d-aston-villa-leeds.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017483/413148/1200-L-vido-le-csc-terrible-d-ilia-gruev-lors-d-aston-villa-leeds.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50883936",
-      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
-      "published": "2026-12-26T13:22:39Z",
-      "score": 0.214,
-      "matched_terms": [
-        "aston",
-        "leeds",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Leeds United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T19:40:19.560934+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
     ],
     "quality_score": 88
   }
