@@ -158,7 +158,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -252,7 +252,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -382,7 +382,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -584,7 +584,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -645,103 +645,6 @@
     "published": "2026-12-26T13:55:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "14ab1271b79f5dc1",
-    "title": "Mercato Real Madrid : La prolongation de Kylian Mbappé risque d'être bien difficile à boucler pour les Merengue",
-    "summary": "Alors que le Real Madrid souhaite prolonger le contrat de Kylian Mbappé, lié à la capitale espagnole jusqu'en 2029, les négociations pourraient durer, voire s'éterniser, en raison des nombreuses…",
-    "summary_short": "Alors que le Real Madrid souhaite prolonger le contrat de Kylian Mbappé, lié à la capitale espagnole jusqu'en 2029, les négociations pourraient durer, voire s'éterniser, en raison des nombreuses…",
-    "content": "Alors que le Real Madrid souhaite prolonger le contrat de Kylian Mbappé, lié à la capitale espagnole jusqu'en 2029, les négociations pourraient durer, voire s'éterniser, en raison des nombreuses…",
-    "paragraphs": [
-      "Alors que le Real Madrid souhaite prolonger le contrat de Kylian Mbappé, lié à la capitale espagnole jusqu'en 2029, les négociations pourraient durer, voire s'éterniser, en raison des nombreuses…"
-    ],
-    "key_points": [
-      "Alors que le Real Madrid souhaite prolonger le contrat de Kylian Mbappé, lié à la capitale espagnole jusqu'en 2029, les négociations pourraient durer, voire s'éterniser, en raison des nombreuses…"
-    ],
-    "telegram_summary": "Alors que le Real Madrid souhaite prolonger le contrat de Kylian Mbappé, lié à la capitale espagnole jusqu'en 2029, les négociations pourraient durer, voire s'éterniser, en raison des nombreuses…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-la-prolongation-de-kylian-mbappe-risque-d-etre-bien-difficile-a-boucler-pour-les-merengue-550220.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-la-prolongation-de-kylian-mbappe-risque-d-etre-bien-difficile-a-boucler-pour-les-merengue-550220.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14ab1271b79f5dc1",
-    "published": "2026-12-26T10:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261018225442-9417.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261018225442-9417.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.286,
-      "matched_terms": [
-        "kylian",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "d1155d23fc36f13e",
-    "title": "Mercato OM : Gros rebondissement dans le dossier Emerson Palmieri, son retour à Santos se complique sérieusement",
-    "summary": "Selon les informations de Lance, le départ d'Emerson Palmieri à Santos se complique.",
-    "summary_short": "Selon les informations de Lance, le départ d'Emerson Palmieri à Santos se complique.",
-    "content": "Selon les informations de Lance, le départ d'Emerson Palmieri à Santos se complique.",
-    "paragraphs": [
-      "Selon les informations de Lance, le départ d'Emerson Palmieri à Santos se complique."
-    ],
-    "key_points": [
-      "Selon les informations de Lance, le départ d'Emerson Palmieri à Santos se complique."
-    ],
-    "telegram_summary": "Selon les informations de Lance, le départ d'Emerson Palmieri à Santos se complique.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gros-rebondissement-dans-le-dossier-emerson-palmieri-son-retour-a-santos-se-complique-serieusement-550219.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gros-rebondissement-dans-le-dossier-emerson-palmieri-son-retour-a-santos-se-complique-serieusement-550219.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d1155d23fc36f13e",
-    "published": "2026-12-26T09:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217114000-3985.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217114000-3985.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -829,6 +732,345 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "35f00b05bfa57184",
+    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+    "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+    "summary_short": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+    "content": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+    "paragraphs": [
+      "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
+    ],
+    "key_points": [
+      "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
+    ],
+    "telegram_summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35f00b05bfa57184",
+    "published": "2026-12-26T19:34:43+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "11363e95515965ce",
+    "title": "Real Madrid : mécontent de son temps de jeu, ce joueur brise le silence",
+    "summary": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
+    "summary_short": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
+    "content": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
+    "paragraphs": [
+      "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait."
+    ],
+    "key_points": [
+      "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante.",
+      "Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait."
+    ],
+    "telegram_summary": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-mecontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence-1017512",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-mecontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence-1017512",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11363e95515965ce",
+    "published": "2026-12-26T19:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017512/413156/1200-L-real-madrid-mcontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017512/413156/1200-L-real-madrid-mcontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "43c1e74592461953",
+    "title": "PL : Hull City accroche Liverpool",
+    "summary": "Ce samedi, Liverpool se déplaçait à Hull City dans le cadre du Boxing Day de Premier League. Privé de plusieurs cadres, dont Cody Gakpo et Bradley Barcola, Liverpool a dominé la première période au (…)",
+    "summary_short": "Ce samedi, Liverpool se déplaçait à Hull City dans le cadre du Boxing Day de Premier League. Privé de plusieurs cadres, dont Cody Gakpo et Bradley Barcola, Liverpool a dominé la première période au (…)",
+    "content": "Ce samedi, Liverpool se déplaçait à Hull City dans le cadre du Boxing Day de Premier League. Privé de plusieurs cadres, dont Cody Gakpo et Bradley Barcola, Liverpool a dominé la première période au (…)",
+    "paragraphs": [
+      "Ce samedi, Liverpool se déplaçait à Hull City dans le cadre du Boxing Day de Premier League. Privé de plusieurs cadres, dont Cody Gakpo et Bradley Barcola, Liverpool a dominé la première période au (…)"
+    ],
+    "key_points": [
+      "Ce samedi, Liverpool se déplaçait à Hull City dans le cadre du Boxing Day de Premier League.",
+      "Privé de plusieurs cadres, dont Cody Gakpo et Bradley Barcola, Liverpool a dominé la première période au (…)"
+    ],
+    "telegram_summary": "Ce samedi, Liverpool se déplaçait à Hull City dans le cadre du Boxing Day de Premier League. Privé de plusieurs cadres, dont Cody Gakpo et Bradley Barcola, Liverpool a dominé la première période au (…)",
+    "link": "https://www.footmercato.net/a332272290270380037-pl-hull-city-accroche-liverpool",
+    "source_url": "https://www.footmercato.net/a332272290270380037-pl-hull-city-accroche-liverpool",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43c1e74592461953",
+    "published": "2026-12-26T19:26:21+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-6b25058cf360b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-6b25058cf360b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "9b83e39c22d0e9de",
+    "title": "Mercato Le Mans FC : Quand Jean-Pierre Papin souhaitait attirer Erwan Colas à l'OM",
+    "summary": "Dans les colonnes de Foot Mercato, Erwan Colas s'est exprimé sur Jean-Pierre Papin, la légende de l'OM et ancien coach de la réserve du club.",
+    "summary_short": "Dans les colonnes de Foot Mercato, Erwan Colas s'est exprimé sur Jean-Pierre Papin, la légende de l'OM et ancien coach de la réserve du club.",
+    "content": "Dans les colonnes de Foot Mercato, Erwan Colas s'est exprimé sur Jean-Pierre Papin, la légende de l'OM et ancien coach de la réserve du club.",
+    "paragraphs": [
+      "Dans les colonnes de Foot Mercato, Erwan Colas s'est exprimé sur Jean-Pierre Papin, la légende de l'OM et ancien coach de la réserve du club."
+    ],
+    "key_points": [
+      "Dans les colonnes de Foot Mercato, Erwan Colas s'est exprimé sur Jean-Pierre Papin, la légende de l'OM et ancien coach de la réserve du club."
+    ],
+    "telegram_summary": "Dans les colonnes de Foot Mercato, Erwan Colas s'est exprimé sur Jean-Pierre Papin, la légende de l'OM et ancien coach de la réserve du club.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-mans-fc-quand-jean-pierre-papin-souhaitait-attirer-erwan-colas-a-l-om-550257.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-mans-fc-quand-jean-pierre-papin-souhaitait-attirer-erwan-colas-a-l-om-550257.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b83e39c22d0e9de",
+    "published": "2026-12-26T19:26:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241101083447-6643.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241101083447-6643.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "dda6c71cd1b30518",
+    "title": "Premier League : Liverpool concède le nul face à Hull City et manque l'occasion de monter sur le podium",
+    "summary": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
+    "summary_short": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
+    "content": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
+    "paragraphs": [
+      "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre."
+    ],
+    "key_points": [
+      "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre."
+    ],
+    "telegram_summary": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-550256.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-550256.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dda6c71cd1b30518",
+    "published": "2026-12-26T19:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261226201629-4221.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261226201629-4221.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851055",
+      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "published": "2026-12-26T19:26:01Z",
+      "score": 0.235,
+      "matched_terms": [
+        "hull",
+        "league",
+        "liverpool",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "39796ada90d3615e",
+    "title": "Premier League : les Reds calent sans Barcola",
+    "summary": "Liverpool se déplaçait à Hull pour y affronter les Tigers dans le cadre de la 17ème journée de Premier League.",
+    "summary_short": "Liverpool se déplaçait à Hull pour y affronter les Tigers dans le cadre de la 17ème journée de Premier League.",
+    "content": "Liverpool se déplaçait à Hull pour y affronter les Tigers dans le cadre de la 17ème journée de Premier League.",
+    "paragraphs": [
+      "Liverpool se déplaçait à Hull pour y affronter les Tigers dans le cadre de la 17ème journée de Premier League."
+    ],
+    "key_points": [
+      "Liverpool se déplaçait à Hull pour y affronter les Tigers dans le cadre de la 17ème journée de Premier League."
+    ],
+    "telegram_summary": "Liverpool se déplaçait à Hull pour y affronter les Tigers dans le cadre de la 17ème journée de Premier League.",
+    "link": "https://www.onzemondial.com/premier-league/premier-league-les-reds-calent-sans-barcola-1017547",
+    "source_url": "https://www.onzemondial.com/premier-league/premier-league-les-reds-calent-sans-barcola-1017547",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39796ada90d3615e",
+    "published": "2026-12-26T19:13:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017547/413164/1200-L-premier-league-les-reds-calent-sans-barcola.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017547/413164/1200-L-premier-league-les-reds-calent-sans-barcola.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-26T12:12:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "16339035da2e5c69",
+    "title": "Barça : retournement de situation, un jeune crack va bien rester au club",
+    "summary": "Promis à un prêt en janvier il y a encore quelques semaines, Jesse Bisiwu pourrait finalement rester au FC Barcelone. Selon la presse eespagnole, les dirigeants catalans veulent garder leur jeune ailier belge et espèrent le voir débuter bientôt sous les ordres de Hansi Flick.",
+    "summary_short": "Promis à un prêt en janvier il y a encore quelques semaines, Jesse Bisiwu pourrait finalement rester au FC Barcelone. Selon la presse eespagnole, les dirigeants catalans veulent garder leur jeune ailier belge et espèrent le voir débuter bientôt sous les ordres de Hansi Flick.",
+    "content": "Promis à un prêt en janvier il y a encore quelques semaines, Jesse Bisiwu pourrait finalement rester au FC Barcelone. Selon la presse eespagnole, les dirigeants catalans veulent garder leur jeune ailier belge et espèrent le voir débuter bientôt sous les ordres de Hansi Flick.",
+    "paragraphs": [
+      "Promis à un prêt en janvier il y a encore quelques semaines, Jesse Bisiwu pourrait finalement rester au FC Barcelone. Selon la presse eespagnole, les dirigeants catalans veulent garder leur jeune ailier belge et espèrent le voir débuter bientôt sous les ordres de Hansi Flick."
+    ],
+    "key_points": [
+      "Promis à un prêt en janvier il y a encore quelques semaines, Jesse Bisiwu pourrait finalement rester au FC Barcelone.",
+      "Selon la presse eespagnole, les dirigeants catalans veulent garder leur jeune ailier belge et espèrent le voir débuter bientôt sous les ordres de Hansi Flick."
+    ],
+    "telegram_summary": "Promis à un prêt en janvier il y a encore quelques semaines, Jesse Bisiwu pourrait finalement rester au FC Barcelone. Selon la presse eespagnole, les dirigeants catalans veulent garder leur jeune ailier belge et espèrent le voir débuter bientôt sous les ordres de Hansi Flick.",
+    "link": "https://www.onzemondial.com/liga/barca-retournement-de-situation-un-jeune-crack-va-bien-rester-au-club-1017525",
+    "source_url": "https://www.onzemondial.com/liga/barca-retournement-de-situation-un-jeune-crack-va-bien-rester-au-club-1017525",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16339035da2e5c69",
+    "published": "2026-12-26T19:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017525/413159/1200-L-bara-retournement-de-situation-un-jeune-crack-va-bien-rester-au-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017525/413159/1200-L-bara-retournement-de-situation-un-jeune-crack-va-bien-rester-au-club.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c000192d2e1c5294",
@@ -1161,7 +1403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1220,7 +1462,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1280,7 +1522,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1407,7 +1649,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1483,7 +1725,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1635,7 +1877,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1801,7 +2043,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1861,7 +2103,7 @@
         "UEFA Europa League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2025,7 +2267,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2242,7 +2484,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2320,48 +2562,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "0392d9c1bb675560",
-    "title": "« Papin et Videira m’ont sauvé du chômage » : de recalé des clubs pros à héros contre l’OM… le destin fou d’Erwan Colas",
-    "summary": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
-    "summary_short": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
-    "content": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
-    "paragraphs": [
-      "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)"
-    ],
-    "key_points": [
-      "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées.",
-      "À 29 ans, l’attaquant découvre la Ligue 1 (…)"
-    ],
-    "telegram_summary": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
-    "link": "https://www.footmercato.net/a6401580013062078919-papin-et-videira-mont-sauve-du-chomage-de-recale-des-clubs-pros-a-heros-contre-lom-le-destin-fou-derwan-colas-26-decembre",
-    "source_url": "https://www.footmercato.net/a6401580013062078919-papin-et-videira-mont-sauve-du-chomage-de-recale-des-clubs-pros-a-heros-contre-lom-le-destin-fou-derwan-colas-26-decembre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0392d9c1bb675560",
-    "published": "2026-12-26T14:05:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo793866-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo793866-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "fa25fd34c2a4cbea",
@@ -2451,180 +2658,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
+      "checked_at": "2026-12-26T19:40:19.560934+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "51b2818773222cc7",
-    "title": "ChatGPT pour se motiver, la révélation géniale d'un candidat aux Bleus !",
-    "summary": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
-    "summary_short": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
-    "content": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
-    "paragraphs": [
-      "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France."
-    ],
-    "key_points": [
-      "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes.",
-      "Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France."
-    ],
-    "telegram_summary": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
-    "link": "https://www.onzemondial.com/equipe-de-france/chatgpt-pour-se-motiver-la-revelation-geniale-dun-candidat-aux-bleus-1017460",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/chatgpt-pour-se-motiver-la-revelation-geniale-dun-candidat-aux-bleus-1017460",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51b2818773222cc7",
-    "published": "2026-12-26T13:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017460/413143/1200-L-chatgpt-pour-se-motiver-la-rvlation-gniale-d-un-candidat-aux-bleus.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017460/413143/1200-L-chatgpt-pour-se-motiver-la-rvlation-gniale-d-un-candidat-aux-bleus.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "df5ecfa1609d1ed1",
-    "title": "Mercato : l'OL passe à l'attaque pour un attaquant, superbe opportunité en vue ?",
-    "summary": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
-    "summary_short": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
-    "content": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
-    "paragraphs": [
-      "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier."
-    ],
-    "key_points": [
-      "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif.",
-      "Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier."
-    ],
-    "telegram_summary": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
-    "link": "https://www.onzemondial.com/transferts/mercato-lol-passe-a-lattaque-pour-un-attaquant-superbe-opportunite-en-vue-1017456",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-lol-passe-a-lattaque-pour-un-attaquant-superbe-opportunite-en-vue-1017456",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df5ecfa1609d1ed1",
-    "published": "2026-12-26T13:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017456/413142/1200-L-mercato-l-ol-passe-l-attaque-pour-un-attaquant-superbe-opportunit-en-vue.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017456/413142/1200-L-mercato-l-ol-passe-l-attaque-pour-un-attaquant-superbe-opportunit-en-vue.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "cc91626fea60ae36",
-    "title": "Ivanovic tout proche pour 9M€, quels sont les dix plus gros transferts de l'histoire de l'ASSE ?",
-    "summary": "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club.",
-    "summary_short": "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club.",
-    "content": "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club.",
-    "paragraphs": [
-      "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club."
-    ],
-    "key_points": [
-      "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros.",
-      "Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club."
-    ],
-    "telegram_summary": "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club.",
-    "link": "https://www.onzemondial.com/transferts/ivanovic-tout-proche-pour-9me-quels-sont-les-dix-plus-gros-transferts-de-lhistoire-de-lasse-1017434",
-    "source_url": "https://www.onzemondial.com/transferts/ivanovic-tout-proche-pour-9me-quels-sont-les-dix-plus-gros-transferts-de-lhistoire-de-lasse-1017434",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc91626fea60ae36",
-    "published": "2026-12-26T12:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017434/413137/1200-L-ivanovic-tout-proche-pour-9m-quels-sont-les-dix-plus-gros-transferts-de-l-histoire-de-l-asse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017434/413137/1200-L-ivanovic-tout-proche-pour-9m-quels-sont-les-dix-plus-gros-transferts-de-l-histoire-de-l-asse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7e785f319f45640d",
-    "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-    "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-    "summary_short": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-    "content": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-    "paragraphs": [
-      "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram."
-    ],
-    "key_points": [
-      "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram."
-    ],
-    "telegram_summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e785f319f45640d",
-    "published": "2026-12-26T12:17:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec28/live/d5f69a00-0126-11f2-83aa-1be806eb3ef7.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50440438",
-      "url": "https://www.espn.com/soccer/story/_/id/50440438/transfer-rumors-news-gossip-arsenal-atletico-madrid",
-      "published": "2026-11-20T15:51:46Z",
-      "score": 0.222,
-      "matched_terms": [
-        "bayern",
-        "move"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Barcelona",
-        "Bayern Munich"
-      ],
-      "athletes": [
-        "Jonathan Tah"
-      ],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T19:10:34.677023+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
