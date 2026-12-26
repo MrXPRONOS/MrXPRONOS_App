@@ -56,7 +56,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -121,7 +121,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -185,7 +185,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -318,7 +318,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -485,7 +485,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -550,7 +550,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -679,73 +679,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "ad7994c2e3b80b2d",
-    "title": "Real Madrid : Vinicius Jr ouvre aussi la porte à un départ dès cet hiver, le PSG cité !",
-    "summary": "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver. Son entourage s’active déjà en coulisses, alors que le PSG et (…)",
-    "summary_short": "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver. Son entourage s’active déjà en coulisses, alors que le PSG et (…)",
-    "content": "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver. Son entourage s’active déjà en coulisses, alors que le PSG et (…)",
-    "paragraphs": [
-      "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver. Son entourage s’active déjà en coulisses, alors que le PSG et (…)"
-    ],
-    "key_points": [
-      "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver.",
-      "Son entourage s’active déjà en coulisses, alors que le PSG et (…)"
-    ],
-    "telegram_summary": "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver. Son entourage s’active déjà en coulisses, alors que le PSG et (…)",
-    "link": "https://www.footmercato.net/a4498260279383671009-real-madrid-vinicius-jr-ouvre-aussi-la-porte-a-un-depart-des-cet-hiver-le-psg-cite",
-    "source_url": "https://www.footmercato.net/a4498260279383671009-real-madrid-vinicius-jr-ouvre-aussi-la-porte-a-un-depart-des-cet-hiver-le-psg-cite",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ad7994c2e3b80b2d",
-    "published": "2026-12-26T08:05:28+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773957",
-      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-      "published": "2026-12-13T22:36:32Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real",
-        "vinicius"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "80f7f6a01498626a",
@@ -856,6 +796,40 @@
     "quality_score": 86
   },
   {
+    "slug": "db78627c9a464e5b",
+    "title": "Un cador de Ligue 1 a tenté le coup Raul Asencio !",
+    "summary": "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia. Lancé dans le grand bain (…)",
+    "summary_short": "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia. Lancé dans le grand bain (…)",
+    "content": "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia. Lancé dans le grand bain (…)",
+    "paragraphs": [
+      "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia. Lancé dans le grand bain (…)"
+    ],
+    "key_points": [
+      "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia."
+    ],
+    "telegram_summary": "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia. Lancé dans le grand bain (…)",
+    "link": "https://www.footmercato.net/a7748792227951925911-un-cador-de-ligue-1-a-tente-le-coup-raul-asencio",
+    "source_url": "https://www.footmercato.net/a7748792227951925911-un-cador-de-ligue-1-a-tente-le-coup-raul-asencio",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db78627c9a464e5b",
+    "published": "2026-12-26T13:08:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raul-asencio-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raul-asencio-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "cc91626fea60ae36",
     "title": "Ivanovic tout proche pour 9M€, quels sont les dix plus gros transferts de l'histoire de l'ASSE ?",
     "summary": "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club.",
@@ -945,7 +919,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1150,7 +1124,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1318,7 +1292,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1824,7 +1798,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1902,7 +1876,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2105,7 +2079,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2181,40 +2155,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "9cf29a535cc72c78",
-    "title": "Top Déclarations : la triche de l'OM, Govou conseille à Chevalier de partir au clash, Evra chasse Bruno Fernandes...",
-    "summary": "Au menu du Top Déclarations cette semaine, l'OM qualifié de tricheur par Chapron, Chevalier doit partir au clash avec le PSG, Evra n...",
-    "summary_short": "Au menu du Top Déclarations cette semaine, l'OM qualifié de tricheur par Chapron, Chevalier doit partir au clash avec le PSG, Evra n...",
-    "content": "Au menu du Top Déclarations cette semaine, l'OM qualifié de tricheur par Chapron, Chevalier doit partir au clash avec le PSG, Evra n...",
-    "paragraphs": [
-      "Au menu du Top Déclarations cette semaine, l'OM qualifié de tricheur par Chapron, Chevalier doit partir au clash avec le PSG, Evra n..."
-    ],
-    "key_points": [
-      "Au menu du Top Déclarations cette semaine, l'OM qualifié de tricheur par Chapron, Chevalier doit partir au clash avec le PSG, Evra n..."
-    ],
-    "telegram_summary": "Au menu du Top Déclarations cette semaine, l'OM qualifié de tricheur par Chapron, Chevalier doit partir au clash avec le PSG, Evra n...",
-    "link": "https://m.maxifoot.fr/football/article-66974.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66974.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9cf29a535cc72c78",
-    "published": "2026-12-26T07:49:18+00:00",
-    "image": "https://photo.maxifoot.fr/chapron-61.jpg",
-    "source_image": "https://photo.maxifoot.fr/chapron-61.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "2a786d7d73f26489",
@@ -2454,38 +2394,24 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-26T12:12:29Z",
-      "score": 0.333,
+      "article_id": "50883751",
+      "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+      "published": "2026-12-26T12:54:52Z",
+      "score": 0.444,
       "matched_terms": [
-        "banned",
+        "betting",
         "league",
-        "premier"
+        "premier",
+        "unlicensed"
       ],
       "topics": [
-        "news"
+        "news",
+        "news - uk football"
       ],
       "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
         "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
         "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland"
+        "Everton"
       ],
       "athletes": [],
       "leagues": [
@@ -2493,7 +2419,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T12:40:34.456536+00:00"
+      "checked_at": "2026-12-26T13:10:11.753246+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2535,5 +2461,39 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "1bc6e8694ea5ca18",
+    "title": "Match ce soir : Le programme TV foot du jour (26/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-26-12-2026-550205.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-26-12-2026-550205.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1bc6e8694ea5ca18",
+    "published": "2026-12-26T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   }
 ]
