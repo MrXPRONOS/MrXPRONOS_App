@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -167,7 +167,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -607,7 +607,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -856,11 +856,40 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50886794",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "published": "2026-12-26T23:15:41Z",
+      "score": 0.214,
+      "matched_terms": [
+        "donnarumma",
+        "error",
+        "maresca"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City",
+        "Newcastle United"
+      ],
+      "athletes": [
+        "Gianluigi Donnarumma"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "751cb796ce815888",
@@ -958,7 +987,7 @@
       "BBC Sport",
       "ESPN"
     ],
-    "quality_score": 93
+    "quality_score": 90
   },
   {
     "slug": "00f4649cf1b47766",
@@ -1011,7 +1040,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1221,34 +1250,38 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50865809",
-      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
-      "published": "2026-12-23T11:43:58Z",
-      "score": 0.2,
+      "article_id": "50886794",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "published": "2026-12-26T23:15:41Z",
+      "score": 0.267,
       "matched_terms": [
-        "city",
+        "donnarumma",
         "enzo",
+        "gianluigi",
         "maresca"
       ],
       "topics": [
         "news"
       ],
       "teams": [
-        "Manchester City"
+        "Manchester City",
+        "Newcastle United"
       ],
-      "athletes": [],
+      "athletes": [
+        "Gianluigi Donnarumma"
+      ],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:40:25.902898+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
-    "quality_score": 97
+    "quality_score": 100
   },
   {
     "slug": "a88d8fa0c08a4140",
@@ -1372,7 +1405,7 @@
       "BBC Sport",
       "ESPN"
     ],
-    "quality_score": 93
+    "quality_score": 90
   },
   {
     "slug": "d9124aa488960cc2",
@@ -1439,32 +1472,29 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50886794",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "published": "2026-12-26T22:39:33Z",
-      "score": 0.25,
+      "article_id": "50726029",
+      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+      "published": "2026-12-08T23:54:31Z",
+      "score": 0.2,
       "matched_terms": [
-        "city",
-        "donnarumma",
-        "gianluigi",
-        "newcastle"
+        "league",
+        "manchester",
+        "premier"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
-        "Manchester City",
-        "Newcastle United"
+        "Crystal Palace",
+        "Manchester United",
+        "RB Leipzig"
       ],
-      "athletes": [
-        "Gianluigi Donnarumma"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
-        "Soccer"
+        "Soccer",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1525,7 +1555,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1584,7 +1614,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1648,7 +1678,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1713,7 +1743,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1777,7 +1807,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1874,7 +1904,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1944,7 +1974,7 @@
       "MadeInFoot",
       "ESPN"
     ],
-    "quality_score": 96
+    "quality_score": 93
   },
   {
     "slug": "4a012337f99661e3",
@@ -2008,7 +2038,7 @@
       "Foot Mercato",
       "ESPN"
     ],
-    "quality_score": 100
+    "quality_score": 97
   },
   {
     "slug": "7c5f89ade553de39",
@@ -2412,7 +2442,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2505,7 +2535,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2598,7 +2628,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2657,7 +2687,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-26T23:35:17.556626+00:00"
     },
     "quality_sources": [
       "So Foot",
