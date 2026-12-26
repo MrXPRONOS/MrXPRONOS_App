@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -256,7 +256,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -321,7 +321,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -360,108 +360,37 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50855812",
-      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
-      "published": "2026-12-22T07:48:36Z",
+      "article_id": "50651521",
+      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
+      "published": "2026-12-01T23:58:21Z",
       "score": 0.25,
       "matched_terms": [
         "manchester",
         "united"
       ],
-      "topics": [],
+      "topics": [
+        "soccer transfers"
+      ],
       "teams": [
-        "Cameroon",
-        "Ivory Coast",
-        "Manchester United"
+        "Manchester United",
+        "Stade Rennais"
       ],
       "athletes": [
-        "Amad Diallo",
-        "Bryan Mbeumo",
-        "Carlos Baleba",
-        "Noussair Mazraoui"
+        "Mahamadou Nagida"
       ],
       "leagues": [
         "English Premier League",
+        "French Ligue 1",
         "Soccer"
       ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "is_transfer": true,
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "aac7746d5e28adb4",
-    "title": "Mercato ASSE : un attaquant serbe recruté pour 9 M€ ?",
-    "summary": "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans). Selon le média serbe Telegraf, l'ASSE aurait......",
-    "summary_short": "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans). Selon le média serbe Telegraf, l'ASSE aurait......",
-    "content": "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans). Selon le média serbe Telegraf, l'ASSE aurait......",
-    "paragraphs": [
-      "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans). Selon le média serbe Telegraf, l'ASSE aurait......"
-    ],
-    "key_points": [
-      "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans).",
-      "Selon le média serbe Telegraf, l'ASSE aurait......"
-    ],
-    "telegram_summary": "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans). Selon le média serbe Telegraf, l'ASSE aurait......",
-    "link": "https://www.maxifoot.fr/asse/un-attaquant-serbe-recrute-pour-9-m-euro-foot-470261.htm",
-    "source_url": "https://www.maxifoot.fr/asse/un-attaquant-serbe-recrute-pour-9-m-euro-foot-470261.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aac7746d5e28adb4",
-    "published": "2026-12-26T11:16:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470261.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470261.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "e99ed0da89e1af82",
-    "title": "Mondial 2030 : Fernando Hierro recadre l’Espagne dans le dossier de la finale",
-    "summary": "Depuis plusieurs semaines, la perspective de voir le Maroc accueillir la finale de la Coupe du monde 2030 suscite de nombreuses crispations en Espagne. Alors que plusieurs voix s’élèvent de l’autre (…)",
-    "summary_short": "Depuis plusieurs semaines, la perspective de voir le Maroc accueillir la finale de la Coupe du monde 2030 suscite de nombreuses crispations en Espagne. Alors que plusieurs voix s’élèvent de l’autre (…)",
-    "content": "Depuis plusieurs semaines, la perspective de voir le Maroc accueillir la finale de la Coupe du monde 2030 suscite de nombreuses crispations en Espagne. Alors que plusieurs voix s’élèvent de l’autre (…)",
-    "paragraphs": [
-      "Depuis plusieurs semaines, la perspective de voir le Maroc accueillir la finale de la Coupe du monde 2030 suscite de nombreuses crispations en Espagne. Alors que plusieurs voix s’élèvent de l’autre (…)"
-    ],
-    "key_points": [
-      "Depuis plusieurs semaines, la perspective de voir le Maroc accueillir la finale de la Coupe du monde 2030 suscite de nombreuses crispations en Espagne.",
-      "Alors que plusieurs voix s’élèvent de l’autre (…)"
-    ],
-    "telegram_summary": "Depuis plusieurs semaines, la perspective de voir le Maroc accueillir la finale de la Coupe du monde 2030 suscite de nombreuses crispations en Espagne. Alors que plusieurs voix s’élèvent de l’autre (…)",
-    "link": "https://www.footmercato.net/a1747560985636162418-mondial-2030-fernando-hierro-recadre-lespagne-dans-le-dossier-de-la-finale",
-    "source_url": "https://www.footmercato.net/a1747560985636162418-mondial-2030-fernando-hierro-recadre-lespagne-dans-le-dossier-de-la-finale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e99ed0da89e1af82",
-    "published": "2026-12-26T10:54:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fernando-hierro-2324-4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fernando-hierro-2324-4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "14ab1271b79f5dc1",
@@ -518,7 +447,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -687,7 +616,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -767,6 +696,195 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "31f5c4c5fedcc728",
+    "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+    "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+    "summary_short": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+    "content": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+    "paragraphs": [
+      "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?"
+    ],
+    "key_points": [
+      "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?"
+    ],
+    "telegram_summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31f5c4c5fedcc728",
+    "published": "2026-12-26T16:28:27+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d095ca51230895e6",
+    "title": "L'OM racheté par Elon Musk, un premier verdict tombe !",
+    "summary": "Un ancien conseiller à la présidence de l'Inter Milan a glissé le nom de l'OM à Elon Musk s'il venait à investir dans le football. Un premier verdict est déjà tombé.",
+    "summary_short": "Un ancien conseiller à la présidence de l'Inter Milan a glissé le nom de l'OM à Elon Musk s'il venait à investir dans le football. Un premier verdict est déjà tombé.",
+    "content": "Un ancien conseiller à la présidence de l'Inter Milan a glissé le nom de l'OM à Elon Musk s'il venait à investir dans le football. Un premier verdict est déjà tombé.",
+    "paragraphs": [
+      "Un ancien conseiller à la présidence de l'Inter Milan a glissé le nom de l'OM à Elon Musk s'il venait à investir dans le football. Un premier verdict est déjà tombé."
+    ],
+    "key_points": [
+      "Un ancien conseiller à la présidence de l'Inter Milan a glissé le nom de l'OM à Elon Musk s'il venait à investir dans le football."
+    ],
+    "telegram_summary": "Un ancien conseiller à la présidence de l'Inter Milan a glissé le nom de l'OM à Elon Musk s'il venait à investir dans le football. Un premier verdict est déjà tombé.",
+    "link": "https://www.onzemondial.com/france/lom-rachete-par-elon-musk-un-premier-verdict-tombe-1017495",
+    "source_url": "https://www.onzemondial.com/france/lom-rachete-par-elon-musk-un-premier-verdict-tombe-1017495",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d095ca51230895e6",
+    "published": "2026-12-26T16:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017495/413152/1200-L-l-om-rachet-par-elon-musk-un-premier-verdict-tombe.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017495/413152/1200-L-l-om-rachet-par-elon-musk-un-premier-verdict-tombe.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9e45cbf61a78adaa",
+    "title": "« Il n’est pas assez bon » : Roberto De Zerbi écarte Omar Marmoush de Tottenham !",
+    "summary": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)",
+    "summary_short": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)",
+    "content": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)",
+    "paragraphs": [
+      "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)"
+    ],
+    "key_points": [
+      "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham.",
+      "Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)"
+    ],
+    "telegram_summary": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)",
+    "link": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
+    "source_url": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e45cbf61a78adaa",
+    "published": "2026-12-26T16:23:16+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marmoush-6b240807b7fb8.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marmoush-6b240807b7fb8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50865476",
+      "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
+      "published": "2026-12-23T08:38:46Z",
+      "score": 0.214,
+      "matched_terms": [
+        "roberto",
+        "tottenham",
+        "zerbi"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "4b359d710667d5b2",
+    "title": "AC Milan : Rúben Amorim cible une révélation portugaise",
+    "summary": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
+    "summary_short": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
+    "content": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
+    "paragraphs": [
+      "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)"
+    ],
+    "key_points": [
+      "C’est une trajectoire hors norme qui affole actuellement le mercato.",
+      "Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)"
+    ],
+    "telegram_summary": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
+    "link": "https://www.footmercato.net/a3316139292607906579-ac-milan-ruben-amorim-cible-une-revelation-portugaise",
+    "source_url": "https://www.footmercato.net/a3316139292607906579-ac-milan-ruben-amorim-cible-une-revelation-portugaise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b359d710667d5b2",
+    "published": "2026-12-26T16:19:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine713291-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine713291-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50380347",
+      "url": "https://www.espn.com/soccer/story/_/id/50380347/ruben-amorim-ac-milan-season-start-europa-league-ferencvaros",
+      "published": "2026-11-04T18:23:15Z",
+      "score": 0.333,
+      "matched_terms": [
+        "amorim",
+        "milan",
+        "ruben"
+      ],
+      "topics": [],
+      "teams": [
+        "AC Milan"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Italian Serie A",
+        "Soccer",
+        "UEFA Europa League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "45b3b9f6156133d1",
@@ -958,7 +1076,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1175,7 +1293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1253,7 +1371,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1402,7 +1520,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1463,7 +1581,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1560,7 +1678,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1796,7 +1914,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2001,7 +2119,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2169,47 +2287,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "9dd87437fe10847d",
-    "title": "Un ancien dirigeant de l’Inter Milan conseille à Elon Musk de racheter l’OM !",
-    "summary": "Alors que les spéculations autour d’une éventuelle vente de l’Olympique de Marseille par Frank McCourt ont repris de plus belle ces dernières semaines, une personnalité du football européen a imaginé (…)",
-    "summary_short": "Alors que les spéculations autour d’une éventuelle vente de l’Olympique de Marseille par Frank McCourt ont repris de plus belle ces dernières semaines, une personnalité du football européen a imaginé (…)",
-    "content": "Alors que les spéculations autour d’une éventuelle vente de l’Olympique de Marseille par Frank McCourt ont repris de plus belle ces dernières semaines, une personnalité du football européen a imaginé (…)",
-    "paragraphs": [
-      "Alors que les spéculations autour d’une éventuelle vente de l’Olympique de Marseille par Frank McCourt ont repris de plus belle ces dernières semaines, une personnalité du football européen a imaginé (…)"
-    ],
-    "key_points": [
-      "Alors que les spéculations autour d’une éventuelle vente de l’Olympique de Marseille par Frank McCourt ont repris de plus belle ces dernières semaines, une personnalité du football européen a imaginé (…)"
-    ],
-    "telegram_summary": "Alors que les spéculations autour d’une éventuelle vente de l’Olympique de Marseille par Frank McCourt ont repris de plus belle ces dernières semaines, une personnalité du football européen a imaginé (…)",
-    "link": "https://www.footmercato.net/a6718713679817620979-un-ancien-dirigeant-de-linter-milan-conseille-a-elon-musk-de-racheter-lom",
-    "source_url": "https://www.footmercato.net/a6718713679817620979-un-ancien-dirigeant-de-linter-milan-conseille-a-elon-musk-de-racheter-lom",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9dd87437fe10847d",
-    "published": "2026-12-26T10:29:50+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/elon-musk.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/elon-musk.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "1ba5308cbde3ab7d",
@@ -2278,41 +2362,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "91baf20909472a1d",
-    "title": "Algérie : déjà une première grosse faveur de la FAF à Jardim ?",
-    "summary": "Leonardo Jardim est désormais le grand favori pour s'asseoir sur le banc de l'Algérie. La Fédération aurait même déjà décidé de lui accorder une première faveur.",
-    "summary_short": "Leonardo Jardim est désormais le grand favori pour s'asseoir sur le banc de l'Algérie. La Fédération aurait même déjà décidé de lui accorder une première faveur.",
-    "content": "Leonardo Jardim est désormais le grand favori pour s'asseoir sur le banc de l'Algérie. La Fédération aurait même déjà décidé de lui accorder une première faveur.",
-    "paragraphs": [
-      "Leonardo Jardim est désormais le grand favori pour s'asseoir sur le banc de l'Algérie. La Fédération aurait même déjà décidé de lui accorder une première faveur."
-    ],
-    "key_points": [
-      "Leonardo Jardim est désormais le grand favori pour s'asseoir sur le banc de l'Algérie.",
-      "La Fédération aurait même déjà décidé de lui accorder une première faveur."
-    ],
-    "telegram_summary": "Leonardo Jardim est désormais le grand favori pour s'asseoir sur le banc de l'Algérie. La Fédération aurait même déjà décidé de lui accorder une première faveur.",
-    "link": "https://www.onzemondial.com/can/algerie-deja-une-premiere-grosse-faveur-de-la-faf-a-jardim-1017418",
-    "source_url": "https://www.onzemondial.com/can/algerie-deja-une-premiere-grosse-faveur-de-la-faf-a-jardim-1017418",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=91baf20909472a1d",
-    "published": "2026-12-26T09:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017418/413133/1200-L-algrie-dj-une-premire-grosse-faveur-de-la-faf-jardim.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017418/413133/1200-L-algrie-dj-une-premire-grosse-faveur-de-la-faf-jardim.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "df1ae6fff814ee7a",
@@ -2576,7 +2625,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+      "checked_at": "2026-12-26T16:40:57.757161+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
