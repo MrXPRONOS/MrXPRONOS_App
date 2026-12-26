@@ -56,7 +56,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -121,7 +121,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -185,7 +185,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -318,7 +318,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -485,7 +485,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -550,7 +550,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -627,65 +627,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "4df7c7f38fa68664",
-    "title": "Mercato - Real : le feuilleton Endrick est loin d'être terminé",
-    "summary": "Malgré le refus catégorique de José Mourinho, Endrick pousse pour un départ cet hiver. Et l'attaquant du Real Madrid p...",
-    "summary_short": "Malgré le refus catégorique de José Mourinho, Endrick pousse pour un départ cet hiver. Et l'attaquant du Real Madrid p...",
-    "content": "Malgré le refus catégorique de José Mourinho, Endrick pousse pour un départ cet hiver. Et l'attaquant du Real Madrid p...",
-    "paragraphs": [
-      "Malgré le refus catégorique de José Mourinho, Endrick pousse pour un départ cet hiver. Et l'attaquant du Real Madrid p..."
-    ],
-    "key_points": [
-      "Malgré le refus catégorique de José Mourinho, Endrick pousse pour un départ cet hiver."
-    ],
-    "telegram_summary": "Malgré le refus catégorique de José Mourinho, Endrick pousse pour un départ cet hiver. Et l'attaquant du Real Madrid p...",
-    "link": "https://m.maxifoot.fr/football/article-66975.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66975.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4df7c7f38fa68664",
-    "published": "2026-12-26T08:07:24+00:00",
-    "image": "https://photo.maxifoot.fr/endrick-real-madrid-51.jpg",
-    "source_image": "https://photo.maxifoot.fr/endrick-real-madrid-51.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50852684",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "published": "2026-12-22T00:18:19Z",
-      "score": 0.2,
-      "matched_terms": [
-        "endrick",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish Copa del Rey",
-        "Spanish LALIGA",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
-    },
-    "quality_sources": [
-      "Maxifoot",
-      "ESPN"
-    ],
-    "quality_score": 86
   },
   {
     "slug": "80f7f6a01498626a",
@@ -796,6 +737,103 @@
     "quality_score": 86
   },
   {
+    "slug": "51b2818773222cc7",
+    "title": "ChatGPT pour se motiver, la révélation géniale d'un candidat aux Bleus !",
+    "summary": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
+    "summary_short": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
+    "content": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
+    "paragraphs": [
+      "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France."
+    ],
+    "key_points": [
+      "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes.",
+      "Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France."
+    ],
+    "telegram_summary": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
+    "link": "https://www.onzemondial.com/equipe-de-france/chatgpt-pour-se-motiver-la-revelation-geniale-dun-candidat-aux-bleus-1017460",
+    "source_url": "https://www.onzemondial.com/equipe-de-france/chatgpt-pour-se-motiver-la-revelation-geniale-dun-candidat-aux-bleus-1017460",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51b2818773222cc7",
+    "published": "2026-12-26T13:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017460/413143/1200-L-chatgpt-pour-se-motiver-la-rvlation-gniale-d-un-candidat-aux-bleus.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017460/413143/1200-L-chatgpt-pour-se-motiver-la-rvlation-gniale-d-un-candidat-aux-bleus.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "e3781d800c957303",
+    "title": "Premier League : le CSC ubuesque de Leeds contre Aston Villa",
+    "summary": "C’est encore Noël du côté de Leeds. Ce samedi, le premier match du Boxing Day avait lieu en Premier League et mettait aux prises Aston Villa, septième, et Leeds, cinquième. Un déplacement périlleux (…)",
+    "summary_short": "C’est encore Noël du côté de Leeds. Ce samedi, le premier match du Boxing Day avait lieu en Premier League et mettait aux prises Aston Villa, septième, et Leeds, cinquième. Un déplacement périlleux (…)",
+    "content": "C’est encore Noël du côté de Leeds. Ce samedi, le premier match du Boxing Day avait lieu en Premier League et mettait aux prises Aston Villa, septième, et Leeds, cinquième. Un déplacement périlleux (…)",
+    "paragraphs": [
+      "C’est encore Noël du côté de Leeds. Ce samedi, le premier match du Boxing Day avait lieu en Premier League et mettait aux prises Aston Villa, septième, et Leeds, cinquième. Un déplacement périlleux (…)"
+    ],
+    "key_points": [
+      "C’est encore Noël du côté de Leeds.",
+      "Ce samedi, le premier match du Boxing Day avait lieu en Premier League et mettait aux prises Aston Villa, septième, et Leeds, cinquième."
+    ],
+    "telegram_summary": "C’est encore Noël du côté de Leeds. Ce samedi, le premier match du Boxing Day avait lieu en Premier League et mettait aux prises Aston Villa, septième, et Leeds, cinquième. Un déplacement périlleux (…)",
+    "link": "https://www.footmercato.net/a685185066150298716-pl-le-csc-ubuesque-de-leeds-contre-aston-villa",
+    "source_url": "https://www.footmercato.net/a685185066150298716-pl-le-csc-ubuesque-de-leeds-contre-aston-villa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e3781d800c957303",
+    "published": "2026-12-26T13:16:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/daniel-james-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/daniel-james-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50883936",
+      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+      "published": "2026-12-26T13:22:39Z",
+      "score": 0.231,
+      "matched_terms": [
+        "aston",
+        "leeds",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "db78627c9a464e5b",
     "title": "Un cador de Ligue 1 a tenté le coup Raul Asencio !",
     "summary": "Désireux de renforcer sa défense, un club majeur de Ligue 1 s’était tourné vers le Real Madrid et avait envisagé de mettre la main sur Raul Asencio avant sa blessure au tibia. Lancé dans le grand bain (…)",
@@ -828,6 +866,75 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "df5ecfa1609d1ed1",
+    "title": "Mercato : l'OL passe à l'attaque pour un attaquant, superbe opportunité en vue ?",
+    "summary": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
+    "summary_short": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
+    "content": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
+    "paragraphs": [
+      "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier."
+    ],
+    "key_points": [
+      "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif.",
+      "Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier."
+    ],
+    "telegram_summary": "L'Olympique lyonnais aimerait se renforcer dans le domaine offensif. Sa priorité serait déjà toute trouvée puisque le club rhodanien aurait déjà placé ses pions dans ce dossier.",
+    "link": "https://www.onzemondial.com/transferts/mercato-lol-passe-a-lattaque-pour-un-attaquant-superbe-opportunite-en-vue-1017456",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-lol-passe-a-lattaque-pour-un-attaquant-superbe-opportunite-en-vue-1017456",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df5ecfa1609d1ed1",
+    "published": "2026-12-26T13:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017456/413142/1200-L-mercato-l-ol-passe-l-attaque-pour-un-attaquant-superbe-opportunit-en-vue.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017456/413142/1200-L-mercato-l-ol-passe-l-attaque-pour-un-attaquant-superbe-opportunit-en-vue.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "8dc8216a58407429",
+    "title": "Bristol City hold talks with Oxford boss Ramsey",
+    "summary": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+    "summary_short": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+    "content": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+    "paragraphs": [
+      "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy."
+    ],
+    "key_points": [
+      "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy."
+    ],
+    "telegram_summary": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8dc8216a58407429",
+    "published": "2026-12-26T13:00:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d0f/live/0368ca00-012a-11f2-b23c-992667df8a33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d0f/live/0368ca00-012a-11f2-b23c-992667df8a33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "cc91626fea60ae36",
@@ -919,7 +1026,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1124,7 +1231,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1292,7 +1399,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1798,7 +1905,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1876,7 +1983,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1988,41 +2095,6 @@
     "quality_score": 88
   },
   {
-    "slug": "dd759b907b350d45",
-    "title": "Lazio : ça se bouscule au portillon pour la sensation Reda Belahyane",
-    "summary": "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison. Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)",
-    "summary_short": "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison. Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)",
-    "content": "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison. Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)",
-    "paragraphs": [
-      "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison. Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)"
-    ],
-    "key_points": [
-      "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison.",
-      "Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)"
-    ],
-    "telegram_summary": "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison. Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)",
-    "link": "https://www.footmercato.net/a8849721094454969136-lazio-ca-se-bouscule-au-portillon-pour-la-sensation-reda-belahyane",
-    "source_url": "https://www.footmercato.net/a8849721094454969136-lazio-ca-se-bouscule-au-portillon-pour-la-sensation-reda-belahyane",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd759b907b350d45",
-    "published": "2026-12-26T08:24:55+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/reda-belahyane-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/reda-belahyane-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "9806e6f67858cfd1",
     "title": "Mercato Rennes : Manchester United lorgne Mahamadou Nagida, les dirigeants rennais auraient fixé un prix XXL",
     "summary": "D'après les informations de Nicolò Schira, journaliste italien, Manchester United fait partie des clubs intéressés par Mahamadou Nagida.",
@@ -2079,7 +2151,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2419,81 +2491,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:10:11.753246+00:00"
+      "checked_at": "2026-12-26T13:40:20.927426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "7204176ea8c40541",
-    "title": "OM : le club à fond sur un Havrais, une forte concurrence sur le dossier",
-    "summary": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
-    "summary_short": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
-    "content": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
-    "paragraphs": [
-      "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver."
-    ],
-    "key_points": [
-      "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM.",
-      "Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver."
-    ],
-    "telegram_summary": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
-    "link": "https://www.onzemondial.com/om/om-le-club-a-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier-1017392",
-    "source_url": "https://www.onzemondial.com/om/om-le-club-a-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier-1017392",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7204176ea8c40541",
-    "published": "2026-12-26T06:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017392/413126/1200-L-om-le-club-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017392/413126/1200-L-om-le-club-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1bc6e8694ea5ca18",
-    "title": "Match ce soir : Le programme TV foot du jour (26/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-26-12-2026-550205.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-26-12-2026-550205.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1bc6e8694ea5ca18",
-    "published": "2026-12-26T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
