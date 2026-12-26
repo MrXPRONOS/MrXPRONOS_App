@@ -262,7 +262,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+      "checked_at": "2026-12-26T06:40:54.437939+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -357,7 +357,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+      "checked_at": "2026-12-26T06:40:54.437939+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -551,7 +551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+      "checked_at": "2026-12-26T06:40:54.437939+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -633,6 +633,110 @@
     "quality_score": 86
   },
   {
+    "slug": "8124bfec38e6e71a",
+    "title": "RC Lens : Ganiou courtisé en Europe",
+    "summary": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
+    "summary_short": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
+    "content": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
+    "paragraphs": [
+      "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros."
+    ],
+    "key_points": [
+      "La révélation lensoise affole le marché.",
+      "Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan.",
+      "Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros."
+    ],
+    "telegram_summary": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
+    "link": "https://www.onzemondial.com/ligue-1/rc-lens-ganiou-courtise-en-europe-1017400",
+    "source_url": "https://www.onzemondial.com/ligue-1/rc-lens-ganiou-courtise-en-europe-1017400",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8124bfec38e6e71a",
+    "published": "2026-12-26T06:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017400/413128/1200-L-rc-lens-ganiou-courtis-en-europe.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017400/413128/1200-L-rc-lens-ganiou-courtis-en-europe.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9e0b75cd8211d9bc",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e0b75cd8211d9bc",
+    "published": "2026-12-26T06:27:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "e0089eed291d3e7d",
+    "title": "The reasons behind Liverpool's curious running stats",
+    "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "summary_short": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "content": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "paragraphs": [
+      "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    ],
+    "key_points": [
+      "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    ],
+    "telegram_summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0089eed291d3e7d",
+    "published": "2026-12-26T06:25:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "ee650a0d8f0f0f66",
     "title": "Unlicensed betting sponsors to be banned from Premier League",
     "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
@@ -702,13 +806,48 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+      "checked_at": "2026-12-26T06:40:54.437939+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "7204176ea8c40541",
+    "title": "OM : le club à fond sur un Havrais, une forte concurrence sur le dossier",
+    "summary": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
+    "summary_short": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
+    "content": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
+    "paragraphs": [
+      "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver."
+    ],
+    "key_points": [
+      "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM.",
+      "Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver."
+    ],
+    "telegram_summary": "Simon Ebonog, milieu du Havre, plaîrait beaucoup à l'OM. Mais d'après Foot Mercato, le Celtic Glasgow est mieux placé et s'apprête à formuler une offre dès cet hiver.",
+    "link": "https://www.onzemondial.com/om/om-le-club-a-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier-1017392",
+    "source_url": "https://www.onzemondial.com/om/om-le-club-a-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier-1017392",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7204176ea8c40541",
+    "published": "2026-12-26T06:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017392/413126/1200-L-om-le-club-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017392/413126/1200-L-om-le-club-fond-sur-un-havrais-une-forte-concurrence-sur-le-dossier.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1bc6e8694ea5ca18",
@@ -1063,7 +1202,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+      "checked_at": "2026-12-26T06:40:54.437939+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1363,7 +1502,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+      "checked_at": "2026-12-26T06:40:54.437939+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1681,74 +1820,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "e8734ccdd0519a34",
-    "title": "Barça : Flick rêve d'un énorme coup à Arsenal pour le prochain mercato",
-    "summary": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
-    "summary_short": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
-    "content": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
-    "paragraphs": [
-      "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain."
-    ],
-    "key_points": [
-      "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain."
-    ],
-    "telegram_summary": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
-    "link": "https://www.onzemondial.com/liga/barca-flick-reve-dun-enorme-coup-a-arsenal-pour-le-prochain-mercato-1017348",
-    "source_url": "https://www.onzemondial.com/liga/barca-flick-reve-dun-enorme-coup-a-arsenal-pour-le-prochain-mercato-1017348",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e8734ccdd0519a34",
-    "published": "2026-12-25T17:36:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017348/413116/1200-L-bara-flick-rve-d-un-norme-coup-arsenal-pour-le-prochain-mercato.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017348/413116/1200-L-bara-flick-rve-d-un-norme-coup-arsenal-pour-le-prochain-mercato.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d610db835f1bfe6c",
-    "title": "Onze Mondial numéro 387 : Ibrahim Maza, le présent et le futur du football mondial !",
-    "summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "summary_short": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "content": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "paragraphs": [
-      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
-    ],
-    "key_points": [
-      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
-    ],
-    "telegram_summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "link": "https://kiosque.menlife.fr/common/product-article/352",
-    "source_url": "https://kiosque.menlife.fr/common/product-article/352",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d610db835f1bfe6c",
-    "published": "2026-12-25T17:19:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "3c68da219e438a43",
@@ -2192,73 +2263,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "92f49cbf0cf8d2fb",
-    "title": "Mercato : Pogba, Martial, Sterling, Sancho... Ces joueurs libres qui pourraient faire le bonheur des clubs de Ligue 1",
-    "summary": "Le mercato hivernal ouvre ses portes en France dans une semaine.",
-    "summary_short": "Le mercato hivernal ouvre ses portes en France dans une semaine.",
-    "content": "Le mercato hivernal ouvre ses portes en France dans une semaine.",
-    "paragraphs": [
-      "Le mercato hivernal ouvre ses portes en France dans une semaine."
-    ],
-    "key_points": [
-      "Le mercato hivernal ouvre ses portes en France dans une semaine."
-    ],
-    "telegram_summary": "Le mercato hivernal ouvre ses portes en France dans une semaine.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-pogba-martial-sterling-sancho-ces-joueurs-libres-qui-pourraient-faire-le-bonheur-des-clubs-de-ligue-1-550191.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-pogba-martial-sterling-sancho-ces-joueurs-libres-qui-pourraient-faire-le-bonheur-des-clubs-de-ligue-1-550191.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92f49cbf0cf8d2fb",
-    "published": "2026-12-25T10:56:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260502202230-2377.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260502202230-2377.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d9045f4dcb3a383b",
-    "title": "Mercato OM : Nouveau rebondissement dans le dossier André-Frank Zambo Anguissa, la piste d'un retour relancée",
-    "summary": "D'après les informations du journaliste italien Nicolò Schira, l'OM travaillerait pour s'attacher les services d'André-Frank Zambo Anguissa.",
-    "summary_short": "D'après les informations du journaliste italien Nicolò Schira, l'OM travaillerait pour s'attacher les services d'André-Frank Zambo Anguissa.",
-    "content": "D'après les informations du journaliste italien Nicolò Schira, l'OM travaillerait pour s'attacher les services d'André-Frank Zambo Anguissa.",
-    "paragraphs": [
-      "D'après les informations du journaliste italien Nicolò Schira, l'OM travaillerait pour s'attacher les services d'André-Frank Zambo Anguissa."
-    ],
-    "key_points": [
-      "D'après les informations du journaliste italien Nicolò Schira, l'OM travaillerait pour s'attacher les services d'André-Frank Zambo Anguissa."
-    ],
-    "telegram_summary": "D'après les informations du journaliste italien Nicolò Schira, l'OM travaillerait pour s'attacher les services d'André-Frank Zambo Anguissa.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-nouveau-rebondissement-dans-le-dossier-andre-frank-zambo-anguissa-la-piste-d-un-retour-relancee-550190.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-nouveau-rebondissement-dans-le-dossier-andre-frank-zambo-anguissa-la-piste-d-un-retour-relancee-550190.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d9045f4dcb3a383b",
-    "published": "2026-12-25T10:39:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2019/une/pl-20190403154938-7647.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2019/une/pl-20190403154938-7647.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
