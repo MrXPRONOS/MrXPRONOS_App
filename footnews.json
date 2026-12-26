@@ -365,7 +365,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -459,7 +459,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -589,48 +589,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "87fe376615d56e9f",
-    "title": "Fulham : Arbeloa conspué par les fans !",
-    "summary": "La défaite de trop pour le manager de Fulham Alvaro Arbeloa ? En grande difficulté, les Cottagers ont enchaîné un 9e match sans victoire en Premier Le......",
-    "summary_short": "La défaite de trop pour le manager de Fulham Alvaro Arbeloa ? En grande difficulté, les Cottagers ont enchaîné un 9e match sans victoire en Premier Le......",
-    "content": "La défaite de trop pour le manager de Fulham Alvaro Arbeloa ? En grande difficulté, les Cottagers ont enchaîné un 9e match sans victoire en Premier Le......",
-    "paragraphs": [
-      "La défaite de trop pour le manager de Fulham Alvaro Arbeloa ? En grande difficulté, les Cottagers ont enchaîné un 9e match sans victoire en Premier Le......"
-    ],
-    "key_points": [
-      "La défaite de trop pour le manager de Fulham Alvaro Arbeloa ?",
-      "En grande difficulté, les Cottagers ont enchaîné un 9e match sans victoire en Premier Le......"
-    ],
-    "telegram_summary": "La défaite de trop pour le manager de Fulham Alvaro Arbeloa ? En grande difficulté, les Cottagers ont enchaîné un 9e match sans victoire en Premier Le......",
-    "link": "https://www.maxifoot.fr/fulham/arbeloa-conspue-par-les-fans-foot-470283.htm",
-    "source_url": "https://www.maxifoot.fr/fulham/arbeloa-conspue-par-les-fans-foot-470283.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87fe376615d56e9f",
-    "published": "2026-12-26T17:25:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470283.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470283.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "6a2e7463ded8dc1a",
@@ -668,40 +633,6 @@
     "quality_score": 90
   },
   {
-    "slug": "7394a2d917eb8543",
-    "title": "Man Utd : mercato, les attentes de Pochettino",
-    "summary": "A l'approche du mercato d'hiver, Manchester United souhaite renforcer l'effectif à la disposition du manager Mauricio Pochettino avec les arrivées d'u......",
-    "summary_short": "A l'approche du mercato d'hiver, Manchester United souhaite renforcer l'effectif à la disposition du manager Mauricio Pochettino avec les arrivées d'u......",
-    "content": "A l'approche du mercato d'hiver, Manchester United souhaite renforcer l'effectif à la disposition du manager Mauricio Pochettino avec les arrivées d'u......",
-    "paragraphs": [
-      "A l'approche du mercato d'hiver, Manchester United souhaite renforcer l'effectif à la disposition du manager Mauricio Pochettino avec les arrivées d'u......"
-    ],
-    "key_points": [
-      "A l'approche du mercato d'hiver, Manchester United souhaite renforcer l'effectif à la disposition du manager Mauricio Pochettino avec les arrivées d'u......"
-    ],
-    "telegram_summary": "A l'approche du mercato d'hiver, Manchester United souhaite renforcer l'effectif à la disposition du manager Mauricio Pochettino avec les arrivées d'u......",
-    "link": "https://www.maxifoot.fr/man-utd/mercato-les-attentes-de-pochettino-foot-470273.htm",
-    "source_url": "https://www.maxifoot.fr/man-utd/mercato-les-attentes-de-pochettino-foot-470273.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7394a2d917eb8543",
-    "published": "2026-12-26T17:08:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470273.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470273.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "9e604f0b69545b83",
     "title": "Mercato : Vinicius au PSG, pourquoi est-ce difficilement envisageable ?",
     "summary": "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain. Mais pourquoi cette piste a peu de chances d'aboutir ?",
@@ -735,40 +666,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "5f76d4dbee9e0784",
-    "title": "Mercato Real Madrid : Le Real Madrid a pris une décision claire pour l'avenir proche de Franco Mastantuono !",
-    "summary": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
-    "summary_short": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
-    "content": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
-    "paragraphs": [
-      "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola."
-    ],
-    "key_points": [
-      "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola."
-    ],
-    "telegram_summary": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-a-pris-une-decision-claire-pour-l-avenir-proche-de-franco-mastantuono-550237.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-a-pris-une-decision-claire-pour-l-avenir-proche-de-franco-mastantuono-550237.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f76d4dbee9e0784",
-    "published": "2026-12-26T15:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20260730230722-6403.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20260730230722-6403.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "4e97f25424fdfc52",
@@ -842,6 +739,321 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "c4c224f6fa8aea4d",
+    "title": "Mercato : le Bayern Munich fonce sur Rashford !",
+    "summary": "Confronté à une cascade de blessures sur le plan offensif, le Bayern Munich pourrait être contraint de passer à l'action sur le mercato.",
+    "summary_short": "Confronté à une cascade de blessures sur le plan offensif, le Bayern Munich pourrait être contraint de passer à l'action sur le mercato.",
+    "content": "Confronté à une cascade de blessures sur le plan offensif, le Bayern Munich pourrait être contraint de passer à l'action sur le mercato.",
+    "paragraphs": [
+      "Confronté à une cascade de blessures sur le plan offensif, le Bayern Munich pourrait être contraint de passer à l'action sur le mercato."
+    ],
+    "key_points": [
+      "Confronté à une cascade de blessures sur le plan offensif, le Bayern Munich pourrait être contraint de passer à l'action sur le mercato."
+    ],
+    "telegram_summary": "Confronté à une cascade de blessures sur le plan offensif, le Bayern Munich pourrait être contraint de passer à l'action sur le mercato.",
+    "link": "https://www.onzemondial.com/premier-league/mercato-le-bayern-munich-fonce-sur-rashford-1017544",
+    "source_url": "https://www.onzemondial.com/premier-league/mercato-le-bayern-munich-fonce-sur-rashford-1017544",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c4c224f6fa8aea4d",
+    "published": "2026-12-26T21:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017544/413163/1200-L-mercato-le-bayern-munich-fonce-sur-rashford.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017544/413163/1200-L-mercato-le-bayern-munich-fonce-sur-rashford.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50778976",
+      "url": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse",
+      "published": "2026-12-14T12:15:18Z",
+      "score": 0.222,
+      "matched_terms": [
+        "bayern",
+        "munich"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich"
+      ],
+      "athletes": [],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "28affafb9f38e784",
+    "title": "Real Madrid : Nico Paz a fixé l'heure de son choix",
+    "summary": "Le milieu de terrain argentin, étincelant avec Côme, aurait fait le choix de rester en Italie au moins jusqu'à la fin de saison.",
+    "summary_short": "Le milieu de terrain argentin, étincelant avec Côme, aurait fait le choix de rester en Italie au moins jusqu'à la fin de saison.",
+    "content": "Le milieu de terrain argentin, étincelant avec Côme, aurait fait le choix de rester en Italie au moins jusqu'à la fin de saison.",
+    "paragraphs": [
+      "Le milieu de terrain argentin, étincelant avec Côme, aurait fait le choix de rester en Italie au moins jusqu'à la fin de saison."
+    ],
+    "key_points": [
+      "Le milieu de terrain argentin, étincelant avec Côme, aurait fait le choix de rester en Italie au moins jusqu'à la fin de saison."
+    ],
+    "telegram_summary": "Le milieu de terrain argentin, étincelant avec Côme, aurait fait le choix de rester en Italie au moins jusqu'à la fin de saison.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-nico-paz-a-fixe-lheure-de-son-choix-1017531",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-nico-paz-a-fixe-lheure-de-son-choix-1017531",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28affafb9f38e784",
+    "published": "2026-12-26T21:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017531/413160/1200-L-real-madrid-nico-paz-a-fix-l-heure-de-son-choix.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017531/413160/1200-L-real-madrid-nico-paz-a-fix-l-heure-de-son-choix.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d7473738d0219f00",
+    "title": "Mercato Real Madrid : Florentino Pérez rêve toujours de s'offrir Michael Olise et surveille attentivement sa situation",
+    "summary": "D'après les informations de Matteo Moretto, le Real Madrid suit très attentivement la situation de Michael Olise avec le Bayern Munich.",
+    "summary_short": "D'après les informations de Matteo Moretto, le Real Madrid suit très attentivement la situation de Michael Olise avec le Bayern Munich.",
+    "content": "D'après les informations de Matteo Moretto, le Real Madrid suit très attentivement la situation de Michael Olise avec le Bayern Munich.",
+    "paragraphs": [
+      "D'après les informations de Matteo Moretto, le Real Madrid suit très attentivement la situation de Michael Olise avec le Bayern Munich."
+    ],
+    "key_points": [
+      "D'après les informations de Matteo Moretto, le Real Madrid suit très attentivement la situation de Michael Olise avec le Bayern Munich."
+    ],
+    "telegram_summary": "D'après les informations de Matteo Moretto, le Real Madrid suit très attentivement la situation de Michael Olise avec le Bayern Munich.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-florentino-perez-reve-toujours-de-s-offrir-michael-olise-et-surveille-attentivement-sa-situation-550270.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-florentino-perez-reve-toujours-de-s-offrir-michael-olise-et-surveille-attentivement-sa-situation-550270.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7473738d0219f00",
+    "published": "2026-12-26T21:29:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261008091051-9189.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261008091051-9189.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.235,
+      "matched_terms": [
+        "madrid",
+        "michael",
+        "olise",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "f29e1261b976b046",
+    "title": "Tottenham : Roberto De Zerbi en remet une couche sur Omar Marmoush",
+    "summary": "Omar Marmoush n’était pas sur la feuille de match lors du succès de Tottenham contre Bournemouth (1-0), ce samedi en Premier League. Avant la rencontre, Roberto De Zerbi révélait avoir sanctionné (…)",
+    "summary_short": "Omar Marmoush n’était pas sur la feuille de match lors du succès de Tottenham contre Bournemouth (1-0), ce samedi en Premier League. Avant la rencontre, Roberto De Zerbi révélait avoir sanctionné (…)",
+    "content": "Omar Marmoush n’était pas sur la feuille de match lors du succès de Tottenham contre Bournemouth (1-0), ce samedi en Premier League. Avant la rencontre, Roberto De Zerbi révélait avoir sanctionné (…)",
+    "paragraphs": [
+      "Omar Marmoush n’était pas sur la feuille de match lors du succès de Tottenham contre Bournemouth (1-0), ce samedi en Premier League. Avant la rencontre, Roberto De Zerbi révélait avoir sanctionné (…)"
+    ],
+    "key_points": [
+      "Omar Marmoush n’était pas sur la feuille de match lors du succès de Tottenham contre Bournemouth (1-0), ce samedi en Premier League.",
+      "Avant la rencontre, Roberto De Zerbi révélait avoir sanctionné (…)"
+    ],
+    "telegram_summary": "Omar Marmoush n’était pas sur la feuille de match lors du succès de Tottenham contre Bournemouth (1-0), ce samedi en Premier League. Avant la rencontre, Roberto De Zerbi révélait avoir sanctionné (…)",
+    "link": "https://www.footmercato.net/a4488824175986306947-tottenham-roberto-de-zerbi-en-remet-une-couche-sur-omar-marmoush",
+    "source_url": "https://www.footmercato.net/a4488824175986306947-tottenham-roberto-de-zerbi-en-remet-une-couche-sur-omar-marmoush",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f29e1261b976b046",
+    "published": "2026-12-26T21:25:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/omar-marmoush-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/omar-marmoush-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50885644",
+      "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
+      "published": "2026-12-26T19:07:23Z",
+      "score": 0.364,
+      "matched_terms": [
+        "marmoush",
+        "omar",
+        "roberto",
+        "zerbi"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Tottenham Hotspur"
+      ],
+      "athletes": [
+        "Omar Marmoush"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "d8aba4fec458a228",
+    "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+    "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+    "summary_short": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+    "content": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+    "paragraphs": [
+      "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
+    ],
+    "key_points": [
+      "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
+    ],
+    "telegram_summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d8aba4fec458a228",
+    "published": "2026-12-26T21:16:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50886428",
+      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+      "published": "2026-12-26T21:38:29Z",
+      "score": 0.25,
+      "matched_terms": [
+        "goal",
+        "hull",
+        "liverpool"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Joe Gomez"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "593080bb53990538",
@@ -1150,15 +1362,19 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50867295",
-      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
-      "published": "2026-12-23T16:33:12Z",
-      "score": 0.2,
+      "article_id": "50886374",
+      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+      "published": "2026-12-26T21:21:14Z",
+      "score": 0.333,
       "matched_terms": [
+        "equaliser",
         "hull",
-        "iraola"
+        "iraola",
+        "referee"
       ],
-      "topics": [],
+      "topics": [
+        "news"
+      ],
       "teams": [
         "Hull City",
         "Liverpool"
@@ -1169,7 +1385,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1474,7 +1690,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1545,11 +1761,39 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50886428",
+      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+      "published": "2026-12-26T21:38:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "hull",
+        "liverpool"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Joe Gomez"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "9b83e39c22d0e9de",
@@ -1636,7 +1880,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1695,7 +1939,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1806,7 +2050,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2146,7 +2390,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2205,7 +2449,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2265,7 +2509,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
+      "checked_at": "2026-12-26T21:40:07.988826+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2306,98 +2550,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "9384251b4ecd2cd9",
-    "title": "Un club dissident de D7 anglaise continue de faire rager Manchester United",
-    "summary": "Alors que Manchester United traverse une nouvelle crise sportive et institutionnelle, un autre United continue de faire vivre le football populaire dans la ville. Fondé par des supporters révoltés (…)",
-    "summary_short": "Alors que Manchester United traverse une nouvelle crise sportive et institutionnelle, un autre United continue de faire vivre le football populaire dans la ville. Fondé par des supporters révoltés (…)",
-    "content": "Alors que Manchester United traverse une nouvelle crise sportive et institutionnelle, un autre United continue de faire vivre le football populaire dans la ville. Fondé par des supporters révoltés (…)",
-    "paragraphs": [
-      "Alors que Manchester United traverse une nouvelle crise sportive et institutionnelle, un autre United continue de faire vivre le football populaire dans la ville. Fondé par des supporters révoltés (…)"
-    ],
-    "key_points": [
-      "Alors que Manchester United traverse une nouvelle crise sportive et institutionnelle, un autre United continue de faire vivre le football populaire dans la ville.",
-      "Fondé par des supporters révoltés (…)"
-    ],
-    "telegram_summary": "Alors que Manchester United traverse une nouvelle crise sportive et institutionnelle, un autre United continue de faire vivre le football populaire dans la ville. Fondé par des supporters révoltés (…)",
-    "link": "https://www.footmercato.net/a4191314913929520655-un-club-dissident-de-d7-anglaise-continue-de-faire-rager-manchester-united",
-    "source_url": "https://www.footmercato.net/a4191314913929520655-un-club-dissident-de-d7-anglaise-continue-de-faire-rager-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9384251b4ecd2cd9",
-    "published": "2026-12-26T17:11:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree252923-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree252923-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a6b99da3eb0c9702",
-    "title": "PSG : Luis Enrique, symbole d'un gros échec dans le football espagnol ?",
-    "summary": "Luis Enrique fait actuellement le bonheur du Paris Saint-Germain, où il est adulé. Pourtant, il est le symbole d'un échec dans le football espagnol et plus globalement dans le pays.",
-    "summary_short": "Luis Enrique fait actuellement le bonheur du Paris Saint-Germain, où il est adulé. Pourtant, il est le symbole d'un échec dans le football espagnol et plus globalement dans le pays.",
-    "content": "Luis Enrique fait actuellement le bonheur du Paris Saint-Germain, où il est adulé. Pourtant, il est le symbole d'un échec dans le football espagnol et plus globalement dans le pays.",
-    "paragraphs": [
-      "Luis Enrique fait actuellement le bonheur du Paris Saint-Germain, où il est adulé. Pourtant, il est le symbole d'un échec dans le football espagnol et plus globalement dans le pays."
-    ],
-    "key_points": [
-      "Luis Enrique fait actuellement le bonheur du Paris Saint-Germain, où il est adulé.",
-      "Pourtant, il est le symbole d'un échec dans le football espagnol et plus globalement dans le pays."
-    ],
-    "telegram_summary": "Luis Enrique fait actuellement le bonheur du Paris Saint-Germain, où il est adulé. Pourtant, il est le symbole d'un échec dans le football espagnol et plus globalement dans le pays.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-luis-enrique-symbole-dun-gros-echec-dans-le-football-espagnol-1017486",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-luis-enrique-symbole-dun-gros-echec-dans-le-football-espagnol-1017486",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a6b99da3eb0c9702",
-    "published": "2026-12-26T17:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017486/413149/1200-L-psg-luis-enrique-symbole-d-un-gros-chec-dans-le-football-espagnol.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017486/413149/1200-L-psg-luis-enrique-symbole-d-un-gros-chec-dans-le-football-espagnol.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.222,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T21:11:51.729968+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
