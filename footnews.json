@@ -1,5 +1,73 @@
 [
   {
+    "slug": "5f76d4dbee9e0784",
+    "title": "Mercato Real Madrid : Le Real Madrid a pris une décision claire pour l'avenir proche de Franco Mastantuono !",
+    "summary": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
+    "summary_short": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
+    "content": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
+    "paragraphs": [
+      "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola."
+    ],
+    "key_points": [
+      "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola."
+    ],
+    "telegram_summary": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-a-pris-une-decision-claire-pour-l-avenir-proche-de-franco-mastantuono-550237.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-a-pris-une-decision-claire-pour-l-avenir-proche-de-franco-mastantuono-550237.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f76d4dbee9e0784",
+    "published": "2026-12-26T14:58:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20260730230722-6403.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20260730230722-6403.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9f5359cb7f462a04",
+    "title": "Mercato Real : Lille pensait à Asencio !",
+    "summary": "Quasiment absent depuis le début de la saison (3 matchs sur le banc sans jouer), le défenseur central du Real Madrid Raul Asencio (23 ans) a été opéré......",
+    "summary_short": "Quasiment absent depuis le début de la saison (3 matchs sur le banc sans jouer), le défenseur central du Real Madrid Raul Asencio (23 ans) a été opéré......",
+    "content": "Quasiment absent depuis le début de la saison (3 matchs sur le banc sans jouer), le défenseur central du Real Madrid Raul Asencio (23 ans) a été opéré......",
+    "paragraphs": [
+      "Quasiment absent depuis le début de la saison (3 matchs sur le banc sans jouer), le défenseur central du Real Madrid Raul Asencio (23 ans) a été opéré......"
+    ],
+    "key_points": [
+      "Quasiment absent depuis le début de la saison (3 matchs sur le banc sans jouer), le défenseur central du Real Madrid Raul Asencio (23 ans) a été opéré......"
+    ],
+    "telegram_summary": "Quasiment absent depuis le début de la saison (3 matchs sur le banc sans jouer), le défenseur central du Real Madrid Raul Asencio (23 ans) a été opéré......",
+    "link": "https://www.maxifoot.fr/real/lille-pensait-a-asencio-foot-470267.htm",
+    "source_url": "https://www.maxifoot.fr/real/lille-pensait-a-asencio-foot-470267.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f5359cb7f462a04",
+    "published": "2026-12-26T14:43:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470267.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470267.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "a522b878ce2f83d7",
     "title": "Mercato Leverkusen : Le directeur sportif du Bayer confirme le prochain départ d'Eliesse Ben Seghir !",
     "summary": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
@@ -90,7 +158,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -155,7 +223,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -219,7 +287,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -352,7 +420,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -521,7 +589,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -559,41 +627,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "80f7f6a01498626a",
-    "title": "Jardim tout proche d'être sélectionneur de l'Algérie, pourquoi la FAF prend un nouveau gros risque ?",
-    "summary": "La presse algérienne rapporte que Leonardo Jardim serait proche de devenir le nouveau sélectionneur de l'Algérie. Pourquoi s'agirait-il d'un nouveau risque pris par la Fédération ?",
-    "summary_short": "La presse algérienne rapporte que Leonardo Jardim serait proche de devenir le nouveau sélectionneur de l'Algérie. Pourquoi s'agirait-il d'un nouveau risque pris par la Fédération ?",
-    "content": "La presse algérienne rapporte que Leonardo Jardim serait proche de devenir le nouveau sélectionneur de l'Algérie. Pourquoi s'agirait-il d'un nouveau risque pris par la Fédération ?",
-    "paragraphs": [
-      "La presse algérienne rapporte que Leonardo Jardim serait proche de devenir le nouveau sélectionneur de l'Algérie. Pourquoi s'agirait-il d'un nouveau risque pris par la Fédération ?"
-    ],
-    "key_points": [
-      "La presse algérienne rapporte que Leonardo Jardim serait proche de devenir le nouveau sélectionneur de l'Algérie.",
-      "Pourquoi s'agirait-il d'un nouveau risque pris par la Fédération ?"
-    ],
-    "telegram_summary": "La presse algérienne rapporte que Leonardo Jardim serait proche de devenir le nouveau sélectionneur de l'Algérie. Pourquoi s'agirait-il d'un nouveau risque pris par la Fédération ?",
-    "link": "https://www.onzemondial.com/can/jardim-tout-proche-detre-selectionneur-de-lalgerie-pourquoi-la-faf-prend-un-nouveau-gros-risque-1017404",
-    "source_url": "https://www.onzemondial.com/can/jardim-tout-proche-detre-selectionneur-de-lalgerie-pourquoi-la-faf-prend-un-nouveau-gros-risque-1017404",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80f7f6a01498626a",
-    "published": "2026-12-26T07:04:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017404/413129/1200-L-jardim-tout-proche-d-tre-slectionneur-de-l-algrie-pourquoi-la-faf-prend-un-nouveau-gros-risque.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017404/413129/1200-L-jardim-tout-proche-d-tre-slectionneur-de-l-algrie-pourquoi-la-faf-prend-un-nouveau-gros-risque.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
@@ -672,6 +705,171 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "0dc7427b90b24497",
+    "title": "MU : Mauricio Pochettino en dit plus sur le mercato d’hiver",
+    "summary": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
+    "summary_short": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
+    "content": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
+    "paragraphs": [
+      "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)"
+    ],
+    "key_points": [
+      "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United.",
+      "Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)"
+    ],
+    "telegram_summary": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
+    "link": "https://www.footmercato.net/a7642678693653117452-mu-mauricio-pochettino-en-dit-plus-sur-le-mercato-dhiver",
+    "source_url": "https://www.footmercato.net/a7642678693653117452-mu-mauricio-pochettino-en-dit-plus-sur-le-mercato-dhiver",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0dc7427b90b24497",
+    "published": "2026-12-26T15:05:38+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50872801",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "published": "2026-12-24T19:59:11Z",
+      "score": 0.222,
+      "matched_terms": [
+        "mauricio",
+        "pochettino"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "75b87cdaa354452b",
+    "title": "FC Barcelone : les 5 pépites de La Masia qui vont briller en 2027",
+    "summary": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devrait pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
+    "summary_short": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devrait pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
+    "content": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devrait pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
+    "paragraphs": [
+      "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devrait pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)"
+    ],
+    "key_points": [
+      "La Masia reste une formidable usine à talents.",
+      "Cette année encore, plusieurs joueurs du Barça Atlètic devrait pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)"
+    ],
+    "telegram_summary": "La Masia reste une formidable usine à talents. Cette année encore, plusieurs joueurs du Barça Atlètic devrait pouvoir goûter à l’équipe première et se faire remarquer en 2027.Álex Campos (18 ans, (…)",
+    "link": "https://www.footmercato.net/a4644711078618177439-fc-barcelone-les-5-pepites-de-la-masia-qui-vont-briller-en-2027",
+    "source_url": "https://www.footmercato.net/a4644711078618177439-fc-barcelone-les-5-pepites-de-la-masia-qui-vont-briller-en-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75b87cdaa354452b",
+    "published": "2026-12-26T15:05:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/masia-barca.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/masia-barca.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "63adb015d55645af",
+    "title": "Barça : \"Pas de comparaison possible\" ... Raphinha s'estime très loin du niveau de Messi",
+    "summary": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
+    "summary_short": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
+    "content": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
+    "paragraphs": [
+      "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou."
+    ],
+    "key_points": [
+      "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012.",
+      "Il a été interrogé sur ce record fou."
+    ],
+    "telegram_summary": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
+    "link": "https://www.onzemondial.com/liga/barca-pas-de-comparaison-possible-raphinha-sestime-tres-loin-du-niveau-de-messi-1017468",
+    "source_url": "https://www.onzemondial.com/liga/barca-pas-de-comparaison-possible-raphinha-sestime-tres-loin-du-niveau-de-messi-1017468",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63adb015d55645af",
+    "published": "2026-12-26T15:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017468/413145/1200-L-bara-pas-de-comparaison-possible-raphinha-s-estime-trs-loin-du-niveau-de-messi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017468/413145/1200-L-bara-pas-de-comparaison-possible-raphinha-s-estime-trs-loin-du-niveau-de-messi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3c0777f088a6246c",
+    "title": "Coupe du monde 2030 : une légende du football espagnol tacle son pays et salue le travail du Maroc",
+    "summary": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
+    "summary_short": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
+    "content": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
+    "paragraphs": [
+      "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays."
+    ],
+    "key_points": [
+      "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030.",
+      "Une légende de son football n'a pas manqué de tacler l'attitude de son pays."
+    ],
+    "telegram_summary": "L'Espagne est candidate face au Maroc pour organiser la finale de la Coupe du monde 2030. Une légende de son football n'a pas manqué de tacler l'attitude de son pays.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2030-une-legende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc-1017464",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2030-une-legende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc-1017464",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c0777f088a6246c",
+    "published": "2026-12-26T14:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017464/413144/1200-L-coupe-du-monde-2030-une-lgende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017464/413144/1200-L-coupe-du-monde-2030-une-lgende-du-football-espagnol-tacle-son-pays-et-salue-le-travail-du-maroc.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "cb17c83dabdf179d",
@@ -777,7 +975,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -926,7 +1124,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -987,7 +1185,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1084,7 +1282,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1320,7 +1518,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1525,7 +1723,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1693,7 +1891,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1838,75 +2036,6 @@
     "quality_score": 92
   },
   {
-    "slug": "f863d18d5bc686a5",
-    "title": "La grande promesse de José Mourinho à Yan Diomandé, les coulisses du début de saison mitigé de Bradley Barcola",
-    "summary": "Ce que José Mourinho a promis à Yan Diomandé, pourquoi Bradley Barcola n’y arrive toujours pas à Liverpool et panique à bord pour les deux Manchester, retrouvez dans votre revue de presse Foot Mercato (…)",
-    "summary_short": "Ce que José Mourinho a promis à Yan Diomandé, pourquoi Bradley Barcola n’y arrive toujours pas à Liverpool et panique à bord pour les deux Manchester, retrouvez dans votre revue de presse Foot Mercato (…)",
-    "content": "Ce que José Mourinho a promis à Yan Diomandé, pourquoi Bradley Barcola n’y arrive toujours pas à Liverpool et panique à bord pour les deux Manchester, retrouvez dans votre revue de presse Foot Mercato (…)",
-    "paragraphs": [
-      "Ce que José Mourinho a promis à Yan Diomandé, pourquoi Bradley Barcola n’y arrive toujours pas à Liverpool et panique à bord pour les deux Manchester, retrouvez dans votre revue de presse Foot Mercato (…)"
-    ],
-    "key_points": [
-      "Ce que José Mourinho a promis à Yan Diomandé, pourquoi Bradley Barcola n’y arrive toujours pas à Liverpool et panique à bord pour les deux Manchester, retrouvez dans votre revue de presse Foot Mercato (…)"
-    ],
-    "telegram_summary": "Ce que José Mourinho a promis à Yan Diomandé, pourquoi Bradley Barcola n’y arrive toujours pas à Liverpool et panique à bord pour les deux Manchester, retrouvez dans votre revue de presse Foot Mercato (…)",
-    "link": "https://www.footmercato.net/a8184854067932214021-la-grande-promesse-de-jose-mourinho-a-yan-diomande-les-coulisses-du-debut-de-saison-mitige-de-bradley-barcola",
-    "source_url": "https://www.footmercato.net/a8184854067932214021-la-grande-promesse-de-jose-mourinho-a-yan-diomande-les-coulisses-du-debut-de-saison-mitige-de-bradley-barcola",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f863d18d5bc686a5",
-    "published": "2026-12-26T10:03:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b2f792f6eeab.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b2f792f6eeab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d9a5e642ab48784a",
-    "title": "Barça : gros casse-tête économique avec Marc-André ter Stegen",
-    "summary": "Le FC Barcelone risque bien de devoir rouvrir un dossier qu’il pensait avoir mis de côté. Prêté cette saison à l’Ajax Amsterdam, Marc-André ter Stegen affiche pourtant un niveau remarquable en (…)",
-    "summary_short": "Le FC Barcelone risque bien de devoir rouvrir un dossier qu’il pensait avoir mis de côté. Prêté cette saison à l’Ajax Amsterdam, Marc-André ter Stegen affiche pourtant un niveau remarquable en (…)",
-    "content": "Le FC Barcelone risque bien de devoir rouvrir un dossier qu’il pensait avoir mis de côté. Prêté cette saison à l’Ajax Amsterdam, Marc-André ter Stegen affiche pourtant un niveau remarquable en (…)",
-    "paragraphs": [
-      "Le FC Barcelone risque bien de devoir rouvrir un dossier qu’il pensait avoir mis de côté. Prêté cette saison à l’Ajax Amsterdam, Marc-André ter Stegen affiche pourtant un niveau remarquable en (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone risque bien de devoir rouvrir un dossier qu’il pensait avoir mis de côté.",
-      "Prêté cette saison à l’Ajax Amsterdam, Marc-André ter Stegen affiche pourtant un niveau remarquable en (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone risque bien de devoir rouvrir un dossier qu’il pensait avoir mis de côté. Prêté cette saison à l’Ajax Amsterdam, Marc-André ter Stegen affiche pourtant un niveau remarquable en (…)",
-    "link": "https://www.footmercato.net/a3481943651553692251-barca-gros-casse-tete-economique-avec-marc-andre-ter-stegen",
-    "source_url": "https://www.footmercato.net/a3481943651553692251-barca-gros-casse-tete-economique-avec-marc-andre-ter-stegen",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d9a5e642ab48784a",
-    "published": "2026-12-26T09:32:46+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marc-andre-ter-stegen-2526-696df2abe2aae.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marc-andre-ter-stegen-2526-696df2abe2aae.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "8c83b0bee4bf7ce5",
     "title": "ASSE : Le propriétaire des Verts, Larry Tanenbaum, pourrait faire partie du rachat d'un autre club",
     "summary": "Selon la presse canadienne, Geoff Molson, un milliardaire de 55 ans impliqué dans le Hockey sur glace et de grands évènement culturels au Canada, pourrait s'associer à Larry Tanenbaum, le…",
@@ -1939,40 +2068,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4e1d0aceb02a1e2a",
-    "title": "Mercato : le PSG prêt à tenter le coup pour Vinicius ?",
-    "summary": "A la recherche d'un attaquant supplémentaire, le PSG aurait coché le nom de Vinicius Jr, selon la presse espagnole. Le club de la ca...",
-    "summary_short": "A la recherche d'un attaquant supplémentaire, le PSG aurait coché le nom de Vinicius Jr, selon la presse espagnole. Le club de la ca...",
-    "content": "A la recherche d'un attaquant supplémentaire, le PSG aurait coché le nom de Vinicius Jr, selon la presse espagnole. Le club de la ca...",
-    "paragraphs": [
-      "A la recherche d'un attaquant supplémentaire, le PSG aurait coché le nom de Vinicius Jr, selon la presse espagnole. Le club de la ca..."
-    ],
-    "key_points": [
-      "A la recherche d'un attaquant supplémentaire, le PSG aurait coché le nom de Vinicius Jr, selon la presse espagnole."
-    ],
-    "telegram_summary": "A la recherche d'un attaquant supplémentaire, le PSG aurait coché le nom de Vinicius Jr, selon la presse espagnole. Le club de la ca...",
-    "link": "https://m.maxifoot.fr/football/article-66976.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66976.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e1d0aceb02a1e2a",
-    "published": "2026-12-26T09:22:31+00:00",
-    "image": "https://photo.maxifoot.fr/vinicius-junior-real-madrid-281.jpg",
-    "source_image": "https://photo.maxifoot.fr/vinicius-junior-real-madrid-281.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "91baf20909472a1d",
@@ -2181,7 +2276,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2349,7 +2444,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+      "checked_at": "2026-12-26T15:10:15.480011+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2454,75 +2549,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "77d9bc21ac298986",
-    "title": "Mercato : une bataille entre l'OM et l'ASSE pour un international mauritanien ?",
-    "summary": "L'Olympique de Marseille et l'AS Saint-Étienne seraient actuellement sur les rangs pour s'offrir un international mauritanien. Mais la concurrence s'annonce intense dans ce dossier !",
-    "summary_short": "L'Olympique de Marseille et l'AS Saint-Étienne seraient actuellement sur les rangs pour s'offrir un international mauritanien. Mais la concurrence s'annonce intense dans ce dossier !",
-    "content": "L'Olympique de Marseille et l'AS Saint-Étienne seraient actuellement sur les rangs pour s'offrir un international mauritanien. Mais la concurrence s'annonce intense dans ce dossier !",
-    "paragraphs": [
-      "L'Olympique de Marseille et l'AS Saint-Étienne seraient actuellement sur les rangs pour s'offrir un international mauritanien. Mais la concurrence s'annonce intense dans ce dossier !"
-    ],
-    "key_points": [
-      "L'Olympique de Marseille et l'AS Saint-Étienne seraient actuellement sur les rangs pour s'offrir un international mauritanien.",
-      "Mais la concurrence s'annonce intense dans ce dossier !"
-    ],
-    "telegram_summary": "L'Olympique de Marseille et l'AS Saint-Étienne seraient actuellement sur les rangs pour s'offrir un international mauritanien. Mais la concurrence s'annonce intense dans ce dossier !",
-    "link": "https://www.onzemondial.com/transferts/mercato-une-bataille-entre-lom-et-lasse-pour-un-international-mauritanien-1017407",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-une-bataille-entre-lom-et-lasse-pour-un-international-mauritanien-1017407",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77d9bc21ac298986",
-    "published": "2026-12-26T07:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017407/413130/1200-L-mercato-une-bataille-entre-l-om-et-l-asse-pour-un-international-mauritanien.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017407/413130/1200-L-mercato-une-bataille-entre-l-om-et-l-asse-pour-un-international-mauritanien.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "b5321ca28725be68",
-    "title": "Mercato PSG : Ferran Torres affiche une conviction forte concernant son avenir à Paris !",
-    "summary": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
-    "summary_short": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
-    "content": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
-    "paragraphs": [
-      "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe."
-    ],
-    "key_points": [
-      "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe."
-    ],
-    "telegram_summary": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-ferran-torres-affiche-une-conviction-forte-concernant-son-avenir-a-paris-550206.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-ferran-torres-affiche-une-conviction-forte-concernant-son-avenir-a-paris-550206.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b5321ca28725be68",
-    "published": "2026-12-26T07:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260909222243-8681.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260909222243-8681.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
