@@ -297,7 +297,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T07:10:29.849060+00:00"
+      "checked_at": "2026-12-26T07:40:28.972980+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -392,7 +392,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T07:10:29.849060+00:00"
+      "checked_at": "2026-12-26T07:40:28.972980+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -470,40 +470,6 @@
     "quality_score": 78
   },
   {
-    "slug": "d9530f19628900c6",
-    "title": "Équipe de France U17 : Shaï Nkeng Etamé, la révélation tricolore qui plaît en France et à l’étranger",
-    "summary": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
-    "summary_short": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
-    "content": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
-    "paragraphs": [
-      "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)"
-    ],
-    "key_points": [
-      "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17."
-    ],
-    "telegram_summary": "Natif d’Alençon où il a effectué ses premiers pas dans le foot jusqu’à son départ pour Lorient en 2024, Shaï Nkeng Etamé s’est révélé lors de la dernière Coupe du Monde U17. Ce défenseur reconverti (…)",
-    "link": "https://www.footmercato.net/a382229986105797164-equipe-de-france-u17-shai-nkeng-etame-la-revelation-tricolore-qui-plait-en-france-et-a-letranger",
-    "source_url": "https://www.footmercato.net/a382229986105797164-equipe-de-france-u17-shai-nkeng-etame-la-revelation-tricolore-qui-plait-en-france-et-a-letranger",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d9530f19628900c6",
-    "published": "2026-12-25T17:20:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-12-16-at-19-04-01-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-12-16-at-19-04-01-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "17093659e04598fb",
     "title": "Norwich City : Atteint d'un cancer du pancréas, Philippe Clement va s'éloigner des terrains pour se soigner (officiel)",
     "summary": "Norwich City a annoncé l'arrivée de Jon Dahl Tomasson pour assurer l’intérim jusqu’à la fin de la saison.",
@@ -536,63 +502,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4727d03b2833cf63",
-    "title": "Mercato PSG : Paris s'apprête à blinder l'un des cadres indispensables de Luis Enrique",
-    "summary": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
-    "summary_short": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
-    "content": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
-    "paragraphs": [
-      "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG."
-    ],
-    "key_points": [
-      "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG."
-    ],
-    "telegram_summary": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-s-apprete-a-blinder-l-un-des-cadres-indispensables-de-luis-enrique-550186.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-s-apprete-a-blinder-l-un-des-cadres-indispensables-de-luis-enrique-550186.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4727d03b2833cf63",
-    "published": "2026-12-25T08:46:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T07:10:29.849060+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "4e97f25424fdfc52",
@@ -666,6 +575,75 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "42e7b7e64cf0df8a",
+    "title": "Espagne : Luis de la Fuente a encore une grande ambition",
+    "summary": "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli. À l’occasion des fêtes de Noël, Luis de la Fuente a (…)",
+    "summary_short": "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli. À l’occasion des fêtes de Noël, Luis de la Fuente a (…)",
+    "content": "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli. À l’occasion des fêtes de Noël, Luis de la Fuente a (…)",
+    "paragraphs": [
+      "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli. À l’occasion des fêtes de Noël, Luis de la Fuente a (…)"
+    ],
+    "key_points": [
+      "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli.",
+      "À l’occasion des fêtes de Noël, Luis de la Fuente a (…)"
+    ],
+    "telegram_summary": "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli. À l’occasion des fêtes de Noël, Luis de la Fuente a (…)",
+    "link": "https://www.footmercato.net/a4716103403995216321-espagne-luis-de-la-fuente-a-encore-une-grande-ambition",
+    "source_url": "https://www.footmercato.net/a4716103403995216321-espagne-luis-de-la-fuente-a-encore-une-grande-ambition",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42e7b7e64cf0df8a",
+    "published": "2026-12-26T07:39:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-delafuente-6aad18f07c384.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-delafuente-6aad18f07c384.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "b5321ca28725be68",
+    "title": "Mercato PSG : Ferran Torres affiche une conviction forte concernant son avenir à Paris !",
+    "summary": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
+    "summary_short": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
+    "content": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
+    "paragraphs": [
+      "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe."
+    ],
+    "key_points": [
+      "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe."
+    ],
+    "telegram_summary": "Ferran Torres est très heureux au PSG, à en croire les informations de L'Équipe.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-ferran-torres-affiche-une-conviction-forte-concernant-son-avenir-a-paris-550206.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-ferran-torres-affiche-une-conviction-forte-concernant-son-avenir-a-paris-550206.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b5321ca28725be68",
+    "published": "2026-12-26T07:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260909222243-8681.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260909222243-8681.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "8124bfec38e6e71a",
@@ -841,7 +819,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T07:10:29.849060+00:00"
+      "checked_at": "2026-12-26T07:40:28.972980+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1237,7 +1215,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T07:10:29.849060+00:00"
+      "checked_at": "2026-12-26T07:40:28.972980+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1537,7 +1515,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T07:10:29.849060+00:00"
+      "checked_at": "2026-12-26T07:40:28.972980+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
