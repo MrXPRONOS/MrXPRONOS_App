@@ -1,0 +1,45 @@
+name: Vente de canaux Telegram - Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/telegram-channel-sale-test.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-channel-sale-test
+  cancel-in-progress: false
+
+jobs:
+  publish-test:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.run_attempt == 1 && github.event.head_commit.message == 'Add Telegram channel sale test campaign'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            campaigns/telegram-channel-sale
+            scripts/telegram_test_guard.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer requests
+        run: python -m pip install 'requests>=2.32,<3'
+      - name: Vérifier l'affiche et le message
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+        run: python campaigns/telegram-channel-sale/publish_test.py --dry-run
+      - name: Publier uniquement sur le canal de test
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+          FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
+        run: python campaigns/telegram-channel-sale/publish_test.py
