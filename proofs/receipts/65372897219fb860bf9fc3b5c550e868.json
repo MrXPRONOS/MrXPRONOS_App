@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-c720745145de3862:UNDER_35",
+    "recorded_at_utc": "2026-12-26T17:03:14+00:00",
+    "kickoff_utc": "2026-12-28T14:00:00+00:00",
+    "fixture": {
+      "home_team": "Doma United FC",
+      "away_team": "Shooting Stars",
+      "league": "Nigeria Premier League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.1,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "06092d43aa3c59447f723478e94a235f49bf71327a9c5092dfcde432eb97809b"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-ec0ca7433b5b846f:1X",
+    "recorded_at_utc": "2026-12-26T17:03:14+00:00",
+    "kickoff_utc": "2026-12-28T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Nasarawa United",
+      "away_team": "Abia Warriors",
+      "league": "Nigeria Premier League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "4a1c92edbfbd7f7a789e0a948c0cac076642aa2ceb052464328d969266afd866"
+}
