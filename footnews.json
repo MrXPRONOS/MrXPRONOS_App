@@ -1,5 +1,83 @@
 [
   {
+    "slug": "e448643afc60b878",
+    "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
+    "summary": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
+    "summary_short": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
+    "content": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham. Tour d'horizon.",
+    "paragraphs": [
+      "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham. Tour d'horizon."
+    ],
+    "key_points": [
+      "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour"
+    ],
+    "telegram_summary": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
+    "link": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day",
+    "source_url": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e448643afc60b878",
+    "published": "2026-12-26T22:15:19+00:00",
+    "image": "https://s.rfi.fr/media/display/e886353e-0178-11f2-90aa-b345180e84f4/w:1024/p:16x9/AP26360643249611.jpg",
+    "source_image": "https://s.rfi.fr/media/display/e886353e-0178-11f2-90aa-b345180e84f4/w:1024/p:16x9/AP26360643249611.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-26T12:12:29Z",
+      "score": 0.231,
+      "matched_terms": [
+        "boxing",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
+    },
+    "quality_sources": [
+      "RFI",
+      "ESPN"
+    ],
+    "quality_score": 94
+  },
+  {
     "slug": "bbd16c6b820838e9",
     "title": "La Russie est prête à mettre le bazar sur le mercato !",
     "summary": "Alors que son retour dans les instances européennes fait de nouveau parler, le football russe prépare un mercato hivernal particulièrement ambitieux. Plusieurs grosses écuries sont déjà sur la piste (…)",
@@ -105,8 +183,8 @@
     "quality_score": 80
   },
   {
-    "slug": "3698353b3d513135",
-    "title": "Mercato : Le Bayern Munich tente le coup pour Marcus Rashford !",
+    "slug": "d4d064cdb11835b3",
+    "title": "Mercato Manchester United : Le Bayern Munich tente le coup pour Marcus Rashford !",
     "summary": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
     "summary_short": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
     "content": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
@@ -117,9 +195,9 @@
       "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…"
     ],
     "telegram_summary": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-bayern-munich-tente-le-coup-pour-marcus-rashford-550264.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-bayern-munich-tente-le-coup-pour-marcus-rashford-550264.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3698353b3d513135",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-le-bayern-munich-tente-le-coup-pour-marcus-rashford-550264.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-le-bayern-munich-tente-le-coup-pour-marcus-rashford-550264.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d4d064cdb11835b3",
     "published": "2026-12-26T20:20:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250206173104-2017.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250206173104-2017.jpg",
@@ -400,7 +478,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -494,7 +572,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -571,66 +649,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "e070d430a0c59da0",
-    "title": "MU : Mauricio Pochettino ferme la porte aux départs",
-    "summary": "Alors que Manchester United prépare activement le mercato hivernal, la question des éventuels départs commence également à se poser. Mais Mauricio Pochettino a tenu à calmer les spéculations autour de (…)",
-    "summary_short": "Alors que Manchester United prépare activement le mercato hivernal, la question des éventuels départs commence également à se poser. Mais Mauricio Pochettino a tenu à calmer les spéculations autour de (…)",
-    "content": "Alors que Manchester United prépare activement le mercato hivernal, la question des éventuels départs commence également à se poser. Mais Mauricio Pochettino a tenu à calmer les spéculations autour de (…)",
-    "paragraphs": [
-      "Alors que Manchester United prépare activement le mercato hivernal, la question des éventuels départs commence également à se poser. Mais Mauricio Pochettino a tenu à calmer les spéculations autour de (…)"
-    ],
-    "key_points": [
-      "Alors que Manchester United prépare activement le mercato hivernal, la question des éventuels départs commence également à se poser.",
-      "Mais Mauricio Pochettino a tenu à calmer les spéculations autour de (…)"
-    ],
-    "telegram_summary": "Alors que Manchester United prépare activement le mercato hivernal, la question des éventuels départs commence également à se poser. Mais Mauricio Pochettino a tenu à calmer les spéculations autour de (…)",
-    "link": "https://www.footmercato.net/a2303743100029524306-mu-mauricio-pochettino-ferme-la-porte-aux-departs",
-    "source_url": "https://www.footmercato.net/a2303743100029524306-mu-mauricio-pochettino-ferme-la-porte-aux-departs",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e070d430a0c59da0",
-    "published": "2026-12-26T17:55:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50872801",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "published": "2026-12-24T19:59:11Z",
-      "score": 0.2,
-      "matched_terms": [
-        "mauricio",
-        "pochettino"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "6a2e7463ded8dc1a",
@@ -776,6 +794,128 @@
     "quality_score": 86
   },
   {
+    "slug": "1ea47b8fb0e06910",
+    "title": "Manchester City : Enzo Maresca veut mettre de côté Gianluigi Donnarumma !",
+    "summary": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
+    "summary_short": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
+    "content": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
+    "paragraphs": [
+      "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)"
+    ],
+    "key_points": [
+      "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City.",
+      "Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)"
+    ],
+    "telegram_summary": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
+    "link": "https://www.footmercato.net/a8343634858234571984-manchester-city-enzo-maresca-veut-mettre-de-cote-gianluigi-donnarumma",
+    "source_url": "https://www.footmercato.net/a8343634858234571984-manchester-city-enzo-maresca-veut-mettre-de-cote-gianluigi-donnarumma",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ea47b8fb0e06910",
+    "published": "2026-12-26T22:28:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine545428-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine545428-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50865809",
+      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
+      "published": "2026-12-23T11:43:58Z",
+      "score": 0.2,
+      "matched_terms": [
+        "city",
+        "enzo",
+        "maresca"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "a88d8fa0c08a4140",
+    "title": "Fulham, Álvaro Arbeloa : « notre pire match de la saison »",
+    "summary": "Fulham a vécu un Boxing Day cauchemardesque. Ce samedi, les hommes d’Álvaro Arbeloa ont lourdement chuté à domicile face à Brighton (0-4), à l’occasion de la 18e journée de Premier League.",
+    "summary_short": "Fulham a vécu un Boxing Day cauchemardesque. Ce samedi, les hommes d’Álvaro Arbeloa ont lourdement chuté à domicile face à Brighton (0-4), à l’occasion de la 18e journée de Premier League.",
+    "content": "Fulham a vécu un Boxing Day cauchemardesque. Ce samedi, les hommes d’Álvaro Arbeloa ont lourdement chuté à domicile face à Brighton (0-4), à l’occasion de la 18e journée de Premier League. Une (…)",
+    "paragraphs": [
+      "Fulham a vécu un Boxing Day cauchemardesque. Ce samedi, les hommes d’Álvaro Arbeloa ont lourdement chuté à domicile face à Brighton (0-4), à l’occasion de la 18e journée de Premier League. Une (…)"
+    ],
+    "key_points": [
+      "Fulham a vécu un Boxing Day cauchemardesque.",
+      "Ce samedi, les hommes d’Álvaro Arbeloa ont lourdement chuté à domicile face à Brighton (0-4), à l’occasion de la 18e journée de Premier League."
+    ],
+    "telegram_summary": "Fulham a vécu un Boxing Day cauchemardesque. Ce samedi, les hommes d’Álvaro Arbeloa ont lourdement chuté à domicile face à Brighton (0-4), à l’occasion de la 18e journée de Premier League.",
+    "link": "https://www.footmercato.net/a5610277686430414539-fulham-alvaro-arbeloa-notre-pire-match-de-la-saison",
+    "source_url": "https://www.footmercato.net/a5610277686430414539-fulham-alvaro-arbeloa-notre-pire-match-de-la-saison",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a88d8fa0c08a4140",
+    "published": "2026-12-26T22:20:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alvaro-arbeloa-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alvaro-arbeloa-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50885646",
+      "url": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
+      "published": "2026-12-26T19:01:57Z",
+      "score": 0.214,
+      "matched_terms": [
+        "alvaro",
+        "arbeloa",
+        "fulham"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Fulham"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "658760ca5f9de3c9",
     "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
     "summary": "How Newcastle and Man City players rated following their Premier League match.",
@@ -860,8 +1000,8 @@
     "source_url": "https://www.sofoot.com/breves/premier-league-malgre-lerreur-de-gianluigi-donnarumma-manchester-city-simpose-a-newcastle",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c94eada68206e86",
     "published": "2026-12-26T21:58:39+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26225744/15659014.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26225744/15659014.jpg",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26231435/15659822.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26231435/15659822.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "So Foot",
@@ -896,7 +1036,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -957,7 +1097,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1016,7 +1156,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1080,7 +1220,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1145,7 +1285,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1209,7 +1349,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1306,7 +1446,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1644,7 +1784,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1875,8 +2015,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35f00b05bfa57184",
     "published": "2026-12-26T19:34:43+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1949,7 +2089,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2023,30 +2163,26 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50886428",
-      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
-      "published": "2026-12-26T21:38:29Z",
-      "score": 0.2,
+      "article_id": "50886704",
+      "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
+      "published": "2026-12-26T22:10:36Z",
+      "score": 0.222,
       "matched_terms": [
         "hull",
         "liverpool"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
         "Hull City",
         "Liverpool"
       ],
-      "athletes": [
-        "Joe Gomez"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2089,8 +2225,8 @@
     "quality_score": 88
   },
   {
-    "slug": "dda6c71cd1b30518",
-    "title": "Premier League : Liverpool concède le nul face à Hull City et manque l'occasion de monter sur le podium",
+    "slug": "d7766bb5d49b832a",
+    "title": "Premier League : Liverpool concède le nul face à Hull City et manque l'occasion de monter sur le podium (résumé)",
     "summary": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
     "summary_short": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
     "content": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
@@ -2101,9 +2237,9 @@
       "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre."
     ],
     "telegram_summary": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-550256.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-550256.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dda6c71cd1b30518",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-resume-550256.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-resume-550256.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7766bb5d49b832a",
     "published": "2026-12-26T19:25:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261226201629-4221.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261226201629-4221.jpg",
@@ -2122,7 +2258,7 @@
       "article_id": "50851055",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "published": "2026-12-26T20:10:48Z",
-      "score": 0.235,
+      "score": 0.222,
       "matched_terms": [
         "hull",
         "league",
@@ -2139,7 +2275,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2198,7 +2334,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2223,8 +2359,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54734e8086a9a8ac",
     "published": "2026-12-26T19:22:15+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -2309,7 +2445,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T22:10:39.114433+00:00"
+      "checked_at": "2026-12-26T22:40:25.902898+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2453,74 +2589,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "0f106607ac719a14",
-    "title": "Mercato - Monaco : grosses retrouvailles en vue pour Balogun cet hiver ?",
-    "summary": "Folarin Balogun pourrait bien quitter l'AS Monaco durant le prochain Mercato hivernal. L'international américain pourrait s'offrir de chaleureuses retrouvailles dans les semaines à venir.",
-    "summary_short": "Folarin Balogun pourrait bien quitter l'AS Monaco durant le prochain Mercato hivernal. L'international américain pourrait s'offrir de chaleureuses retrouvailles dans les semaines à venir.",
-    "content": "Folarin Balogun pourrait bien quitter l'AS Monaco durant le prochain Mercato hivernal. L'international américain pourrait s'offrir de chaleureuses retrouvailles dans les semaines à venir.",
-    "paragraphs": [
-      "Folarin Balogun pourrait bien quitter l'AS Monaco durant le prochain Mercato hivernal. L'international américain pourrait s'offrir de chaleureuses retrouvailles dans les semaines à venir."
-    ],
-    "key_points": [
-      "Folarin Balogun pourrait bien quitter l'AS Monaco durant le prochain Mercato hivernal.",
-      "L'international américain pourrait s'offrir de chaleureuses retrouvailles dans les semaines à venir."
-    ],
-    "telegram_summary": "Folarin Balogun pourrait bien quitter l'AS Monaco durant le prochain Mercato hivernal. L'international américain pourrait s'offrir de chaleureuses retrouvailles dans les semaines à venir.",
-    "link": "https://www.onzemondial.com/transferts/mercato-monaco-grosses-retrouvailles-en-vue-pour-balogun-cet-hiver-1017493",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-monaco-grosses-retrouvailles-en-vue-pour-balogun-cet-hiver-1017493",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f106607ac719a14",
-    "published": "2026-12-26T18:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017493/413151/1200-L-mercato-monaco-grosses-retrouvailles-en-vue-pour-balogun-cet-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017493/413151/1200-L-mercato-monaco-grosses-retrouvailles-en-vue-pour-balogun-cet-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "2be86c59b3d091ec",
-    "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
-    "summary": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-    "summary_short": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-    "content": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-    "paragraphs": [
-      "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League."
-    ],
-    "key_points": [
-      "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League."
-    ],
-    "telegram_summary": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2be86c59b3d091ec",
-    "published": "2026-12-26T18:08:37+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
