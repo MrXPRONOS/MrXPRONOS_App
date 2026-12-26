@@ -67,7 +67,7 @@
       "source": "ESPN News API",
       "article_id": "50882927",
       "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "published": "2026-12-26T14:04:10Z",
+      "published": "2026-12-26T14:16:42Z",
       "score": 0.3,
       "matched_terms": [
         "alejandro",
@@ -90,7 +90,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -155,7 +155,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -219,7 +219,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -352,7 +352,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -465,69 +465,6 @@
     "quality_score": 80
   },
   {
-    "slug": "4d30abdd0e3f307f",
-    "title": "Le Real Madrid face à un épineux problème avec Mbappé et Bellingham",
-    "summary": "Le Real Madrid souhaite accélérer sur les prolongations de contrat de Kylian Mbappé et Jude Bellingham. Si le dossier de l’Anglais semble en bonne voie, les négociations avec l’entourage du Français (…)",
-    "summary_short": "Le Real Madrid souhaite accélérer sur les prolongations de contrat de Kylian Mbappé et Jude Bellingham. Si le dossier de l’Anglais semble en bonne voie, les négociations avec l’entourage du Français (…)",
-    "content": "Le Real Madrid souhaite accélérer sur les prolongations de contrat de Kylian Mbappé et Jude Bellingham. Si le dossier de l’Anglais semble en bonne voie, les négociations avec l’entourage du Français (…)",
-    "paragraphs": [
-      "Le Real Madrid souhaite accélérer sur les prolongations de contrat de Kylian Mbappé et Jude Bellingham. Si le dossier de l’Anglais semble en bonne voie, les négociations avec l’entourage du Français (…)"
-    ],
-    "key_points": [
-      "Le Real Madrid souhaite accélérer sur les prolongations de contrat de Kylian Mbappé et Jude Bellingham.",
-      "Si le dossier de l’Anglais semble en bonne voie, les négociations avec l’entourage du Français (…)"
-    ],
-    "telegram_summary": "Le Real Madrid souhaite accélérer sur les prolongations de contrat de Kylian Mbappé et Jude Bellingham. Si le dossier de l’Anglais semble en bonne voie, les négociations avec l’entourage du Français (…)",
-    "link": "https://www.footmercato.net/a9089955336396098222-le-real-madrid-face-a-un-epineux-probleme-avec-mbappe-et-bellingham",
-    "source_url": "https://www.footmercato.net/a9089955336396098222-le-real-madrid-face-a-un-epineux-probleme-avec-mbappe-et-bellingham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d30abdd0e3f307f",
-    "published": "2026-12-26T09:13:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-2627-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-2627-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.273,
-      "matched_terms": [
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "d1f1bf781d59eb57",
     "title": "Mercato Real Madrid : L'avenir de Vinicius Junior prend une nouvelle tournure, Arsenal et le PSG restent en embuscade",
     "summary": "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid.",
@@ -584,7 +521,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -737,6 +674,118 @@
     "quality_score": 86
   },
   {
+    "slug": "cb17c83dabdf179d",
+    "title": "Mercato Monaco : L'AS Monaco se frotte les mains, deux clubs de Premier League pourraient se disputer Folarin Balogun !",
+    "summary": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
+    "summary_short": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
+    "content": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
+    "paragraphs": [
+      "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United."
+    ],
+    "key_points": [
+      "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United."
+    ],
+    "telegram_summary": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-as-monaco-se-frotte-les-mains-deux-clubs-de-premier-league-pourraient-se-disputer-folarin-balogun-550236.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-as-monaco-se-frotte-les-mains-deux-clubs-de-premier-league-pourraient-se-disputer-folarin-balogun-550236.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb17c83dabdf179d",
+    "published": "2026-12-26T14:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250904193207-6396.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250904193207-6396.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5f208743160ce408",
+    "title": "Premier League : Aston Villa frappe fort contre Leeds dès l’ouverture du Boxing Day !",
+    "summary": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie.",
+    "summary_short": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie.",
+    "content": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie. Face à (…)",
+    "paragraphs": [
+      "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie. Face à (…)"
+    ],
+    "key_points": [
+      "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie."
+    ],
+    "telegram_summary": "À l’occasion de l’ouverture du Boxing Day ce samedi 26 décembre, Aston Villa (7e) recevait Leeds United (5e) dans un choc entre deux équipes auteures d’une première partie de saison réussie.",
+    "link": "https://www.footmercato.net/a8823206007191261757-premier-league-aston-villa-frappe-fort-contre-leeds-des-louverture-du-boxing-day",
+    "source_url": "https://www.footmercato.net/a8823206007191261757-premier-league-aston-villa-frappe-fort-contre-leeds-des-louverture-du-boxing-day",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f208743160ce408",
+    "published": "2026-12-26T14:25:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nicolas-jackson-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nicolas-jackson-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-26T12:12:29Z",
+      "score": 0.231,
+      "matched_terms": [
+        "boxing",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "0392d9c1bb675560",
     "title": "« Papin et Videira m’ont sauvé du chômage » : de recalé des clubs pros à héros contre l’OM… le destin fou d’Erwan Colas",
     "summary": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
@@ -770,6 +819,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "fa25fd34c2a4cbea",
+    "title": "Algérie : Jardim futur sélectionneur, un international émet déjà des doutes",
+    "summary": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
+    "summary_short": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
+    "content": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
+    "paragraphs": [
+      "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien."
+    ],
+    "key_points": [
+      "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie.",
+      "Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien."
+    ],
+    "telegram_summary": "Leonardo Jardim serait tout proche de devenir le sélectionneur de l'Algérie. Et visiblement, cette arrivée ne serait pas la priorité numéro une d'un international algérien.",
+    "link": "https://www.onzemondial.com/can/algerie-jardim-futur-selectionneur-un-international-emet-deja-des-doutes-1017450",
+    "source_url": "https://www.onzemondial.com/can/algerie-jardim-futur-selectionneur-un-international-emet-deja-des-doutes-1017450",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa25fd34c2a4cbea",
+    "published": "2026-12-26T14:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017450/413141/1200-L-algrie-jardim-futur-slectionneur-un-international-met-dj-des-doutes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017450/413141/1200-L-algrie-jardim-futur-slectionneur-un-international-met-dj-des-doutes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "b9646c0380ca235a",
@@ -842,7 +926,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -903,7 +987,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1000,7 +1084,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1236,7 +1320,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1441,7 +1525,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1609,7 +1693,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2097,7 +2181,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2265,7 +2349,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+      "checked_at": "2026-12-26T14:40:33.424927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2444,75 +2528,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "8124bfec38e6e71a",
-    "title": "RC Lens : Ganiou courtisé en Europe",
-    "summary": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
-    "summary_short": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
-    "content": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
-    "paragraphs": [
-      "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros."
-    ],
-    "key_points": [
-      "La révélation lensoise affole le marché.",
-      "Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan.",
-      "Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros."
-    ],
-    "telegram_summary": "La révélation lensoise affole le marché. Selon Gianluca Di Marzio, plusieurs clubs italiens et anglais s'intéressent à Ismaëlo Ganiou, dont l'AC Milan. Le défenseur central pourrait quitter le RC Lens dès cet hiver, pour une somme qui pourrait approcher les 45 millions d'euros.",
-    "link": "https://www.onzemondial.com/ligue-1/rc-lens-ganiou-courtise-en-europe-1017400",
-    "source_url": "https://www.onzemondial.com/ligue-1/rc-lens-ganiou-courtise-en-europe-1017400",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8124bfec38e6e71a",
-    "published": "2026-12-26T06:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017400/413128/1200-L-rc-lens-ganiou-courtis-en-europe.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017400/413128/1200-L-rc-lens-ganiou-courtis-en-europe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "9e0b75cd8211d9bc",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e0b75cd8211d9bc",
-    "published": "2026-12-26T06:27:25+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
