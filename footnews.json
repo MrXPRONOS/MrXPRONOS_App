@@ -1,5 +1,73 @@
 [
   {
+    "slug": "3698353b3d513135",
+    "title": "Mercato : Le Bayern Munich tente le coup pour Marcus Rashford !",
+    "summary": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
+    "summary_short": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
+    "content": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
+    "paragraphs": [
+      "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…"
+    ],
+    "key_points": [
+      "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…"
+    ],
+    "telegram_summary": "Revenu cet été de son prêt au FC Barcelone, mais blessé à la hanche entre octobre et décembre, Marcus Rashford, l'attaquant de Manchester United, est toujours un joueur fragilisé par son corps et à…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-bayern-munich-tente-le-coup-pour-marcus-rashford-550264.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-bayern-munich-tente-le-coup-pour-marcus-rashford-550264.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3698353b3d513135",
+    "published": "2026-12-26T20:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250206173104-2017.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250206173104-2017.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "062967713659f89e",
+    "title": "Mercato Barça : Énorme retournement de situation concernant l'avenir d'Alejandro Baldé !",
+    "summary": "Selon les informations de Mundo Deportivo, Hansi Flick bloque le départ d'Alejandro Balde.",
+    "summary_short": "Selon les informations de Mundo Deportivo, Hansi Flick bloque le départ d'Alejandro Balde.",
+    "content": "Selon les informations de Mundo Deportivo, Hansi Flick bloque le départ d'Alejandro Balde.",
+    "paragraphs": [
+      "Selon les informations de Mundo Deportivo, Hansi Flick bloque le départ d'Alejandro Balde."
+    ],
+    "key_points": [
+      "Selon les informations de Mundo Deportivo, Hansi Flick bloque le départ d'Alejandro Balde."
+    ],
+    "telegram_summary": "Selon les informations de Mundo Deportivo, Hansi Flick bloque le départ d'Alejandro Balde.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-barca-enorme-retournement-de-situation-concernant-l-avenir-d-alejandro-balde-550263.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-barca-enorme-retournement-de-situation-concernant-l-avenir-d-alejandro-balde-550263.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=062967713659f89e",
+    "published": "2026-12-26T20:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2025/une/liga-20250903155248-3947.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2025/une/liga-20250903155248-3947.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "893438d88627b326",
     "title": "Ligue 1 : l’anecdote folle d’Erwan Colas sur Jean-Pierre Papin",
     "summary": "Originaire de Chartres où il a effectué l’essentiel de sa formation, Erwan Colas y a aussi fait la connaissance d’un certain Jean-Pierre Papin. En 2020, à l’arrivée du Ballon d’Or 1991 comme (…)",
@@ -227,7 +295,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -321,7 +389,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -451,7 +519,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -653,7 +721,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -680,40 +748,6 @@
     "published": "2026-12-26T15:28:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20260730230722-6403.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20260730230722-6403.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a522b878ce2f83d7",
-    "title": "Mercato Leverkusen : Le directeur sportif du Bayer confirme le prochain départ d'Eliesse Ben Seghir !",
-    "summary": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
-    "summary_short": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
-    "content": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
-    "paragraphs": [
-      "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir."
-    ],
-    "key_points": [
-      "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir."
-    ],
-    "telegram_summary": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-leverkusen-le-directeur-sportif-du-bayer-confirme-le-prochain-depart-d-eliesse-ben-seghir-550235.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-leverkusen-le-directeur-sportif-du-bayer-confirme-le-prochain-depart-d-eliesse-ben-seghir-550235.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a522b878ce2f83d7",
-    "published": "2026-12-26T13:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -801,6 +835,238 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "7e642edbc7242150",
+    "title": "PSG : le chèque inattendu par le LOSC pour Chevalier",
+    "summary": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
+    "summary_short": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
+    "content": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck. Reste à savoir si elle verra le jour.",
+    "paragraphs": [
+      "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck. Reste à savoir si elle verra le jour."
+    ],
+    "key_points": [
+      "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC.",
+      "Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
+      "Reste à savoir si elle verra le jour."
+    ],
+    "telegram_summary": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-le-cheque-inattendu-par-le-losc-pour-chevalier-1017503",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-le-cheque-inattendu-par-le-losc-pour-chevalier-1017503",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e642edbc7242150",
+    "published": "2026-12-26T20:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017503/413154/1200-L-psg-le-chque-inattendu-par-le-losc-pour-chevalier.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017503/413154/1200-L-psg-le-chque-inattendu-par-le-losc-pour-chevalier.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "db65453d87374508",
+    "title": "Manchester United : un grand d’Europe se positionne sur Marcus Rashford",
+    "summary": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
+    "summary_short": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
+    "content": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
+    "paragraphs": [
+      "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)"
+    ],
+    "key_points": [
+      "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier.",
+      "Le club allemand a déjà pris des (…)"
+    ],
+    "telegram_summary": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
+    "link": "https://www.footmercato.net/a2387481843362142670-manchester-united-un-grand-deurope-se-positionne-sur-marcus-rashford",
+    "source_url": "https://www.footmercato.net/a2387481843362142670-manchester-united-un-grand-deurope-se-positionne-sur-marcus-rashford",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db65453d87374508",
+    "published": "2026-12-26T20:25:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5099a82077aff56c",
+    "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
+    "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+    "summary_short": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+    "content": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+    "paragraphs": [
+      "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men."
+    ],
+    "key_points": [
+      "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men."
+    ],
+    "telegram_summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5099a82077aff56c",
+    "published": "2026-12-26T20:22:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50867295",
+      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
+      "published": "2026-12-23T16:33:12Z",
+      "score": 0.2,
+      "matched_terms": [
+        "hull",
+        "iraola"
+      ],
+      "topics": [],
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "006c45e2fa909686",
+    "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+    "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+    "summary_short": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+    "content": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+    "paragraphs": [
+      "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more."
+    ],
+    "key_points": [
+      "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more."
+    ],
+    "telegram_summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=006c45e2fa909686",
+    "published": "2026-12-26T20:21:21+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "16ea59ef6afc1bd9",
+    "title": "Gomez unsure why he was asked to leave pitch",
+    "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+    "summary_short": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+    "content": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+    "paragraphs": [
+      "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal."
+    ],
+    "key_points": [
+      "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal."
+    ],
+    "telegram_summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16ea59ef6afc1bd9",
+    "published": "2026-12-26T20:19:36+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "909b6bead216ef20",
+    "title": "Barça : le casse-tête Ter Stegen continue",
+    "summary": "Relancé à l'Ajax, Marc-André ter Stegen voudrait bien prolonger son séjour à Amsterdam mais le club néerlandais n'a pas les moyens de payer son salaire sur la durée. Pour le FC Barcelone, le problème qu'il pensait avoir réglé pourrait revenir dès l'été prochain.",
+    "summary_short": "Relancé à l'Ajax, Marc-André ter Stegen voudrait bien prolonger son séjour à Amsterdam mais le club néerlandais n'a pas les moyens de payer son salaire sur la durée. Pour le FC Barcelone, le problème qu'il pensait avoir réglé pourrait revenir dès l'été prochain.",
+    "content": "Relancé à l'Ajax, Marc-André ter Stegen voudrait bien prolonger son séjour à Amsterdam mais le club néerlandais n'a pas les moyens de payer son salaire sur la durée. Pour le FC Barcelone, le problème qu'il pensait avoir réglé pourrait revenir dès l'été prochain.",
+    "paragraphs": [
+      "Relancé à l'Ajax, Marc-André ter Stegen voudrait bien prolonger son séjour à Amsterdam mais le club néerlandais n'a pas les moyens de payer son salaire sur la durée. Pour le FC Barcelone, le problème qu'il pensait avoir réglé pourrait revenir dès l'été prochain."
+    ],
+    "key_points": [
+      "Relancé à l'Ajax, Marc-André ter Stegen voudrait bien prolonger son séjour à Amsterdam mais le club néerlandais n'a pas les moyens de payer son salaire sur la durée.",
+      "Pour le FC Barcelone, le problème qu'il pensait avoir réglé pourrait revenir dès l'été prochain."
+    ],
+    "telegram_summary": "Relancé à l'Ajax, Marc-André ter Stegen voudrait bien prolonger son séjour à Amsterdam mais le club néerlandais n'a pas les moyens de payer son salaire sur la durée. Pour le FC Barcelone, le problème qu'il pensait avoir réglé pourrait revenir dès l'été prochain.",
+    "link": "https://www.onzemondial.com/liga/barca-le-casse-tete-ter-stegen-continue-1017540",
+    "source_url": "https://www.onzemondial.com/liga/barca-le-casse-tete-ter-stegen-continue-1017540",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=909b6bead216ef20",
+    "published": "2026-12-26T20:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017540/413162/1200-L-bara-le-casse-tte-ter-stegen-continue.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017540/413162/1200-L-bara-le-casse-tte-ter-stegen-continue.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "49682e977815060b",
@@ -996,7 +1262,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1140,7 +1406,7 @@
       "source": "ESPN News API",
       "article_id": "50851055",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "published": "2026-12-26T19:26:01Z",
+      "published": "2026-12-26T20:10:48Z",
       "score": 0.235,
       "matched_terms": [
         "hull",
@@ -1158,7 +1424,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1199,7 +1465,7 @@
       "source": "ESPN News API",
       "article_id": "50851055",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "published": "2026-12-26T19:26:01Z",
+      "published": "2026-12-26T20:10:48Z",
       "score": 0.364,
       "matched_terms": [
         "hull",
@@ -1217,7 +1483,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1328,7 +1594,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1668,7 +1934,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1727,7 +1993,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1787,7 +2053,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1914,7 +2180,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1990,7 +2256,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2142,7 +2408,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
+      "checked_at": "2026-12-26T20:40:22.823187+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2246,328 +2512,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9e45cbf61a78adaa",
-    "title": "« Il n’est pas assez bon » : Roberto De Zerbi écarte Omar Marmoush de Tottenham !",
-    "summary": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth (…)",
-    "summary_short": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth (…)",
-    "content": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth (…)",
-    "paragraphs": [
-      "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth (…)"
-    ],
-    "key_points": [
-      "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham.",
-      "Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth (…)"
-    ],
-    "telegram_summary": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth (…)",
-    "link": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
-    "source_url": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e45cbf61a78adaa",
-    "published": "2026-12-26T16:23:16+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marmoush-6b240807b7fb8.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marmoush-6b240807b7fb8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50885644",
-      "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
-      "published": "2026-12-26T19:07:23Z",
-      "score": 0.333,
-      "matched_terms": [
-        "marmoush",
-        "omar",
-        "roberto",
-        "zerbi"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Tottenham Hotspur"
-      ],
-      "athletes": [
-        "Omar Marmoush"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "4b359d710667d5b2",
-    "title": "AC Milan : Rúben Amorim cible une révélation portugaise",
-    "summary": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
-    "summary_short": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
-    "content": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
-    "paragraphs": [
-      "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)"
-    ],
-    "key_points": [
-      "C’est une trajectoire hors norme qui affole actuellement le mercato.",
-      "Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)"
-    ],
-    "telegram_summary": "C’est une trajectoire hors norme qui affole actuellement le mercato. Né à Montauban (France) le 26 décembre 2004, mais formé au Portugal — où il est passé par le Sporting avant de rebondir au Vitória (…)",
-    "link": "https://www.footmercato.net/a3316139292607906579-ac-milan-ruben-amorim-cible-une-revelation-portugaise",
-    "source_url": "https://www.footmercato.net/a3316139292607906579-ac-milan-ruben-amorim-cible-une-revelation-portugaise",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b359d710667d5b2",
-    "published": "2026-12-26T16:19:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine713291-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine713291-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50380347",
-      "url": "https://www.espn.com/soccer/story/_/id/50380347/ruben-amorim-ac-milan-season-start-europa-league-ferencvaros",
-      "published": "2026-11-04T18:23:15Z",
-      "score": 0.333,
-      "matched_terms": [
-        "amorim",
-        "milan",
-        "ruben"
-      ],
-      "topics": [],
-      "teams": [
-        "AC Milan"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Italian Serie A",
-        "Soccer",
-        "UEFA Europa League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "0de786e09c2b52de",
-    "title": "Mercato TFC : Le Toulouse FC a tranché pour le sort de cette recrue estivale !",
-    "summary": "Le TFC devrait bel et bien mettre fin au prêt de Mathis Amougou, qui appartient au RC Strasbourg Alsace.",
-    "summary_short": "Le TFC devrait bel et bien mettre fin au prêt de Mathis Amougou, qui appartient au RC Strasbourg Alsace.",
-    "content": "Le TFC devrait bel et bien mettre fin au prêt de Mathis Amougou, qui appartient au RC Strasbourg Alsace.",
-    "paragraphs": [
-      "Le TFC devrait bel et bien mettre fin au prêt de Mathis Amougou, qui appartient au RC Strasbourg Alsace."
-    ],
-    "key_points": [
-      "Le TFC devrait bel et bien mettre fin au prêt de Mathis Amougou, qui appartient au RC Strasbourg Alsace."
-    ],
-    "telegram_summary": "Le TFC devrait bel et bien mettre fin au prêt de Mathis Amougou, qui appartient au RC Strasbourg Alsace.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-a-tranche-pour-le-sort-de-cette-recrue-estivale-550240.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-a-tranche-pour-le-sort-de-cette-recrue-estivale-550240.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0de786e09c2b52de",
-    "published": "2026-12-26T15:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331204916-2103.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331204916-2103.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "bc53452b73eeec4b",
-    "title": "Mercato - Lens : un club bien connu des Sang et Or déjà candidat pour récupérer Ivanovic cet été",
-    "summary": "Franjo Ivanovic a réalisé une partie de saison globalement décevante malgré un léger mieux en décembre. Appelé à quitter Lens cet été, il susciterait déjà l'intérêt d'un club.",
-    "summary_short": "Franjo Ivanovic a réalisé une partie de saison globalement décevante malgré un léger mieux en décembre. Appelé à quitter Lens cet été, il susciterait déjà l'intérêt d'un club.",
-    "content": "Franjo Ivanovic a réalisé une partie de saison globalement décevante malgré un léger mieux en décembre. Appelé à quitter Lens cet été, il susciterait déjà l'intérêt d'un club.",
-    "paragraphs": [
-      "Franjo Ivanovic a réalisé une partie de saison globalement décevante malgré un léger mieux en décembre. Appelé à quitter Lens cet été, il susciterait déjà l'intérêt d'un club."
-    ],
-    "key_points": [
-      "Franjo Ivanovic a réalisé une partie de saison globalement décevante malgré un léger mieux en décembre.",
-      "Appelé à quitter Lens cet été, il susciterait déjà l'intérêt d'un club."
-    ],
-    "telegram_summary": "Franjo Ivanovic a réalisé une partie de saison globalement décevante malgré un léger mieux en décembre. Appelé à quitter Lens cet été, il susciterait déjà l'intérêt d'un club.",
-    "link": "https://www.onzemondial.com/transferts/mercato-lens-un-club-bien-connu-des-sang-et-or-deja-candidat-pour-recuperer-ivanovic-cet-ete-1017471",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-lens-un-club-bien-connu-des-sang-et-or-deja-candidat-pour-recuperer-ivanovic-cet-ete-1017471",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bc53452b73eeec4b",
-    "published": "2026-12-26T15:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017471/413146/1200-L-mercato-lens-un-club-bien-connu-des-sang-et-or-dj-candidat-pour-rcuprer-ivanovic-cet-t.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017471/413146/1200-L-mercato-lens-un-club-bien-connu-des-sang-et-or-dj-candidat-pour-rcuprer-ivanovic-cet-t.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "0dc7427b90b24497",
-    "title": "MU : Mauricio Pochettino en dit plus sur le mercato d’hiver",
-    "summary": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
-    "summary_short": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
-    "content": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
-    "paragraphs": [
-      "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)"
-    ],
-    "key_points": [
-      "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United.",
-      "Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)"
-    ],
-    "telegram_summary": "Mauricio Pochettino sait précisément ce qu’il attend de ses futures recrues à Manchester United. Alors que les Red Devils occupent la dernière place de Premier League avant la réception de Nottingham (…)",
-    "link": "https://www.footmercato.net/a7642678693653117452-mu-mauricio-pochettino-en-dit-plus-sur-le-mercato-dhiver",
-    "source_url": "https://www.footmercato.net/a7642678693653117452-mu-mauricio-pochettino-en-dit-plus-sur-le-mercato-dhiver",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0dc7427b90b24497",
-    "published": "2026-12-26T15:05:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50872801",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "published": "2026-12-24T19:59:11Z",
-      "score": 0.222,
-      "matched_terms": [
-        "mauricio",
-        "pochettino"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T20:10:24.650764+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "63adb015d55645af",
-    "title": "Barça : \"Pas de comparaison possible\" ... Raphinha s'estime très loin du niveau de Messi",
-    "summary": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
-    "summary_short": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
-    "content": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
-    "paragraphs": [
-      "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou."
-    ],
-    "key_points": [
-      "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012.",
-      "Il a été interrogé sur ce record fou."
-    ],
-    "telegram_summary": "24 buts en Liga alors que la mi-saison n'est pas encore officiellement de mise : Raphinha peut rêver d'atteindre les 50 buts de Lionel Messi en une saison comme en 2011/2012. Il a été interrogé sur ce record fou.",
-    "link": "https://www.onzemondial.com/liga/barca-pas-de-comparaison-possible-raphinha-sestime-tres-loin-du-niveau-de-messi-1017468",
-    "source_url": "https://www.onzemondial.com/liga/barca-pas-de-comparaison-possible-raphinha-sestime-tres-loin-du-niveau-de-messi-1017468",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63adb015d55645af",
-    "published": "2026-12-26T15:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017468/413145/1200-L-bara-pas-de-comparaison-possible-raphinha-s-estime-trs-loin-du-niveau-de-messi.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017468/413145/1200-L-bara-pas-de-comparaison-possible-raphinha-s-estime-trs-loin-du-niveau-de-messi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "cb17c83dabdf179d",
-    "title": "Mercato Monaco : L'AS Monaco se frotte les mains, deux clubs de Premier League pourraient se disputer Folarin Balogun !",
-    "summary": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
-    "summary_short": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
-    "content": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
-    "paragraphs": [
-      "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United."
-    ],
-    "key_points": [
-      "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United."
-    ],
-    "telegram_summary": "Folarin Balogun, l'attaquant de l'AS Monaco, serait bien placé dans les petits papiers de Manchester United.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-as-monaco-se-frotte-les-mains-deux-clubs-de-premier-league-pourraient-se-disputer-folarin-balogun-550236.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-as-monaco-se-frotte-les-mains-deux-clubs-de-premier-league-pourraient-se-disputer-folarin-balogun-550236.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb17c83dabdf179d",
-    "published": "2026-12-26T14:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250904193207-6396.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250904193207-6396.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
