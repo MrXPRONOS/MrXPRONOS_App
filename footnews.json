@@ -262,7 +262,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:10:28.325333+00:00"
+      "checked_at": "2026-12-26T05:40:10.167658+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -357,7 +357,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:10:28.325333+00:00"
+      "checked_at": "2026-12-26T05:40:10.167658+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -551,7 +551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:10:28.325333+00:00"
+      "checked_at": "2026-12-26T05:40:10.167658+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -631,6 +631,42 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "61008b12c0ead2d7",
+    "title": "Newcastle-Manchester City : chaîne TV, streaming… À quelle heure et où suivre l'affiche du Boxing Day ?",
+    "summary": "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir. Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique.",
+    "summary_short": "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir. Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique.",
+    "content": "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir. Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique. En face, les Citizens occupent toujours la deuxième place du classement, à six longueurs du leader Arsenal.",
+    "paragraphs": [
+      "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir. Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique. En face, les Citizens occupent toujours la deuxième place du classement, à six longueurs du leader Arsenal."
+    ],
+    "key_points": [
+      "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir.",
+      "Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique.",
+      "En face, les Citizens occupent toujours la deuxième place du classement, à six longueurs du leader Arsenal."
+    ],
+    "telegram_summary": "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir. Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique.",
+    "link": "https://www.onzemondial.com/premier-league/newcastle-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-17eme-journee-de-premier-league-1016898",
+    "source_url": "https://www.onzemondial.com/premier-league/newcastle-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-17eme-journee-de-premier-league-1016898",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=61008b12c0ead2d7",
+    "published": "2026-12-26T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016898/413006/1200-L-newcastle-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-17me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016898/413006/1200-L-newcastle-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-17me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "a00cf2a090680df6",
@@ -915,7 +951,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T05:10:28.325333+00:00"
+      "checked_at": "2026-12-26T05:40:10.167658+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1215,7 +1251,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:10:28.325333+00:00"
+      "checked_at": "2026-12-26T05:40:10.167658+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1595,40 +1631,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Compétitions",
     "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c46980fed99cf85e",
-    "title": "EXCLU - Ibrahim Maza : \"Devenir l'un des meilleurs joueurs du monde\"",
-    "summary": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "summary_short": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "content": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "paragraphs": [
-      "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !"
-    ],
-    "key_points": [
-      "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !"
-    ],
-    "telegram_summary": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "link": "https://www.onzemondial.com/can/exclu-ibrahim-maza-devenir-lun-des-meilleurs-joueurs-du-monde-1016033",
-    "source_url": "https://www.onzemondial.com/can/exclu-ibrahim-maza-devenir-lun-des-meilleurs-joueurs-du-monde-1016033",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c46980fed99cf85e",
-    "published": "2026-12-25T17:18:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016033/412798/1200-L-exclu-ibrahim-maza-devenir-l-un-des-meilleurs-joueurs-du-monde.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016033/412798/1200-L-exclu-ibrahim-maza-devenir-l-un-des-meilleurs-joueurs-du-monde.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
@@ -2202,7 +2204,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:10:28.325333+00:00"
+      "checked_at": "2026-12-26T05:40:10.167658+00:00"
     },
     "quality_sources": [
       "France 24",
