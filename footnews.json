@@ -1,5 +1,69 @@
 [
   {
+    "slug": "ac80fc8fbe3432c6",
+    "title": "Manchester United pense à un Français pour renforcer sa défense",
+    "summary": "Manchester United s’est fixé des priorités claires pour son recrutement : renforcer l’axe central de sa défense et attirer un nouvel avant-centre, avec l’objectif de boucler deux arrivées, voire trois (…)",
+    "summary_short": "Manchester United s’est fixé des priorités claires pour son recrutement : renforcer l’axe central de sa défense et attirer un nouvel avant-centre, avec l’objectif de boucler deux arrivées, voire trois (…)",
+    "content": "Manchester United s’est fixé des priorités claires pour son recrutement : renforcer l’axe central de sa défense et attirer un nouvel avant-centre, avec l’objectif de boucler deux arrivées, voire trois (…)",
+    "paragraphs": [
+      "Manchester United s’est fixé des priorités claires pour son recrutement : renforcer l’axe central de sa défense et attirer un nouvel avant-centre, avec l’objectif de boucler deux arrivées, voire trois (…)"
+    ],
+    "key_points": [
+      "Manchester United s’est fixé des priorités claires pour son recrutement : renforcer l’axe central de sa défense et attirer un nouvel avant-centre, avec l’objectif de boucler deux arrivées, voire trois (…)"
+    ],
+    "telegram_summary": "Manchester United s’est fixé des priorités claires pour son recrutement : renforcer l’axe central de sa défense et attirer un nouvel avant-centre, avec l’objectif de boucler deux arrivées, voire trois (…)",
+    "link": "https://www.footmercato.net/a3085872475286751285-manchester-united-pense-a-un-francais-pour-renforcer-sa-defense",
+    "source_url": "https://www.footmercato.net/a3085872475286751285-manchester-united-pense-a-un-francais-pour-renforcer-sa-defense",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac80fc8fbe3432c6",
+    "published": "2026-12-26T11:52:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pochettino-pk.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pochettino-pk.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50855812",
+      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
+      "published": "2026-12-22T07:48:36Z",
+      "score": 0.2,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Cameroon",
+        "Ivory Coast",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Amad Diallo",
+        "Bryan Mbeumo",
+        "Carlos Baleba",
+        "Noussair Mazraoui"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "aac7746d5e28adb4",
     "title": "Mercato ASSE : un attaquant serbe recruté pour 9 M€ ?",
     "summary": "Leader de la Ligue 2, l'AS Saint-Etienne serait proche de boucler l'arrivée de Mihailo Ivanovic (22 ans). Selon le média serbe Telegraf, l'ASSE aurait......",
@@ -124,7 +188,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -291,7 +355,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -356,7 +420,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -485,7 +549,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -545,7 +609,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -581,41 +645,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Convocations",
     "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "51cae80dc5970ff0",
-    "title": "Algérie : quel avenir pour Ramy Bensebaïni ?",
-    "summary": "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière. Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure.",
-    "summary_short": "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière. Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure.",
-    "content": "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière. Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure.",
-    "paragraphs": [
-      "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière. Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure."
-    ],
-    "key_points": [
-      "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière.",
-      "Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure."
-    ],
-    "telegram_summary": "En fin de contrat avec le Borussia Dortmund en juin, Ramy Bensebaïni est à un tournant de sa carrière. Le capitaine de l'Algérie serait courtisé même si la possibilité de la voir rester en Allemagne n'est pas à exclure.",
-    "link": "https://www.onzemondial.com/can/algerie-quel-avenir-pour-ramy-bensebaini-1017396",
-    "source_url": "https://www.onzemondial.com/can/algerie-quel-avenir-pour-ramy-bensebaini-1017396",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51cae80dc5970ff0",
-    "published": "2026-12-25T22:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017396/413127/1200-L-algrie-quel-avenir-pour-ramy-bensebani.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017396/413127/1200-L-algrie-quel-avenir-pour-ramy-bensebani.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -695,6 +724,76 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "06b7f0d4ec1771f4",
+    "title": "Le Bayer Leverkusen annonce qu’Eliesse Ben Seghir va être prêté !",
+    "summary": "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait changer d’air dès cet hiver. Le directeur sportif du club allemand, Simon Rolfes, a confirmé que des discussions (…)",
+    "summary_short": "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait changer d’air dès cet hiver. Le directeur sportif du club allemand, Simon Rolfes, a confirmé que des discussions (…)",
+    "content": "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait changer d’air dès cet hiver. Le directeur sportif du club allemand, Simon Rolfes, a confirmé que des discussions (…)",
+    "paragraphs": [
+      "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait changer d’air dès cet hiver. Le directeur sportif du club allemand, Simon Rolfes, a confirmé que des discussions (…)"
+    ],
+    "key_points": [
+      "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait changer d’air dès cet hiver.",
+      "Le directeur sportif du club allemand, Simon Rolfes, a confirmé que des discussions (…)"
+    ],
+    "telegram_summary": "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir pourrait changer d’air dès cet hiver. Le directeur sportif du club allemand, Simon Rolfes, a confirmé que des discussions (…)",
+    "link": "https://www.footmercato.net/a3236330495987125159-le-bayer-leverkusen-annonce-queliesse-ben-seghir-va-etre-prete",
+    "source_url": "https://www.footmercato.net/a3236330495987125159-le-bayer-leverkusen-annonce-queliesse-ben-seghir-va-etre-prete",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06b7f0d4ec1771f4",
+    "published": "2026-12-26T12:04:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bayer-leverkusen-2627-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bayer-leverkusen-2627-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "4a1a1900b8673390",
+    "title": "Mercato - OM : la priorité absolue de Lorenzi déjà identifiée ?",
+    "summary": "L'Olympique de Marseille pourrait bien être un acteur du prochain Mercato hivernal. Si recrue il venait à y avoir alors Grégory Lorenzi pourrait bien avoir déjà défini sa priorité.",
+    "summary_short": "L'Olympique de Marseille pourrait bien être un acteur du prochain Mercato hivernal. Si recrue il venait à y avoir alors Grégory Lorenzi pourrait bien avoir déjà défini sa priorité.",
+    "content": "L'Olympique de Marseille pourrait bien être un acteur du prochain Mercato hivernal. Si recrue il venait à y avoir alors Grégory Lorenzi pourrait bien avoir déjà défini sa priorité.",
+    "paragraphs": [
+      "L'Olympique de Marseille pourrait bien être un acteur du prochain Mercato hivernal. Si recrue il venait à y avoir alors Grégory Lorenzi pourrait bien avoir déjà défini sa priorité."
+    ],
+    "key_points": [
+      "L'Olympique de Marseille pourrait bien être un acteur du prochain Mercato hivernal.",
+      "Si recrue il venait à y avoir alors Grégory Lorenzi pourrait bien avoir déjà défini sa priorité."
+    ],
+    "telegram_summary": "L'Olympique de Marseille pourrait bien être un acteur du prochain Mercato hivernal. Si recrue il venait à y avoir alors Grégory Lorenzi pourrait bien avoir déjà défini sa priorité.",
+    "link": "https://www.onzemondial.com/transferts/mercato-om-la-priorite-absolue-de-lorenzi-deja-identifiee-1017440",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-om-la-priorite-absolue-de-lorenzi-deja-identifiee-1017440",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a1a1900b8673390",
+    "published": "2026-12-26T12:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017440/413139/1200-L-mercato-om-la-priorit-absolue-de-lorenzi-dj-identifie.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017440/413139/1200-L-mercato-om-la-priorit-absolue-de-lorenzi-dj-identifie.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "ee9bca94d0494752",
@@ -823,7 +922,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -991,7 +1090,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1497,13 +1596,91 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "652e49e993b34154",
+    "title": "How to follow the Premier League on the BBC this weekend",
+    "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+    "summary_short": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+    "content": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+    "paragraphs": [
+      "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
+    ],
+    "key_points": [
+      "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
+    ],
+    "telegram_summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=652e49e993b34154",
+    "published": "2026-12-26T08:39:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.286,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "e99249928ee9ea67",
@@ -1700,7 +1877,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2123,7 +2300,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T11:40:59.663194+00:00"
+      "checked_at": "2026-12-26T12:11:39.980286+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2269,113 +2446,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "be1c9be1ae65a859",
-    "title": "Top 50 : les presque buts de légende (5 à 2)",
-    "summary": "Avec Luis Suárez dans le rôle du méchant.",
-    "summary_short": "Avec Luis Suárez dans le rôle du méchant.",
-    "content": "Avec Luis Suárez dans le rôle du méchant.",
-    "paragraphs": [
-      "Avec Luis Suárez dans le rôle du méchant."
-    ],
-    "key_points": [
-      "Avec Luis Suárez dans le rôle du méchant."
-    ],
-    "telegram_summary": "Avec Luis Suárez dans le rôle du méchant.",
-    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-5-a-2",
-    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-5-a-2",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be1c9be1ae65a859",
-    "published": "2026-12-26T05:00:18+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24130138/157955.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24130138/157955.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "0e7d2e62f1b8d32b",
-    "title": "Tottenham-Bournemouth : chaîne TV, streaming… À quelle heure et où suivre cette rencontre du Boxing Day ?",
-    "summary": "La 17ème journée de Premier League met aux prises deux formations en quête de rebond. Ce samedi après-midi, Tottenham accueille Bournemouth. 12èmes, les Spurs restent sur quatre rencontres consécutives sans succès et viennent d'enchaîner deux revers face à Hull City et Liverpool.",
-    "summary_short": "La 17ème journée de Premier League met aux prises deux formations en quête de rebond. Ce samedi après-midi, Tottenham accueille Bournemouth. 12èmes, les Spurs restent sur quatre rencontres consécutives sans succès et viennent d'enchaîner deux revers face à Hull City et Liverpool.",
-    "content": "La 17ème journée de Premier League met aux prises deux formations en quête de rebond. Ce samedi après-midi, Tottenham accueille Bournemouth. 12èmes, les Spurs restent sur quatre rencontres consécutives sans succès et viennent d'enchaîner deux revers face à Hull City et Liverpool. Juste devant eux, les Cherries comptent trois unités supplémentaires, mais connaissent eux aussi un passage à vide, avec un bilan similaire.",
-    "paragraphs": [
-      "La 17ème journée de Premier League met aux prises deux formations en quête de rebond. Ce samedi après-midi, Tottenham accueille Bournemouth. 12èmes, les Spurs restent sur quatre rencontres consécutives sans succès et viennent d'enchaîner deux revers face à Hull City et Liverpool.",
-      "Juste devant eux, les Cherries comptent trois unités supplémentaires, mais connaissent eux aussi un passage à vide, avec un bilan similaire."
-    ],
-    "key_points": [
-      "La 17ème journée de Premier League met aux prises deux formations en quête de rebond.",
-      "Ce samedi après-midi, Tottenham accueille Bournemouth.",
-      "12èmes, les Spurs restent sur quatre rencontres consécutives sans succès et viennent d'enchaîner deux revers face à Hull City et Liverpool.",
-      "Juste devant eux, les Cherries comptent trois unités supplémentaires, mais connaissent eux aussi un passage à vide, avec un bilan similaire."
-    ],
-    "telegram_summary": "La 17ème journée de Premier League met aux prises deux formations en quête de rebond. Ce samedi après-midi, Tottenham accueille Bournemouth. 12èmes, les Spurs restent sur quatre rencontres consécutives sans succès et viennent d'enchaîner deux revers face à Hull City et Liverpool.",
-    "link": "https://www.onzemondial.com/premier-league/tottenham-bournemouth-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-17eme-journee-de-premier-league-1016890",
-    "source_url": "https://www.onzemondial.com/premier-league/tottenham-bournemouth-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-17eme-journee-de-premier-league-1016890",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e7d2e62f1b8d32b",
-    "published": "2026-12-26T05:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016890/413004/1200-L-tottenham-bournemouth-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-du-boxing-day.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016890/413004/1200-L-tottenham-bournemouth-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-du-boxing-day.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5e160bd4bbbd6da0",
-    "title": "Aston Villa-Leeds : chaîne TV, streaming… À quelle heure et où suivre cette excitante rencontre du Boxing Day entre deux équipes en pleine forme ?",
-    "summary": "La Premier League nous réserve une affiche alléchante pour ouvrir le programme du Boxing Day. Ce samedi en début d’après-midi, Aston Villa reçoit Leeds dans le cadre de la 17ème journée.",
-    "summary_short": "La Premier League nous réserve une affiche alléchante pour ouvrir le programme du Boxing Day. Ce samedi en début d’après-midi, Aston Villa reçoit Leeds dans le cadre de la 17ème journée.",
-    "content": "La Premier League nous réserve une affiche alléchante pour ouvrir le programme du Boxing Day. Ce samedi en début d’après-midi, Aston Villa reçoit Leeds dans le cadre de la 17ème journée. Les deux formations, respectivement 7ème et 5ème, arrivent lancées après des dernières semaines très convaincantes et peuvent légitimement nourrir de belles ambitions.",
-    "paragraphs": [
-      "La Premier League nous réserve une affiche alléchante pour ouvrir le programme du Boxing Day. Ce samedi en début d’après-midi, Aston Villa reçoit Leeds dans le cadre de la 17ème journée. Les deux formations, respectivement 7ème et 5ème, arrivent lancées après des dernières semaines très convaincantes et peuvent légitimement nourrir de belles ambitions."
-    ],
-    "key_points": [
-      "La Premier League nous réserve une affiche alléchante pour ouvrir le programme du Boxing Day.",
-      "Ce samedi en début d’après-midi, Aston Villa reçoit Leeds dans le cadre de la 17ème journée.",
-      "Les deux formations, respectivement 7ème et 5ème, arrivent lancées après des dernières semaines très convaincantes et peuvent légitimement nourrir de belles ambitions."
-    ],
-    "telegram_summary": "La Premier League nous réserve une affiche alléchante pour ouvrir le programme du Boxing Day. Ce samedi en début d’après-midi, Aston Villa reçoit Leeds dans le cadre de la 17ème journée.",
-    "link": "https://www.onzemondial.com/premier-league/aston-villa-leeds-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-excitante-rencontre-du-boxing-day-entre-deux-equipes-en-pleine-forme-1017367",
-    "source_url": "https://www.onzemondial.com/premier-league/aston-villa-leeds-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-excitante-rencontre-du-boxing-day-entre-deux-equipes-en-pleine-forme-1017367",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e160bd4bbbd6da0",
-    "published": "2026-12-26T04:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017367/413120/1200-L-aston-villa-leeds-chane-tv-streaming-quelle-heure-et-o-suivre-cette-excitante-rencontre-du-boxing-day-entre-deux-quipes-en-pleine-forme.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017367/413120/1200-L-aston-villa-leeds-chane-tv-streaming-quelle-heure-et-o-suivre-cette-excitante-rencontre-du-boxing-day-entre-deux-quipes-en-pleine-forme.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
