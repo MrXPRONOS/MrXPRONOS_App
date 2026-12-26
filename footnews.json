@@ -56,7 +56,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -245,7 +245,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -551,82 +551,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "581b16cccc8a8f88",
-    "title": "Barça : une polémique éclate en Égypte autour de l’avenir de Hamza Abdelkarim",
-    "summary": "L’avenir de Hamza Abdelkarim au FC Barcelone fait débat jusqu’en Égypte. Alors qu’un possible prêt de l’attaquant de 18 ans lors du mercato hivernal est évoqué, Ahmed Shobeir, ancien gardien (…)",
-    "summary_short": "L’avenir de Hamza Abdelkarim au FC Barcelone fait débat jusqu’en Égypte. Alors qu’un possible prêt de l’attaquant de 18 ans lors du mercato hivernal est évoqué, Ahmed Shobeir, ancien gardien (…)",
-    "content": "L’avenir de Hamza Abdelkarim au FC Barcelone fait débat jusqu’en Égypte. Alors qu’un possible prêt de l’attaquant de 18 ans lors du mercato hivernal est évoqué, Ahmed Shobeir, ancien gardien (…)",
-    "paragraphs": [
-      "L’avenir de Hamza Abdelkarim au FC Barcelone fait débat jusqu’en Égypte. Alors qu’un possible prêt de l’attaquant de 18 ans lors du mercato hivernal est évoqué, Ahmed Shobeir, ancien gardien (…)"
-    ],
-    "key_points": [
-      "L’avenir de Hamza Abdelkarim au FC Barcelone fait débat jusqu’en Égypte.",
-      "Alors qu’un possible prêt de l’attaquant de 18 ans lors du mercato hivernal est évoqué, Ahmed Shobeir, ancien gardien (…)"
-    ],
-    "telegram_summary": "L’avenir de Hamza Abdelkarim au FC Barcelone fait débat jusqu’en Égypte. Alors qu’un possible prêt de l’attaquant de 18 ans lors du mercato hivernal est évoqué, Ahmed Shobeir, ancien gardien (…)",
-    "link": "https://www.footmercato.net/a8839376427081913942-barca-une-polemique-eclate-en-egypte-autour-de-lavenir-de-hamza-abdelkarim",
-    "source_url": "https://www.footmercato.net/a8839376427081913942-barca-une-polemique-eclate-en-egypte-autour-de-lavenir-de-hamza-abdelkarim",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=581b16cccc8a8f88",
-    "published": "2026-12-25T18:55:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627-6b1d0bda3f24d.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627-6b1d0bda3f24d.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "5f40e8c7aa999f9e",
-    "title": "Mercato Lecce : rebondissement pour Bonucci !",
-    "summary": "Alors que la presse italienne annonçait l'arrivée quasi acquise de Leonardo Bonucci sur le banc de Lecce, avec la signature à venir d'un contrat jusqu......",
-    "summary_short": "Alors que la presse italienne annonçait l'arrivée quasi acquise de Leonardo Bonucci sur le banc de Lecce, avec la signature à venir d'un contrat jusqu......",
-    "content": "Alors que la presse italienne annonçait l'arrivée quasi acquise de Leonardo Bonucci sur le banc de Lecce, avec la signature à venir d'un contrat jusqu......",
-    "paragraphs": [
-      "Alors que la presse italienne annonçait l'arrivée quasi acquise de Leonardo Bonucci sur le banc de Lecce, avec la signature à venir d'un contrat jusqu......"
-    ],
-    "key_points": [
-      "Alors que la presse italienne annonçait l'arrivée quasi acquise de Leonardo Bonucci sur le banc de Lecce, avec la signature à venir d'un contrat jusqu......"
-    ],
-    "telegram_summary": "Alors que la presse italienne annonçait l'arrivée quasi acquise de Leonardo Bonucci sur le banc de Lecce, avec la signature à venir d'un contrat jusqu......",
-    "link": "https://www.maxifoot.fr/lecce/rebondissement-pour-bonucci-foot-470240.htm",
-    "source_url": "https://www.maxifoot.fr/lecce/rebondissement-pour-bonucci-foot-470240.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f40e8c7aa999f9e",
-    "published": "2026-12-25T18:15:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470240.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470240.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "17093659e04598fb",
@@ -736,6 +667,204 @@
     "quality_score": 86
   },
   {
+    "slug": "df1ae6fff814ee7a",
+    "title": "Premier League : Le matchday programme, une tradition qui résiste tant bien que mal à l’érosion",
+    "summary": "Oui, on peut très bien bouquiner en allant au stade.",
+    "summary_short": "Oui, on peut très bien bouquiner en allant au stade.",
+    "content": "Oui, on peut très bien bouquiner en allant au stade.",
+    "paragraphs": [
+      "Oui, on peut très bien bouquiner en allant au stade."
+    ],
+    "key_points": [
+      "Oui, on peut très bien bouquiner en allant au stade."
+    ],
+    "telegram_summary": "Oui, on peut très bien bouquiner en allant au stade.",
+    "link": "https://www.sofoot.com/articles/premier-league-le-matchday-programme-une-tradition-qui-resiste-tant-bien-que-mal-a-lerosion",
+    "source_url": "https://www.sofoot.com/articles/premier-league-le-matchday-programme-une-tradition-qui-resiste-tant-bien-que-mal-a-lerosion",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df1ae6fff814ee7a",
+    "published": "2026-12-26T09:00:38+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/16172200/ICONSPORT_117835_0003-1-e1797438293904.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/16172200/ICONSPORT_117835_0003-1-e1797438293904.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "547a1a4f8548d929",
+    "title": "Mercato OM : Les dirigeants marseillais garderaient un œil sur le fils d'une légende du football roumain",
+    "summary": "Selon les informations de Digi Sport, l'OM aurait toujours dans le viseur Ianis Hagi, fils de l'ancienne star du football roumain Gheorghe Hagi.",
+    "summary_short": "Selon les informations de Digi Sport, l'OM aurait toujours dans le viseur Ianis Hagi, fils de l'ancienne star du football roumain Gheorghe Hagi.",
+    "content": "Selon les informations de Digi Sport, l'OM aurait toujours dans le viseur Ianis Hagi, fils de l'ancienne star du football roumain Gheorghe Hagi.",
+    "paragraphs": [
+      "Selon les informations de Digi Sport, l'OM aurait toujours dans le viseur Ianis Hagi, fils de l'ancienne star du football roumain Gheorghe Hagi."
+    ],
+    "key_points": [
+      "Selon les informations de Digi Sport, l'OM aurait toujours dans le viseur Ianis Hagi, fils de l'ancienne star du football roumain Gheorghe Hagi."
+    ],
+    "telegram_summary": "Selon les informations de Digi Sport, l'OM aurait toujours dans le viseur Ianis Hagi, fils de l'ancienne star du football roumain Gheorghe Hagi.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-dirigeants-marseillais-garderaient-un-oeil-sur-le-fils-d-une-legende-du-football-roumain-550214.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-dirigeants-marseillais-garderaient-un-oeil-sur-le-fils-d-une-legende-du-football-roumain-550214.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=547a1a4f8548d929",
+    "published": "2026-12-26T08:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ca4af220aa323d76",
+    "title": "Mercato Lens : Franjo Ivanovic pourrait quitter le RC Lens pour... Côme",
+    "summary": "Côme, qui avait infligé au RC Lens sa plus grande humiliation sur la scène européenne (1-9), en Ligue des Champions, en novembre dernier, aurait des vues sur l'attaquant croate Franjo Ivanovic.",
+    "summary_short": "Côme, qui avait infligé au RC Lens sa plus grande humiliation sur la scène européenne (1-9), en Ligue des Champions, en novembre dernier, aurait des vues sur l'attaquant croate Franjo Ivanovic.",
+    "content": "Côme, qui avait infligé au RC Lens sa plus grande humiliation sur la scène européenne (1-9), en Ligue des Champions, en novembre dernier, aurait des vues sur l'attaquant croate Franjo Ivanovic.",
+    "paragraphs": [
+      "Côme, qui avait infligé au RC Lens sa plus grande humiliation sur la scène européenne (1-9), en Ligue des Champions, en novembre dernier, aurait des vues sur l'attaquant croate Franjo Ivanovic."
+    ],
+    "key_points": [
+      "Côme, qui avait infligé au RC Lens sa plus grande humiliation sur la scène européenne (1-9), en Ligue des Champions, en novembre dernier, aurait des vues sur l'attaquant croate Franjo Ivanovic."
+    ],
+    "telegram_summary": "Côme, qui avait infligé au RC Lens sa plus grande humiliation sur la scène européenne (1-9), en Ligue des Champions, en novembre dernier, aurait des vues sur l'attaquant croate Franjo Ivanovic.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-franjo-ivanovic-pourrait-quitter-le-rc-lens-pour-come-550213.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-franjo-ivanovic-pourrait-quitter-le-rc-lens-pour-come-550213.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca4af220aa323d76",
+    "published": "2026-12-26T08:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260822183242-8038.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260822183242-8038.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "393416a9ab5e62e8",
+    "title": "FIFA : la mésaventure à 100 000 dollars de la femme d’un dirigeant",
+    "summary": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
+    "summary_short": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
+    "content": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
+    "paragraphs": [
+      "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)"
+    ],
+    "key_points": [
+      "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall.",
+      "Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)"
+    ],
+    "telegram_summary": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
+    "link": "https://www.footmercato.net/a4538213290423394976-fifa-la-mesaventure-a-100-000-dollars-de-la-femme-dun-dirigeant",
+    "source_url": "https://www.footmercato.net/a4538213290423394976-fifa-la-mesaventure-a-100-000-dollars-de-la-femme-dun-dirigeant",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=393416a9ab5e62e8",
+    "published": "2026-12-26T08:50:45+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fifa-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fifa-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "efb858dab5365e27",
+    "title": "Mercato : une cible de Mauricio Pochettino tend la perche à Manchester United",
+    "summary": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
+    "summary_short": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
+    "content": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
+    "paragraphs": [
+      "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)"
+    ],
+    "key_points": [
+      "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández.",
+      "Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)"
+    ],
+    "telegram_summary": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
+    "link": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
+    "source_url": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=efb858dab5365e27",
+    "published": "2026-12-26T08:50:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50872801",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "published": "2026-12-24T19:59:11Z",
+      "score": 0.273,
+      "matched_terms": [
+        "mauricio",
+        "pochettino",
+        "united"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "e99249928ee9ea67",
     "title": "Why Donnarumma is struggling - and what Man City should do",
     "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
@@ -805,8 +934,8 @@
     "quality_score": 85
   },
   {
-    "slug": "1479f495f886cabd",
-    "title": "OL : La surprise Tessmann, la déception Tagliafico... les tops et les flops de l'OL à mi-saison",
+    "slug": "5964f79bd1a44159",
+    "title": "OL : La bonne surprise Tessmann, la déception Tagliafico... les tops et les flops de l'OL à mi-saison",
     "summary": "Alors que le temps de la trêve hivernale a sonné pour toutes les équipes de Ligue 1, y compris pour l'OL, l'heure est à un premier bilan à mi-saison, pour le club lyonnais.",
     "summary_short": "Alors que le temps de la trêve hivernale a sonné pour toutes les équipes de Ligue 1, y compris pour l'OL, l'heure est à un premier bilan à mi-saison, pour le club lyonnais.",
     "content": "Alors que le temps de la trêve hivernale a sonné pour toutes les équipes de Ligue 1, y compris pour l'OL, l'heure est à un premier bilan à mi-saison, pour le club lyonnais.",
@@ -817,9 +946,9 @@
       "Alors que le temps de la trêve hivernale a sonné pour toutes les équipes de Ligue 1, y compris pour l'OL, l'heure est à un premier bilan à mi-saison, pour le club lyonnais."
     ],
     "telegram_summary": "Alors que le temps de la trêve hivernale a sonné pour toutes les équipes de Ligue 1, y compris pour l'OL, l'heure est à un premier bilan à mi-saison, pour le club lyonnais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-surprise-tessmann-la-deception-tagliafico-les-tops-et-les-flops-de-l-ol-a-mi-saison-550211.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-surprise-tessmann-la-deception-tagliafico-les-tops-et-les-flops-de-l-ol-a-mi-saison-550211.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1479f495f886cabd",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-bonne-surprise-tessmann-la-deception-tagliafico-les-tops-et-les-flops-de-l-ol-a-mi-saison-550211.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-bonne-surprise-tessmann-la-deception-tagliafico-les-tops-et-les-flops-de-l-ol-a-mi-saison-550211.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5964f79bd1a44159",
     "published": "2026-12-26T08:25:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261019022655-9279.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261019022655-9279.jpg",
@@ -930,7 +1059,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1353,7 +1482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1749,7 +1878,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2049,7 +2178,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+      "checked_at": "2026-12-26T09:10:18.653239+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2162,41 +2291,6 @@
     "quality_score": 92
   },
   {
-    "slug": "74db0bbcb3d2226e",
-    "title": "Manchester City : le plan des Cityzens pour leur pépite américaine Cavan Sullivan",
-    "summary": "Considéré comme l’un des plus grands talents du football américain, Cavan Sullivan pourrait finalement faire ses premiers pas en Europe du côté de l’Espagne. Selon les informations du quotidien (…)",
-    "summary_short": "Considéré comme l’un des plus grands talents du football américain, Cavan Sullivan pourrait finalement faire ses premiers pas en Europe du côté de l’Espagne. Selon les informations du quotidien (…)",
-    "content": "Considéré comme l’un des plus grands talents du football américain, Cavan Sullivan pourrait finalement faire ses premiers pas en Europe du côté de l’Espagne. Selon les informations du quotidien (…)",
-    "paragraphs": [
-      "Considéré comme l’un des plus grands talents du football américain, Cavan Sullivan pourrait finalement faire ses premiers pas en Europe du côté de l’Espagne. Selon les informations du quotidien (…)"
-    ],
-    "key_points": [
-      "Considéré comme l’un des plus grands talents du football américain, Cavan Sullivan pourrait finalement faire ses premiers pas en Europe du côté de l’Espagne.",
-      "Selon les informations du quotidien (…)"
-    ],
-    "telegram_summary": "Considéré comme l’un des plus grands talents du football américain, Cavan Sullivan pourrait finalement faire ses premiers pas en Europe du côté de l’Espagne. Selon les informations du quotidien (…)",
-    "link": "https://www.footmercato.net/a3710447519819492712-manchester-city-le-plan-des-cityzens-pour-leur-pepite-americaine-cavan-sullivan",
-    "source_url": "https://www.footmercato.net/a3710447519819492712-manchester-city-le-plan-des-cityzens-pour-leur-pepite-americaine-cavan-sullivan",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74db0bbcb3d2226e",
-    "published": "2026-12-25T18:20:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveseven977281-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveseven977281-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "3c68da219e438a43",
     "title": "Mercato PSG : Moscardo, Marin, Ayari, Zague, El Hannach... Que deviennent les cinq joueurs prêtés par le PSG cet été ?",
     "summary": "Lors du dernier mercato estival, le PSG a prêté cinq joueurs.",
@@ -2257,74 +2351,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f0f623f1dc173879",
-    "title": "Algérie : La fédération algérienne aurait jeté son dévolu sur Leonardo Jardim pour remplacer Brahim Hemdani",
-    "summary": "L'Algérie songerait à Leonardo Jardim pour prendre la succession de Brahim Hemdani.",
-    "summary_short": "L'Algérie songerait à Leonardo Jardim pour prendre la succession de Brahim Hemdani.",
-    "content": "L'Algérie songerait à Leonardo Jardim pour prendre la succession de Brahim Hemdani.",
-    "paragraphs": [
-      "L'Algérie songerait à Leonardo Jardim pour prendre la succession de Brahim Hemdani."
-    ],
-    "key_points": [
-      "L'Algérie songerait à Leonardo Jardim pour prendre la succession de Brahim Hemdani."
-    ],
-    "telegram_summary": "L'Algérie songerait à Leonardo Jardim pour prendre la succession de Brahim Hemdani.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-algerie-la-federation-algerienne-aurait-jete-son-devolu-sur-leonardo-jardim-pour-remplacer-brahim-hemdani-550200.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-algerie-la-federation-algerienne-aurait-jete-son-devolu-sur-leonardo-jardim-pour-remplacer-brahim-hemdani-550200.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f0f623f1dc173879",
-    "published": "2026-12-25T16:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2017/une/ldc-20170914120024-2788.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2017/une/ldc-20170914120024-2788.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "808b58b61e3939b7",
-    "title": "OL : Une inquiétude pour Carlos Vicens concernant Moussa Niakhaté avant la reprise de la Ligue Europa",
-    "summary": "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa.",
-    "summary_short": "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa.",
-    "content": "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa.",
-    "paragraphs": [
-      "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa."
-    ],
-    "key_points": [
-      "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa."
-    ],
-    "telegram_summary": "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-inquietude-pour-carlos-vicens-concernant-moussa-niakhate-avant-la-reprise-de-la-ligue-europa-550198.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-inquietude-pour-carlos-vicens-concernant-moussa-niakhate-avant-la-reprise-de-la-ligue-europa-550198.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=808b58b61e3939b7",
-    "published": "2026-12-25T15:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251030093818-4446.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251030093818-4446.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
