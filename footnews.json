@@ -1,5 +1,70 @@
 [
   {
+    "slug": "d1f1bf781d59eb57",
+    "title": "Mercato Real Madrid : L'avenir de Vinicius Junior prend une nouvelle tournure, Arsenal et le PSG restent en embuscade",
+    "summary": "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid.",
+    "summary_short": "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid.",
+    "content": "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid.",
+    "paragraphs": [
+      "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid."
+    ],
+    "key_points": [
+      "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid."
+    ],
+    "telegram_summary": "Vinicius Junior commencerait à ouvrir la porte à un départ du Real Madrid.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-l-avenir-de-vinicius-junior-prend-une-nouvelle-tournure-arsenal-et-le-psg-restent-en-embuscade-550212.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-l-avenir-de-vinicius-junior-prend-une-nouvelle-tournure-arsenal-et-le-psg-restent-en-embuscade-550212.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d1f1bf781d59eb57",
+    "published": "2026-12-26T08:37:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50877559",
+      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+      "published": "2026-12-25T20:20:52Z",
+      "score": 0.357,
+      "matched_terms": [
+        "arsenal",
+        "junior",
+        "madrid",
+        "real",
+        "vinicius"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "a271557635de8b9a",
     "title": "Mercato Fenerbahçe : Lukaku déjà sur le départ ?",
     "summary": "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......",
@@ -120,7 +185,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -180,7 +245,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -486,7 +551,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -865,7 +930,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1288,7 +1353,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1684,7 +1749,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1984,7 +2049,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T08:32:24.781930+00:00"
+      "checked_at": "2026-12-26T08:40:39.252628+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2260,40 +2325,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "415920d0e893a6f6",
-    "title": "Mercato ASSE : Un obstacle de taille se dresse sur la route d'un retour de Lucas Stassin cet hiver",
-    "summary": "En grande difficulté au Séville FC, Lucas Stassin pourrait faire son retour à l'ASSE cet hiver, mais il y a un problème dans ce dossier.",
-    "summary_short": "En grande difficulté au Séville FC, Lucas Stassin pourrait faire son retour à l'ASSE cet hiver, mais il y a un problème dans ce dossier.",
-    "content": "En grande difficulté au Séville FC, Lucas Stassin pourrait faire son retour à l'ASSE cet hiver, mais il y a un problème dans ce dossier.",
-    "paragraphs": [
-      "En grande difficulté au Séville FC, Lucas Stassin pourrait faire son retour à l'ASSE cet hiver, mais il y a un problème dans ce dossier."
-    ],
-    "key_points": [
-      "En grande difficulté au Séville FC, Lucas Stassin pourrait faire son retour à l'ASSE cet hiver, mais il y a un problème dans ce dossier."
-    ],
-    "telegram_summary": "En grande difficulté au Séville FC, Lucas Stassin pourrait faire son retour à l'ASSE cet hiver, mais il y a un problème dans ce dossier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-un-obstacle-de-taille-se-dresse-sur-la-route-d-un-retour-de-lucas-stassin-cet-hiver-550197.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-un-obstacle-de-taille-se-dresse-sur-la-route-d-un-retour-de-lucas-stassin-cet-hiver-550197.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=415920d0e893a6f6",
-    "published": "2026-12-25T15:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217161521-6492.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217161521-6492.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
