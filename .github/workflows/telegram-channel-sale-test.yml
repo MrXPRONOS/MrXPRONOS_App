@@ -5,6 +5,13 @@ on:
     paths:
       - '.github/workflows/telegram-channel-sale-test.yml'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Modifier le message test existant ou envoyer un nouveau test"
+        type: choice
+        default: edit
+        options: [edit, send]
+        required: true
 
 permissions:
   contents: read
@@ -18,7 +25,7 @@ jobs:
     if: >-
       github.ref == 'refs/heads/main' &&
       (github.event_name == 'workflow_dispatch' ||
-      (github.run_attempt == 1 && github.event.head_commit.message == 'Add Telegram channel sale test campaign'))
+      (github.run_attempt == 1 && github.event.head_commit.message == 'Update Telegram channel sale test contact'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -37,9 +44,9 @@ jobs:
       - name: Vérifier l'affiche et le message
         env:
           PYTHONPATH: ${{ github.workspace }}
-        run: python campaigns/telegram-channel-sale/publish_test.py --dry-run
+        run: python campaigns/telegram-channel-sale/publish_test.py --dry-run ${{ (github.event_name == 'push' || inputs.mode == 'edit') && '--edit-existing' || '' }}
       - name: Publier uniquement sur le canal de test
         env:
           PYTHONPATH: ${{ github.workspace }}
           FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
-        run: python campaigns/telegram-channel-sale/publish_test.py
+        run: python campaigns/telegram-channel-sale/publish_test.py ${{ (github.event_name == 'push' || inputs.mode == 'edit') && '--edit-existing' || '' }}
