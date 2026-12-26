@@ -262,7 +262,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:40:10.167658+00:00"
+      "checked_at": "2026-12-26T06:10:39.987225+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -357,7 +357,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:40:10.167658+00:00"
+      "checked_at": "2026-12-26T06:10:39.987225+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -551,7 +551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:40:10.167658+00:00"
+      "checked_at": "2026-12-26T06:10:39.987225+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -633,6 +633,118 @@
     "quality_score": 86
   },
   {
+    "slug": "ee650a0d8f0f0f66",
+    "title": "Unlicensed betting sponsors to be banned from Premier League",
+    "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "summary_short": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "content": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "paragraphs": [
+      "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
+    ],
+    "key_points": [
+      "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
+    ],
+    "telegram_summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee650a0d8f0f0f66",
+    "published": "2026-12-26T06:07:10+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-25T07:51:27Z",
+      "score": 0.333,
+      "matched_terms": [
+        "banned",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T06:10:39.987225+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1bc6e8694ea5ca18",
+    "title": "Match ce soir : Le programme TV foot du jour (26/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-26-12-2026-550205.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-26-12-2026-550205.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1bc6e8694ea5ca18",
+    "published": "2026-12-26T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "61008b12c0ead2d7",
     "title": "Newcastle-Manchester City : chaîne TV, streaming… À quelle heure et où suivre l'affiche du Boxing Day ?",
     "summary": "Le 17ème épisode de Premier League nous réserve une confrontation prometteuse entre Newcastle et Manchester City, ce samedi soir. Les Magpies, actuellement 8èmes, abordent ce rendez-vous avec de solides arguments après avoir retrouvé une belle dynamique.",
@@ -651,8 +763,8 @@
     "source_url": "https://www.onzemondial.com/premier-league/newcastle-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-17eme-journee-de-premier-league-1016898",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=61008b12c0ead2d7",
     "published": "2026-12-26T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016898/413006/1200-L-newcastle-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-17me-journe-de-premier-league.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016898/413006/1200-L-newcastle-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-17me-journe-de-premier-league.jpg",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016898/413006/1200-L-newcastle-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-l-affiche-du-boxing-day.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016898/413006/1200-L-newcastle-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-l-affiche-du-boxing-day.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -757,8 +869,8 @@
     "source_url": "https://www.onzemondial.com/premier-league/tottenham-bournemouth-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-17eme-journee-de-premier-league-1016890",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e7d2e62f1b8d32b",
     "published": "2026-12-26T05:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016890/413004/1200-L-tottenham-bournemouth-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-de-la-17me-journe-de-premier-league.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016890/413004/1200-L-tottenham-bournemouth-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-de-la-17me-journe-de-premier-league.jpg",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016890/413004/1200-L-tottenham-bournemouth-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-du-boxing-day.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016890/413004/1200-L-tottenham-bournemouth-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-du-boxing-day.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -951,7 +1063,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T05:40:10.167658+00:00"
+      "checked_at": "2026-12-26T06:10:39.987225+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1251,7 +1363,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T05:40:10.167658+00:00"
+      "checked_at": "2026-12-26T06:10:39.987225+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2143,103 +2255,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "01d4510277cc843a",
-    "title": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
-    "summary": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
-    "summary_short": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
-    "content": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
-    "paragraphs": [
-      "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique."
-    ],
-    "key_points": [
-      "Noël contrasté pour Manchester United.",
-      "Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique."
-    ],
-    "telegram_summary": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=01d4510277cc843a",
-    "published": "2026-12-25T10:14:54+00:00",
-    "image": "https://s.france24.com/media/display/c5cfd5c2-0047-11f2-8d96-dda51d11c6f2/w:1024/p:16x9/MAN-U-HOPITAL.jpg",
-    "source_image": "https://s.france24.com/media/display/c5cfd5c2-0047-11f2-8d96-dda51d11c6f2/w:1024/p:16x9/MAN-U-HOPITAL.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.308,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T05:40:10.167658+00:00"
-    },
-    "quality_sources": [
-      "France 24",
-      "ESPN"
-    ],
-    "quality_score": 91
-  },
-  {
-    "slug": "8fa0e310c71e143c",
-    "title": "OL : Corentin Tolisso réclame un cadeau bien particulier à Keito Nakamura pour les fêtes de fin d'année (vidéo)",
-    "summary": "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura.",
-    "summary_short": "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura.",
-    "content": "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura.",
-    "paragraphs": [
-      "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura."
-    ],
-    "key_points": [
-      "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura."
-    ],
-    "telegram_summary": "Pour les fêtes de fin d'année, l'OL a publié une vidéo où on peut voir Corentin Tolisso réclamer un maillot du Japon à Keito Nakamura.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-reclame-un-cadeau-bien-particulier-a-keito-nakamura-pour-les-fetes-de-fin-d-annee-video-550187.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-reclame-un-cadeau-bien-particulier-a-keito-nakamura-pour-les-fetes-de-fin-d-annee-video-550187.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8fa0e310c71e143c",
-    "published": "2026-12-25T09:12:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919224402-5237.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919224402-5237.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
