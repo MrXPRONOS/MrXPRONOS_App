@@ -1,5 +1,39 @@
 [
   {
+    "slug": "a522b878ce2f83d7",
+    "title": "Mercato Leverkusen : Le directeur sportif du Bayer confirme le prochain départ d'Eliesse Ben Seghir !",
+    "summary": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
+    "summary_short": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
+    "content": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
+    "paragraphs": [
+      "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir."
+    ],
+    "key_points": [
+      "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir."
+    ],
+    "telegram_summary": "Eliesse Ben Seghir, l'ailier du Bayer Leverkusen, devrait bel et bien quitter les abords de la BayArena au cours du mercato hivernal à venir.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-leverkusen-le-directeur-sportif-du-bayer-confirme-le-prochain-depart-d-eliesse-ben-seghir-550235.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-leverkusen-le-directeur-sportif-du-bayer-confirme-le-prochain-depart-d-eliesse-ben-seghir-550235.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a522b878ce2f83d7",
+    "published": "2026-12-26T13:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "591849897ceda675",
     "title": "FC Barcelone : Alejandro Balde est chaud pour rejoindre Liverpool",
     "summary": "Relégué dans l’ombre de Joao Cancelo et Gerard Martin cette saison, Alejandro Balde continue d’être cité comme un candidat au départ du côté de Barcelone cet hiver. Selon nos informations, le latéral (…)",
@@ -33,7 +67,7 @@
       "source": "ESPN News API",
       "article_id": "50882927",
       "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "published": "2026-12-26T11:57:43Z",
+      "published": "2026-12-26T14:04:10Z",
       "score": 0.3,
       "matched_terms": [
         "alejandro",
@@ -56,7 +90,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -121,7 +155,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -185,7 +219,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -318,7 +352,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -485,7 +519,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -550,47 +584,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "a271557635de8b9a",
-    "title": "Mercato Fenerbahçe : Lukaku déjà sur le départ ?",
-    "summary": "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......",
-    "summary_short": "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......",
-    "content": "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......",
-    "paragraphs": [
-      "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......"
-    ],
-    "key_points": [
-      "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......"
-    ],
-    "telegram_summary": "Arrivé en août dernier en provenance de Naples, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cette sa......",
-    "link": "https://www.maxifoot.fr/fenerbahce/lukaku-deja-sur-le-depart-foot-470255.htm",
-    "source_url": "https://www.maxifoot.fr/fenerbahce/lukaku-deja-sur-le-depart-foot-470255.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a271557635de8b9a",
-    "published": "2026-12-26T08:28:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470255.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470255.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "8abd2717a97c3456",
@@ -737,6 +737,181 @@
     "quality_score": 86
   },
   {
+    "slug": "0392d9c1bb675560",
+    "title": "« Papin et Videira m’ont sauvé du chômage » : de recalé des clubs pros à héros contre l’OM… le destin fou d’Erwan Colas",
+    "summary": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
+    "summary_short": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
+    "content": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
+    "paragraphs": [
+      "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)"
+    ],
+    "key_points": [
+      "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées.",
+      "À 29 ans, l’attaquant découvre la Ligue 1 (…)"
+    ],
+    "telegram_summary": "Recalé par plus d’une dizaine de centres de formation et proche d’arrêter le foot, Erwan Colas a construit son parcours loin des trajectoires toutes tracées. À 29 ans, l’attaquant découvre la Ligue 1 (…)",
+    "link": "https://www.footmercato.net/a6401580013062078919-papin-et-videira-mont-sauve-du-chomage-de-recale-des-clubs-pros-a-heros-contre-lom-le-destin-fou-derwan-colas-26-decembre",
+    "source_url": "https://www.footmercato.net/a6401580013062078919-papin-et-videira-mont-sauve-du-chomage-de-recale-des-clubs-pros-a-heros-contre-lom-le-destin-fou-derwan-colas-26-decembre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0392d9c1bb675560",
+    "published": "2026-12-26T14:05:18+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo793866-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo793866-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "b9646c0380ca235a",
+    "title": "Porto : Samu Aghehowa affole la Premier League",
+    "summary": "Le mercato hivernal approche et plusieurs grandes écuries européennes cherchent déjà à renforcer leur secteur offensif. Parmi les profils susceptibles d’animer le marché figure celui de Samu Aghehowa. (…)",
+    "summary_short": "Le mercato hivernal approche et plusieurs grandes écuries européennes cherchent déjà à renforcer leur secteur offensif. Parmi les profils susceptibles d’animer le marché figure celui de Samu Aghehowa. (…)",
+    "content": "Le mercato hivernal approche et plusieurs grandes écuries européennes cherchent déjà à renforcer leur secteur offensif. Parmi les profils susceptibles d’animer le marché figure celui de Samu Aghehowa. (…)",
+    "paragraphs": [
+      "Le mercato hivernal approche et plusieurs grandes écuries européennes cherchent déjà à renforcer leur secteur offensif. Parmi les profils susceptibles d’animer le marché figure celui de Samu Aghehowa. (…)"
+    ],
+    "key_points": [
+      "Le mercato hivernal approche et plusieurs grandes écuries européennes cherchent déjà à renforcer leur secteur offensif.",
+      "Parmi les profils susceptibles d’animer le marché figure celui de Samu Aghehowa. (…)"
+    ],
+    "telegram_summary": "Le mercato hivernal approche et plusieurs grandes écuries européennes cherchent déjà à renforcer leur secteur offensif. Parmi les profils susceptibles d’animer le marché figure celui de Samu Aghehowa. (…)",
+    "link": "https://www.footmercato.net/a5768769092825710236-porto-samu-aghehowa-affole-la-premier-league",
+    "source_url": "https://www.footmercato.net/a5768769092825710236-porto-samu-aghehowa-affole-la-premier-league",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9646c0380ca235a",
+    "published": "2026-12-26T13:41:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496975-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496975-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.222,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "11f8c138390ebe63",
+    "title": "Vidéo : le CSC terrible d'Ilia Gruev lors d'Aston Villa-Leeds",
+    "summary": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
+    "summary_short": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
+    "content": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
+    "paragraphs": [
+      "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day."
+    ],
+    "key_points": [
+      "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day."
+    ],
+    "telegram_summary": "Ilia Gruev a malencontreusement marqué contre son camp lors de la rencontre entre Aston Villa et Leeds en Premier League à l'occasion du lancement du Boxing Day.",
+    "link": "https://www.onzemondial.com/premier-league/video-le-csc-terrible-dilia-gruev-lors-daston-villa-leeds-1017483",
+    "source_url": "https://www.onzemondial.com/premier-league/video-le-csc-terrible-dilia-gruev-lors-daston-villa-leeds-1017483",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11f8c138390ebe63",
+    "published": "2026-12-26T13:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017483/413148/1200-L-vido-le-csc-terrible-d-ilia-gruev-lors-d-aston-villa-leeds.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017483/413148/1200-L-vido-le-csc-terrible-d-ilia-gruev-lors-d-aston-villa-leeds.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50883936",
+      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+      "published": "2026-12-26T13:22:39Z",
+      "score": 0.214,
+      "matched_terms": [
+        "aston",
+        "leeds",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "51b2818773222cc7",
     "title": "ChatGPT pour se motiver, la révélation géniale d'un candidat aux Bleus !",
     "summary": "L'intelligence artificielle fait désormais partie du quotidien de nombreuses personnes. Et elle est aussi utilisée par les footballeurs à l'image d'un candidat à une place en équipe de France.",
@@ -825,7 +1000,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -937,6 +1112,41 @@
     "quality_score": 85
   },
   {
+    "slug": "ca89c0bb98b31d83",
+    "title": "Mercato : Lyon s'active sur une piste de l'OM",
+    "summary": "En quête d'un avant-centre cet hiver, Lyon s'intéresse à Sergio Camello. L'attaquant du Rayo Vallecano a été associé à l'OM récemment....",
+    "summary_short": "En quête d'un avant-centre cet hiver, Lyon s'intéresse à Sergio Camello. L'attaquant du Rayo Vallecano a été associé à l'OM récemment....",
+    "content": "En quête d'un avant-centre cet hiver, Lyon s'intéresse à Sergio Camello. L'attaquant du Rayo Vallecano a été associé à l'OM récemment....",
+    "paragraphs": [
+      "En quête d'un avant-centre cet hiver, Lyon s'intéresse à Sergio Camello. L'attaquant du Rayo Vallecano a été associé à l'OM récemment...."
+    ],
+    "key_points": [
+      "En quête d'un avant-centre cet hiver, Lyon s'intéresse à Sergio Camello.",
+      "L'attaquant du Rayo Vallecano a été associé à l'OM récemment...."
+    ],
+    "telegram_summary": "En quête d'un avant-centre cet hiver, Lyon s'intéresse à Sergio Camello. L'attaquant du Rayo Vallecano a été associé à l'OM récemment....",
+    "link": "https://m.maxifoot.fr/football/article-66978.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66978.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca89c0bb98b31d83",
+    "published": "2026-12-26T12:49:56+00:00",
+    "image": "https://photo.maxifoot.fr/rayo-vallecano-camello-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/rayo-vallecano-camello-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "cc91626fea60ae36",
     "title": "Ivanovic tout proche pour 9M€, quels sont les dix plus gros transferts de l'histoire de l'ASSE ?",
     "summary": "L'ASSE serait à un pas de s'attacher les services de Mihailo Ivanovic en provenance de Millwall pour un montant de 9 millions d'euros. Ce qui en ferait l'un des joueurs les plus chers de l'histoire du club.",
@@ -1026,7 +1236,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1231,7 +1441,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1399,7 +1609,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1818,102 +2028,6 @@
     "quality_score": 88
   },
   {
-    "slug": "393416a9ab5e62e8",
-    "title": "FIFA : la mésaventure à 100 000 dollars de la femme d’un dirigeant",
-    "summary": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
-    "summary_short": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
-    "content": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
-    "paragraphs": [
-      "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)"
-    ],
-    "key_points": [
-      "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall.",
-      "Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)"
-    ],
-    "telegram_summary": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
-    "link": "https://www.footmercato.net/a4538213290423394976-fifa-la-mesaventure-a-100-000-dollars-de-la-femme-dun-dirigeant",
-    "source_url": "https://www.footmercato.net/a4538213290423394976-fifa-la-mesaventure-a-100-000-dollars-de-la-femme-dun-dirigeant",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=393416a9ab5e62e8",
-    "published": "2026-12-26T08:50:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fifa-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fifa-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "efb858dab5365e27",
-    "title": "Mercato : une cible de Mauricio Pochettino tend la perche à Manchester United",
-    "summary": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
-    "summary_short": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
-    "content": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
-    "paragraphs": [
-      "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)"
-    ],
-    "key_points": [
-      "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández.",
-      "Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)"
-    ],
-    "telegram_summary": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
-    "link": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
-    "source_url": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=efb858dab5365e27",
-    "published": "2026-12-26T08:50:11+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50872801",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "published": "2026-12-24T19:59:11Z",
-      "score": 0.273,
-      "matched_terms": [
-        "mauricio",
-        "pochettino",
-        "united"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "652e49e993b34154",
     "title": "How to follow the Premier League on the BBC this weekend",
     "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
@@ -1983,7 +2097,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2151,7 +2265,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
+      "checked_at": "2026-12-26T14:10:44.255485+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2400,103 +2514,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "e0089eed291d3e7d",
-    "title": "The reasons behind Liverpool's curious running stats",
-    "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-    "summary_short": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-    "content": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-    "paragraphs": [
-      "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
-    ],
-    "key_points": [
-      "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
-    ],
-    "telegram_summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0089eed291d3e7d",
-    "published": "2026-12-26T06:25:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "ee650a0d8f0f0f66",
-    "title": "Unlicensed betting sponsors to be banned from Premier League",
-    "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-    "summary_short": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-    "content": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-    "paragraphs": [
-      "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
-    ],
-    "key_points": [
-      "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
-    ],
-    "telegram_summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee650a0d8f0f0f66",
-    "published": "2026-12-26T06:07:10+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50883751",
-      "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
-      "published": "2026-12-26T12:54:52Z",
-      "score": 0.444,
-      "matched_terms": [
-        "betting",
-        "league",
-        "premier",
-        "unlicensed"
-      ],
-      "topics": [
-        "news",
-        "news - uk football"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Chelsea",
-        "Everton"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T13:40:20.927426+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
