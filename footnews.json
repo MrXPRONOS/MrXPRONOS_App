@@ -1,5 +1,103 @@
 [
   {
+    "slug": "9e604f0b69545b83",
+    "title": "Mercato : Vinicius au PSG, pourquoi est-ce difficilement envisageable ?",
+    "summary": "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain. Mais pourquoi cette piste a peu de chances d'aboutir ?",
+    "summary_short": "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain. Mais pourquoi cette piste a peu de chances d'aboutir ?",
+    "content": "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain. Mais pourquoi cette piste a peu de chances d'aboutir ?",
+    "paragraphs": [
+      "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain. Mais pourquoi cette piste a peu de chances d'aboutir ?"
+    ],
+    "key_points": [
+      "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain.",
+      "Mais pourquoi cette piste a peu de chances d'aboutir ?"
+    ],
+    "telegram_summary": "La presse espagnole a évoqué une possible arrivée de Vinicius Jr au Paris Saint-Germain. Mais pourquoi cette piste a peu de chances d'aboutir ?",
+    "link": "https://www.onzemondial.com/transferts/mercato-vinicius-au-psg-pourquoi-est-ce-difficilement-envisageable-1017474",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-vinicius-au-psg-pourquoi-est-ce-difficilement-envisageable-1017474",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e604f0b69545b83",
+    "published": "2026-12-26T16:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017474/413147/1200-L-mercato-vinicius-au-psg-pourquoi-est-ce-difficilement-envisageable.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017474/413147/1200-L-mercato-vinicius-au-psg-pourquoi-est-ce-difficilement-envisageable.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "7e94c0c9ee52f943",
+    "title": "Aston Villa : Unai Emery confirme les envies de départ d’Alejandro Garnacho",
+    "summary": "Arrivé cet été en provenance de Chelsea, Alejandro Garnacho traverse une période compliquée à Aston Villa. L’ailier international argentin (8 sélections) n’a disputé que 95 petites minutes, toutes (…)",
+    "summary_short": "Arrivé cet été en provenance de Chelsea, Alejandro Garnacho traverse une période compliquée à Aston Villa. L’ailier international argentin (8 sélections) n’a disputé que 95 petites minutes, toutes (…)",
+    "content": "Arrivé cet été en provenance de Chelsea, Alejandro Garnacho traverse une période compliquée à Aston Villa. L’ailier international argentin (8 sélections) n’a disputé que 95 petites minutes, toutes (…)",
+    "paragraphs": [
+      "Arrivé cet été en provenance de Chelsea, Alejandro Garnacho traverse une période compliquée à Aston Villa. L’ailier international argentin (8 sélections) n’a disputé que 95 petites minutes, toutes (…)"
+    ],
+    "key_points": [
+      "Arrivé cet été en provenance de Chelsea, Alejandro Garnacho traverse une période compliquée à Aston Villa.",
+      "L’ailier international argentin (8 sélections) n’a disputé que 95 petites minutes, toutes (…)"
+    ],
+    "telegram_summary": "Arrivé cet été en provenance de Chelsea, Alejandro Garnacho traverse une période compliquée à Aston Villa. L’ailier international argentin (8 sélections) n’a disputé que 95 petites minutes, toutes (…)",
+    "link": "https://www.footmercato.net/a6695386872131872700-aston-villa-unai-emery-confirme-les-envies-de-depart-dalejandro-garnacho",
+    "source_url": "https://www.footmercato.net/a6695386872131872700-aston-villa-unai-emery-confirme-les-envies-de-depart-dalejandro-garnacho",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e94c0c9ee52f943",
+    "published": "2026-12-26T15:43:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/garnacho-6aaa71c9c097e.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/garnacho-6aaa71c9c097e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50726139",
+      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
+      "published": "2026-12-08T23:42:17Z",
+      "score": 0.286,
+      "matched_terms": [
+        "aston",
+        "emery",
+        "unai",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "5f76d4dbee9e0784",
     "title": "Mercato Real Madrid : Le Real Madrid a pris une décision claire pour l'avenir proche de Franco Mastantuono !",
     "summary": "Franco Mastantuono, prêté à la Fiorentina par le Real Madrid lors du dernier mercato estival, ne serait pas contre un départ de la Viola.",
@@ -158,7 +256,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -223,7 +321,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -287,7 +385,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -420,7 +518,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -589,49 +687,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "8abd2717a97c3456",
-    "title": "Mercato : Ferran Torres déjà sur le départ ? La réaction très forte du PSG !",
-    "summary": "Ferran Torres a quitté le Barça pour rejoindre le PSG l'été dernier. La presse espagnole avait évoqué des remords et des premières envies de départ. De quoi faire réagir le club de la capitale.",
-    "summary_short": "Ferran Torres a quitté le Barça pour rejoindre le PSG l'été dernier. La presse espagnole avait évoqué des remords et des premières envies de départ. De quoi faire réagir le club de la capitale.",
-    "content": "Ferran Torres a quitté le Barça pour rejoindre le PSG l'été dernier. La presse espagnole avait évoqué des remords et des premières envies de départ. De quoi faire réagir le club de la capitale.",
-    "paragraphs": [
-      "Ferran Torres a quitté le Barça pour rejoindre le PSG l'été dernier. La presse espagnole avait évoqué des remords et des premières envies de départ. De quoi faire réagir le club de la capitale."
-    ],
-    "key_points": [
-      "Ferran Torres a quitté le Barça pour rejoindre le PSG l'été dernier.",
-      "La presse espagnole avait évoqué des remords et des premières envies de départ.",
-      "De quoi faire réagir le club de la capitale."
-    ],
-    "telegram_summary": "Ferran Torres a quitté le Barça pour rejoindre le PSG l'été dernier. La presse espagnole avait évoqué des remords et des premières envies de départ. De quoi faire réagir le club de la capitale.",
-    "link": "https://www.onzemondial.com/transferts/mercato-ferran-torres-deja-sur-le-depart-la-reaction-tres-forte-du-psg-1017413",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-ferran-torres-deja-sur-le-depart-la-reaction-tres-forte-du-psg-1017413",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8abd2717a97c3456",
-    "published": "2026-12-26T08:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017413/413132/1200-L-mercato-ferran-torres-dj-sur-le-dpart-la-raction-trs-forte-du-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017413/413132/1200-L-mercato-ferran-torres-dj-sur-le-dpart-la-raction-trs-forte-du-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "4e97f25424fdfc52",
@@ -705,6 +767,75 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "45b3b9f6156133d1",
+    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+    "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+    "summary_short": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+    "content": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+    "paragraphs": [
+      "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures."
+    ],
+    "key_points": [
+      "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures."
+    ],
+    "telegram_summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=45b3b9f6156133d1",
+    "published": "2026-12-26T15:56:53+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4d04f90647257178",
+    "title": "Mercato : un club de L1 voulait prendre le pari Asencio !",
+    "summary": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
+    "summary_short": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
+    "content": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
+    "paragraphs": [
+      "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol...."
+    ],
+    "key_points": [
+      "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid.",
+      "Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol...."
+    ],
+    "telegram_summary": "Après une première partie de saison gâchée par les blessures, le défenseur central Raul Asencio se trouve en difficulté au Real Madrid. Par l'intermédiaire de l'entraîneur Davide Ancelotti, Lille voulait profiter de cette opportunité pour relancer l'Espagnol....",
+    "link": "https://m.maxifoot.fr/football/article-66979.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66979.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d04f90647257178",
+    "published": "2026-12-26T15:40:18+00:00",
+    "image": "https://photo.maxifoot.fr/asencio-del-rosario-real-madrid-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/asencio-del-rosario-real-madrid-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "bc53452b73eeec4b",
@@ -827,7 +958,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1044,13 +1175,91 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "b552737a5dcdf1a3",
+    "title": "Premier League : Aston Villa lance le Boxing Day par une victoire tranquille face à Leeds United (résumé)",
+    "summary": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
+    "summary_short": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
+    "content": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
+    "paragraphs": [
+      "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League)."
+    ],
+    "key_points": [
+      "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League)."
+    ],
+    "telegram_summary": "Le résumé du match entre Aston Villa et Leeds United (2-0, J17 Premier League).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-aston-villa-lance-le-boxing-day-par-une-victoire-tranquille-face-a-leeds-united-resume-550241.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-aston-villa-lance-le-boxing-day-par-une-victoire-tranquille-face-a-leeds-united-resume-550241.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b552737a5dcdf1a3",
+    "published": "2026-12-26T14:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014223617-3651.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014223617-3651.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-26T12:12:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "boxing",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "0392d9c1bb675560",
@@ -1193,7 +1402,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1254,7 +1463,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1351,7 +1560,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1587,7 +1796,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1792,7 +2001,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1960,7 +2169,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2003,40 +2212,6 @@
     "quality_score": 92
   },
   {
-    "slug": "3f049fd54716d0ac",
-    "title": "Journal des Transferts : les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon cible un attaquant espagnol...",
-    "summary": "Les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon à fond sur un attaquant espagnol, Fonseca veut piocher en L1, Jardi...",
-    "summary_short": "Les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon à fond sur un attaquant espagnol, Fonseca veut piocher en L1, Jardi...",
-    "content": "Les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon à fond sur un attaquant espagnol, Fonseca veut piocher en L1, Jardi...",
-    "paragraphs": [
-      "Les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon à fond sur un attaquant espagnol, Fonseca veut piocher en L1, Jardi..."
-    ],
-    "key_points": [
-      "Les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon à fond sur un attaquant espagnol, Fonseca veut piocher en L1, Jardi..."
-    ],
-    "telegram_summary": "Les nouvelles pistes offensives du PSG, Emerson veut quitter l'OM, Lyon à fond sur un attaquant espagnol, Fonseca veut piocher en L1, Jardi...",
-    "link": "https://m.maxifoot.fr/football/article-66977.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66977.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f049fd54716d0ac",
-    "published": "2026-12-26T10:20:51+00:00",
-    "image": "https://photo.maxifoot.fr/juventus-turin-yildiz-11.jpg",
-    "source_image": "https://photo.maxifoot.fr/juventus-turin-yildiz-11.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "1ba5308cbde3ab7d",
     "title": "Mercato OL : Les dirigeants lyonnais passent à l'action pour un attaquant qui fait sensation en Liga",
     "summary": "D'après les informations de Matteo Moretto, journaliste italien, l'OL a contacté l'entourage de Sergio Camello.",
@@ -2069,40 +2244,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "29eb7848f7d1a707",
-    "title": "Le Barça force dans le dossier d’une pépite marocaine",
-    "summary": "Après plusieurs semaines d’enlisement, le Barça relance sérieusement la piste menant à Ilyas Hidaoui, défenseur central marocain de 18 ans formé à l’Académie Mohammed VI. Selon le média marocain (…)",
-    "summary_short": "Après plusieurs semaines d’enlisement, le Barça relance sérieusement la piste menant à Ilyas Hidaoui, défenseur central marocain de 18 ans formé à l’Académie Mohammed VI. Selon le média marocain (…)",
-    "content": "Après plusieurs semaines d’enlisement, le Barça relance sérieusement la piste menant à Ilyas Hidaoui, défenseur central marocain de 18 ans formé à l’Académie Mohammed VI. Selon le média marocain (…)",
-    "paragraphs": [
-      "Après plusieurs semaines d’enlisement, le Barça relance sérieusement la piste menant à Ilyas Hidaoui, défenseur central marocain de 18 ans formé à l’Académie Mohammed VI. Selon le média marocain (…)"
-    ],
-    "key_points": [
-      "Après plusieurs semaines d’enlisement, le Barça relance sérieusement la piste menant à Ilyas Hidaoui, défenseur central marocain de 18 ans formé à l’Académie Mohammed VI."
-    ],
-    "telegram_summary": "Après plusieurs semaines d’enlisement, le Barça relance sérieusement la piste menant à Ilyas Hidaoui, défenseur central marocain de 18 ans formé à l’Académie Mohammed VI. Selon le média marocain (…)",
-    "link": "https://www.footmercato.net/a593091371453106580-le-barca-force-dans-le-dossier-dune-pepite-marocaine",
-    "source_url": "https://www.footmercato.net/a593091371453106580-le-barca-force-dans-le-dossier-dune-pepite-marocaine",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29eb7848f7d1a707",
-    "published": "2026-12-26T10:04:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2526-695e5e34e9542.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2526-695e5e34e9542.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "8c83b0bee4bf7ce5",
@@ -2276,84 +2417,6 @@
     "quality_score": 88
   },
   {
-    "slug": "652e49e993b34154",
-    "title": "How to follow the Premier League on the BBC this weekend",
-    "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-    "summary_short": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-    "content": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-    "paragraphs": [
-      "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
-    ],
-    "key_points": [
-      "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
-    ],
-    "telegram_summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=652e49e993b34154",
-    "published": "2026-12-26T08:39:06+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50816749",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "published": "2026-12-22T08:04:04Z",
-      "score": 0.286,
-      "matched_terms": [
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "e99249928ee9ea67",
     "title": "Why Donnarumma is struggling - and what Man City should do",
     "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
@@ -2513,46 +2576,12 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T15:41:15.362575+00:00"
+      "checked_at": "2026-12-26T16:10:41.293708+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "c3ab2efde60b2c91",
-    "title": "Mercato ASSE : Les dirigeants stéphanois s'apprêtent à frapper fort avec une recrue surprise à 9 millions d'euros",
-    "summary": "Selon les informations du Telegraf, l'ASSE s'apprête à débourser 9 millions d'euros pour Mihailo Ivanović.",
-    "summary_short": "Selon les informations du Telegraf, l'ASSE s'apprête à débourser 9 millions d'euros pour Mihailo Ivanović.",
-    "content": "Selon les informations du Telegraf, l'ASSE s'apprête à débourser 9 millions d'euros pour Mihailo Ivanović.",
-    "paragraphs": [
-      "Selon les informations du Telegraf, l'ASSE s'apprête à débourser 9 millions d'euros pour Mihailo Ivanović."
-    ],
-    "key_points": [
-      "Selon les informations du Telegraf, l'ASSE s'apprête à débourser 9 millions d'euros pour Mihailo Ivanović."
-    ],
-    "telegram_summary": "Selon les informations du Telegraf, l'ASSE s'apprête à débourser 9 millions d'euros pour Mihailo Ivanović.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-dirigeants-stephanois-s-appretent-a-frapper-fort-avec-une-recrue-surprise-a-9-millions-d-euros-550208.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-dirigeants-stephanois-s-appretent-a-frapper-fort-avec-une-recrue-surprise-a-9-millions-d-euros-550208.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3ab2efde60b2c91",
-    "published": "2026-12-26T07:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241021174559-6622.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241021174559-6622.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
