@@ -750,3 +750,62 @@ Deno.test("relay keeps Telegram emphasis and source protections without allowing
  eq(relayCaptionEntities(raw,[...spans,{type:"text_link",offset:3,length:5,url:"https://invalid.example"},
   {type:"italic",offset:1,length:2},{type:"bold",offset:14,length:40},{type:"blockquote",offset:12,length:4}]),spans);
 });
+
+import {deliverFilmStep,filmCaptionSafe,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
+import {preflightTargets as filmPreflight} from "./cinex-manager-ui.ts";
+
+Deno.test("Relais films: only the stock sees the file, the main post opens CineRadar, each other post opens its exact main post",async()=>{
+ type Row=Record<string,any>;
+ const stock="-1005555555555",main="-1006666666666",a="-1007777777777",b="-1008888888888";
+ const inventory=[{chat_id:main,role:"distribution",username:"MrXPronosFr"},{chat_id:a,role:"distribution",username:"films"},
+  {chat_id:b,role:"distribution",username:null},{chat_id:"-1009999999999",role:"protected",username:"fastdealexchange"}];
+ const config={owner_id:42,mode:"smart",film_relay:true,film_main:main,archive_chat:stock,targets:[a,b],bundle_v2:true,hours:null};
+ const items=[{id:1,kind:"poster",raw:"🎬 L’envol",unique:"photo",file:"photo",markup:{inline_keyboard:[[{text:"old",url:"https://t.me/c/1234567890/1"}]]}},
+  {id:2,kind:"video",media_type:"video",file:"video",unique:"video"},
+  {id:3,kind:"poster",unique:"p2",file:"p2",raw:"Deuxième film"},
+  {id:4,kind:"document",media_type:"document",file:"file",unique:"document"}];
+ const j={id:"job",owner_id:42,config,items},parts=tasks(j);
+ eq(parts.map((t:Row)=>t.chat),[stock,stock,main,a,b,stock,stock,main,a,b]);
+ eq(filmPreflight(config).map(v=>v.chat),[main,a,b]);
+ eq(validFilmRelay(config,inventory,42,true),true);
+ for(const targets of [[a,a],[stock],[main],["-1009999999999"],[]])eq(validFilmRelay({...config,targets},inventory,42,true),false);
+ eq(filmDestination({role:"distribution",chat_id:a,username:"FastDealExchange"}),false);
+ eq(validFilmRelay(config,inventory,1,true),false);
+ eq(filmCaptionSafe({raw:"https://t.me/c/1234567890/12"}),false);
+ eq(filmCaptionSafe({raw:"ouvrir",entities:[{type:"text_link",url:"https://t.me/+invite"}]}),false);
+ const bot="https://t.me/CineRadarFr_Bot?start=ab_"+"x".repeat(24);
+ const saved:Row[]=[];
+ const runStep=async(t:Row,overrides:Row={})=>deliverFilmStep(j,t,inventory,{
+  stop:(s:string):never=>{throw Error(s);},
+  stock:async()=>stock,check:async(c:Row)=>({...c,id:c.chat_id}),reuse:async()=>false,
+  confirmed:async(chat:string)=>saved.filter(r=>r.chat_id===chat&&r.stage==="confirmed"),
+  register:async(rows:Row[],prefix:string)=>{
+   const {records}=verifiedBundleRecords(t.g,rows,prefix,stock);
+   eq(records.length,1);eq(records[0].destination_chat,stock);eq(records[0].archive_video,t.i===0?102:107);
+   return bot;
+  },
+  save:async(key:string,i:Row,buttons?:Row[][])=>{
+   saved.push({job_id:j.id,chat_id:t.chat,item_key:key,stage:"confirmed",message_id:101+saved.length,
+    kind:i.kind,raw:i.raw,buttons,proof:{unique:i.unique,urls:(buttons||[]).flat().map(x=>x.url)}});
+  },...overrides
+ });
+ const reject=async(t:Row,overrides:Row={})=>{const n=saved.length;let rejected=false;try{await runStep(t,overrides);}catch{rejected=true;}eq(rejected,true);eq(saved.length,n);};
+ await reject(parts[3]);await reject(parts[2]);await reject(parts[0],{stock:async()=>a});
+ await runStep(parts[0]);await reject(parts[2]);await runStep(parts[1]);
+ await reject(parts[2],{register:async()=>"https://t.me/c/1234567890/18"});
+ await reject(parts[2],{check:async()=>({id:main,username:"changed"})});
+ await runStep(parts[2]);await reject(parts[8]);
+ await reject(parts[3],{confirmed:async()=>[{...saved[2],stage:"reserved"}]});
+ await reject(parts[3],{confirmed:async()=>[{...saved[2],job_id:"other"}]});
+ await reject(parts[3],{confirmed:async()=>[{...saved[2],message_id:0}]});
+ for(const t of parts.slice(3))await runStep(t);
+ for(const ix of [0,5]){
+  const hub=saved[ix+2];eq(hub.buttons,[[{text:"⬇️ Télécharger le film",url:bot,style:"success"}]]);
+  for(const r of saved.slice(ix+3,ix+5)){
+   eq(r.kind,"poster");eq(r.raw,hub.raw);
+   eq(r.buttons,[[{text:"🎬 Voir le film",url:"https://t.me/mrxpronosfr/"+hub.message_id,style:"success"}]]);
+  }
+ }
+ eq(saved.filter(r=>r.kind!=="poster").map(r=>r.chat_id),[stock,stock]);
+ eq(saved.some(r=>JSON.stringify(r.buttons||[]).includes("t.me/c/")),false);
+});

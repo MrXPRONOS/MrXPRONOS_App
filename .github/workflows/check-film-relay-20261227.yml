@@ -1,0 +1,23 @@
+name: Relais films - tests hors ligne
+on:
+  push:
+    branches: ['feat/cinex-relais-films-20261227']
+    paths: ['supabase/functions/telegram-membership/**']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: supabase/functions/telegram-membership
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Vérifier les types du gestionnaire
+        run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/*.test.ts
+      - name: Simuler les diffusions sans accès réseau
+        run: deno test --allow-env supabase/functions/telegram-membership/*.test.ts

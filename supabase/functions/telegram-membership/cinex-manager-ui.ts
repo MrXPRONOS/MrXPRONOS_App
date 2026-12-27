@@ -30,6 +30,12 @@ export function preflightTargets(config:R){
  const targets=Array.isArray(config.targets)?config.targets.map(String):[];
  if(!targets.length||new Set(targets).size!==targets.length)throw Error("Destinations manquantes ou dupliquées.");
  const plan=targets.map(chat=>({chat,role:"distribution"}));
+ if(config.film_relay===true){
+  const main=String(config.film_main);
+  if(config.mode!=="smart"||!/^-100\d{10,}$/.test(main)||targets.includes(main))throw Error("Canal principal invalide.");
+  // Private stock is verified separately against the approved CineRadar registry.
+  return [{chat:main,role:"distribution"},...plan];
+ }
  if(config.mode==="smart"){
   if(!config.archive_chat||targets.includes(String(config.archive_chat)))throw Error("Vidéothèque invalide.");
   plan.unshift({chat:String(config.archive_chat),role:"archive"});
