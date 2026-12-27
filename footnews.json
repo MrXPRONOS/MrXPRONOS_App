@@ -188,7 +188,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -405,75 +405,6 @@
     "quality_score": 88
   },
   {
-    "slug": "23fb4162bbba1078",
-    "title": "Mercato OM : Marseille penserait à Rayan Aït-Nouri !",
-    "summary": "Pas dans les plans d'Enzo Maresca du côté de Manchester City, Rayan Aït-Nouri, le latéral gauche international algérien des Skyblues, dispose d'un bon de sortie en prêt pour cet hiver.",
-    "summary_short": "Pas dans les plans d'Enzo Maresca du côté de Manchester City, Rayan Aït-Nouri, le latéral gauche international algérien des Skyblues, dispose d'un bon de sortie en prêt pour cet hiver.",
-    "content": "Pas dans les plans d'Enzo Maresca du côté de Manchester City, Rayan Aït-Nouri, le latéral gauche international algérien des Skyblues, dispose d'un bon de sortie en prêt pour cet hiver.",
-    "paragraphs": [
-      "Pas dans les plans d'Enzo Maresca du côté de Manchester City, Rayan Aït-Nouri, le latéral gauche international algérien des Skyblues, dispose d'un bon de sortie en prêt pour cet hiver."
-    ],
-    "key_points": [
-      "Pas dans les plans d'Enzo Maresca du côté de Manchester City, Rayan Aït-Nouri, le latéral gauche international algérien des Skyblues, dispose d'un bon de sortie en prêt pour cet hiver."
-    ],
-    "telegram_summary": "Pas dans les plans d'Enzo Maresca du côté de Manchester City, Rayan Aït-Nouri, le latéral gauche international algérien des Skyblues, dispose d'un bon de sortie en prêt pour cet hiver.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-penserait-a-rayan-ait-nouri-550290.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-penserait-a-rayan-ait-nouri-550290.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=23fb4162bbba1078",
-    "published": "2026-12-27T10:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227110318-5245.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227110318-5245.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "92495e7e78804c91",
-    "title": "Mercato - Rennes : 10M€, Regragui prêt à piocher à l'ASSE ?",
-    "summary": "Walid Regragui, l'entraîneur du Stade rennais, serait intéressé à l'idée de recruter un joueur de l'ASSE cet hiver. Mais il faudra débourser 10 millions d'euros pour le faire venir.",
-    "summary_short": "Walid Regragui, l'entraîneur du Stade rennais, serait intéressé à l'idée de recruter un joueur de l'ASSE cet hiver. Mais il faudra débourser 10 millions d'euros pour le faire venir.",
-    "content": "Walid Regragui, l'entraîneur du Stade rennais, serait intéressé à l'idée de recruter un joueur de l'ASSE cet hiver. Mais il faudra débourser 10 millions d'euros pour le faire venir.",
-    "paragraphs": [
-      "Walid Regragui, l'entraîneur du Stade rennais, serait intéressé à l'idée de recruter un joueur de l'ASSE cet hiver. Mais il faudra débourser 10 millions d'euros pour le faire venir."
-    ],
-    "key_points": [
-      "Walid Regragui, l'entraîneur du Stade rennais, serait intéressé à l'idée de recruter un joueur de l'ASSE cet hiver.",
-      "Mais il faudra débourser 10 millions d'euros pour le faire venir."
-    ],
-    "telegram_summary": "Walid Regragui, l'entraîneur du Stade rennais, serait intéressé à l'idée de recruter un joueur de l'ASSE cet hiver. Mais il faudra débourser 10 millions d'euros pour le faire venir.",
-    "link": "https://www.onzemondial.com/transferts/mercato-rennes-10me-regragui-pret-a-piocher-a-lasse-1017580",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-rennes-10me-regragui-pret-a-piocher-a-lasse-1017580",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92495e7e78804c91",
-    "published": "2026-12-27T10:04:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017580/413172/1200-L-mercato-rennes-10m-regragui-prt-piocher-l-asse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017580/413172/1200-L-mercato-rennes-10m-regragui-prt-piocher-l-asse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "e448643afc60b878",
     "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
     "summary": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
@@ -543,7 +474,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -660,6 +591,271 @@
     "quality_score": 90
   },
   {
+    "slug": "f355542dafcf2f67",
+    "title": "Manchester United : le bijou de Marcus Rashford face à Nottingham Forest",
+    "summary": "Manchester United entrevoit enfin la lumière. Derniers de Premier League avant la réception de Nottingham Forest ce dimanche, à l’occasion du Boxing Day, les Red Devils mènent actuellement de deux (…)",
+    "summary_short": "Manchester United entrevoit enfin la lumière. Derniers de Premier League avant la réception de Nottingham Forest ce dimanche, à l’occasion du Boxing Day, les Red Devils mènent actuellement de deux (…)",
+    "content": "Manchester United entrevoit enfin la lumière. Derniers de Premier League avant la réception de Nottingham Forest ce dimanche, à l’occasion du Boxing Day, les Red Devils mènent actuellement de deux (…)",
+    "paragraphs": [
+      "Manchester United entrevoit enfin la lumière. Derniers de Premier League avant la réception de Nottingham Forest ce dimanche, à l’occasion du Boxing Day, les Red Devils mènent actuellement de deux (…)"
+    ],
+    "key_points": [
+      "Manchester United entrevoit enfin la lumière.",
+      "Derniers de Premier League avant la réception de Nottingham Forest ce dimanche, à l’occasion du Boxing Day, les Red Devils mènent actuellement de deux (…)"
+    ],
+    "telegram_summary": "Manchester United entrevoit enfin la lumière. Derniers de Premier League avant la réception de Nottingham Forest ce dimanche, à l’occasion du Boxing Day, les Red Devils mènent actuellement de deux (…)",
+    "link": "https://www.footmercato.net/a3717363984181256987-manchester-united-le-bijou-de-marcus-rashford-face-a-nottingham-forest",
+    "source_url": "https://www.footmercato.net/a3717363984181256987-manchester-united-le-bijou-de-marcus-rashford-face-a-nottingham-forest",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f355542dafcf2f67",
+    "published": "2026-12-27T18:07:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50890201",
+      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+      "published": "2026-12-27T15:56:01Z",
+      "score": 0.231,
+      "matched_terms": [
+        "marcus",
+        "rashford",
+        "united"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Marcus Rashford"
+      ],
+      "leagues": [
+        "English Premier League",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "0ec1bfc8e0c166b7",
+    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+    "summary_short": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+    "content": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+    "paragraphs": [
+      "Joao Pedro marked his Chelsea return after two months out with a goal."
+    ],
+    "key_points": [
+      "Joao Pedro marked his Chelsea return after two months out with a goal."
+    ],
+    "telegram_summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ec1bfc8e0c166b7",
+    "published": "2026-12-27T18:07:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "50d2f18c6663b654",
+    "title": "Mercato Paris FC : Le PFC s'active pour boucler la signature de ce milieu de terrain évoluant en Serie A !",
+    "summary": "Le Paris FC serait sur la piste de Morten Frendrup, le milieu de terrain défensif du Genoa CFC.",
+    "summary_short": "Le Paris FC serait sur la piste de Morten Frendrup, le milieu de terrain défensif du Genoa CFC.",
+    "content": "Le Paris FC serait sur la piste de Morten Frendrup, le milieu de terrain défensif du Genoa CFC.",
+    "paragraphs": [
+      "Le Paris FC serait sur la piste de Morten Frendrup, le milieu de terrain défensif du Genoa CFC."
+    ],
+    "key_points": [
+      "Le Paris FC serait sur la piste de Morten Frendrup, le milieu de terrain défensif du Genoa CFC."
+    ],
+    "telegram_summary": "Le Paris FC serait sur la piste de Morten Frendrup, le milieu de terrain défensif du Genoa CFC.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-le-pfc-s-active-pour-boucler-la-signature-de-ce-milieu-de-terrain-evoluant-en-serie-a-550328.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-le-pfc-s-active-pour-boucler-la-signature-de-ce-milieu-de-terrain-evoluant-en-serie-a-550328.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=50d2f18c6663b654",
+    "published": "2026-12-27T18:06:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162831-6166.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162831-6166.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4f55f687d95eaeb6",
+    "title": "L’OM fait concurrence à Monaco pour un jeune de Liverpool !",
+    "summary": "En quête de renforts pour janvier, l’OM est sur la piste de Jayden Danns, jeune attaquant prometteur de Liverpool. Mais Monaco et plusieurs clubs allemands sont aussi sur le coup.L’OM pourrait se (…)",
+    "summary_short": "En quête de renforts pour janvier, l’OM est sur la piste de Jayden Danns, jeune attaquant prometteur de Liverpool. Mais Monaco et plusieurs clubs allemands sont aussi sur le coup.L’OM pourrait se (…)",
+    "content": "En quête de renforts pour janvier, l’OM est sur la piste de Jayden Danns, jeune attaquant prometteur de Liverpool. Mais Monaco et plusieurs clubs allemands sont aussi sur le coup.L’OM pourrait se (…)",
+    "paragraphs": [
+      "En quête de renforts pour janvier, l’OM est sur la piste de Jayden Danns, jeune attaquant prometteur de Liverpool. Mais Monaco et plusieurs clubs allemands sont aussi sur le coup.L’OM pourrait se (…)"
+    ],
+    "key_points": [
+      "En quête de renforts pour janvier, l’OM est sur la piste de Jayden Danns, jeune attaquant prometteur de Liverpool.",
+      "Mais Monaco et plusieurs clubs allemands sont aussi sur le coup.L’OM pourrait se (…)"
+    ],
+    "telegram_summary": "En quête de renforts pour janvier, l’OM est sur la piste de Jayden Danns, jeune attaquant prometteur de Liverpool. Mais Monaco et plusieurs clubs allemands sont aussi sur le coup.L’OM pourrait se (…)",
+    "link": "https://www.footmercato.net/a810283986011010132-lom-fait-concurrence-a-monaco-pour-un-jeune-de-liverpool",
+    "source_url": "https://www.footmercato.net/a810283986011010132-lom-fait-concurrence-a-monaco-pour-un-jeune-de-liverpool",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4f55f687d95eaeb6",
+    "published": "2026-12-27T17:55:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667922-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667922-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50315695",
+      "url": "https://www.espn.com/soccer/story/_/id/50315695/transfer-rumors-news-everton-eye-loan-man-uniteds-rashford",
+      "published": "2026-10-29T20:20:34Z",
+      "score": 0.25,
+      "matched_terms": [
+        "liverpool",
+        "monaco"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AS Monaco",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Lamine Camara"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "35594af0aa9553e5",
+    "title": "Mercato - PSG : un mollet fragile, opération du pied en début de saison... Pourquoi Luis Enrique est déjà refroidi par Yildiz ?",
+    "summary": "Alors que la presse italienne parle d'un intérêt du PSG pour Kenan Yildiz, son historique de blessures pourrait bien refroidir la direction parisienne.",
+    "summary_short": "Alors que la presse italienne parle d'un intérêt du PSG pour Kenan Yildiz, son historique de blessures pourrait bien refroidir la direction parisienne.",
+    "content": "Alors que la presse italienne parle d'un intérêt du PSG pour Kenan Yildiz, son historique de blessures pourrait bien refroidir la direction parisienne.",
+    "paragraphs": [
+      "Alors que la presse italienne parle d'un intérêt du PSG pour Kenan Yildiz, son historique de blessures pourrait bien refroidir la direction parisienne."
+    ],
+    "key_points": [
+      "Alors que la presse italienne parle d'un intérêt du PSG pour Kenan Yildiz, son historique de blessures pourrait bien refroidir la direction parisienne."
+    ],
+    "telegram_summary": "Alors que la presse italienne parle d'un intérêt du PSG pour Kenan Yildiz, son historique de blessures pourrait bien refroidir la direction parisienne.",
+    "link": "https://www.onzemondial.com/transferts/mercato-psg-un-mollet-fragile-operation-du-pied-en-debut-de-saison-pourquoi-luis-enrique-est-deja-refroidi-par-yildiz-1017696",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-psg-un-mollet-fragile-operation-du-pied-en-debut-de-saison-pourquoi-luis-enrique-est-deja-refroidi-par-yildiz-1017696",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35594af0aa9553e5",
+    "published": "2026-12-27T17:55:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017696/413203/1200-L-mercato-psg-un-mollet-fragile-opration-du-pied-en-dbut-de-saison-pourquoi-luis-enrique-est-dj-refroidi-par-yildiz.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017696/413203/1200-L-mercato-psg-un-mollet-fragile-opration-du-pied-en-dbut-de-saison-pourquoi-luis-enrique-est-dj-refroidi-par-yildiz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "899db3c0d808e901",
+    "title": "Mercato Juventus : La Lazio Rome pourrait passer à l'action pour Edon Zhegrova !",
+    "summary": "Edon Zhegrova, l'ailier de la Juventus Turin, serait pisté par la Lazio Rome.",
+    "summary_short": "Edon Zhegrova, l'ailier de la Juventus Turin, serait pisté par la Lazio Rome.",
+    "content": "Edon Zhegrova, l'ailier de la Juventus Turin, serait pisté par la Lazio Rome.",
+    "paragraphs": [
+      "Edon Zhegrova, l'ailier de la Juventus Turin, serait pisté par la Lazio Rome."
+    ],
+    "key_points": [
+      "Edon Zhegrova, l'ailier de la Juventus Turin, serait pisté par la Lazio Rome."
+    ],
+    "telegram_summary": "Edon Zhegrova, l'ailier de la Juventus Turin, serait pisté par la Lazio Rome.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-juventus-la-lazio-rome-pourrait-passer-a-l-action-pour-edon-zhegrova-550326.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-juventus-la-lazio-rome-pourrait-passer-a-l-action-pour-edon-zhegrova-550326.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=899db3c0d808e901",
+    "published": "2026-12-27T17:46:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250831010645-1562.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250831010645-1562.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "28de2363988b3e9f",
     "title": "Espagne : un ancien joueur risque quatre ans de prison pour trafic de drogue",
     "summary": "Retiré des terrains depuis 2016, Jonathan Valle se retrouve au cœur d’une affaire judiciaire en Espagne. L’ancien milieu de terrain, notamment passé par le Racing Santander, Malaga ou encore Leganés, (…)",
@@ -693,6 +889,99 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "405fa9be965b0552",
+    "title": "\"Nombreux à aimer le PSG alors qu'on le détestait\" ... Luis Enrique a choqué un ancien coach de l'ASSE",
+    "summary": "Le Paris Saint-Germain est devenu une référence dans le football européen en remportant deux Ligues des champions d'affilée. De quoi totalement charmer un ancien coach de l'ASSE.",
+    "summary_short": "Le Paris Saint-Germain est devenu une référence dans le football européen en remportant deux Ligues des champions d'affilée. De quoi totalement charmer un ancien coach de l'ASSE.",
+    "content": "Le Paris Saint-Germain est devenu une référence dans le football européen en remportant deux Ligues des champions d'affilée. De quoi totalement charmer un ancien coach de l'ASSE.",
+    "paragraphs": [
+      "Le Paris Saint-Germain est devenu une référence dans le football européen en remportant deux Ligues des champions d'affilée. De quoi totalement charmer un ancien coach de l'ASSE."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain est devenu une référence dans le football européen en remportant deux Ligues des champions d'affilée.",
+      "De quoi totalement charmer un ancien coach de l'ASSE."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain est devenu une référence dans le football européen en remportant deux Ligues des champions d'affilée. De quoi totalement charmer un ancien coach de l'ASSE.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/nombreux-a-aimer-le-psg-alors-quon-le-detestait-luis-enrique-a-choque-un-ancien-coach-de-lasse-1017654",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/nombreux-a-aimer-le-psg-alors-quon-le-detestait-luis-enrique-a-choque-un-ancien-coach-de-lasse-1017654",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=405fa9be965b0552",
+    "published": "2026-12-27T17:34:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017654/413192/1200-L-nombreux-aimer-le-psg-alors-qu-on-le-dtestait-luis-enrique-a-choqu-un-ancien-coach-de-l-asse.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017654/413192/1200-L-nombreux-aimer-le-psg-alors-qu-on-le-dtestait-luis-enrique-a-choqu-un-ancien-coach-de-l-asse.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "be53ee93e8603dab",
+    "title": "Manchester City : La chute de Gianluigi Donnarumma ?",
+    "summary": "Gianluigi Donnarumma a été de nouveau auteur d'une boulette amenant à un but encaissé.",
+    "summary_short": "Gianluigi Donnarumma a été de nouveau auteur d'une boulette amenant à un but encaissé.",
+    "content": "Gianluigi Donnarumma a été de nouveau auteur d'une boulette amenant à un but encaissé.",
+    "paragraphs": [
+      "Gianluigi Donnarumma a été de nouveau auteur d'une boulette amenant à un but encaissé."
+    ],
+    "key_points": [
+      "Gianluigi Donnarumma a été de nouveau auteur d'une boulette amenant à un but encaissé."
+    ],
+    "telegram_summary": "Gianluigi Donnarumma a été de nouveau auteur d'une boulette amenant à un but encaissé.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-la-chute-de-gianluigi-donnarumma-550324.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-la-chute-de-gianluigi-donnarumma-550324.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be53ee93e8603dab",
+    "published": "2026-12-27T17:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/i8ZRM1hCKK4KNzAl_/x1080",
+    "source_image": "https://s1.dmcdn.net/v/i8ZRM1hCKK4KNzAl_/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50887438",
+      "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+      "published": "2026-12-26T23:59:46Z",
+      "score": 0.222,
+      "matched_terms": [
+        "city",
+        "donnarumma"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester City",
+        "Newcastle United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "2670b7afce1cd6c7",
@@ -749,7 +1038,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -811,7 +1100,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1414,7 +1703,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1547,7 +1836,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1709,7 +1998,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1913,7 +2202,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1991,68 +2280,6 @@
     "quality_score": 88
   },
   {
-    "slug": "e87e45e73ee64f23",
-    "title": "Mercato : l’inquiétude autour d’Antonio Nusa qui refroidit Arsenal et le PSG",
-    "summary": "Cible prioritaire d’Arsenal et également apprécié par le PSG, Antonio Nusa suscite certaines interrogations sur le plan physique en Angleterre. Un élément loin d’être anodin pour ses prétendants, (…)",
-    "summary_short": "Cible prioritaire d’Arsenal et également apprécié par le PSG, Antonio Nusa suscite certaines interrogations sur le plan physique en Angleterre. Un élément loin d’être anodin pour ses prétendants, (…)",
-    "content": "Cible prioritaire d’Arsenal et également apprécié par le PSG, Antonio Nusa suscite certaines interrogations sur le plan physique en Angleterre. Un élément loin d’être anodin pour ses prétendants, (…)",
-    "paragraphs": [
-      "Cible prioritaire d’Arsenal et également apprécié par le PSG, Antonio Nusa suscite certaines interrogations sur le plan physique en Angleterre. Un élément loin d’être anodin pour ses prétendants, (…)"
-    ],
-    "key_points": [
-      "Cible prioritaire d’Arsenal et également apprécié par le PSG, Antonio Nusa suscite certaines interrogations sur le plan physique en Angleterre.",
-      "Un élément loin d’être anodin pour ses prétendants, (…)"
-    ],
-    "telegram_summary": "Cible prioritaire d’Arsenal et également apprécié par le PSG, Antonio Nusa suscite certaines interrogations sur le plan physique en Angleterre. Un élément loin d’être anodin pour ses prétendants, (…)",
-    "link": "https://www.footmercato.net/a1018236141347129375-mercato-linquietude-autour-dantonio-nusa-qui-refroidit-arsenal-et-le-psg",
-    "source_url": "https://www.footmercato.net/a1018236141347129375-mercato-linquietude-autour-dantonio-nusa-qui-refroidit-arsenal-et-le-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e87e45e73ee64f23",
-    "published": "2026-12-27T13:15:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627cl.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627cl.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50821440",
-      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
-      "published": "2026-12-18T23:03:32Z",
-      "score": 0.286,
-      "matched_terms": [
-        "arsenal",
-        "nusa"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Paris Saint-Germain",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "French Ligue 1",
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "8d961991afed13ee",
     "title": "Ex - PSG : la stat' terrible qui accable Donnarumma, vers une grosse décision cet été ?",
     "summary": "Encore fautif face à Newcastle, Gianluigi Donnarumma traverse une période délicate à Manchester City, au moment où l'Inter Milan envisagerait sérieusement de le rapatrier en Italie.",
@@ -2085,71 +2312,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "00eb0df2b1ffab40",
-    "title": "Real Madrid : un prêt à l’étude pour Thiago Pitarch",
-    "summary": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
-    "summary_short": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
-    "content": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
-    "paragraphs": [
-      "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)"
-    ],
-    "key_points": [
-      "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison.",
-      "Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)"
-    ],
-    "telegram_summary": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
-    "link": "https://www.footmercato.net/a6584525184400430672-real-madrid-un-pret-a-letude-pour-thiago-pitarch",
-    "source_url": "https://www.footmercato.net/a6584525184400430672-real-madrid-un-pret-a-letude-pour-thiago-pitarch",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=00eb0df2b1ffab40",
-    "published": "2026-12-27T12:54:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-pitarch-69b1ee96cf048.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-pitarch-69b1ee96cf048.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "1c426eaf0b785387",
@@ -2243,7 +2405,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
+      "checked_at": "2026-12-27T18:11:27.889582+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2284,215 +2446,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "c5d60b0094b01d0e",
-    "title": "Ambitions sportives, un Vélodrome surexploité ... À quoi pourrait ressembler l'OM sous Elon Musk ?",
-    "summary": "Un OM version Elon Musk, ce serait la promesse de moyens financiers colossaux et d'ambitions démesurées, mais aussi le risque de voir l'identité du club phocéen profondément bouleversée.",
-    "summary_short": "Un OM version Elon Musk, ce serait la promesse de moyens financiers colossaux et d'ambitions démesurées, mais aussi le risque de voir l'identité du club phocéen profondément bouleversée.",
-    "content": "Un OM version Elon Musk, ce serait la promesse de moyens financiers colossaux et d'ambitions démesurées, mais aussi le risque de voir l'identité du club phocéen profondément bouleversée.",
-    "paragraphs": [
-      "Un OM version Elon Musk, ce serait la promesse de moyens financiers colossaux et d'ambitions démesurées, mais aussi le risque de voir l'identité du club phocéen profondément bouleversée."
-    ],
-    "key_points": [
-      "Un OM version Elon Musk, ce serait la promesse de moyens financiers colossaux et d'ambitions démesurées, mais aussi le risque de voir l'identité du club phocéen profondément bouleversée."
-    ],
-    "telegram_summary": "Un OM version Elon Musk, ce serait la promesse de moyens financiers colossaux et d'ambitions démesurées, mais aussi le risque de voir l'identité du club phocéen profondément bouleversée.",
-    "link": "https://www.onzemondial.com/om/ambitions-sportives-un-velodrome-surexploite-a-quoi-pourrait-ressembler-lom-sous-elon-musk-1017596",
-    "source_url": "https://www.onzemondial.com/om/ambitions-sportives-un-velodrome-surexploite-a-quoi-pourrait-ressembler-lom-sous-elon-musk-1017596",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5d60b0094b01d0e",
-    "published": "2026-12-27T11:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017596/413176/1200-L-ambitions-sportives-un-vlodrome-surexploit-quoi-pourrait-ressembler-l-om-sous-elon-musk.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017596/413176/1200-L-ambitions-sportives-un-vlodrome-surexploit-quoi-pourrait-ressembler-l-om-sous-elon-musk.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "bf284c56b06a1283",
-    "title": "Mercato Real Madrid : Le Real Madrid tient sa première recrue hivernale",
-    "summary": "Le milieu offensif de 16 ans, JJ Gabriel, formé à Manchester United, est sur le point de rejoindre officiellement le Real Madrid.",
-    "summary_short": "Le milieu offensif de 16 ans, JJ Gabriel, formé à Manchester United, est sur le point de rejoindre officiellement le Real Madrid.",
-    "content": "Le milieu offensif de 16 ans, JJ Gabriel, formé à Manchester United, est sur le point de rejoindre officiellement le Real Madrid.",
-    "paragraphs": [
-      "Le milieu offensif de 16 ans, JJ Gabriel, formé à Manchester United, est sur le point de rejoindre officiellement le Real Madrid."
-    ],
-    "key_points": [
-      "Le milieu offensif de 16 ans, JJ Gabriel, formé à Manchester United, est sur le point de rejoindre officiellement le Real Madrid."
-    ],
-    "telegram_summary": "Le milieu offensif de 16 ans, JJ Gabriel, formé à Manchester United, est sur le point de rejoindre officiellement le Real Madrid.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-tient-sa-premiere-recrue-hivernale-550294.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-tient-sa-premiere-recrue-hivernale-550294.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bf284c56b06a1283",
-    "published": "2026-12-27T10:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-A/2023/une/sa-20230525082100-5806.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-A/2023/une/sa-20230525082100-5806.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "ac72093c26e21e3d",
-    "title": "PSG : \"Je détestais ce club\", Pascal Dupraz a complètement changé d'avis sur le PSG après le back-to-back",
-    "summary": "Lors des \"Grandes Gueules du Sport\" sur RMC ce dimanche 27 décembre, Pascal Dupraz, aujourd'hui consultant et ancien entraîneur en Ligue 1 (TFC, Dijon FCO, SM Caen, ASSE.",
-    "summary_short": "Lors des \"Grandes Gueules du Sport\" sur RMC ce dimanche 27 décembre, Pascal Dupraz, aujourd'hui consultant et ancien entraîneur en Ligue 1 (TFC, Dijon FCO, SM Caen, ASSE.",
-    "content": "Lors des \"Grandes Gueules du Sport\" sur RMC ce dimanche 27 décembre, Pascal Dupraz, aujourd'hui consultant et ancien entraîneur en Ligue 1 (TFC, Dijon FCO, SM Caen, ASSE.",
-    "paragraphs": [
-      "Lors des \"Grandes Gueules du Sport\" sur RMC ce dimanche 27 décembre, Pascal Dupraz, aujourd'hui consultant et ancien entraîneur en Ligue 1 (TFC, Dijon FCO, SM Caen, ASSE."
-    ],
-    "key_points": [
-      "Lors des \"Grandes Gueules du Sport\" sur RMC ce dimanche 27 décembre, Pascal Dupraz, aujourd'hui consultant et ancien entraîneur en Ligue 1 (TFC, Dijon FCO, SM Caen, ASSE."
-    ],
-    "telegram_summary": "Lors des \"Grandes Gueules du Sport\" sur RMC ce dimanche 27 décembre, Pascal Dupraz, aujourd'hui consultant et ancien entraîneur en Ligue 1 (TFC, Dijon FCO, SM Caen, ASSE.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-je-detestais-ce-club-pascal-dupraz-a-completement-change-d-avis-sur-le-psg-apres-le-back-to-back-550293.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-je-detestais-ce-club-pascal-dupraz-a-completement-change-d-avis-sur-le-psg-apres-le-back-to-back-550293.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac72093c26e21e3d",
-    "published": "2026-12-27T10:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2022/une/l1-20220430223425-9567.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2022/une/l1-20220430223425-9567.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "774c8f2aa29735d2",
-    "title": "Premier League : pour le retour du Boxing Day, City met la pression sur Arsenal",
-    "summary": "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1).",
-    "summary_short": "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1).",
-    "content": "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1).",
-    "paragraphs": [
-      "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1)."
-    ],
-    "key_points": [
-      "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1)."
-    ],
-    "telegram_summary": "Pour le grand retour de la mythique journée anglaise du 26 décembre, le spectacle était au rendez-vous en Premier League et Manchester City a mis la pression sur le leader Arsenal en dominant Newcastle (2-1).",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261227-premier-league-pour-le-retour-du-boxing-day-city-met-la-pression-sur-arsenal",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261227-premier-league-pour-le-retour-du-boxing-day-city-met-la-pression-sur-arsenal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=774c8f2aa29735d2",
-    "published": "2026-12-27T10:44:42+00:00",
-    "image": "https://s.france24.com/media/display/9d94399a-01e1-11f2-81ce-216aed18483f/w:1024/p:16x9/Manchester-City-photo.jpg",
-    "source_image": "https://s.france24.com/media/display/9d94399a-01e1-11f2-81ce-216aed18483f/w:1024/p:16x9/Manchester-City-photo.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-26T12:12:29Z",
-      "score": 0.3,
-      "matched_terms": [
-        "boxing",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T17:40:51.021162+00:00"
-    },
-    "quality_sources": [
-      "France 24",
-      "ESPN"
-    ],
-    "quality_score": 91
   }
 ]
