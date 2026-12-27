@@ -1,4 +1,4 @@
-name: Business 2027 - Publier le PDF une fois et vérifier le relais vert
+name: Business 2027 - Activer les relais quotidiens et lancer la première diffusion
 on:
   push:
     branches: ['campaign/business-2027-live-20261227']
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   guide:
-    if: github.event.before == 'd10c6cac387751f75aa8636cdcd5b57517df0e9e' && github.run_attempt == '1'
+    if: github.event.before == 'a5fb5180e383b76b46e2e2c63ff81591b0c7f0e6' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
@@ -30,8 +30,8 @@ jobs:
           test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
           python3 -m pip install --disable-pip-version-check 'requests==2.32.5'
           python3 -c 'from preview_business import preflight; preflight()'
-      - name: Publier le PDF une fois et vérifier le relais vert
+      - name: Activer les relais quotidiens et lancer la première diffusion
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/live.py
+        run: python3 campaigns/business-2027-test/relay.py
