@@ -32,6 +32,9 @@ MAX_TARGETS = 25
 MAX_CANDIDATES = 60
 MAX_PER_TARGET_PER_RUN = 1
 FASTDEAL_USERNAME = '@fastdealexchange'
+# Historical public channel identity confirmed in scripts/send_folder_promo_daily.py.
+LEGACY_USERNAME = '@actucrypto_mrxp'
+LEGACY_CHANNEL_ID = -1003902962214
 FASTDEAL_DAILY_LIMIT = 4
 # Database also enforces 6 reserved/confirmed deliveries per channel per 24h.
 TOKEN_TIMEOUT = (8, 20)
@@ -274,6 +277,51 @@ class Telegram:
         return int(actual["id"])
 
 
+def legacy_route(client, original):
+    """Resolve the historical channel without making it a network-wide dependency.
+
+    The old public identity is pinned to a previously confirmed Telegram ID; a
+    username that has been reassigned must never be used as the historical route.
+    For an unknown/unresolved configured route, preserve legacy deduplication
+    across *all* channels until the identity can be established.
+    """
+    known = not original or original.casefold() in (
+        LEGACY_USERNAME, str(LEGACY_CHANNEL_ID)
+    )
+    fallback_id = LEGACY_CHANNEL_ID if known else None
+    if not original:
+        return fallback_id, "not_configured"
+    try:
+        info = client.get("getChat", {"chat_id": original})
+        if info.get("type") != "channel" or not re.fullmatch(
+                r"-100[0-9]{5,16}", str(info.get("id", ""))):
+            return fallback_id, "identity_unverified"
+        resolved = int(info["id"])
+        if known and resolved != LEGACY_CHANNEL_ID:
+            return fallback_id, "identity_changed"
+        if original.startswith("-100") and str(resolved) != original:
+            return fallback_id, "identity_changed"
+        return resolved, "verified"
+    except (RuntimeError, ValueError, TypeError, KeyError, AttributeError):
+        return fallback_id, "unavailable"
+
+
+def target_reference(target, index):
+    # Public handles may be shown; never expose private titles, chat IDs or keys.
+    return ("private-%02d" % index) if target["is_private"] else target["chat_id"]
+
+
+def blocked_primary(target, original, original_id, status):
+    if status == "verified":
+        return False
+    return (
+        (original_id is not None and str(target["expected_id"]) == str(original_id))
+        or (bool(original) and str(target["chat_id"]).casefold() == original.casefold())
+        or str(target["chat_id"]).casefold() == LEGACY_USERNAME
+        or str(target["expected_id"]) == str(LEGACY_CHANNEL_ID)
+    )
+
+
 def publish():
     """One half-hourly run: zero or one verified photo per selected channel."""
     from crypto import production_live_v1 as live
@@ -286,74 +334,115 @@ def publish():
     # The public Fast Deal channel has a separate dedicated scheduler.
     targets = [t for t in targets if str(t.get("chat_id", "")).lower() != FASTDEAL_USERNAME]
     if not targets:
-        print("CRYPTO_MULTICHANNEL_NO_ACTIVE_CRYPTO_TARGETS")
+        print("CRYPTO_MULTICHANNEL_NO_ACTIVE_CRYPTO_TARGETS", flush=True)
         return
     receipts = db.receipts()
     client = Telegram()
     bot_id = client.assert_correct_bot(targets)
-    # Use only the confirmed exact bot, not an arbitrary fallback token.
     seed.TOKEN = client.token
     source_state = seed.read_state()
-    original_id = None
     original = (os.environ.get("ACTU_CRYPTO_CHAT_ID") or "").strip()
-    if original:
-        try:
-            original_id = int(client.get("getChat",{"chat_id":original})["id"])
-        except (RuntimeError, ValueError, TypeError, KeyError):
-            # Fail safe: without original-channel matching, don't blindly republish
-            # old #11 articles in a channel whose history we cannot recognize.
-            raise RuntimeError("Original legacy channel route cannot be verified") from None
+    original_id, primary_status = legacy_route(client, original)
+    public_primary = original if re.fullmatch(r"@[A-Za-z0-9_]{5,32}", original) else (
+        LEGACY_USERNAME if original_id == LEGACY_CHANNEL_ID else "private_or_unconfigured"
+    )
+    print("CRYPTO_PRIMARY_ROUTE", "channel="+public_primary,
+          "status="+primary_status, "auxiliary_continues=true", flush=True)
 
-    # Collect ONCE per 30 minutes. Do not globally exclude already published
-    # #11 stories: they may be valid first-time news for another channel.
-    candidates = digest.collect({"sent": {}}, now)[:MAX_CANDIDATES]
-    if not candidates:
-        print("CRYPTO_MULTICHANNEL_NO_VERIFIED_NEW_RSS_NEWS")
-        return
-    # Assign exclusive ownership once using the globally verified channel set.
-    assignments = {article_key(c): exclusivity(c, targets, receipts) for c in candidates}
-    used_keys, used_sources = {}, set()
-    photo_cache = {}
-    translation_cache = translator.FrenchTranslator()
     counts = Counter()
-    # Rotate the starting channel every time slot for fair exposure.
-    shift = digest_number("channel-turn:" + slot) % len(targets)
-    targets = targets[shift:] + targets[:shift]
+    eligible = []
+    refs = {}
+    reported = set()
 
-    for target in targets:
-        target_key = target["key"]
+    def report(target, status, reasons=None):
+        key = target["key"]
+        reported.add(key)
+        counts["status_" + status] += 1
+        fields = ["CRYPTO_CHANNEL_RESULT", "channel="+refs[key], "status="+status]
+        if reasons:
+            fields.append("reasons="+",".join(
+                name+":"+str(value) for name, value in sorted(reasons.items())
+            ))
+        print(*fields, flush=True)
+
+    # Check every registered channel independently, even if RSS yields no stories.
+    for index, target in enumerate(targets, 1):
+        key = target["key"]
+        refs[key] = target_reference(target, index)
+        if blocked_primary(target, original, original_id, primary_status):
+            report(target, "primary_route_unavailable")
+            continue
         try:
             destination_id = client.verify_destination(target, bot_id)
         except RuntimeError:
             counts["destination_verification_failed"] += 1
+            report(target, "route_or_permission_failed")
             continue
-        ranked = sorted(
-            candidates,
-            key=lambda cand: ranking(cand,target,slot,used_sources,
-                                     assignments[article_key(cand)]),
-            reverse=True
-        )
-        for cand in ranked[:12]:
+        eligible.append((target, destination_id))
+
+    # Collect once; never globally block previously posted stories unless the
+    # original identity is unknown and protecting historical dedup requires it.
+    try:
+        candidates = digest.collect({"sent": {}}, now)[:MAX_CANDIDATES] if eligible else []
+    except RuntimeError:
+        for target, _ in eligible:
+            report(target, "rss_unavailable")
+        raise RuntimeError("Verified RSS collection unavailable; no news sent") from None
+    if original_id is None:
+        candidates = [c for c in candidates if not digest.already_sent(c["main"], source_state)]
+    if not candidates:
+        print("CRYPTO_MULTICHANNEL_NO_VERIFIED_NEW_RSS_NEWS", flush=True)
+
+    # A new story may be assigned only to a currently verified destination;
+    # previously committed exclusive owners remain immutable via receipts.
+    verified_targets = [target for target, _ in eligible]
+    assignments = {
+        article_key(c): exclusivity(c, verified_targets, receipts) for c in candidates
+    } if verified_targets else {}
+    used_keys, used_sources = {}, set()
+    photo_cache = {}
+    translation_cache = translator.FrenchTranslator()
+    if eligible:
+        shift = digest_number("channel-turn:" + slot) % len(eligible)
+        eligible = eligible[shift:] + eligible[:shift]
+
+    for target, destination_id in eligible:
+        target_key = target["key"]
+        reasons = Counter()
+        applicable = []
+        for cand in candidates:
             k = article_key(cand)
-            if k in used_keys:
-                continue
-            if any(digest.same_event(cand["main"], old)
-                   for old in used_keys.values()):
+            if k in used_keys or any(digest.same_event(cand["main"], old)
+                                      for old in used_keys.values()):
+                reasons["used_this_batch"] += 1
                 continue
             if skip_for_target(cand, target_key, receipts, original_id,
                                source_state, destination_id):
+                reasons["duplicate"] += 1
                 continue
             is_exclusive, owner = assignments[k]
             if is_exclusive and owner != target_key:
+                reasons["exclusive_other_channel"] += 1
                 continue
-            # Reuse a correctly identified article photo across channel plans,
-            # but never reuse a single mutable filename for different articles.
+            applicable.append(cand)
+        ranked = sorted(
+            applicable,
+            key=lambda cand: ranking(cand, target, slot, used_sources,
+                                     assignments[article_key(cand)]),
+            reverse=True,
+        )
+        status = "no_eligible_article" if candidates else "no_verified_news"
+        for cand in ranked[:12]:
+            status = "no_verified_article"
+            k = article_key(cand)
+            is_exclusive, owner = assignments[k]
             if k not in photo_cache:
                 unique_path = media.OUTPUT.parent / ("article_" + k + ".jpg")
                 photo_cache[k] = media.photo_for(cand, dest=unique_path)
             photo = photo_cache[k]
             if photo is None:
                 counts["no_real_source_image"] += 1
+                reasons["no_real_source_image"] += 1
                 continue
             image, photo_source = photo
             try:
@@ -362,48 +451,59 @@ def publish():
                                     translated=french, require_french=True)
             except (translator.TranslationHold, ValueError):
                 counts["french_translation_unverified"] += 1
-                print("CRYPTO_MULTICHANNEL_SKIP_UNVERIFIED_FRENCH")
+                reasons["french_translation_unverified"] += 1
                 continue
-            claim = db.claim(target, cand, is_exclusive, owner, slot)
+            try:
+                claim = db.claim(target, cand, is_exclusive, owner, slot)
+            except RuntimeError:
+                # The write may have succeeded; never retry an uncertain claim.
+                status = "reservation_unconfirmed"
+                used_keys[k] = cand["main"]
+                break
             if claim != "claimed":
-                counts["reservation_" + str(claim)[:30]] += 1
-                # Reached per-channel daily cap; don't waste time checking more.
+                reasons["reservation_rejected"] += 1
                 if claim == "daily_cap":
+                    status = "daily_cap"
                     break
                 continue
+            # Reserve this story in the batch even when Telegram or DB confirms
+            # cannot be trusted, so nothing is blindly replayed to another channel.
+            used_keys[k] = cand["main"]
             try:
                 message_id = live.record_send(
                     {"id": destination_id, "destination": target["chat_id"]},
                     cap, image, parse_mode="HTML"
                 )
             except (RuntimeError, ValueError):
-                # A pre-send reservation prevents automatic duplicate retries
-                # even if a transient Telegram error hides the delivery outcome.
                 counts["telegram_delivery_unconfirmed"] += 1
-                print("CRYPTO_MULTICHANNEL_DELIVERY_UNCONFIRMED",
-                      "private="+str(target["is_private"]))
+                status = "delivery_unconfirmed"
                 break
-            if db.confirm(target, cand, message_id) is not True:
+            try:
+                confirmed = db.confirm(target, cand, message_id) is True
+            except RuntimeError:
+                confirmed = False
+            if not confirmed:
                 counts["db_confirm_failed"] += 1
-                print("CRYPTO_MULTICHANNEL_CONFIRM_FAILED")
+                status = "telegram_sent_registry_unconfirmed"
                 break
             receipts.append({
                 "key": target_key, "story": story_data(cand),
                 "exclusive": is_exclusive, "owner": owner, "status": "confirmed",
             })
-            used_keys[k] = cand["main"]
             used_sources.add(cand["main"]["source"])
             counts["published"] += 1
             counts["private_published" if target["is_private"] else "public_published"] += 1
             counts["exclusive_published" if is_exclusive else "shared_published"] += 1
-            # Log no private Telegram ID, private title, invite or secret.
-            print("CRYPTO_MULTICHANNEL_PUBLISHED",
-                  "photo_confirmed=1",
+            print("CRYPTO_MULTICHANNEL_PUBLISHED", "photo_confirmed=1",
                   "private="+str(target["is_private"]).lower(),
-                  "exclusive="+str(is_exclusive).lower())
+                  "exclusive="+str(is_exclusive).lower(), flush=True)
+            status = "published"
             break
+        report(target, status, reasons)
+
     print("CRYPTO_MULTICHANNEL_BATCH",
           "checked="+str(len(targets)),
+          "reported="+str(len(reported)),
           "published="+str(counts["published"]),
           "public="+str(counts["public_published"]),
           "private="+str(counts["private_published"]),
@@ -411,10 +511,13 @@ def publish():
           "delivery_unconfirmed="+str(counts["telegram_delivery_unconfirmed"]),
           "confirm_failed="+str(counts["db_confirm_failed"]),
           "verification_failed="+str(counts["destination_verification_failed"]),
-          "french_unverified="+str(counts["french_translation_unverified"]))
-    if counts["db_confirm_failed"] or counts["telegram_delivery_unconfirmed"]:
+          "french_unverified="+str(counts["french_translation_unverified"]),
+          flush=True)
+    if (counts["db_confirm_failed"] or counts["telegram_delivery_unconfirmed"]
+            or counts["status_reservation_unconfirmed"]):
         raise RuntimeError("One or more Telegram deliveries need a manual audit")
 
 
 if __name__ == "__main__":
     publish()
+

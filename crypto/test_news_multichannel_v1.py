@@ -2,7 +2,9 @@
 import hashlib
 import unittest
 from datetime import datetime, timezone
-from unittest.mock import patch
+from unittest.mock import Mock, patch
+from contextlib import redirect_stdout
+from io import StringIO
 from crypto import news_multichannel_v1 as net
 from crypto import news_digest_v1 as digest
 
@@ -250,5 +252,128 @@ class DistributionTests(unittest.TestCase):
                 client.assert_correct_bot(targets())
 
 
+class LegacyOutageTests(unittest.TestCase):
+    def test_known_inaccessible_main_uses_historical_id_without_abort(self):
+        client = Mock()
+        client.get.side_effect = RuntimeError("Telegram metadata unavailable")
+        self.assertEqual(net.legacy_route(client, "@ACTUCRYPTO_MRXP"),
+                         (net.LEGACY_CHANNEL_ID, "unavailable"))
+        renamed = {**targets()[0], "chat_id": "@RenamedCrypto",
+                   "expected_id": str(net.LEGACY_CHANNEL_ID)}
+        self.assertTrue(net.blocked_primary(renamed, net.LEGACY_USERNAME,
+                                            net.LEGACY_CHANNEL_ID, "unavailable"))
+        self.assertFalse(net.blocked_primary(targets()[1], net.LEGACY_USERNAME,
+                                             net.LEGACY_CHANNEL_ID, "unavailable"))
+
+    def test_reassigned_legacy_username_never_routes_as_historical_main(self):
+        client = Mock()
+        client.get.return_value = {"type": "channel", "id": -1001234560}
+        self.assertEqual(net.legacy_route(client, net.LEGACY_USERNAME),
+                         (net.LEGACY_CHANNEL_ID, "identity_changed"))
+        self.assertTrue(net.blocked_primary(
+            {**targets()[0], "chat_id": net.LEGACY_USERNAME},
+            net.LEGACY_USERNAME, net.LEGACY_CHANNEL_ID, "identity_changed"))
+
+    def test_verified_main_keeps_original_id_and_history(self):
+        client = Mock()
+        client.get.return_value = {"type": "channel", "id": net.LEGACY_CHANNEL_ID}
+        self.assertEqual(net.legacy_route(client, net.LEGACY_USERNAME),
+                         (net.LEGACY_CHANNEL_ID, "verified"))
+        self.assertFalse(net.blocked_primary(
+            {**targets()[0], "chat_id": net.LEGACY_USERNAME},
+            net.LEGACY_USERNAME, net.LEGACY_CHANNEL_ID, "verified"))
+
+    def test_unknown_route_preserves_legacy_identity_uncertainty(self):
+        client = Mock()
+        client.get.side_effect = RuntimeError("unavailable")
+        self.assertEqual(net.legacy_route(client, "@UnknownMain"),
+                         (None, "unavailable"))
+
+    def test_real_batch_continues_auxiliaries_with_distinct_articles(self):
+        from crypto import production_live_v1 as live, production_seed_v1 as seed
+        main, public, bad, private, fastdeal = targets()[0], targets()[1], targets()[2], targets()[4], targets()[3]
+        main = {**main, "chat_id": net.LEGACY_USERNAME,
+                "expected_id": str(net.LEGACY_CHANNEL_ID)}
+        fastdeal = {**fastdeal, "chat_id": net.FASTDEAL_USERNAME}
+        c1 = candidate()
+        c2 = candidate("Bitcoin mining facility opens in Canada",
+                       "CoinDesk", "news/bitcoin-mining-canada")
+        db, client = Mock(), Mock(spec=net.Telegram)
+        db.targets.return_value = [main, public, bad, fastdeal, private]
+        db.receipts.return_value = []
+        db.claim.return_value = "claimed"
+        db.confirm.return_value = True
+        client.token = "fixture"
+        client.assert_correct_bot.return_value = 987654
+        client.get.side_effect = RuntimeError("historical main inaccessible")
+
+        def verify(target, bot_id):
+            if target["key"] == bad["key"]:
+                raise RuntimeError("no posting right")
+            return int(target["expected_id"])
+        client.verify_destination.side_effect = verify
+        out = StringIO()
+        with patch.dict("os.environ", {"ACTU_CRYPTO_CHAT_ID": net.LEGACY_USERNAME}), \
+             patch.object(net, "Supabase", return_value=db), \
+             patch.object(net, "Telegram", return_value=client), \
+             patch.object(seed, "read_state", return_value={"sent": {}}), \
+             patch.object(seed, "TOKEN", ""), \
+             patch.object(net.digest, "collect", return_value=[c1, c2]), \
+             patch.object(net, "exclusivity", return_value=(False, None)), \
+             patch.object(net.media, "photo_for", return_value=("image.jpg", "CoinDesk")), \
+             patch.object(net.media, "caption", side_effect=lambda c, **kwargs: c["main"]["title"]), \
+             patch.object(net.translator, "FrenchTranslator"), \
+             patch.object(live, "record_send", side_effect=[101, 102]) as send, \
+             redirect_stdout(out):
+            net.publish()
+        self.assertEqual(send.call_count, 2)
+        self.assertEqual(db.confirm.call_count, 2)
+        self.assertEqual(db.claim.call_count, 2)
+        destinations = {call.args[0]["destination"] for call in send.call_args_list}
+        self.assertEqual(destinations, {public["chat_id"], private["chat_id"]})
+        self.assertEqual(len({call.args[1] for call in send.call_args_list}), 2)
+        log = out.getvalue()
+        self.assertIn("channel=@actucrypto_mrxp status=unavailable", log)
+        self.assertIn("channel=@actucrypto_mrxp status=primary_route_unavailable", log)
+        self.assertIn("channel="+public["chat_id"]+" status=published", log)
+        self.assertIn("channel="+bad["chat_id"]+" status=route_or_permission_failed", log)
+        self.assertIn("channel=private-04 status=published", log)
+        self.assertNotIn(private["chat_id"], log)
+        self.assertNotIn(private["key"], log)
+        self.assertNotIn(net.FASTDEAL_USERNAME, log)
+
+    def test_unknown_main_only_skips_historical_stories_not_auxiliary_route(self):
+        from crypto import production_live_v1 as live, production_seed_v1 as seed
+        old, fresh = candidate(), candidate("Bitcoin mining facility opens in Canada",
+                                            "CoinDesk", "news/bitcoin-mining-canada")
+        old_state = {"sent": {}, "news_fingerprints": {
+            digest.hashes(old["main"]["url"])[0]: {"number": 11}}}
+        target = targets()[1]
+        db, client = Mock(), Mock(spec=net.Telegram)
+        db.targets.return_value = [target]
+        db.receipts.return_value = []
+        db.claim.return_value = "claimed"
+        db.confirm.return_value = True
+        client.token = "fixture"
+        client.get.side_effect = RuntimeError("historical main unavailable")
+        client.verify_destination.return_value = int(target["expected_id"])
+        with patch.dict("os.environ", {"ACTU_CRYPTO_CHAT_ID": "@UnknownMain"}), \
+             patch.object(net, "Supabase", return_value=db), \
+             patch.object(net, "Telegram", return_value=client), \
+             patch.object(seed, "read_state", return_value=old_state), \
+             patch.object(seed, "TOKEN", ""), \
+             patch.object(net.digest, "collect", return_value=[old, fresh]), \
+             patch.object(net, "exclusivity", return_value=(False, None)), \
+             patch.object(net.media, "photo_for", return_value=("image.jpg", "CoinDesk")), \
+             patch.object(net.media, "caption", side_effect=lambda c, **kwargs: c["main"]["title"]), \
+             patch.object(net.translator, "FrenchTranslator"), \
+             patch.object(live, "record_send", return_value=101) as send, \
+             redirect_stdout(StringIO()):
+            net.publish()
+        send.assert_called_once()
+        self.assertEqual(send.call_args.args[1], fresh["main"]["title"])
+
+
 if __name__=="__main__":
     unittest.main()
+
