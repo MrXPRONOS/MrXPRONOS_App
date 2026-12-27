@@ -90,7 +90,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -203,7 +203,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -643,7 +643,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -795,6 +795,40 @@
     "quality_score": 86
   },
   {
+    "slug": "f28cd5af1a503c08",
+    "title": "Match ce soir : Le programme TV foot du jour (27/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-27-12-2026-550278.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-27-12-2026-550278.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f28cd5af1a503c08",
+    "published": "2026-12-27T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "0e0f5baab9614c00",
     "title": "Mercato : 10 recrues pour aider Manchester United à se maintenir en Premier League",
     "summary": "Le board des Red Devils peut prendre des notes.",
@@ -848,7 +882,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -976,7 +1010,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1031,7 +1065,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1090,7 +1124,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1325,7 +1359,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1544,7 +1578,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1605,7 +1639,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1664,7 +1698,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1728,7 +1762,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1793,7 +1827,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1857,7 +1891,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1954,7 +1988,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2077,7 +2111,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2487,7 +2521,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2580,7 +2614,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
+      "checked_at": "2026-12-27T06:10:38.127328+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2621,64 +2655,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d7766bb5d49b832a",
-    "title": "Premier League : Liverpool concède le nul face à Hull City et manque l'occasion de monter sur le podium (résumé)",
-    "summary": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
-    "summary_short": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
-    "content": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
-    "paragraphs": [
-      "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre."
-    ],
-    "key_points": [
-      "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre."
-    ],
-    "telegram_summary": "Le résumé du match entre Hull City et Liverpool (1-1, J17 Premier League), disputé ce samedi 26 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-resume-550256.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-liverpool-concede-le-nul-face-a-hull-city-et-manque-l-occasion-de-monter-sur-le-podium-resume-550256.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7766bb5d49b832a",
-    "published": "2026-12-26T19:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261226201629-4221.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261226201629-4221.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50851055",
-      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "published": "2026-12-26T20:10:48Z",
-      "score": 0.222,
-      "matched_terms": [
-        "hull",
-        "league",
-        "liverpool",
-        "premier"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T05:40:51.396010+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   }
 ]
