@@ -374,6 +374,40 @@ class LegacyOutageTests(unittest.TestCase):
         self.assertEqual(send.call_args.args[1], fresh["main"]["title"])
 
 
+    def test_failed_translation_is_not_retried_for_each_auxiliary(self):
+        from crypto import production_live_v1 as live, production_seed_v1 as seed
+        c = candidate()
+        db, client = Mock(), Mock(spec=net.Telegram)
+        db.targets.return_value = targets()[:3]
+        db.receipts.return_value = []
+        client.token = "fixture"
+        client.get.side_effect = RuntimeError("historical main unavailable")
+        client.verify_destination.side_effect = lambda t, _: int(t["expected_id"])
+        french = Mock()
+        french.translate.side_effect = net.translator.TranslationHold("provider unavailable")
+        out = StringIO()
+        with patch.dict("os.environ", {"ACTU_CRYPTO_CHAT_ID": net.LEGACY_USERNAME}), \
+             patch.object(net, "Supabase", return_value=db), \
+             patch.object(net, "Telegram", return_value=client), \
+             patch.object(seed, "read_state", return_value={"sent": {}}), \
+             patch.object(seed, "TOKEN", ""), \
+             patch.object(net.digest, "collect", return_value=[c]), \
+             patch.object(net, "exclusivity", return_value=(False, None)), \
+             patch.object(net.media, "photo_for", return_value=("image.jpg", "CoinDesk")) as photo, \
+             patch.object(net.translator, "FrenchTranslator", return_value=french), \
+             patch.object(live, "record_send") as send, redirect_stdout(out):
+            net.publish()
+        french.translate.assert_called_once()
+        photo.assert_called_once()
+        send.assert_not_called()
+        db.claim.assert_not_called()
+        log = out.getvalue()
+        self.assertEqual(log.count("CRYPTO_CHANNEL_ROUTE"), 3)
+        self.assertEqual(log.count("status=no_verified_article"), 3)
+        self.assertEqual(log.count("french_translation_unverified_cached:1"), 2)
+        self.assertIn("checked=3 reported=3 published=0", log)
+
+
 if __name__=="__main__":
     unittest.main()
 

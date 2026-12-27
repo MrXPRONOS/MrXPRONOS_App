@@ -379,6 +379,8 @@ def publish():
             report(target, "route_or_permission_failed")
             continue
         eligible.append((target, destination_id))
+        print("CRYPTO_CHANNEL_ROUTE", "channel="+refs[key],
+              "status=verified", flush=True)
 
     # Collect once; never globally block previously posted stories unless the
     # original identity is unknown and protecting historical dedup requires it.
@@ -402,6 +404,9 @@ def publish():
     used_keys, used_sources = {}, set()
     photo_cache = {}
     translation_cache = translator.FrenchTranslator()
+    # A failed validation is definitive for this article in this batch only.
+    # Do not spend the whole job repeating the same provider failures per channel.
+    failed_translation_keys = set()
     if eligible:
         shift = digest_number("channel-turn:" + slot) % len(eligible)
         eligible = eligible[shift:] + eligible[:shift]
@@ -427,8 +432,11 @@ def publish():
             applicable.append(cand)
         ranked = sorted(
             applicable,
-            key=lambda cand: ranking(cand, target, slot, used_sources,
-                                     assignments[article_key(cand)]),
+            # Prefer original French sources to avoid unnecessary translation calls;
+            # exclusive ownership and per-channel dedup are still mandatory.
+            key=lambda cand: (bool(cand["main"].get("french")),
+                             ranking(cand, target, slot, used_sources,
+                                     assignments[article_key(cand)])),
             reverse=True,
         )
         status = "no_eligible_article" if candidates else "no_verified_news"
@@ -445,11 +453,15 @@ def publish():
                 reasons["no_real_source_image"] += 1
                 continue
             image, photo_source = photo
+            if k in failed_translation_keys:
+                reasons["french_translation_unverified_cached"] += 1
+                continue
             try:
                 french = translation_cache.translate(cand["main"])
                 cap = media.caption(cand, image_source=photo_source,
                                     translated=french, require_french=True)
             except (translator.TranslationHold, ValueError):
+                failed_translation_keys.add(k)
                 counts["french_translation_unverified"] += 1
                 reasons["french_translation_unverified"] += 1
                 continue
