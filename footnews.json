@@ -161,7 +161,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -274,7 +274,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -594,41 +594,6 @@
     "quality_score": 92
   },
   {
-    "slug": "af236cf18fd06291",
-    "title": "Newcastle – Manchester City : les compositions officielles",
-    "summary": "Suite du Boxing Day traditionnel de la Premier League avec l’affrontement entre Newcastle et Manchester City dès 21h à St James’ Park. Les Magpies sont en forme et peuvent recoller au Big 5, tandis (…)",
-    "summary_short": "Suite du Boxing Day traditionnel de la Premier League avec l’affrontement entre Newcastle et Manchester City dès 21h à St James’ Park. Les Magpies sont en forme et peuvent recoller au Big 5, tandis (…)",
-    "content": "Suite du Boxing Day traditionnel de la Premier League avec l’affrontement entre Newcastle et Manchester City dès 21h à St James’ Park. Les Magpies sont en forme et peuvent recoller au Big 5, tandis (…)",
-    "paragraphs": [
-      "Suite du Boxing Day traditionnel de la Premier League avec l’affrontement entre Newcastle et Manchester City dès 21h à St James’ Park. Les Magpies sont en forme et peuvent recoller au Big 5, tandis (…)"
-    ],
-    "key_points": [
-      "Suite du Boxing Day traditionnel de la Premier League avec l’affrontement entre Newcastle et Manchester City dès 21h à St James’ Park.",
-      "Les Magpies sont en forme et peuvent recoller au Big 5, tandis (…)"
-    ],
-    "telegram_summary": "Suite du Boxing Day traditionnel de la Premier League avec l’affrontement entre Newcastle et Manchester City dès 21h à St James’ Park. Les Magpies sont en forme et peuvent recoller au Big 5, tandis (…)",
-    "link": "https://www.footmercato.net/a1490651788748278506-newcastle-manchester-city-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a1490651788748278506-newcastle-manchester-city-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=af236cf18fd06291",
-    "published": "2026-12-26T19:02:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ayyoub-bouaddi-2627-6ac8cf361ae8b.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ayyoub-bouaddi-2627-6ac8cf361ae8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "122e75858aef642b",
     "title": "Mercato Lecce : Calabro a été nommé (officiel)",
     "summary": "Après l'échec des discussions avec Leonardo Bonucci (......",
@@ -714,48 +679,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "82303ee40e437cde",
-    "title": "Fulham : Arbeloa, un fiasco total...",
-    "summary": "Nommé cet été, le manager Alvaro Arbeloa devait incarner un nouveau cycle à Fulham. Après seulement 18 matchs en Premier League, le technicien espagnol représente un véritable flop....",
-    "summary_short": "Nommé cet été, le manager Alvaro Arbeloa devait incarner un nouveau cycle à Fulham. Après seulement 18 matchs en Premier League, le technicien espagnol représente un véritable flop....",
-    "content": "Nommé cet été, le manager Alvaro Arbeloa devait incarner un nouveau cycle à Fulham. Après seulement 18 matchs en Premier League, le technicien espagnol représente un véritable flop....",
-    "paragraphs": [
-      "Nommé cet été, le manager Alvaro Arbeloa devait incarner un nouveau cycle à Fulham. Après seulement 18 matchs en Premier League, le technicien espagnol représente un véritable flop...."
-    ],
-    "key_points": [
-      "Nommé cet été, le manager Alvaro Arbeloa devait incarner un nouveau cycle à Fulham.",
-      "Après seulement 18 matchs en Premier League, le technicien espagnol représente un véritable flop...."
-    ],
-    "telegram_summary": "Nommé cet été, le manager Alvaro Arbeloa devait incarner un nouveau cycle à Fulham. Après seulement 18 matchs en Premier League, le technicien espagnol représente un véritable flop....",
-    "link": "https://m.maxifoot.fr/football/article-66980.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66980.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82303ee40e437cde",
-    "published": "2026-12-26T18:10:26+00:00",
-    "image": "https://photo.maxifoot.fr/real-madrid-arbeloa-11.jpg",
-    "source_image": "https://photo.maxifoot.fr/real-madrid-arbeloa-11.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "6a2e7463ded8dc1a",
@@ -829,6 +759,170 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "c53c3ac8e7d2a422",
+    "title": "Jules Koundé accueilli en star au Bénin",
+    "summary": "Né à Paris et international tricolore depuis les U20, Jules Koundé aurait également pu représenter la sélection du Bénin, pays de son père. Le défenseur du Barça garde d’ailleurs un lien fort avec ses (…)",
+    "summary_short": "Né à Paris et international tricolore depuis les U20, Jules Koundé aurait également pu représenter la sélection du Bénin, pays de son père. Le défenseur du Barça garde d’ailleurs un lien fort avec ses (…)",
+    "content": "Né à Paris et international tricolore depuis les U20, Jules Koundé aurait également pu représenter la sélection du Bénin, pays de son père. Le défenseur du Barça garde d’ailleurs un lien fort avec ses (…)",
+    "paragraphs": [
+      "Né à Paris et international tricolore depuis les U20, Jules Koundé aurait également pu représenter la sélection du Bénin, pays de son père. Le défenseur du Barça garde d’ailleurs un lien fort avec ses (…)"
+    ],
+    "key_points": [
+      "Né à Paris et international tricolore depuis les U20, Jules Koundé aurait également pu représenter la sélection du Bénin, pays de son père.",
+      "Le défenseur du Barça garde d’ailleurs un lien fort avec ses (…)"
+    ],
+    "telegram_summary": "Né à Paris et international tricolore depuis les U20, Jules Koundé aurait également pu représenter la sélection du Bénin, pays de son père. Le défenseur du Barça garde d’ailleurs un lien fort avec ses (…)",
+    "link": "https://www.footmercato.net/a4215305359823181088-jules-kounde-accueilli-en-star-au-benin",
+    "source_url": "https://www.footmercato.net/a4215305359823181088-jules-kounde-accueilli-en-star-au-benin",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c53c3ac8e7d2a422",
+    "published": "2026-12-27T07:31:01+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kounde-6aca80fe14b6f.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kounde-6aca80fe14b6f.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "4cc7a2d0b15eab74",
+    "title": "Plus de 400 000€ dans les caisses, pactole tombé du ciel pour l'OM",
+    "summary": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
+    "summary_short": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
+    "content": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
+    "paragraphs": [
+      "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé."
+    ],
+    "key_points": [
+      "L'OM devrait recevoir un chèque de 430 000 euros.",
+      "Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé."
+    ],
+    "telegram_summary": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/plus-de-400-000e-dans-les-caisses-pactole-tombe-du-ciel-pour-lom-1017556",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/plus-de-400-000e-dans-les-caisses-pactole-tombe-du-ciel-pour-lom-1017556",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cc7a2d0b15eab74",
+    "published": "2026-12-27T07:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017556/413167/1200-L-plus-de-400-000-dans-les-caisses-pactole-tomb-du-ciel-pour-l-om.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017556/413167/1200-L-plus-de-400-000-dans-les-caisses-pactole-tomb-du-ciel-pour-l-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d33d0e149f27dab9",
+    "title": "Mercato PSG : Le Paris Saint-Germain prépare une offre XXL pour Kenan Yildiz !",
+    "summary": "Après avoir sondé le joueur de la Juventus Kenan Yildiz, le PSG prépare une énorme offre et pourrait faire céder les dirigeants turinois.",
+    "summary_short": "Après avoir sondé le joueur de la Juventus Kenan Yildiz, le PSG prépare une énorme offre et pourrait faire céder les dirigeants turinois.",
+    "content": "Après avoir sondé le joueur de la Juventus Kenan Yildiz, le PSG prépare une énorme offre et pourrait faire céder les dirigeants turinois.",
+    "paragraphs": [
+      "Après avoir sondé le joueur de la Juventus Kenan Yildiz, le PSG prépare une énorme offre et pourrait faire céder les dirigeants turinois."
+    ],
+    "key_points": [
+      "Après avoir sondé le joueur de la Juventus Kenan Yildiz, le PSG prépare une énorme offre et pourrait faire céder les dirigeants turinois."
+    ],
+    "telegram_summary": "Après avoir sondé le joueur de la Juventus Kenan Yildiz, le PSG prépare une énorme offre et pourrait faire céder les dirigeants turinois.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-paris-saint-germain-prepare-une-offre-xxl-pour-kenan-yildiz-550279.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-paris-saint-germain-prepare-une-offre-xxl-pour-kenan-yildiz-550279.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d33d0e149f27dab9",
+    "published": "2026-12-27T07:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50740875",
+      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
+      "published": "2026-12-10T12:51:56Z",
+      "score": 0.231,
+      "matched_terms": [
+        "germain",
+        "paris",
+        "saint"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "b34b1034c4b77040",
+    "title": "OL : Trouver de la régularité, principale résolution de l'OL pour 2027",
+    "summary": "Lors de la première partie de saison, l'Olympique lyonnais de Paulo Fonseca puis de Carlos Vicens n'a jamais su enchaîner plus de deux victoires consécutives.",
+    "summary_short": "Lors de la première partie de saison, l'Olympique lyonnais de Paulo Fonseca puis de Carlos Vicens n'a jamais su enchaîner plus de deux victoires consécutives.",
+    "content": "Lors de la première partie de saison, l'Olympique lyonnais de Paulo Fonseca puis de Carlos Vicens n'a jamais su enchaîner plus de deux victoires consécutives.",
+    "paragraphs": [
+      "Lors de la première partie de saison, l'Olympique lyonnais de Paulo Fonseca puis de Carlos Vicens n'a jamais su enchaîner plus de deux victoires consécutives."
+    ],
+    "key_points": [
+      "Lors de la première partie de saison, l'Olympique lyonnais de Paulo Fonseca puis de Carlos Vicens n'a jamais su enchaîner plus de deux victoires consécutives."
+    ],
+    "telegram_summary": "Lors de la première partie de saison, l'Olympique lyonnais de Paulo Fonseca puis de Carlos Vicens n'a jamais su enchaîner plus de deux victoires consécutives.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-trouver-de-la-regularite-principale-resolution-de-l-ol-pour-2027-550271.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-trouver-de-la-regularite-principale-resolution-de-l-ol-pour-2027-550271.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b34b1034c4b77040",
+    "published": "2026-12-27T07:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220164549-2330.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220164549-2330.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "55ec3f3139719b67",
@@ -987,7 +1081,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1115,7 +1209,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1170,7 +1264,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1229,7 +1323,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1464,7 +1558,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1683,7 +1777,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1744,7 +1838,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1803,7 +1897,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1867,7 +1961,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1932,7 +2026,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1996,7 +2090,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2093,7 +2187,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2216,7 +2310,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
+      "checked_at": "2026-12-27T07:40:44.597583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2532,105 +2626,6 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "35f00b05bfa57184",
-    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-    "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-    "summary_short": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-    "content": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-    "paragraphs": [
-      "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
-    ],
-    "key_points": [
-      "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
-    ],
-    "telegram_summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35f00b05bfa57184",
-    "published": "2026-12-26T19:34:43+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "11363e95515965ce",
-    "title": "Real Madrid : mécontent de son temps de jeu, ce joueur brise le silence",
-    "summary": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
-    "summary_short": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
-    "content": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
-    "paragraphs": [
-      "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait."
-    ],
-    "key_points": [
-      "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante.",
-      "Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait."
-    ],
-    "telegram_summary": "Arrivé de l'Inter pour relever le défi madrilène, Denzel Dumfries vit une saison frustrante. Barré par Federico Valverde, replacé latéral droit par José Mourinho, le Néerlandais reconnaît qu'il joue moins qu'il ne le voudrait.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-mecontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence-1017512",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-mecontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence-1017512",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11363e95515965ce",
-    "published": "2026-12-26T19:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017512/413156/1200-L-real-madrid-mcontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017512/413156/1200-L-real-madrid-mcontent-de-son-temps-de-jeu-ce-joueur-brise-le-silence.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T07:10:49.867973+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
     ],
     "quality_score": 88
   }
