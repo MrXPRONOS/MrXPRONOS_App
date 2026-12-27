@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: '22'
       - name: Install free offline test packages
-        run: python -m pip install 'requests>=2.31,<3' 'Pillow>=10,<12' 'feedparser>=6.0,<7'
+        run: python -m pip install 'requests>=2.31,<3' 'Pillow>=10,<12' 'feedparser>=6.0,<7' 'langdetect>=1.0.9,<2'
       - name: Run full production preflight without Telegram
         run: |
           python -m compileall -q crypto
@@ -44,5 +44,6 @@ jobs:
             crypto.test_exchanges_v2 \
             crypto.test_regulation_v2 \
             crypto.test_regulation_10_auto \
+            crypto.test_news_multichannel_v1 \
             crypto.test_production_live_v1 -v
           node scripts/test_crypto_poster_format.mjs

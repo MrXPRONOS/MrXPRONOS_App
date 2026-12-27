@@ -1,6 +1,10 @@
 name: Actu Crypto - NEWS FIRST every 30 minutes
 
 on:
+  # One-time user-authorized real validation; remove after registering the run.
+  push:
+    branches: [main]
+    paths: ['crypto/actu-crypto-live-validation-20261227.flag']
   schedule:
     - cron: '0,30 * * * *'
   workflow_dispatch:
@@ -22,7 +26,8 @@ concurrency:
 
 jobs:
   crypto-world-news:
-    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.confirm_real_production == true)
+    if: >-
+      github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.confirm_real_production == true) || (github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'ops(crypto) authorized live validation after translation optimization 2026-12-27')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
