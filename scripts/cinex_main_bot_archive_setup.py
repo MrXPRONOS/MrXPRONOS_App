@@ -14,6 +14,7 @@ COMMANDS = [
     {"command":"canaux","description":"Inventaire et permissions des canaux"},
     {"command":"liste_rapide","description":"Créer une liste avec sélection groupée"},
     {"command":"publication_rapide","description":"Publier dans une liste habituelle"},
+    {"command":"relais_films","description":"Relayer un film via @mrxpronosfr et CinéRadar"},
     {"command":"films","description":"Publier des films avec archivage automatique"},
     {"command":"campagnes","description":"Gérer les publications récurrentes"},
     {"command":"tableau","description":"Tableau de bord des publications"},

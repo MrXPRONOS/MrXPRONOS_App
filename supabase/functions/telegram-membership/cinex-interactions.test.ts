@@ -151,6 +151,23 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   eq(listRows.find(l=>l.id===smartId)?.hours,24);
   await click(":quickconfirm");eq(row.state,"idle");eq(jobs.at(-1)!.config.bundle_v2,true);
 
+  // The opt-in film relay starts with a channel picker. Viewing it never queues a send.
+  const initialJobs=jobs.length;
+  inventory.push({chat_id:"-1003333333333",role:"distribution",title:"Principal",username:"mrxpronosfr"});
+  inventory.push({chat_id:"-1004444444444",role:"protected",title:"News",username:"fastdealexchange"});
+  await handlePublish(msg("/publier"),api);await click(":filmrelay");
+  eq(row.state,"draft_targets");eq(row.payload.list.film_main,"-1003333333333");
+  const pick=messages.at(-1)!.reply_markup.inline_keyboard.flat().find((x:R)=>x.callback_data.includes(":drafttoggle:"));
+  await handlePublish(cb(pick.callback_data),api);await click(":draftdestok");
+  eq(row.state,"collect");eq(row.payload.list.targets.length,1);
+  await handlePublish(dm({message_id:651,photo:[{file_id:"p",file_unique_id:"u"}],caption:"Le départ"}),api);
+  await handlePublish(dm({message_id:652,document:{file_id:"movie",file_unique_id:"mov",file_name:"film.mkv"}}),api);
+  await click(":finish");eq(row.state,"preview");eq(jobs.length,initialJobs);
+  eq(messages.at(-1)!.text.includes("@mrxpronosfr"),true);eq(messages.at(-1)!.text.includes("@CineRadarFr_Bot"),true);
+  await click(":draftdest");await click(":draftdestcancel");eq(row.state,"preview");
+  eq(row.payload.list.film_relay,true);eq(row.payload.items.length,2);
+  inventory.splice(-2);
+
   // Race between initial check and begin(): active row must not be replaced.
   row={owner_id:uid,nonce,revision:0,state:"idle",payload:{}};
   let reads=0;const previous=globalThis.fetch;
