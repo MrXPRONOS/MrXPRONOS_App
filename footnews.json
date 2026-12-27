@@ -1,5 +1,39 @@
 [
   {
+    "slug": "155a0c1bcec74443",
+    "title": "Ang. : un triplé de Pedro relance Chelsea",
+    "summary": "Après la défaite concédée contre Aston Villa (0-2) la semaine dernière, Chelsea a renoué avec la victoire sur la pelouse de Coventry (3-1) ce dimanche......",
+    "summary_short": "Après la défaite concédée contre Aston Villa (0-2) la semaine dernière, Chelsea a renoué avec la victoire sur la pelouse de Coventry (3-1) ce dimanche......",
+    "content": "Après la défaite concédée contre Aston Villa (0-2) la semaine dernière, Chelsea a renoué avec la victoire sur la pelouse de Coventry (3-1) ce dimanche......",
+    "paragraphs": [
+      "Après la défaite concédée contre Aston Villa (0-2) la semaine dernière, Chelsea a renoué avec la victoire sur la pelouse de Coventry (3-1) ce dimanche......"
+    ],
+    "key_points": [
+      "Après la défaite concédée contre Aston Villa (0-2) la semaine dernière, Chelsea a renoué avec la victoire sur la pelouse de Coventry (3-1) ce dimanche......"
+    ],
+    "telegram_summary": "Après la défaite concédée contre Aston Villa (0-2) la semaine dernière, Chelsea a renoué avec la victoire sur la pelouse de Coventry (3-1) ce dimanche......",
+    "link": "https://www.maxifoot.fr/angleterre/un-triple-de-pedro-relance-chelsea-foot-470322.htm",
+    "source_url": "https://www.maxifoot.fr/angleterre/un-triple-de-pedro-relance-chelsea-foot-470322.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=155a0c1bcec74443",
+    "published": "2026-12-27T15:54:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470322.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470322.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "1b26b80b66bcf1e0",
     "title": "Ilias Akhomach se rapproche de Valence",
     "summary": "Ilias Akhomach pourrait bien changer d’air dès les premiers jours du mercato hivernal. Le FC Valence est désormais tout proche d’un accord avec Villarreal pour s’attacher les services de (…)",
@@ -131,41 +165,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Blessures",
     "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "932e9345e1e07762",
-    "title": "« Un Darwin Núñez » : Alexander Isak, la recrue à 145 M€ qui exaspère tout le monde",
-    "summary": "Après un début de saison prometteur, Alexander Isak a renoué avec ses vieux démons. Muet depuis sept matchs, le joueur le plus cher de l’histoire des Reds est la cible de nombreuses critiques en (…)",
-    "summary_short": "Après un début de saison prometteur, Alexander Isak a renoué avec ses vieux démons. Muet depuis sept matchs, le joueur le plus cher de l’histoire des Reds est la cible de nombreuses critiques en (…)",
-    "content": "Après un début de saison prometteur, Alexander Isak a renoué avec ses vieux démons. Muet depuis sept matchs, le joueur le plus cher de l’histoire des Reds est la cible de nombreuses critiques en (…)",
-    "paragraphs": [
-      "Après un début de saison prometteur, Alexander Isak a renoué avec ses vieux démons. Muet depuis sept matchs, le joueur le plus cher de l’histoire des Reds est la cible de nombreuses critiques en (…)"
-    ],
-    "key_points": [
-      "Après un début de saison prometteur, Alexander Isak a renoué avec ses vieux démons.",
-      "Muet depuis sept matchs, le joueur le plus cher de l’histoire des Reds est la cible de nombreuses critiques en (…)"
-    ],
-    "telegram_summary": "Après un début de saison prometteur, Alexander Isak a renoué avec ses vieux démons. Muet depuis sept matchs, le joueur le plus cher de l’histoire des Reds est la cible de nombreuses critiques en (…)",
-    "link": "https://www.footmercato.net/a6919188730659891035-un-darwin-nunez-alexander-isak-la-recrue-a-145-meur-qui-exaspere-tout-le-monde",
-    "source_url": "https://www.footmercato.net/a6919188730659891035-un-darwin-nunez-alexander-isak-la-recrue-a-145-meur-qui-exaspere-tout-le-monde",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=932e9345e1e07762",
-    "published": "2026-12-27T11:01:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844010-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844010-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -332,7 +331,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -479,7 +478,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -596,6 +595,170 @@
     "quality_score": 90
   },
   {
+    "slug": "5b56e273fd3de335",
+    "title": "Premier League : Grâce à un retour en fanfare de Joao Pedro, Chelsea",
+    "summary": "Trois buts et une nouvelle blessure pour João Pedro.",
+    "summary_short": "Trois buts et une nouvelle blessure pour João Pedro.",
+    "content": "Trois buts et une nouvelle blessure pour João Pedro.",
+    "paragraphs": [
+      "Trois buts et une nouvelle blessure pour João Pedro."
+    ],
+    "key_points": [
+      "Trois buts et une nouvelle blessure pour João Pedro."
+    ],
+    "telegram_summary": "Trois buts et une nouvelle blessure pour João Pedro.",
+    "link": "https://www.sofoot.com/breves/premier-league-grace-a-un-retour-en-fanfare-de-joao-pedro-chelsea",
+    "source_url": "https://www.sofoot.com/breves/premier-league-grace-a-un-retour-en-fanfare-de-joao-pedro-chelsea",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5b56e273fd3de335",
+    "published": "2026-12-27T15:55:02+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/27160849/15662963.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/27160849/15662963.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851408",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "published": "2026-12-27T16:08:12Z",
+      "score": 0.231,
+      "matched_terms": [
+        "chelsea",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Manchester United",
+        "Nottingham Forest"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "f0ba6ab0cb96c187",
+    "title": "Premier League : Grâce à un triplé de João Pedro, Chelsea corrige Coventry et se relance (résumé)",
+    "summary": "Le résumé du match entre Coventry City et Chelsea (1-3, J17 Premier League), disputé ce dimanche 27 décembre.",
+    "summary_short": "Le résumé du match entre Coventry City et Chelsea (1-3, J17 Premier League), disputé ce dimanche 27 décembre.",
+    "content": "Le résumé du match entre Coventry City et Chelsea (1-3, J17 Premier League), disputé ce dimanche 27 décembre.",
+    "paragraphs": [
+      "Le résumé du match entre Coventry City et Chelsea (1-3, J17 Premier League), disputé ce dimanche 27 décembre."
+    ],
+    "key_points": [
+      "Le résumé du match entre Coventry City et Chelsea (1-3, J17 Premier League), disputé ce dimanche 27 décembre."
+    ],
+    "telegram_summary": "Le résumé du match entre Coventry City et Chelsea (1-3, J17 Premier League), disputé ce dimanche 27 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-grace-a-un-triple-de-joao-pedro-chelsea-corrige-coventry-et-se-relance-resume-550315.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-grace-a-un-triple-de-joao-pedro-chelsea-corrige-coventry-et-se-relance-resume-550315.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f0ba6ab0cb96c187",
+    "published": "2026-12-27T15:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227163306-4073.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227163306-4073.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9a0d400a1f80d7ca",
+    "title": "Chelsea : auteur d’un triplé pour son retour, João Pedro sort de nouveau sur blessure",
+    "summary": "Chelsea pourrait avoir perdu João Pedro au moment même où son attaquant retrouvait enfin le chemin des terrains. De retour après deux mois d’absence en raison d’une blessure à la cuisse, le Brésilien (…)",
+    "summary_short": "Chelsea pourrait avoir perdu João Pedro au moment même où son attaquant retrouvait enfin le chemin des terrains. De retour après deux mois d’absence en raison d’une blessure à la cuisse, le Brésilien (…)",
+    "content": "Chelsea pourrait avoir perdu João Pedro au moment même où son attaquant retrouvait enfin le chemin des terrains. De retour après deux mois d’absence en raison d’une blessure à la cuisse, le Brésilien (…)",
+    "paragraphs": [
+      "Chelsea pourrait avoir perdu João Pedro au moment même où son attaquant retrouvait enfin le chemin des terrains. De retour après deux mois d’absence en raison d’une blessure à la cuisse, le Brésilien (…)"
+    ],
+    "key_points": [
+      "Chelsea pourrait avoir perdu João Pedro au moment même où son attaquant retrouvait enfin le chemin des terrains.",
+      "De retour après deux mois d’absence en raison d’une blessure à la cuisse, le Brésilien (…)"
+    ],
+    "telegram_summary": "Chelsea pourrait avoir perdu João Pedro au moment même où son attaquant retrouvait enfin le chemin des terrains. De retour après deux mois d’absence en raison d’une blessure à la cuisse, le Brésilien (…)",
+    "link": "https://www.footmercato.net/a5660239305747957717-chelsea-auteur-dun-triple-pour-son-retour-joao-pedro-sort-de-nouveau-sur-blessure",
+    "source_url": "https://www.footmercato.net/a5660239305747957717-chelsea-auteur-dun-triple-pour-son-retour-joao-pedro-sort-de-nouveau-sur-blessure",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a0d400a1f80d7ca",
+    "published": "2026-12-27T15:46:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joao-pedro-6946ac0ea945a.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joao-pedro-6946ac0ea945a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "178b95d70408e49a",
+    "title": "VIDEO - Premier League : le triplé dingue de Joao Pedro avec Chelsea pour son retour... avant de sortir sur blessure",
+    "summary": "Joao Pedro a inscrit un triplé avec Chelsea contre Coventry pour son retour sur les pelouses cet après-midi.",
+    "summary_short": "Joao Pedro a inscrit un triplé avec Chelsea contre Coventry pour son retour sur les pelouses cet après-midi.",
+    "content": "Joao Pedro a inscrit un triplé avec Chelsea contre Coventry pour son retour sur les pelouses cet après-midi.",
+    "paragraphs": [
+      "Joao Pedro a inscrit un triplé avec Chelsea contre Coventry pour son retour sur les pelouses cet après-midi."
+    ],
+    "key_points": [
+      "Joao Pedro a inscrit un triplé avec Chelsea contre Coventry pour son retour sur les pelouses cet après-midi."
+    ],
+    "telegram_summary": "Joao Pedro a inscrit un triplé avec Chelsea contre Coventry pour son retour sur les pelouses cet après-midi.",
+    "link": "https://www.onzemondial.com/premier-league/video-premier-league-le-triple-dingue-de-joao-pedro-avec-chelsea-pour-son-retour-avant-de-sortir-sur-blessure-1017680",
+    "source_url": "https://www.onzemondial.com/premier-league/video-premier-league-le-triple-dingue-de-joao-pedro-avec-chelsea-pour-son-retour-avant-de-sortir-sur-blessure-1017680",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=178b95d70408e49a",
+    "published": "2026-12-27T15:43:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017680/413198/1200-L-video-premier-league-le-tripl-dingue-de-joao-pedro-avec-chelsea-pour-son-retour-avant-de-sortir-sur-blessure.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017680/413198/1200-L-video-premier-league-le-tripl-dingue-de-joao-pedro-avec-chelsea-pour-son-retour-avant-de-sortir-sur-blessure.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "f5ed10bc39439b51",
     "title": "Mercato - Lazio : le leader surprise veut affirmer ses ambitions",
     "summary": "En tête de la Serie A à la trêve, la Lazio Rome nourrit logiquement l'ambition de remporter le titre au terme de la saison. Et ...",
@@ -628,6 +791,40 @@
       "Maxifoot"
     ],
     "quality_score": 78
+  },
+  {
+    "slug": "73544c2e442d942d",
+    "title": "Portugal : « Ce serait une joie de le retrouver parmi nous »… Un cadre de la sélection veut le retour de Cristiano Ronaldo",
+    "summary": "Alors que les tensions avec Jorge Jesus ont laissé des traces, Diogo Costa n'a pas caché son souhait de retrouver Cristiano Ronaldo sous le maillot de la Seleção.",
+    "summary_short": "Alors que les tensions avec Jorge Jesus ont laissé des traces, Diogo Costa n'a pas caché son souhait de retrouver Cristiano Ronaldo sous le maillot de la Seleção.",
+    "content": "Alors que les tensions avec Jorge Jesus ont laissé des traces, Diogo Costa n'a pas caché son souhait de retrouver Cristiano Ronaldo sous le maillot de la Seleção.",
+    "paragraphs": [
+      "Alors que les tensions avec Jorge Jesus ont laissé des traces, Diogo Costa n'a pas caché son souhait de retrouver Cristiano Ronaldo sous le maillot de la Seleção."
+    ],
+    "key_points": [
+      "Alors que les tensions avec Jorge Jesus ont laissé des traces, Diogo Costa n'a pas caché son souhait de retrouver Cristiano Ronaldo sous le maillot de la Seleção."
+    ],
+    "telegram_summary": "Alors que les tensions avec Jorge Jesus ont laissé des traces, Diogo Costa n'a pas caché son souhait de retrouver Cristiano Ronaldo sous le maillot de la Seleção.",
+    "link": "https://www.onzemondial.com/euro/ortugal-ce-serait-une-joie-de-le-retrouver-parmi-nous-un-cadre-de-la-selection-veut-le-retour-de-cristiano-ronaldo-1017624",
+    "source_url": "https://www.onzemondial.com/euro/ortugal-ce-serait-une-joie-de-le-retrouver-parmi-nous-un-cadre-de-la-selection-veut-le-retour-de-cristiano-ronaldo-1017624",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=73544c2e442d942d",
+    "published": "2026-12-27T15:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017624/413184/1200-L-portugal-ce-serait-une-joie-de-le-retrouver-parmi-nous-un-cadre-de-la-slection-veut-le-retour-de-cristiano-ronaldo.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017624/413184/1200-L-portugal-ce-serait-une-joie-de-le-retrouver-parmi-nous-un-cadre-de-la-slection-veut-le-retour-de-cristiano-ronaldo.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "5b1522be788d5377",
@@ -717,7 +914,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -850,7 +1047,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1012,7 +1209,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1250,7 +1447,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1381,7 +1578,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1480,7 +1677,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1629,40 +1826,6 @@
     "quality_score": 80
   },
   {
-    "slug": "5179da844503d5c6",
-    "title": "Mercato : pourquoi la rumeur Aït-Nouri à l'OM est fausse",
-    "summary": "Une rumeur associant Rayan Aït-Nouri à l'Olympique de Marseille se propage ces dernières heures sur Internet. Mais derriè...",
-    "summary_short": "Une rumeur associant Rayan Aït-Nouri à l'Olympique de Marseille se propage ces dernières heures sur Internet. Mais derriè...",
-    "content": "Une rumeur associant Rayan Aït-Nouri à l'Olympique de Marseille se propage ces dernières heures sur Internet. Mais derriè...",
-    "paragraphs": [
-      "Une rumeur associant Rayan Aït-Nouri à l'Olympique de Marseille se propage ces dernières heures sur Internet. Mais derriè..."
-    ],
-    "key_points": [
-      "Une rumeur associant Rayan Aït-Nouri à l'Olympique de Marseille se propage ces dernières heures sur Internet."
-    ],
-    "telegram_summary": "Une rumeur associant Rayan Aït-Nouri à l'Olympique de Marseille se propage ces dernières heures sur Internet. Mais derriè...",
-    "link": "https://m.maxifoot.fr/football/article-66985.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66985.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5179da844503d5c6",
-    "published": "2026-12-27T11:47:14+00:00",
-    "image": "https://photo.maxifoot.fr/manchest-city-ait-nouri-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/manchest-city-ait-nouri-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "4ad4a6ee8003072a",
     "title": "Manchester United veut piocher à Rennes cet hiver !",
     "summary": "Dans l’urgence de se renforcer cet hiver pour éviter une relégation en Championship, Manchester United multiplie les pistes. Les Red Devils s’intéressent notamment au jeune latéral gauche du Stade (…)",
@@ -1718,7 +1881,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1783,7 +1946,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1848,7 +2011,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1980,7 +2143,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2092,7 +2255,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2329,151 +2492,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
+      "checked_at": "2026-12-27T16:10:10.470612+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "900f25860993c8de",
-    "title": "Équipe de France : Zidane, Mbappé, Dembélé... cinq figures de l'équipe de France dans le top 50 des personnalités préférées des Français",
-    "summary": "Zinédine Zidane et Kylian Mbappé figurent parmi les personnalités du football les plus appréciées des Français, selon le dernier classement du JDD.",
-    "summary_short": "Zinédine Zidane et Kylian Mbappé figurent parmi les personnalités du football les plus appréciées des Français, selon le dernier classement du JDD.",
-    "content": "Zinédine Zidane et Kylian Mbappé figurent parmi les personnalités du football les plus appréciées des Français, selon le dernier classement du JDD.",
-    "paragraphs": [
-      "Zinédine Zidane et Kylian Mbappé figurent parmi les personnalités du football les plus appréciées des Français, selon le dernier classement du JDD."
-    ],
-    "key_points": [
-      "Zinédine Zidane et Kylian Mbappé figurent parmi les personnalités du football les plus appréciées des Français, selon le dernier classement du JDD."
-    ],
-    "telegram_summary": "Zinédine Zidane et Kylian Mbappé figurent parmi les personnalités du football les plus appréciées des Français, selon le dernier classement du JDD.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-equipe-de-france-zidane-mbappe-dembele-cinq-figures-de-l-equipe-de-france-dans-le-top-50-des-personnalites-preferees-des-francais-550281.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-equipe-de-france-zidane-mbappe-dembele-cinq-figures-de-l-equipe-de-france-dans-le-top-50-des-personnalites-preferees-des-francais-550281.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=900f25860993c8de",
-    "published": "2026-12-27T08:06:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260924175717-5219.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260924175717-5219.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b4f7e61aa47bdbcd",
-    "title": "Mercato : Olise au Real Madrid, Pérez tranche définitivement !",
-    "summary": "Michael Olise est associé au Real Madrid depuis maintenant plusieurs mois. Florentino Pérez, le président de la Maison Blanche, a pris une grosse décision dans ce dossier.",
-    "summary_short": "Michael Olise est associé au Real Madrid depuis maintenant plusieurs mois. Florentino Pérez, le président de la Maison Blanche, a pris une grosse décision dans ce dossier.",
-    "content": "Michael Olise est associé au Real Madrid depuis maintenant plusieurs mois. Florentino Pérez, le président de la Maison Blanche, a pris une grosse décision dans ce dossier.",
-    "paragraphs": [
-      "Michael Olise est associé au Real Madrid depuis maintenant plusieurs mois. Florentino Pérez, le président de la Maison Blanche, a pris une grosse décision dans ce dossier."
-    ],
-    "key_points": [
-      "Michael Olise est associé au Real Madrid depuis maintenant plusieurs mois.",
-      "Florentino Pérez, le président de la Maison Blanche, a pris une grosse décision dans ce dossier."
-    ],
-    "telegram_summary": "Michael Olise est associé au Real Madrid depuis maintenant plusieurs mois. Florentino Pérez, le président de la Maison Blanche, a pris une grosse décision dans ce dossier.",
-    "link": "https://www.onzemondial.com/transferts/mercato-olise-au-real-madrid-perez-tranche-definitivement-1017560",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-olise-au-real-madrid-perez-tranche-definitivement-1017560",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4f7e61aa47bdbcd",
-    "published": "2026-12-27T08:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017560/413168/1200-L-mercato-olise-au-real-madrid-prez-tranche-dfinitivement.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017560/413168/1200-L-mercato-olise-au-real-madrid-prez-tranche-dfinitivement.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50890201",
-      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "published": "2026-12-27T15:29:19Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "olise",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Manchester City",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Erling Haaland",
-        "Michael Olise",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "English Premier League",
-        "German Bundesliga",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4cc7a2d0b15eab74",
-    "title": "Plus de 400 000€ dans les caisses, pactole tombé du ciel pour l'OM",
-    "summary": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
-    "summary_short": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
-    "content": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
-    "paragraphs": [
-      "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé."
-    ],
-    "key_points": [
-      "L'OM devrait recevoir un chèque de 430 000 euros.",
-      "Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé."
-    ],
-    "telegram_summary": "L'OM devrait recevoir un chèque de 430 000 euros. Un montant qui est le bienvenu alors qu'il proviendra d'une compétition à laquelle le club phocéen n'a même pas participé.",
-    "link": "https://www.onzemondial.com/coupe-du-monde/plus-de-400-000e-dans-les-caisses-pactole-tombe-du-ciel-pour-lom-1017556",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/plus-de-400-000e-dans-les-caisses-pactole-tombe-du-ciel-pour-lom-1017556",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cc7a2d0b15eab74",
-    "published": "2026-12-27T07:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017556/413167/1200-L-plus-de-400-000-dans-les-caisses-pactole-tomb-du-ciel-pour-l-om.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017556/413167/1200-L-plus-de-400-000-dans-les-caisses-pactole-tomb-du-ciel-pour-l-om.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "8a4eaf78d178740e",
@@ -2508,67 +2533,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "0e0f5baab9614c00",
-    "title": "Mercato : 10 recrues pour aider Manchester United à se maintenir en Premier League",
-    "summary": "Le board des Red Devils peut prendre des notes.",
-    "summary_short": "Le board des Red Devils peut prendre des notes.",
-    "content": "Le board des Red Devils peut prendre des notes.",
-    "paragraphs": [
-      "Le board des Red Devils peut prendre des notes."
-    ],
-    "key_points": [
-      "Le board des Red Devils peut prendre des notes."
-    ],
-    "telegram_summary": "Le board des Red Devils peut prendre des notes.",
-    "link": "https://www.sofoot.com/articles/mercato-10-recrues-pour-aider-manchester-united-a-se-maintenir-en-premier-league",
-    "source_url": "https://www.sofoot.com/articles/mercato-10-recrues-pour-aider-manchester-united-a-se-maintenir-en-premier-league",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e0f5baab9614c00",
-    "published": "2026-12-27T05:00:18+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26183512/3043464.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/26183512/3043464.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.364,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T15:40:13.658940+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
