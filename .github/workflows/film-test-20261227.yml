@@ -1,0 +1,33 @@
+name: Relais films - Vérifier les fiches déjà publiques sans connexion Telegram
+on:
+  push:
+    branches: ['test/cinex-film-relay-20261227']
+    paths: ['.github/workflows/film-test-20261227.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cinex-demo-film-20261227
+  cancel-in-progress: false
+jobs:
+  single:
+    if: github.run_attempt == '1' && github.event.before == '9269c01201300ded96848ebe1b1966a50edab3a3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            scripts/telegram_test_guard.py
+            scripts/film_demo_20261227/
+      - name: Installer les dépendances
+        run: |
+          test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
+          python3 -m pip install --disable-pip-version-check requests==2.32.5 beautifulsoup4==4.13.5
+      - name: Vérifier les fiches déjà publiques sans connexion Telegram
+        env:
+          PYTHONUNBUFFERED: '1'
+          PYTHONPATH: scripts
+        run: python3 scripts/film_demo_20261227/public_check.py
