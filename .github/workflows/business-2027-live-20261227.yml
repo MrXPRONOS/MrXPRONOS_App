@@ -1,4 +1,4 @@
-name: Business 2027 - Contrôler les reçus de la première diffusion
+name: Business 2027 - Identifier le canal dédié aux actualités crypto et contrôler les listes
 on:
   push:
     branches: ['campaign/business-2027-live-20261227']
@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   guide:
-    if: github.event.before == '2c3dc28df7d9ee40ebcc6f4ce40129ed448d4ec1' && github.run_attempt == '1'
+    if: github.event.before == '77b46b3ed6c3a1e2274dcb6a0e2a1fcba66636da' && github.run_attempt == '1'
     runs-on: ubuntu-latest
-    timeout-minutes: 26
+    timeout-minutes: 8
     env:
       PYTHONPATH: scripts:campaigns/business-2027-test
       PYTHONUNBUFFERED: '1'
@@ -30,35 +30,8 @@ jobs:
           test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
           python3 -m pip install --disable-pip-version-check 'requests==2.32.5'
           python3 -c 'from preview_business import preflight; preflight()'
-      - name: Contrôle de la campagne active
+      - name: Identifier le canal dédié aux actualités crypto et contrôler les listes
         env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 0
-      - name: Vérification des 20 premières destinations
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 20
-      - name: Vérification de 50 destinations
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 50
-      - name: Vérification des 67 destinations
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 67
-      - name: Contrôle des 23 premiers envois
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 90
-      - name: Contrôle de 53 envois
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 120
-      - name: Contrôle des 67 envois
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 134
-      - name: Vérification des reçus et du lien vert
-        env:
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/observe.py 135
+        run: python3 campaigns/business-2027-test/survey.py 
