@@ -1,6 +1,6 @@
 {
   "period_days": 30,
-  "generated_at": "2026-12-21T06:18:18.863574+00:00",
+  "generated_at": "2026-12-27T06:18:18.504993+00:00",
   "data_origin": "Supabase analytics events; anonymous attributed page reads",
   "attributed_visits": 0,
   "promo_copy_actions": 0,
@@ -357,7 +357,7 @@
       "kind": "article",
       "slug": "bsd-match-375413",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -483,7 +483,7 @@
       "kind": "article",
       "slug": "bsd-match-601088",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -492,9 +492,9 @@
       "kind": "article",
       "slug": "bsd-match-601088",
       "variant": "b",
-      "impressions": 1,
+      "impressions": 0,
       "opens": 0,
-      "open_rate": 0.0,
+      "open_rate": null,
       "status": "insufficient_data"
     },
     {
@@ -681,7 +681,7 @@
       "kind": "article",
       "slug": "bsd-match-601295",
       "variant": "a",
-      "impressions": 4,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -708,7 +708,7 @@
       "kind": "article",
       "slug": "bsd-match-601340",
       "variant": "b",
-      "impressions": 4,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -753,7 +753,7 @@
       "kind": "article",
       "slug": "bsd-match-603173",
       "variant": "a",
-      "impressions": 4,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -1059,7 +1059,7 @@
       "kind": "article",
       "slug": "bsd-match-649330",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -1149,9 +1149,9 @@
       "kind": "article",
       "slug": "bsd-match-654311",
       "variant": "a",
-      "impressions": 1,
+      "impressions": 0,
       "opens": 0,
-      "open_rate": 0.0,
+      "open_rate": null,
       "status": "insufficient_data"
     },
     {
@@ -1329,7 +1329,7 @@
       "kind": "article",
       "slug": "bsd-match-7347",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
