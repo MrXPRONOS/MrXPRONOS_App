@@ -1,4 +1,4 @@
-name: Business 2027 - Aperçu unique sur Telegram
+name: Business 2027 - Bouton vert de l’aperçu Telegram
 on:
   push:
     branches: ['campaign/business-2027-preview-20261227']
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preview:
-    if: github.event.before == '415eb2d6ef8c21cb24c2357e82d9eddb236adc38' && github.run_attempt == '1'
+    if: github.event.before == 'a922336385d0802b5c39433a7eebb3da02c79158' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -27,7 +27,7 @@ jobs:
           test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
           python3 -m pip install --disable-pip-version-check 'requests==2.32.5'
           PYTHONPATH=scripts:campaigns/business-2027-test python3 -c 'from preview_business import preflight; preflight()'
-      - name: Aperçu du guide et de l’affiche dans le canal de test exclusivement
+      - name: Modifier le seul bouton du message de test existant
         env:
           TEST_CHANNEL: ${{ secrets.TELEGRAM_TEST_CHAT_ID || '@predict_mrxp' }}
           PREVIEW_TOKEN: ${{ secrets.EDITORIAL_TELEGRAM_BOT_TOKEN || secrets.FOOTBALL_NEWS_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}

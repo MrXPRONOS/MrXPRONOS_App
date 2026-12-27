@@ -1,4 +1,4 @@
-"""Preview a single approved poster with a blue deep link in the Telegram test channel."""
+"""Only update the green inline button on the existing Telegram test poster."""
 import os
 import json
 from hashlib import sha256
@@ -43,23 +43,6 @@ def preflight():
     check(sha256(PDF.read_bytes()).hexdigest()=="c4b0f5a41f4783aa6a99ef3b251ce7d410349f064643813004a25c2ab89957b3", "document")
     check(units(CAPTION)<=1024 and len(ENTITIES)==6,"caption")
 
-def send(token, path, params):
-    check(path in (PDF,ART), "unknown file")
-    method,field,mime = ("sendDocument","document","application/pdf") if path==PDF else ("sendPhoto","photo","image/png")
-    try:
-        response = requests.post("https://api.telegram.org/bot"+token+"/"+method,
-             data={**params,"chat_id":str(TEST_ID)},
-             files={field:(path.name,path.read_bytes(),mime)},timeout=(8,80),allow_redirects=False)
-        payload=response.json()
-    except (requests.RequestException,ValueError):
-        raise SystemExit("GUIDE27_UNCERTAIN "+method+" - check before retry") from None
-    check(response.ok and payload.get("ok") is True,method+" HTTP "+str(response.status_code))
-    msg=payload["result"]
-    check(msg["chat"]["id"]==TEST_ID and msg["message_id"]>0,"unconfirmed destination")
-    link="https://t.me/predict_mrxp/"+str(msg["message_id"])
-    print("GUIDE27_"+field.upper(),link,flush=True)
-    return msg,link
-
 def main():
     check(os.getenv("GITHUB_REF")=="refs/heads/campaign/business-2027-preview-20261227" and
           os.getenv("GITHUB_RUN_ATTEMPT")=="1" and os.getenv("GITHUB_EVENT_NAME")=="push","scope")
@@ -69,20 +52,27 @@ def main():
     dest=validate_test_channel(TEST,token)
     check(dest["chat_id"]==TEST_ID and dest["username"]==TEST[1:] and dest["can_post"], "route")
     print("GUIDE27_TEST_ONLY",TEST,flush=True)
-    doc,url=send(token, PDF, {"disable_notification":"true"})
-    check(doc["document"]["file_name"]==PDF.name and doc["document"]["file_size"]==PDF.stat().st_size, "file receipt")
-    markup={"inline_keyboard":[[{"text":"Voir le guide","style":"primary","url":url}]]}
-    msg,_=send(token,ART,{"caption":CAPTION,"caption_entities":json.dumps(ENTITIES),
-                           "reply_markup":json.dumps(markup,ensure_ascii=False)})
+    url = "https://t.me/predict_mrxp/1840"
+    markup = {"inline_keyboard":[[{"text":"Voir le guide","style":"success","url":url}]]}
+    try:
+        response = requests.post("https://api.telegram.org/bot"+token+"/editMessageReplyMarkup",
+            json={"chat_id":TEST_ID,"message_id":1841,"reply_markup":markup},
+            timeout=(8,30),allow_redirects=False)
+        payload = response.json()
+    except (requests.RequestException,ValueError):
+        raise SystemExit("GUIDE27_UNCERTAIN edit only") from None
+    check(response.ok and payload.get("ok") is True,"edit HTTP "+str(response.status_code))
+    msg=payload["result"]
+    check(msg["chat"]["id"]==TEST_ID and msg["message_id"]==1841,"unexpected message")
     def spans(rows):
         return sorted((r["type"],r["offset"],r["length"]) for r in rows)
     photo=bool(msg.get("photo"))
     text_ok=msg.get("caption")==CAPTION
     formatted=spans(msg.get("caption_entities") or [])==spans(ENTITIES)
     button=msg.get("reply_markup")==markup
-    print("GUIDE27_CHECK photo",photo,"caption",text_ok,"format",formatted,"primary_link",button,flush=True)
+    print("GUIDE27_CHECK photo",photo,"caption",text_ok,"format",formatted,"green_link",button,flush=True)
     check(photo and text_ok and formatted and button,"receipt, do not repost")
-    print("GUIDE27_VERIFIED 1 blue button / bold italic blockquote / PDF")
+    print("GUIDE27_VERIFIED 1 green button / bold italic blockquote / PDF https://t.me/predict_mrxp/1841")
 
 if __name__=="__main__":
     try:
