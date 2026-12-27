@@ -1,4 +1,5 @@
-// Owner-only reusable link cards. No copying of the original post, no D1 or new scheduler.
+// Owner-only permanent link cards and reusable film routes. Neither stores a recurring job.
+import {filmMain,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
 import {paginate} from "./cinex-manager-ui.ts";
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -7,7 +8,7 @@ type Deps={
  db:DB; channels:()=>Promise<R[]>; lists:(uid:number)=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R; kb:(rows:R[][])=>R;
- preview:(api:Api,s:R)=>Promise<any>; Review:new(message:string)=>Error;
+ preview:(api:Api,s:R)=>Promise<any>; promptFilm:(api:Api,s:R)=>Promise<void>; Review:new(message:string)=>Error;
 };
 const uuid=(v:unknown)=>/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(String(v));
 const chatId=(v:unknown)=>/^-100[0-9]{6,}$/.test(String(v))&&Number.isSafeInteger(Number(v));
@@ -16,6 +17,20 @@ const validHandle=(v:unknown)=>/^[a-zA-Z][a-zA-Z0-9_]{3,31}$/.test(String(v));
 const cut=(v:unknown,n:number)=>[...String(v??"")].slice(0,n).join("");
 const eq=(a:unknown,b:unknown)=>String(a)===String(b);
 const key=(uid:number,id="")=>"relay_card_v1:"+uid+":"+id;
+// A dynamic relay stores routing only. Never hydrate a draft from a prior film or job.
+const dynamicKey=(uid:number,id="")=>"relay_dynamic_v1:"+uid+":"+id;
+function dynamicList(c:R){
+ return {film_relay:true,film_main:c.film_main,owner_id:c.owner_id,name:"Relais dynamique · "+c.name,
+  mode:"smart",hours:null,targets:[...c.targets],clean:false,style:false,silent:false};
+}
+function dynamicRecord(value:unknown,uid:number,id?:string):R|null{
+ let c:R;
+ try{c=JSON.parse(String(value));}catch{return null;}
+ if(!c||c.type!=="film_dynamic"||!uuid(c.id)||id&&id!==c.id||!eq(c.owner_id,uid)||!chatId(c.film_main)||
+    typeof c.name!=="string"||!c.name.trim()||c.name.length>40||!Array.isArray(c.targets)||!c.targets.length||
+    c.targets.length>100||!c.targets.every(chatId)||new Set(c.targets.map(String)).size!==c.targets.length)return null;
+ return {type:"film_dynamic",id:c.id,owner_id:uid,name:c.name,film_main:String(c.film_main),targets:c.targets.map(String)};
+}
 const exactTargets=(a:unknown,b:unknown)=>Array.isArray(a)&&Array.isArray(b)&&JSON.stringify(a.map(String).sort())===JSON.stringify(b.map(String).sort());
 
 export function parseRelayLink(raw:unknown):R|null{
@@ -92,16 +107,54 @@ export function createRelayEngine(d:Deps){
   page=Math.max(0,Math.min(100000,Math.trunc(page)||0));const size=10;
   const rows=await db("settings",{key:"like."+key(uid)+"*",order:"key.asc",offset:page*size,limit:size+1});
   const cards=rows.slice(0,size).map(r=>{try{return JSON.parse(r.value);}catch{return null;}}).filter(c=>validRelayCard(c,uid));
-  await say(api,uid,"🔗 Mes relais — page "+(page+1)+"\nFiches réutilisables : affiche + description + bouton vers le message original. Aucune diffusion automatique lors de la sauvegarde.",kb([
-   [btn("➕ Nouveau relais","pub:relay:new")],...cards.map(c=>[btn(cut(c.name,44),"pub:relay:card:"+c.id)]),
+  await say(api,uid,"🔗 Mes relais\n\n📌 Permanent\nRéutilise la même affiche et le même lien.\n\n🎬 Dynamique\nGarde les canaux et ajoute un nouveau film à chaque fois.\n\n📌 Fiches permanentes · page "+(page+1),kb([
+   [btn("➕ Nouveau relais permanent","pub:relay:new")],[btn("🎬 Relais dynamiques","pub:relay:dynamic:0")],...cards.map(c=>[btn(cut(c.name,44),"pub:relay:card:"+c.id)]),
    [...(page>0?[btn("◀","pub:relay:home:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:relay:home:"+(page+1))]:[])],[btn("Campagnes","pub:campaigns:0"),btn("Accueil","pub:menu")]
   ]));
+ }
+ async function dynamicLibrary(api:Api,uid:number,page:number){
+  const size=9;
+  page=Math.min(100000,Math.max(0,Math.trunc(page)||0));
+  const rows=await db("settings",{key:"like."+dynamicKey(uid)+"*",order:"key.asc",offset:page*size,limit:size+1});
+  const profiles=rows.slice(0,size).flatMap(r=>{
+   const c=dynamicRecord(r.value,uid);
+   return c&&dynamicKey(uid,c.id)===r.key?[[btn("🎬 "+c.name,"pub:relay:profile:"+c.id)]]:[];
+  });
+  await say(api,uid,"🎬 Relais dynamiques · Films\n\nEnregistre une fois tes canaux. Pour chaque film, envoie une nouvelle affiche avec sa description, puis le fichier. Chaque film aura sa propre fiche sur @mrxpronosfr.\n\n"+
+   (profiles.length?"Choisis un relais pour ajouter un film.":"Aucun relais dynamique sur cette page."),kb([
+   [btn("➕ Créer un relais dynamique","pub:relay:dynamicnew")],...profiles,
+   [...(page?[btn("◀","pub:relay:dynamic:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:relay:dynamic:"+(page+1))]:[])],
+   [btn("Film unique sans enregistrer les canaux","pub:filmrelay")],[back()]
+  ]));
+ }
+ async function readDynamic(uid:number,id:string){
+  const row=(await db("settings",{key:"eq."+dynamicKey(uid,id),limit:1}))[0];
+  return dynamicRecord(row?.value,uid,id);
+ }
+ async function dynamicDetail(api:Api,uid:number,c:R,inventory:R[]){
+  const ready=validFilmRelay(dynamicList(c),inventory,uid);
+  const names=inventory.filter(x=>filmDestination(x)&&c.targets.includes(String(x.chat_id))).map(x=>cut(x.title,32));
+  await say(api,uid,"🎬 "+c.name+" · Relais dynamique\n\nCanaux enregistrés ("+c.targets.length+")\n"+names.slice(0,25).join(", ")+(names.length>25?" …":"")+
+   "\n\nChaque film passe par @mrxpronosfr puis @CineRadarFr_Bot.\n"+
+   (ready?"Nouveau film ouvre un brouillon vide. Rien ne part sans ta confirmation.":"La sélection a changé. Recrée le relais avec les canaux disponibles."),kb([
+    ready?[btn("🎬 Nouveau film","pub:relay:movie:"+c.id)]:[btn("➕ Créer un relais dynamique","pub:relay:dynamicnew")],
+    [btn("Mes relais dynamiques","pub:relay:dynamic:0")],[back()]
+   ]));
+ }
+ async function saveDynamic(api:Api,s:R,inventory:R[]){
+  const uid=s.owner_id,p=s.payload,c=dynamicRecord(JSON.stringify({...p.card,targets:p.targets}),uid);
+  if(!c||!validFilmRelay(dynamicList(c),inventory,uid))return reject("Sélection invalide. Vérifie les canaux du relais dynamique.");
+  await db("settings",{on_conflict:"key"},"POST",{key:dynamicKey(uid,c.id),value:JSON.stringify(c)},"resolution=ignore-duplicates,return=representation");
+  const saved=await readDynamic(uid,c.id);
+  if(!saved||JSON.stringify(saved)!==JSON.stringify(c))return reject("Enregistrement non confirmé. Ta sélection est conservée.");
+  await next(s,"idle",{});
+  await dynamicDetail(api,uid,saved,inventory);
  }
  async function photo(api:Api,uid:number,c:R){
   await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,caption_entities:relayCaptionEntities(c.caption,c.caption_entities),reply_markup:{inline_keyboard:[[relayButton(c)]]}});
  }
  async function detail(api:Api,uid:number,c:R){
-  await say(api,uid,"🔗 "+c.name+"\nSource : "+c.source.title+"\n"+relaySourceUrl(c.source)+"\nBouton : "+c.button+"\n"+(c.source.username?"Lien public.":"Lien privé : réservé aux membres du canal source.")+"\n"+(c.source.proof==="link"?"Lien fourni par toi ; Telegram ne permet pas au bot de lire arbitrairement le message.":"Référence issue d’un message transféré.")+"\nFiche sauvegardée, réutilisable à tout moment.",kb([[btn("👁 Aperçu privé","pub:relay:see:"+c.id)],[btn("📤 Diffuser / programmer","pub:relay:use:"+c.id)],[btn("Dupliquer et modifier","pub:relay:clone:"+c.id)],[back()]]));
+  await say(api,uid,"🔗 "+c.name+"\nSource : "+c.source.title+"\n"+relaySourceUrl(c.source)+"\nBouton : "+c.button+"\n"+(c.source.username?"Lien public.":"Lien privé : réservé aux membres du canal source.")+"\n"+(c.source.proof==="link"?"Lien fourni par toi ; Telegram ne permet pas au bot de lire arbitrairement le message.":"Référence issue d’un message transféré.")+"\nRelais permanent enregistré. Tu peux réutiliser cette fiche à tout moment.",kb([[btn("👁 Aperçu privé","pub:relay:see:"+c.id)],[btn("📤 Diffuser / programmer","pub:relay:use:"+c.id)],[btn("Dupliquer et modifier","pub:relay:clone:"+c.id)],[back()]]));
  }
  async function sources(api:Api,s:R,page=0){
   const p=paginate(relayEligible(await channels()),page,10);
@@ -120,17 +173,21 @@ export function createRelayEngine(d:Deps){
   s=await next(s,"relay_button",{...p,card:{...p.card,source}});await resume(api,s);
  }
  async function targets(api:Api,s:R,page=0){
-  const c=s.payload.card,all=relayEligible(await channels(),c.source.chat_id),p=paginate(all,page,10),selected=s.payload.targets||[];
-  await say(api,s.owner_id,"Destinations de « "+c.name+" » — "+selected.length+" sélectionnée(s)\nLe canal source, les vidéothèques et les canaux protégés sont exclus. Vérifie les destinataires avant d’autoriser une diffusion.",kb([
+  const c=s.payload.card,dynamic=s.state==="relay_dynamic_targets",inventory=await channels();
+  const all=dynamic?inventory.filter(filmDestination):relayEligible(inventory,c.source.chat_id),p=paginate(all,page,10),selected=s.payload.targets||[];
+  await say(api,s.owner_id,dynamic?"🎬 "+c.name+" · "+selected.length+(selected.length===1?" canal sélectionné":" canaux sélectionnés")+"\nChoisis où relayer les prochains films. Enregistrer les canaux ne publie rien.":"Destinations de « "+c.name+" » — "+selected.length+" sélectionnée(s)\nLe canal source, les vidéothèques et les canaux protégés sont exclus. Vérifie les destinataires avant d’autoriser une diffusion.",kb([
    ...p.rows.map(x=>[btn((selected.includes(String(x.chat_id))?"✅ ":"☐ ")+cut(x.title,42),action(s,"toggle",String(x.chat_id)+","+p.page))]),
    [...(p.page>0?[btn("◀",action(s,"targets",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"targets",String(p.page+1)))]:[])],
-   [btn("Tous les canaux éligibles",action(s,"all")),btn("Vider",action(s,"none"))],[btn("Valider la sélection",action(s,"done"))],[cancel()]
+   [btn("Tous les canaux éligibles",action(s,"all")),btn("Vider",action(s,"none"))],[btn(dynamic?"💾 Enregistrer le relais":"Valider la sélection",action(s,"done"))],[cancel()]
   ]));
  }
  async function resume(api:Api,s:R){
   const c=s.payload.card||{},uid=s.owner_id;
   if(s.state==="relay_source"){await sources(api,s);return;}
-  if(s.state==="relay_targets"){await targets(api,s);return;}
+  if(s.state==="relay_dynamic_name"){
+   await say(api,uid,"🎬 Nouveau relais dynamique\nDonne un nom à ce groupe de canaux, par exemple « Films VF ». 40 caractères maximum.",kb([[cancel()]]));return;
+  }
+  if(s.state==="relay_targets"||s.state==="relay_dynamic_targets"){await targets(api,s);return;}
   if(s.state==="relay_review"){
    await say(api,uid,"✅ Fiche prête : "+c.name+"\n"+relaySourceUrl(c.source)+"\nBouton : "+c.button+"\nEnregistre-la pour la réutiliser. Aucun envoi public.",kb([[btn("👁 Aperçu privé",action(s,"preview"))],[btn("✅ Enregistrer la fiche",action(s,"save"))],[cancel()]]));return;
   }
@@ -143,6 +200,27 @@ export function createRelayEngine(d:Deps){
   if(raw==="pub:keepdraft"&&active){await resume(api,s!);return true;}
   if(active&&(raw==="pub:cancel"||!raw&&["/annuler","❌ Annuler","/annuler_archivage"].includes(cmd))){
    await say(api,uid,"Abandonner cette préparation ? Une fiche déjà enregistrée restera disponible.",kb([[btn("Confirmer l’abandon",action(s!,"discard")),btn("Conserver","pub:keepdraft")]]));return true;
+  }
+  const dynamicPage=raw.match(/^pub:relay:dynamic:(\d+)$/);
+  if(dynamicPage){await dynamicLibrary(api,uid,Number(dynamicPage[1]));return true;}
+  if(raw==="pub:relay:dynamicnew"){
+   idle(s);
+   const hubs=(await channels()).filter(filmMain);
+   if(hubs.length!==1)return reject("Canal principal @mrxpronosfr non confirmé.");
+   s=await begin(uid,"relay_dynamic_name",{card:{type:"film_dynamic",owner_id:uid,id:crypto.randomUUID(),film_main:String(hubs[0].chat_id)}});
+   await resume(api,s);return true;
+  }
+  const dynamicOpen=raw.match(/^pub:relay:(profile|movie):([a-f0-9-]{36})$/);
+  if(dynamicOpen&&uuid(dynamicOpen[2])){
+   const c=await readDynamic(uid,dynamicOpen[2]);
+   if(!c)return reject("Relais dynamique indisponible.");
+   const inventory=await channels();
+   if(dynamicOpen[1]==="profile"){await dynamicDetail(api,uid,c,inventory);return true;}
+   idle(s);
+   const list=dynamicList(c);
+   if(!validFilmRelay(list,inventory,uid))return reject("Canaux du relais modifiés. Vérifie les destinations.");
+   s=await begin(uid,"collect",{list,items:[]});
+   await d.promptFilm(api,s);return true;
   }
   const homeMatch=raw.match(/^pub:relay:home:(\d+)$/);
   if(homeMatch){await library(api,uid,Number(homeMatch[1]));return true;}
@@ -175,16 +253,18 @@ export function createRelayEngine(d:Deps){
     if(written.length>1)reject("Sauvegarde incohérente.");
     await next(s!,"idle",{});await detail(api,uid,stored!);return true;
    }
-   if(s!.state==="relay_targets"){
-    const eligible=relayEligible(await channels(),c.source.chat_id).map(x=>String(x.chat_id));
+   if(s!.state==="relay_targets"||s!.state==="relay_dynamic_targets"){
+    const dynamic=s!.state==="relay_dynamic_targets",inventory=await channels();
+    const eligible=(dynamic?inventory.filter(filmDestination):relayEligible(inventory,c.source.chat_id)).map(x=>String(x.chat_id));
     if(op==="targets"){await targets(api,s!,Number(v)||0);return true;}
     if(["toggle","all","none"].includes(op)){
      let ids=(p.targets||[]).filter((x:string)=>eligible.includes(x)),page=0;
      if(op==="toggle"){const [id,pg]=v.split(",");if(!eligible.includes(id))reject("Canal non autorisé.");ids=ids.includes(id)?ids.filter((x:string)=>x!==id):[...ids,id];page=Number(pg)||0;}
      if(op==="all")ids=eligible;if(op==="none")ids=[];
      if(ids.length>100)reject("Maximum 100 canaux par diffusion.");
-     s=await next(s!,"relay_targets",{...p,targets:ids});await targets(api,s,page);return true;
+     s=await next(s!,s!.state,{...p,targets:ids});await targets(api,s,page);return true;
     }
+    if(op==="done"&&dynamic){await saveDynamic(api,s!,inventory);return true;}
     if(op==="done"){
      const selected=p.targets||[];
      if(!validRelayCard(c,uid)||!selected.length||selected.length>100||new Set(selected).size!==selected.length||selected.some((x:string)=>!eligible.includes(x)))reject("Sélection invalide ou devenue indisponible.");
@@ -206,6 +286,10 @@ export function createRelayEngine(d:Deps){
   if(!active||raw)return false;
   if(cmd.startsWith("/")&&!m.forward_origin)return false;
   const p=s!.payload,c=p.card,txt=String(m.text||"").trim();
+  if(s!.state==="relay_dynamic_name"){
+   if(!txt||txt.length>40||/[\r\n]/.test(txt))return reject("Choisis un nom de 1 à 40 caractères sur une ligne.");
+   s=await next(s!,"relay_dynamic_targets",{card:{...c,name:txt},targets:[]});await targets(api,s);return true;
+  }
   if(s!.state==="relay_source"||s!.state==="relay_link"){await acceptSource(api,s!,m);return true;}
   if(s!.state==="relay_button"||s!.state==="relay_caption"||s!.state==="relay_name"){
    const field=s!.state==="relay_button"?"button":s!.state==="relay_caption"?"caption":"name",limit=field==="caption"?1024:60;
