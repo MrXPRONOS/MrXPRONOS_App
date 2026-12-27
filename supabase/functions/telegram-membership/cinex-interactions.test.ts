@@ -166,6 +166,58 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   eq(messages.at(-1)!.text.includes("@mrxpronosfr"),true);eq(messages.at(-1)!.text.includes("@CineRadarFr_Bot"),true);
   await click(":draftdest");await click(":draftdestcancel");eq(row.state,"preview");
   eq(row.payload.list.film_relay,true);eq(row.payload.items.length,2);
+  await handlePublish(cb("pub:cancel"),api);await click(":discard");eq(row.state,"idle");
+
+  // A reusable route remembers the destinations, never the prior poster, video or schedule.
+  const fixedBefore=cards.get(cardKeys[0]);
+  await handlePublish(msg("/relais"),api);
+  eq(messages.at(-1)!.text.includes("Permanent"),true);
+  await click(":dynamic:0");await click(":dynamicnew");eq(row.state,"relay_dynamic_name");
+  await handlePublish(msg("Séances VF"),api);eq(row.state,"relay_dynamic_targets");
+  await handlePublish(cb("pub:keepdraft"),api);
+  const dynamicTarget=inventory[1].chat_id;
+  const forbidden=[privateId,"-1003333333333","-1004444444444"];
+  await click(":all");
+  eq(row.payload.targets.some((x:string)=>forbidden.includes(x)),false);
+  await click(":none");await click(":toggle:"+dynamicTarget+",0");
+  const done=messages.at(-1)!.reply_markup.inline_keyboard.flat().find((b:R)=>b.callback_data.endsWith(":done")).callback_data;
+  await click(":done");eq(row.state,"idle");eq(jobs.length,initialJobs);
+  const savedRoutes=()=>[...cards].filter(([k])=>k.startsWith("relay_dynamic_v1:"));
+  eq(savedRoutes().length,1);
+  const savedRoute=JSON.parse(savedRoutes()[0][1]);
+  eq(Object.keys(savedRoute).sort(),["film_main","id","name","owner_id","targets","type"]);
+  eq(savedRoute.targets,[dynamicTarget]);eq(savedRoute.name,"Séances VF");
+  await handlePublish(cb(done),api);eq(savedRoutes().length,1);
+  const newMovie="pub:relay:movie:"+savedRoute.id;
+  const openFilm=async()=>{
+   await handlePublish(msg("/relais_dynamique"),api);
+   await click(":profile:"+savedRoute.id);await click(":movie:"+savedRoute.id);
+   eq(row!.state,"collect");eq(row!.payload.items,[]);eq(row!.payload.run_at,undefined);
+   eq(row!.payload.list.film_relay,true);eq(row!.payload.list.targets,[dynamicTarget]);
+   eq(row!.payload.list.film_main,"-1003333333333");eq(row!.payload.list.id,undefined);
+  };
+  await openFilm();
+  const firstNonce=row.nonce;
+  await handlePublish(dm({message_id:701,photo:[{file_id:"posterA",file_unique_id:"A"}],caption:"Film A"}),api);
+  let blocked=false;try{await handlePublish(cb(newMovie),api);}catch{blocked=true;}
+  eq(blocked,true);eq(row.payload.items.length,1);eq(row.nonce,firstNonce);
+  await handlePublish(dm({message_id:702,video:{file_id:"fileA",file_unique_id:"videoA"}}),api);
+  await click(":finish");eq(row.state,"preview");eq(row.payload.items.length,2);
+  await handlePublish(cb("pub:cancel"),api);await click(":discard");
+  await openFilm();eq(row.nonce===firstNonce,false);
+  await handlePublish(dm({message_id:703,photo:[{file_id:"posterB",file_unique_id:"B"}],caption:"Film B"}),api);
+  await handlePublish(dm({message_id:704,document:{file_id:"fileB",file_unique_id:"videoB",file_name:"b.mkv"}}),api);
+  await click(":finish");eq(row.payload.items.map((i:R)=>i.id),[703,704]);eq(jobs.length,initialJobs);
+  await handlePublish(cb("pub:cancel"),api);await click(":discard");
+  const oldHandle=inventory[1].username;inventory[1].username="fastdealexchange";
+  blocked=false;try{await handlePublish(cb(newMovie),api);}catch{blocked=true;}
+  eq(blocked,true);eq(row.state,"idle");inventory[1].username=oldHandle;
+  eq(cards.get(cardKeys[0]),fixedBefore);eq(cards.get(campaign[0]),campaign[1]);
+  eq(savedRoutes().length,1);eq(jobs.length,initialJobs);
+  await handlePublish(msg("/relais"),api);await click(":card:"+card.id);
+  eq(messages.at(-1)!.text.includes("https://t.me/films0/45"),true);
+  await click(":home:0");await click(":new");eq(row.state,"relay_source");
+  await handlePublish(cb("pub:cancel"),api);await click(":discard");eq(row.state,"idle");
   inventory.splice(-2);
 
   // Race between initial check and begin(): active row must not be replaced.
