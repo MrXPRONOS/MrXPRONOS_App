@@ -1,4 +1,4 @@
-name: Business 2027 - Réserver Fast Deal aux actualités crypto et retirer uniquement le relais 293
+name: Business 2027 - Rapprocher les reçus Yas et contrôler la liste hors Fast Deal
 on:
   push:
     branches: ['campaign/business-2027-live-20261227']
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   guide:
-    if: github.event.before == 'f62688384bd2d3e71eabb71cc9fb46983c2693f3' && github.run_attempt == '1'
+    if: github.event.before == '2b2dff9f5380c935208c7f0857da6eca586def92' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
@@ -30,8 +30,8 @@ jobs:
           test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
           python3 -m pip install --disable-pip-version-check 'requests==2.32.5'
           python3 -c 'from preview_business import preflight; preflight()'
-      - name: Réserver Fast Deal aux actualités crypto et retirer uniquement le relais 293
+      - name: Rapprocher les reçus Yas et contrôler la liste hors Fast Deal
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: python3 campaigns/business-2027-test/protect.py 
+        run: python3 campaigns/business-2027-test/yas_check.py 
