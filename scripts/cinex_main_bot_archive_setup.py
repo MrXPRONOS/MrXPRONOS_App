@@ -1,4 +1,5 @@
 """Production setup: extend only the verified principal bot's existing webhook."""
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -102,13 +103,14 @@ def main():
     confirmed=call(token,"getMyCommands",{"scope":scope}) or []
     if not {c["command"] for c in COMMANDS}.issubset({c["command"] for c in confirmed}):
         raise RuntimeError("Menu propriétaire non confirmé")
-    # Verify the authenticated path without requesting a private film.
-    click = post(URL, {"cinex_film_click_setup_v1":True},
-                 {"X-Telegram-Bot-Api-Secret-Token":secret}, timeout=90)
-    if click.get("ok") is not True or click.get("ready") is not True:
-        raise RuntimeError("Liaison de téléchargement non confirmée")
-    summary = click.get("summary") or {}
-    print("CINEX_DIRECT_READY", json.dumps({k:int(summary.get(k,0)) for k in ("candidates","updated","skipped","unconfirmed")}))
+    if datetime.now(timezone.utc).date().isoformat() == "2026-12-27":
+        # The server limits this rollout to the original confirmed dynamic cards.
+        setup = post(URL, {"cinex_film_links_setup_v2":True},
+                     {"X-Telegram-Bot-Api-Secret-Token":secret}, timeout=120)
+        if setup.get("ok") is not True or "summary" not in setup:
+            raise RuntimeError("Mise à jour des boutons non confirmée")
+        if setup["summary"] is not None:
+            print("CINEX_FILM_LINKS", json.dumps({k:int(setup["summary"][k]) for k in ("mains","relays","skipped","unconfirmed")}))
     print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True,"publish_ready":report.get("publish_ready"),"publish_channels":report.get("publish_channel_count"),"publish_archives":report.get("publish_archive_count"),"radar_stock_ready":report.get("radar_stock_ready"),"scheduler_configured":report.get("scheduler_configured")},ensure_ascii=False))
 if __name__=="__main__":
     main()

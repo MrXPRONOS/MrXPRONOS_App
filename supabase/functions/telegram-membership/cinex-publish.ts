@@ -5,14 +5,13 @@ import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, se
 import { bundleManifest,registryManifestMatches,historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 import { createRelayEngine, validRelayItem, relaySourceMatches, relayCaptionEntities } from "./cinex-relay.ts";
-import { filmDownloadButtons,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
+import { FILM_FOLDER as FOLDER,filmDownloadButtons,filmViewButtons,filmLabel,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
 const URL=Deno.env.get("SUPABASE_URL")||"";
 const KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
 const BOT=8586885516;
-const FOLDER="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
 const STOCK_HASH="57b1f0a97d7db124ab9f72f470f7d63b92960e06b876397795e5780f5c5cc2b8";
 const TABLES=new Set(["channels","lists","sessions","jobs","receipts","expiry","settings","events","drafts","list_backups"]);
 const now=()=>new Date().toISOString();
@@ -83,9 +82,6 @@ async function change(s:R,state:string,payload:R,renew=false){
  return r[0];
 }
 async function channels(){return db("channels",{order:"title.asc"});}
-export async function filmPostReceipts(chat:string,message:number){
- return db("receipts",{chat_id:"eq."+chat,message_id:"eq."+message,stage:"eq.confirmed",item_key:"like.g*:main",limit:2});
-}
 const PROFILE_PREFIX="channel_profile:";
 async function readChannelProfile(uid:number,chat:string){
  const r=(await db("settings",{key:"eq."+PROFILE_PREFIX+chat,limit:1}))[0];if(!r)return {};
@@ -246,7 +242,7 @@ const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
 async function promptFilm(api:Api,s:R){
  const l=s.payload.list,n=l.targets.length;
- await say(api,s.owner_id,"🎬 "+l.name+" · "+n+(n===1?" canal":" canaux")+"\nEnvoie l’affiche avec sa description, puis la vidéo ou le fichier du film.\n\n🎬 Voir le film → la fiche sur @mrxpronosfr\n⬇️ Télécharger le film → @CineRadarFr_Bot\n\nLes fichiers restent dans le stock privé. Vérifie l’aperçu avant de confirmer.",kb([
+ await say(api,s.owner_id,"🎬 "+l.name+" · "+n+(n===1?" canal":" canaux")+"\nEnvoie l’affiche avec sa description, puis la vidéo ou le fichier du film.\n\n🎬 Voir le film → la fiche sur @mrxpronosfr\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n\nLes fichiers restent dans le stock privé. Vérifie l’aperçu avant de confirmer.",kb([
   [btn("Vérifier le relais",action(s,"finish"))],[btn("Annuler","pub:cancel")]
  ]));
 }
@@ -315,7 +311,7 @@ async function draftDestinationInventory(s:R){
 async function draftTargets(api:Api,s:R,page=0){
  const rows=await draftDestinationInventory(s),p=paginate(rows,page,10),selected=new Set((s.payload.target_edit||[]).map(String));
  const prompt=s.payload.list.film_relay?
-  "🎬 Relais dynamique · "+selected.size+" sélectionné(s) · page "+(p.page+1)+"/"+p.pages+"\nChoisis les canaux qui afficheront « Voir le film ».\nLa fiche sur @mrxpronosfr proposera « Télécharger le film » via @CineRadarFr_Bot.":
+  "🎬 Relais dynamique · "+selected.size+" sélectionné(s) · page "+(p.page+1)+"/"+p.pages+"\nChoisis les canaux qui afficheront « Voir le film ».\nLa fiche sur @mrxpronosfr proposera « Télécharger le film » via @CineRadarFr_Bot.\n📁 Rejoindre le dossier figurera sous les deux affiches.":
   "Destinataires de CE lot : "+selected.size+" · page "+(p.page+1)+"/"+p.pages+"\nLa liste enregistrée ne sera pas modifiée.";
  await say(api,s.owner_id,prompt,kb([...p.rows.map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"drafttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"draftpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"draftpage",String(p.page+1)))]:[])],[btn("Valider",action(s,"draftdestok")),btn("Annuler",action(s,"draftdestcancel"))]].filter(row=>row.length)));
 }
@@ -660,7 +656,7 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
  }
  verifyMessage(m,i,chat,markup,profile||j.config);
  const copy=publicCopyProof(j,chat,key,i,m,markup),campaignExpiry=campaignCopyExpiryProof(j,chat,key,m,copy);
- const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url).filter(Boolean),...(j.config.film_relay&&/^g\d+:main$/.test(key)&&markup?.inline_keyboard?.[0]?.[0]?.callback_data?{film_click:1}:{}),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{}),...campaignExpiry}});
+ const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url).filter(Boolean),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{}),...campaignExpiry}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
  await new Promise(resolve=>setTimeout(resolve,1100));
  return r[0];
@@ -1172,7 +1168,7 @@ async function preview(api:Api,s:R){
   const names=inventory.filter(c=>l.targets.map(String).includes(String(c.chat_id))).map(c=>shorten(c.title,30));
   const groups=smartGroups(items);
   await say(api,s.owner_id,"🎬 "+l.name+"\n"+groups.length+(groups.length===1?" affiche":" affiches")+" · "+groups.reduce((n,g)=>n+g.videos.length,0)+" fichier(s) en stock privé\n"+
-   "Canaux sélectionnés ("+names.length+")\n"+names.join(", ")+"\n\n🎬 Voir le film → la fiche sur @mrxpronosfr\n⬇️ Télécharger le film → @CineRadarFr_Bot\n"+
+   "Canaux sélectionnés ("+names.length+")\n"+names.join(", ")+"\n\n🎬 Voir le film → la fiche sur @mrxpronosfr\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n"+
    (s.payload.run_at?"Envoi prévu le "+s.payload.run_at+"\n":"")+"Confirmer atteste tes droits de diffusion.",kb([
     [btn("👁 Examiner les contenus",action(s,"inspect","0"))],[btn("Modifier les canaux",action(s,"draftdest"))],
     [btn(s.payload.run_at?"✅ Confirmer la programmation":"✅ Publier le relais",action(s,"quickconfirm"))],
@@ -1942,13 +1938,17 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  return false;
 }
 
-// Bounded upgrade for existing main-channel cards. No caller-supplied destinations,
-// URLs, media or message IDs. Only the keyboard on a confirmed film post can change.
+// Update only the keyboards of this rollout's confirmed posts. No chat, file,
+// URL or message number comes from the setup request.
+function rolloutPost(r:R){
+ const date=r?.proof?.date;
+ return Number.isSafeInteger(date)&&date*1000>=Date.parse("2026-12-27T00:00:00Z")&&
+  date*1000<Date.parse("2026-12-27T17:50:00Z")&&!r.proof.withdrawn_at;
+}
 export function existingFilmPlan(r:R,j:R,proofs:R[],hub:string,stock:string,ownerId:number,registry:R|undefined){
  const m=/^g(\d+):main$/.exec(String(r.item_key)),url=r.proof?.urls?.[0];
- if(!m||!registry||!verifiedFilmPost(r,hub,r.message_id,registry.token)||!Number.isSafeInteger(r.message_id)||r.message_id<=0||
-    !Number.isSafeInteger(r.proof.date)||r.proof.date*1000<Date.parse("2026-12-27T00:00:00Z")||
-    r.proof.date*1000>=Date.parse("2026-12-27T17:35:00Z")||r.proof.film_click||
+ if(!m||!registry||!verifiedFilmPost(r,hub,r.message_id,registry.token)||!rolloutPost(r)||
+    r.proof.film_click!==1||r.proof.film_links||r.proof.urls.length!==1||
     !j||!eq(j.id,r.job_id)||!eq(j.owner_id,ownerId)||!["complete","partial"].includes(j.state)||
     j.config?.film_relay!==true||j.config.bundle_v2!==true||j.config.mode!=="smart"||
     !eq(j.config.film_main,hub)||!eq(j.config.archive_chat,stock)||eq(hub,stock))return null;
@@ -1956,44 +1956,73 @@ export function existingFilmPlan(r:R,j:R,proofs:R[],hub:string,stock:string,owne
  if(!g||g.poster.unique!==r.proof.unique)return null;
  const {cover,records}=verifiedBundleRecords(g,proofs.filter(p=>eq(p.job_id,j.id)&&!p.proof?.withdrawn_at),"g"+m[1]+":",stock);
  if(registry.source_key!==stock+":"+cover.message_id||!registryManifestMatches(registry,JSON.stringify(bundleManifest(records))))return null;
- const label=g.videos.some((v:R)=>/^S\d+E\d+$/i.test(v.verified_label||""))?"la série":"le film";
- return {chat_id:hub,message_id:r.message_id,reply_markup:kb(filmDownloadButtons(url,label))};
+ return {chat_id:hub,message_id:r.message_id,reply_markup:kb(filmDownloadButtons(url,filmLabel(g)))};
+}
+export function existingRelayPlan(r:R,main:R,j:R,dest:R){
+ const p=r.proof,copy=p?.public_copy,m=/^g(\d+):main$/.exec(String(main.item_key));
+ if(!m||!dest||!filmDestination(dest)||!eq(dest.chat_id,r.chat_id)||!rolloutPost(r)||
+    !j.config?.film_relay||!eq(j.id,main.job_id)||!eq(j.id,r.job_id)||!eq(main.chat_id,j.config.film_main)||
+    !verifiedFilmPost(main,j.config.film_main,main.message_id)||!Array.isArray(j.config.targets)||
+    !j.config.targets.map(String).includes(String(r.chat_id))||eq(r.chat_id,main.chat_id)||eq(r.chat_id,j.config.archive_chat)||
+    r.stage!=="confirmed"||r.item_key!=="g"+m[1]+":poster"||!Number.isSafeInteger(r.message_id)||r.message_id<=0||
+    p.film_links||p.unique!==main.proof.unique||copy?.version!==1||copy.kind!=="poster"||copy.unique!==p.unique||
+    copy.created_at!==p.date||!Array.isArray(p.urls)||p.urls.length!==1)return null;
+ const g=smartGroups(j.items)[Number(m[1])];
+ if(!g||g.poster.unique!==p.unique)return null;
+ const buttons=filmViewButtons(main.message_id,filmLabel(g));
+ if(p.urls[0]!==buttons[0][0].url||!verifiedUrlButtons(kb([buttons[0]]),{inline_keyboard:copy.buttons}))return null;
+ return {chat_id:String(r.chat_id),message_id:r.message_id,reply_markup:kb(buttons)};
 }
 
 export async function upgradeFilmButtons(api:Api){
- const totals={candidates:0,updated:0,skipped:0,unconfirmed:0};
- const ownerId=Number(await setting("manager_owner_id"));
- const hubs=(await channels()).filter(filmMain);
+ const totals={mains:0,relays:0,skipped:0,unconfirmed:0};
+ const ownerId=Number(await setting("manager_owner_id")),inventory=await channels(),hubs=inventory.filter(filmMain);
  if(!await owner(api,ownerId)||hubs.length!==1)throw new Review("Canal ou propriétaire indisponible.");
  const hub=String(hubs[0].chat_id),live=await checkChannel(api,hubs[0],"distribution");
  if(String(live.username||"").toLowerCase()!=="mrxpronosfr"||!eq(live.id,hub))throw new Review("Canal principal non confirmé.");
  const rows=await db("receipts",{chat_id:"eq."+hub,stage:"eq.confirmed",item_key:"like.g*:main",order:"message_id.desc",limit:100});
- const candidates=rows.filter(r=>!r.proof?.film_click&&!r.proof?.withdrawn_at&&r.proof?.date*1000>=Date.parse("2026-12-27T00:00:00Z")&&r.proof?.date*1000<Date.parse("2026-12-27T17:35:00Z"));
- totals.candidates=candidates.length;
+ const candidates=rows.filter(r=>rolloutPost(r)&&r.proof.film_click===1&&!r.proof.film_links);
  if(!candidates.length)return totals;
- if(candidates.length>10)throw new Review("Lot à vérifier.");
+ if(candidates.length>2)throw new Review("Lot à vérifier.");
  const stock=String(await radarStock(api));
+ const apply=async(r:R,plan:R)=>{
+  const match={job_id:"eq."+r.job_id,item_key:"eq."+r.item_key,chat_id:"eq."+r.chat_id,message_id:"eq."+r.message_id,stage:"eq.confirmed"};
+  const reserved=await db("receipts",{...match,"proof->>film_links":"is.null","proof->>withdrawn_at":"is.null","proof->>unique":"eq."+r.proof.unique},"PATCH",{proof:{...r.proof,film_links:"updating"}});
+  if(reserved.length!==1)throw new Review("Reçu modifié.");
+  const changed=await api("editMessageReplyMarkup",plan);
+  if(!eq(changed?.chat?.id,r.chat_id)||changed.message_id!==r.message_id||!posterMatches(changed,r.proof.unique)||
+     !verifiedUrlButtons(plan.reply_markup,changed.reply_markup))throw new Review("Boutons non confirmés.");
+  const buttons=plan.reply_markup.inline_keyboard;
+  const proof={...r.proof,film_links:2,urls:buttons.flat().map((b:R)=>b.url)};
+  delete proof.film_click;
+  if(proof.public_copy)proof.public_copy={...proof.public_copy,buttons};
+  const saved=await db("receipts",{...match,"proof->>film_links":"eq.updating"},"PATCH",{proof});
+  if(saved.length!==1)throw new Review("Reçu non confirmé.");
+  await new Promise(resolve=>setTimeout(resolve,1100));
+ };
  for(const r of candidates){
   try{
-   const token=String(r.proof?.urls?.[0]||"").split("?start=ab_")[1];
+   const token=String(r.proof.urls?.[0]||"").split("?start=ab_")[1];
    if(!verifiedFilmPost(r,hub,r.message_id,token)||rows.filter(x=>eq(x.message_id,r.message_id)).length!==1){totals.skipped++;continue;}
-   const [jobs,proofs,registry]=await Promise.all([
+   const [jobs,proofs,registry,relays]=await Promise.all([
     db("jobs",{id:"eq."+r.job_id,owner_id:"eq."+ownerId,limit:1}),
     db("receipts",{job_id:"eq."+r.job_id,chat_id:"eq."+stock,stage:"eq.confirmed",limit:500}),
-    d1("SELECT token,source_key,items_json,rights_attested,status FROM cine_archive_bundles WHERE token=? LIMIT 1",[token])
+    d1("SELECT token,source_key,items_json,rights_attested,status FROM cine_archive_bundles WHERE token=? LIMIT 1",[token]),
+    db("receipts",{job_id:"eq."+r.job_id,chat_id:"neq."+stock,stage:"eq.confirmed",item_key:"eq."+r.item_key.replace(/:main$/,":poster"),limit:101})
    ]);
-   const plan=existingFilmPlan(r,jobs[0],proofs,hub,stock,ownerId,registry[0]);
-   if(!plan){totals.skipped++;continue;}
-   const match={job_id:"eq."+r.job_id,item_key:"eq."+r.item_key,chat_id:"eq."+hub,message_id:"eq."+r.message_id,stage:"eq.confirmed"};
-   const reserved=await db("receipts",{...match,"proof->>film_click":"is.null","proof->>withdrawn_at":"is.null"},"PATCH",{proof:{...r.proof,film_click:"updating"}});
-   if(reserved.length!==1){totals.skipped++;continue;}
-   const changed=await api("editMessageReplyMarkup",plan);
-   if(!eq(changed?.chat?.id,hub)||changed.message_id!==r.message_id||!posterMatches(changed,r.proof.unique)||
-      !verifiedUrlButtons(plan.reply_markup,changed.reply_markup))throw new Review("Boutons non confirmés.");
-   const saved=await db("receipts",{...match,"proof->>film_click":"eq.updating"},"PATCH",{proof:{...r.proof,film_click:1}});
-   if(saved.length!==1)throw new Review("Reçu non confirmé.");
-   totals.updated++;
-   await new Promise(resolve=>setTimeout(resolve,1100));
+   const j=jobs[0],plan=existingFilmPlan(r,j,proofs,hub,stock,ownerId,registry[0]);
+   if(!plan||relays.length>20){totals.skipped++;continue;}
+   await apply(r,plan);totals.mains++;
+   for(const relay of relays){
+    try{
+     const dest=inventory.find(c=>eq(c.chat_id,relay.chat_id));
+     const view=dest&&existingRelayPlan(relay,r,j,dest);
+     if(!view||!dest||relays.filter(x=>eq(x.chat_id,relay.chat_id)).length!==1){totals.skipped++;continue;}
+     const current=await checkChannel(api,dest,"distribution");
+     if(!filmDestination({...dest,username:current.username})){totals.skipped++;continue;}
+     await apply(relay,view);totals.relays++;
+    }catch{totals.unconfirmed++;}
+   }
   }catch{totals.unconfirmed++;}
  }
  return totals;

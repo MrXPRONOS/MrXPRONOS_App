@@ -1,6 +1,5 @@
 import { guarded, TelegramFailure, isOwner } from "./cinex-control.ts";
-import { handleFilmClick,requestRadar } from "./cinex-film-relay.ts";
-import { upgradeFilmButtons,filmPostReceipts,handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
+import { upgradeFilmButtons,handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
 
@@ -112,15 +111,17 @@ serve(async (req) => {
     try { const report = await archivePreflight(telegram); const publication = await publishPreflight(telegram); return json({...report,...publication}, report.ok && publication.publish_ready ? 200 : 503); }
     catch { return json({ ok: false, error: 'archive_preflight_failed' }, 503); }
   }
-  if (update?.cinex_film_click_setup_v1===true) {
+  if (update?.cinex_film_links_setup_v2===true) {
     try {
-      const ready=await requestRadar(TELEGRAM_BOT_TOKEN,{probe:true})==="ready";
-      if(!ready)return json({ok:false},503);
-      const summary=Date.now()<Date.parse("2026-12-28T17:35:00Z")?await upgradeFilmButtons(mediaApi):null;
-      return json({ok:true,ready,summary});
+      const summary=Date.now()<Date.parse("2026-12-28T00:00:00Z")?await upgradeFilmButtons(mediaApi):null;
+      return json({ok:true,summary});
     }catch{return json({ok:false},503);}
   }
-  if (await handleFilmClick(update,telegram,filmPostReceipts,p=>requestRadar(TELEGRAM_BOT_TOKEN,p))) {
+  // A cached keyboard from the previous release must never trigger a background delivery.
+  if (String(update?.callback_query?.data||"").startsWith("cinex:film:")) {
+    await telegram("answerCallbackQuery",{callback_query_id:update.callback_query.id,
+      text:"Rouvre la fiche sur @mrxpronosfr et appuie sur le nouveau bouton de téléchargement.",show_alert:true})
+      .catch(()=>console.warn("cine_old_button_expired"));
     return json({ok:true});
   }
   if (!update?.chat_join_request) {

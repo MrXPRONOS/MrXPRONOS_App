@@ -751,11 +751,11 @@ Deno.test("relay keeps Telegram emphasis and source protections without allowing
   {type:"italic",offset:1,length:2},{type:"bold",offset:14,length:40},{type:"blockquote",offset:12,length:4}]),spans);
 });
 
-import {existingFilmPlan} from "./cinex-publish.ts";
-import {filmDownloadButtons,handleFilmClick,deliverFilmStep,filmCaptionSafe,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
+import {existingFilmPlan,existingRelayPlan} from "./cinex-publish.ts";
+import {filmDownloadButtons,filmViewButtons,filmLabel,verifiedFilmPost,deliverFilmStep,filmCaptionSafe,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
 import {preflightTargets as filmPreflight} from "./cinex-manager-ui.ts";
 
-Deno.test("Relais films: one-click delivery and first-start link on main post only, other channels link to the exact main post",async()=>{
+Deno.test("Relais films: native start on main, exact card on relays, shared folder under both",async()=>{
  type Row=Record<string,any>;
  const stock="-1005555555555",main="-1006666666666",a="-1007777777777",b="-1008888888888";
  const inventory=[{chat_id:main,role:"distribution",username:"MrXPronosFr"},{chat_id:a,role:"distribution",username:"films"},
@@ -801,54 +801,53 @@ Deno.test("Relais films: one-click delivery and first-start link on main post on
  await reject(parts[3],{confirmed:async()=>[{...saved[2],message_id:0}]});
  for(const t of parts.slice(3))await runStep(t);
  for(const ix of [0,5]){
-  const hub=saved[ix+2];eq(hub.buttons,[[{text:"⬇️ Télécharger le film",callback_data:"cinex:film:"+"x".repeat(24),style:"success"}],
-   [{text:"Première visite ? Démarrer CinéRadar",url:bot}]]);
-  eq(hub.proof.urls,[bot]);
+  const folder={text:"📁 Rejoindre le dossier",url:"https://t.me/addlist/ZmW4vfwcrMAwNzJk",style:"primary"};
+  const hub=saved[ix+2];eq(hub.buttons,[[{text:"⬇️ Télécharger le film",url:bot,style:"success"}],[folder]]);
+  eq(hub.proof.urls,[bot,folder.url]);
   for(const r of saved.slice(ix+3,ix+5)){
    eq(r.kind,"poster");eq(r.raw,hub.raw);
-   eq(r.buttons,[[{text:"🎬 Voir le film",url:"https://t.me/mrxpronosfr/"+hub.message_id,style:"success"}]]);
+   eq(r.buttons,[[{text:"🎬 Voir le film",url:"https://t.me/mrxpronosfr/"+hub.message_id,style:"success"}],[folder]]);
   }
  }
  eq(saved.filter(r=>r.kind!=="poster").map(r=>r.chat_id),[stock,stock]);
  eq(saved.some(r=>JSON.stringify(r.buttons||[]).includes("t.me/c/")),false);
 });
 
-Deno.test("A main-channel click binds the signed-in viewer to the unique confirmed post, never to callback-supplied files",async()=>{
- type Row=Record<string,any>;
+Deno.test("CineRadar button matches the stock link and a relay never exposes it, including for series",()=>{
+ const url="https://t.me/CineRadarFr_Bot?start=ab_"+"a".repeat(24);
+ const label=filmLabel({videos:[{verified_label:"S01E01"}]});
+ eq(label,"la série");
+ const a=filmDownloadButtons(url,label),b=filmViewButtons(42,label);
+ eq(a[0][0],{text:"⬇️ Télécharger la série",url,style:"success"});
+ eq(b[0][0],{text:"🎬 Voir la série",url:"https://t.me/mrxpronosfr/42",style:"success"});
+ eq(a[1],b[1]);eq(a.length,2);eq(b.length,2);
+ eq([...a,...b].flat().every(button=>button.url&&!button.callback_data),true);
+ for(const bad of [url+"=",url+"?start=ab_","https://t.me/c/1234567890/2",url.replace("CineRadarFr_Bot","otherbot")])fails(()=>filmDownloadButtons(bad,label));
+ for(const bad of [-1,0,1.01,NaN])fails(()=>filmViewButtons(bad,label));
+});
+Deno.test("relay accepts confirmed legacy and native main receipts but no substituted destination",()=>{
  const token="a".repeat(24),url="https://t.me/CineRadarFr_Bot?start=ab_"+token;
- const chat={type:"channel",id:-1001234567890,username:"MrXpronosFR"},message={chat,message_id:20};
- const cb={id:"id",from:{is_bot:false,id:77},message,data:"cinex:film:"+token};
- const proof={unique:"A",urls:[url]},r={stage:"confirmed",item_key:"g0:main",chat_id:String(chat.id),message_id:20,proof};
- const answers:Row[]=[],requests:Row[]=[];
- const click=(patch:Row={},rows:Row[]=[r],result="queued")=>handleFilmClick({update_id:505,callback_query:{...cb,...patch}},
-  async(method,data)=>{eq(method,"answerCallbackQuery");answers.push(data);},
-  async(id,mid)=>{eq(id,String(chat.id));eq(mid,20);return rows;},
-  async data=>{requests.push(data);return result;});
- eq(await click({data:"pub:menu"}),false);eq(answers.length,0);
- await click();eq(requests,[{event:505,viewer:77,token}]);eq(answers[0].show_alert,false);
- await click({},[r],"start");eq(answers.at(-1)!.show_alert,true);eq(answers.at(-1)!.text.includes("Démarrer"),true);
- for(const patch of [{from:{id:77,is_bot:true}},{message:{...message,chat:{...chat,username:"other"}}},{message:null},
-  {data:"cinex:film:bad"},{data:"cinex:film:"+"b".repeat(24)}])await click(patch);
- for(const rows of [[],[r,r],[{...r,item_key:"g0:poster"}],[{...r,stage:"reserved"}],
-   [{...r,message_id:21}],[{...r,proof:{...proof,withdrawn_at:"date"}}]])await click({},rows);
- eq(requests.length,2);
- const markup={inline_keyboard:filmDownloadButtons(url,"le film")};
- eq(verifiedUrlButtons(markup,structuredClone(markup)),true);
- const swapped=structuredClone(markup);swapped.inline_keyboard[0][0].callback_data="cinex:film:"+"b".repeat(24);
- eq(verifiedUrlButtons(markup,swapped),false);
+ const folder="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
+ const r={stage:"confirmed",item_key:"g3:main",chat_id:"-1001234567890",message_id:20,proof:{unique:"p",urls:[url]}};
+ const ok=(urls:string[])=>verifiedFilmPost({...r,proof:{...r.proof,urls}},r.chat_id,20,token);
+ eq(ok([url]),true);eq(ok([url,folder]),true);
+ for(const bad of [[],[folder,url],[url,url],[url,folder,folder],[url,"https://t.me/addlist/other"]])eq(ok(bad),false);
+ eq(verifiedFilmPost(r,r.chat_id,20,"b".repeat(24)),false);
+ eq(verifiedFilmPost({...r,proof:{...r.proof,withdrawn_at:"x"}},r.chat_id,20),false);
+ eq(verifiedFilmPost({...r,stage:"reserved"},r.chat_id,20),false);
 });
 
 Deno.test("only an exact confirmed existing dynamic post with attested stock references can have its keyboard upgraded",()=>{
  const hub="-1001234567890",stock="-1001111111111",token="a".repeat(24),url="https://t.me/CineRadarFr_Bot?start=ab_"+token;
  const j={id:"job",owner_id:42,state:"complete",config:{film_relay:true,bundle_v2:true,mode:"smart",film_main:hub,archive_chat:stock},
   items:[{id:1,kind:"poster",unique:"p",file:"poster",raw:"Film"},{id:2,kind:"video",media_type:"video",file:"movie",unique:"v"}]};
- const proof={unique:"p",date:Date.parse("2026-12-27T17:22:02Z")/1000,urls:[url]};
+ const proof={unique:"p",film_click:1,date:Date.parse("2026-12-27T17:22:02Z")/1000,urls:[url]};
  const r={chat_id:hub,message_id:310,job_id:j.id,stage:"confirmed",item_key:"g0:main",proof};
  const rows=["poster","v0"].map((part,i)=>({job_id:j.id,item_key:"g0:"+part,stage:"confirmed",chat_id:stock,message_id:55+i,proof:{unique:i?"v":"p"}}));
  const registry={status:"published",token,source_key:stock+":55",rights_attested:1,items_json:JSON.stringify([{chat:stock,message:56,label:"Film"}])};
  const valid=existingFilmPlan(r,j,rows,hub,stock,42,registry);
  eq(valid,{chat_id:hub,message_id:310,reply_markup:{inline_keyboard:filmDownloadButtons(url,"le film")}});
- for(const bad of [{...r,chat_id:stock},{...r,proof:{...proof,film_click:1}},{...r,proof:{...proof,unique:"other"}},{...r,item_key:"g0:poster"}]){
+ for(const bad of [{...r,chat_id:stock},{...r,proof:{...proof,film_click:undefined}},{...r,proof:{...proof,film_links:2}},{...r,proof:{...proof,unique:"other"}},{...r,item_key:"g0:poster"}]){
   eq(existingFilmPlan(bad,j,rows,hub,stock,42,registry),null);
  }
  for(const bad of [{...registry,rights_attested:0},{...registry,token:"x".repeat(24)},{...registry,source_key:stock+":57"},{...registry,items_json:"[]"}]){
@@ -856,4 +855,24 @@ Deno.test("only an exact confirmed existing dynamic post with attested stock ref
  }
  eq(existingFilmPlan(r,j,rows,hub,stock,43,registry),null);
  eq(existingFilmPlan(r,{...j,config:{...j.config,film_relay:false}},rows,hub,stock,42,registry),null);
+});
+
+Deno.test("only the exact relay copy of the same main poster can be upgraded with the folder",()=>{
+ const hub="-1001234567890",stock="-1001111111111",chat="-1002222222222",dest={role:"distribution",chat_id:chat,username:"films"};
+ const j={id:"job",config:{film_relay:true,film_main:hub,archive_chat:stock,targets:[chat]},
+  items:[{id:1,kind:"poster",unique:"p",file:"poster",raw:"Film"},{id:2,kind:"video",media_type:"video",file:"movie",unique:"v"}]};
+ const date=Date.parse("2026-12-27T17:20:00Z")/1000;
+ const main={chat_id:hub,message_id:310,job_id:j.id,stage:"confirmed",item_key:"g0:main",proof:{date,unique:"p",urls:["https://t.me/CineRadarFr_Bot?start=ab_"+"x".repeat(24)]}};
+ const buttons=filmViewButtons(310,"le film"),copy={kind:"poster",version:1,created_at:date,unique:"p",buttons:[buttons[0]]};
+ const proof={date,unique:"p",urls:[buttons[0][0].url],public_copy:copy};
+ const relay={chat_id:chat,message_id:44,job_id:j.id,stage:"confirmed",item_key:"g0:poster",proof};
+ eq(existingRelayPlan(relay,main,j,dest),{chat_id:chat,message_id:44,reply_markup:{inline_keyboard:buttons}});
+ for(const patch of [{chat_id:stock},{job_id:"other"},{message_id:0},{item_key:"g1:poster"},{stage:"reserved"},
+  {proof:{...proof,withdrawn_at:"x"}},{proof:{...proof,unique:"z"}},{proof:{...proof,urls:["https://t.me/mrxpronosfr/311"]}},
+  {proof:{...proof,film_links:"updating"}},{proof:{...proof,public_copy:{...copy,buttons}}}]){
+  eq(existingRelayPlan({...relay,...patch},main,j,dest),null);
+ }
+ for(const username of ["FastDealExchange","MrXpronosfr"])eq(existingRelayPlan(relay,main,j,{...dest,username}),null);
+ eq(existingRelayPlan(relay,{...main,message_id:312},j,dest),null);
+ eq(existingRelayPlan(relay,main,{...j,config:{...j.config,targets:[]}},dest),null);
 });
