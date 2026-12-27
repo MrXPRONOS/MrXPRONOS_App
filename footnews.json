@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +248,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -552,7 +552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -630,7 +630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -747,6 +747,74 @@
     "quality_score": 90
   },
   {
+    "slug": "1fe5677738f7b348",
+    "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+    "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+    "summary_short": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+    "content": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+    "paragraphs": [
+      "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope."
+    ],
+    "key_points": [
+      "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope."
+    ],
+    "telegram_summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fe5677738f7b348",
+    "published": "2026-12-27T23:21:56+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "75d65dd099acf805",
+    "title": "How Rashford gave Man Utd something different in number nine role",
+    "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+    "summary_short": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+    "content": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+    "paragraphs": [
+      "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day."
+    ],
+    "key_points": [
+      "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day."
+    ],
+    "telegram_summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75d65dd099acf805",
+    "published": "2026-12-27T23:21:05+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "0d2407d7159ec569",
     "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
     "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
@@ -799,7 +867,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1044,9 +1112,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50851408",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "published": "2026-12-27T21:12:17Z",
+      "article_id": "50895000",
+      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+      "published": "2026-12-27T23:21:05Z",
       "score": 0.214,
       "matched_terms": [
         "arsenal",
@@ -1054,7 +1122,7 @@
         "palace"
       ],
       "topics": [
-        "live blog"
+        "blog - the match"
       ],
       "teams": [
         "Arsenal",
@@ -1066,7 +1134,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1141,7 +1209,7 @@
       "source": "ESPN News API",
       "article_id": "50895292",
       "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
-      "published": "2026-12-27T22:57:13Z",
+      "published": "2026-12-27T23:36:19Z",
       "score": 0.3,
       "matched_terms": [
         "chelsea",
@@ -1159,7 +1227,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1390,7 +1458,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1589,7 +1657,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1651,7 +1719,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1713,7 +1781,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1775,7 +1843,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1890,7 +1958,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1984,7 +2052,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2081,7 +2149,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2452,7 +2520,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2514,137 +2582,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
+      "checked_at": "2026-12-27T23:40:45.583690+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "b6c3abd8fd1b7531",
-    "title": "Premier League : Manchester United vient à bout de Nottingham Forest et sort de la zone de relégation",
-    "summary": "Cette fois c’est sûr, le père Noël existe bel et bien.",
-    "summary_short": "Cette fois c’est sûr, le père Noël existe bel et bien.",
-    "content": "Cette fois c’est sûr, le père Noël existe bel et bien.",
-    "paragraphs": [
-      "Cette fois c’est sûr, le père Noël existe bel et bien."
-    ],
-    "key_points": [
-      "Cette fois c’est sûr, le père Noël existe bel et bien."
-    ],
-    "telegram_summary": "Cette fois c’est sûr, le père Noël existe bel et bien.",
-    "link": "https://www.sofoot.com/breves/premier-league-manchester-united-vient-a-bout-de-nottingham-forest-et-sort-de-la-zone-de-relegation",
-    "source_url": "https://www.sofoot.com/breves/premier-league-manchester-united-vient-a-bout-de-nottingham-forest-et-sort-de-la-zone-de-relegation",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6c3abd8fd1b7531",
-    "published": "2026-12-27T18:23:40+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/27185323/15664157.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/27185323/15664157.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.267,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "80ef55d35ee2f669",
-    "title": "Premier League : Manchester United se relance face à Nottingham Forest et sort la tête de l’eau",
-    "summary": "Manchester United a retrouvé le chemin de la victoire à Old Trafford en s’imposant face à Nottingham Forest, au terme d’une rencontre globalement maîtrisée. Dès les premières minutes, les hommes de (…)",
-    "summary_short": "Manchester United a retrouvé le chemin de la victoire à Old Trafford en s’imposant face à Nottingham Forest, au terme d’une rencontre globalement maîtrisée. Dès les premières minutes, les hommes de (…)",
-    "content": "Manchester United a retrouvé le chemin de la victoire à Old Trafford en s’imposant face à Nottingham Forest, au terme d’une rencontre globalement maîtrisée. Dès les premières minutes, les hommes de (…)",
-    "paragraphs": [
-      "Manchester United a retrouvé le chemin de la victoire à Old Trafford en s’imposant face à Nottingham Forest, au terme d’une rencontre globalement maîtrisée. Dès les premières minutes, les hommes de (…)"
-    ],
-    "key_points": [
-      "Manchester United a retrouvé le chemin de la victoire à Old Trafford en s’imposant face à Nottingham Forest, au terme d’une rencontre globalement maîtrisée.",
-      "Dès les premières minutes, les hommes de (…)"
-    ],
-    "telegram_summary": "Manchester United a retrouvé le chemin de la victoire à Old Trafford en s’imposant face à Nottingham Forest, au terme d’une rencontre globalement maîtrisée. Dès les premières minutes, les hommes de (…)",
-    "link": "https://www.footmercato.net/a8225195799216227241-premier-league-manchester-united-se-relance-face-a-nottingham-forest-et-sort-la-tete-de-leau",
-    "source_url": "https://www.footmercato.net/a8225195799216227241-premier-league-manchester-united-se-relance-face-a-nottingham-forest-et-sort-la-tete-de-leau",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80ef55d35ee2f669",
-    "published": "2026-12-27T18:23:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844645-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844645-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.267,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T23:10:30.366648+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
