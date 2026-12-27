@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -167,7 +167,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -607,7 +607,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -913,7 +913,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1035,7 +1035,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1215,7 +1215,7 @@
   },
   {
     "slug": "1ea47b8fb0e06910",
-    "title": "« Peut-être on doit le mettre au repos » : Enzo Maresca veut mettre de côté Gianluigi Donnarumma !",
+    "title": "Manchester City : Enzo Maresca veut mettre de côté Gianluigi Donnarumma !",
     "summary": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
     "summary_short": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
     "content": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
@@ -1248,7 +1248,7 @@
       "article_id": "50886794",
       "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
       "published": "2026-12-26T23:40:42Z",
-      "score": 0.235,
+      "score": 0.267,
       "matched_terms": [
         "donnarumma",
         "enzo",
@@ -1270,7 +1270,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1489,7 +1489,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1550,7 +1550,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1609,7 +1609,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1673,7 +1673,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1738,7 +1738,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1802,7 +1802,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1899,7 +1899,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2022,7 +2022,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2432,7 +2432,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2525,7 +2525,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2618,7 +2618,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2677,7 +2677,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+      "checked_at": "2026-12-27T00:41:28.740628+00:00"
     },
     "quality_sources": [
       "So Foot",
