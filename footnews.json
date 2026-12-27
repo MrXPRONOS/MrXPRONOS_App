@@ -154,7 +154,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -543,7 +543,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -660,6 +660,75 @@
     "quality_score": 90
   },
   {
+    "slug": "d3f7b1e9c9c36c55",
+    "title": "JT Foot Mercato : mauvaise nouvelle pour Arsenal et le PSG",
+    "summary": "Au programme de ce JT Foot Mercato : Nusa et Leipzig refroidissent le PSG et Arsenal, Isak se fait allumer en Angleterre et plusieurs joueurs de Rennes pistés pour le mercato hivernal.",
+    "summary_short": "Au programme de ce JT Foot Mercato : Nusa et Leipzig refroidissent le PSG et Arsenal, Isak se fait allumer en Angleterre et plusieurs joueurs de Rennes pistés pour le mercato hivernal.",
+    "content": "Au programme de ce JT Foot Mercato : Nusa et Leipzig refroidissent le PSG et Arsenal, Isak se fait allumer en Angleterre et plusieurs joueurs de Rennes pistés pour le mercato hivernal.",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : Nusa et Leipzig refroidissent le PSG et Arsenal, Isak se fait allumer en Angleterre et plusieurs joueurs de Rennes pistés pour le mercato hivernal."
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : Nusa et Leipzig refroidissent le PSG et Arsenal, Isak se fait allumer en Angleterre et plusieurs joueurs de Rennes pistés pour le mercato hivernal."
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : Nusa et Leipzig refroidissent le PSG et Arsenal, Isak se fait allumer en Angleterre et plusieurs joueurs de Rennes pistés pour le mercato hivernal.",
+    "link": "https://www.footmercato.net/a444165823032574390-jt-foot-mercato-mauvaise-nouvelle-pour-arsenal-et-le-psg",
+    "source_url": "https://www.footmercato.net/a444165823032574390-jt-foot-mercato-mauvaise-nouvelle-pour-arsenal-et-le-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3f7b1e9c9c36c55",
+    "published": "2026-12-27T17:10:17+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-im-einsatz-fur-rb-leipzig.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-im-einsatz-fur-rb-leipzig.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c3ce13d5fe87d08f",
+    "title": "OM : le nouveau geste fort du club pour Endoume en vue du choc contre l'OL",
+    "summary": "Endoume défiera l'Olympique lyonnais le 8 janvier prochain (21h) en seizième de finale de la Coupe de France. Et l'OM s'apprête à faire un nouveau geste fort pour son voisin et pensionnaire de R1.",
+    "summary_short": "Endoume défiera l'Olympique lyonnais le 8 janvier prochain (21h) en seizième de finale de la Coupe de France. Et l'OM s'apprête à faire un nouveau geste fort pour son voisin et pensionnaire de R1.",
+    "content": "Endoume défiera l'Olympique lyonnais le 8 janvier prochain (21h) en seizième de finale de la Coupe de France. Et l'OM s'apprête à faire un nouveau geste fort pour son voisin et pensionnaire de R1.",
+    "paragraphs": [
+      "Endoume défiera l'Olympique lyonnais le 8 janvier prochain (21h) en seizième de finale de la Coupe de France. Et l'OM s'apprête à faire un nouveau geste fort pour son voisin et pensionnaire de R1."
+    ],
+    "key_points": [
+      "Endoume défiera l'Olympique lyonnais le 8 janvier prochain (21h) en seizième de finale de la Coupe de France.",
+      "Et l'OM s'apprête à faire un nouveau geste fort pour son voisin et pensionnaire de R1."
+    ],
+    "telegram_summary": "Endoume défiera l'Olympique lyonnais le 8 janvier prochain (21h) en seizième de finale de la Coupe de France. Et l'OM s'apprête à faire un nouveau geste fort pour son voisin et pensionnaire de R1.",
+    "link": "https://www.onzemondial.com/coupe-de-france/om-le-nouveau-geste-fort-du-club-pour-endoume-en-vue-du-choc-contre-lol-1017648",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/om-le-nouveau-geste-fort-du-club-pour-endoume-en-vue-du-choc-contre-lol-1017648",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3ce13d5fe87d08f",
+    "published": "2026-12-27T17:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017648/413190/1200-L-om-le-nouveau-geste-fort-du-club-pour-endoume-en-vue-du-choc-contre-l-ol.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017648/413190/1200-L-om-le-nouveau-geste-fort-du-club-pour-endoume-en-vue-du-choc-contre-l-ol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "44ce6762ef5f7e6f",
     "title": "Mercato LOSC : Lille veut sécuriser l'avenir de son prodige Maxima Goffi et contrer les premiers assauts anglais",
     "summary": "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre.",
@@ -696,16 +765,16 @@
   {
     "slug": "1fd91aea6bde8883",
     "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-    "summary": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
-    "summary_short": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
-    "content": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
+    "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+    "summary_short": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+    "content": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
     "paragraphs": [
-      "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English."
+      "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English."
     ],
     "key_points": [
-      "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English."
+      "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English."
     ],
-    "telegram_summary": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
+    "telegram_summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
     "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fd91aea6bde8883",
@@ -1150,7 +1219,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1283,7 +1352,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1445,7 +1514,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1683,7 +1752,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1814,7 +1883,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1913,7 +1982,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1985,41 +2054,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "8f9c902f7cb612bf",
-    "title": "Klaas-Jan Huntelaar donne de ses nouvelles après 3 ans de burn-out",
-    "summary": "À 43 ans, Klaas-Jan Huntelaar sort progressivement de l’ombre après trois années marquées par un lourd burn-out. Contraint de se retirer de l’organigramme de l’Ajax Amsterdam en octobre 2023, après (…)",
-    "summary_short": "À 43 ans, Klaas-Jan Huntelaar sort progressivement de l’ombre après trois années marquées par un lourd burn-out. Contraint de se retirer de l’organigramme de l’Ajax Amsterdam en octobre 2023, après (…)",
-    "content": "À 43 ans, Klaas-Jan Huntelaar sort progressivement de l’ombre après trois années marquées par un lourd burn-out. Contraint de se retirer de l’organigramme de l’Ajax Amsterdam en octobre 2023, après (…)",
-    "paragraphs": [
-      "À 43 ans, Klaas-Jan Huntelaar sort progressivement de l’ombre après trois années marquées par un lourd burn-out. Contraint de se retirer de l’organigramme de l’Ajax Amsterdam en octobre 2023, après (…)"
-    ],
-    "key_points": [
-      "À 43 ans, Klaas-Jan Huntelaar sort progressivement de l’ombre après trois années marquées par un lourd burn-out.",
-      "Contraint de se retirer de l’organigramme de l’Ajax Amsterdam en octobre 2023, après (…)"
-    ],
-    "telegram_summary": "À 43 ans, Klaas-Jan Huntelaar sort progressivement de l’ombre après trois années marquées par un lourd burn-out. Contraint de se retirer de l’organigramme de l’Ajax Amsterdam en octobre 2023, après (…)",
-    "link": "https://www.footmercato.net/a5794121732888850964-klaas-jan-huntelaar-donne-de-ses-nouvelles-apres-3-ans-de-burn-out",
-    "source_url": "https://www.footmercato.net/a5794121732888850964-klaas-jan-huntelaar-donne-de-ses-nouvelles-apres-3-ans-de-burn-out",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f9c902f7cb612bf",
-    "published": "2026-12-27T12:15:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/klaas-jan-huntelaar-2223-64785a32ecd35.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/klaas-jan-huntelaar-2223-64785a32ecd35.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
@@ -2118,7 +2152,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2250,7 +2284,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2362,7 +2396,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T16:57:13.915502+00:00"
+      "checked_at": "2026-12-27T17:10:36.546329+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2404,39 +2438,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "b1aa11634d69d8b2",
-    "title": "Mercato Manchester City : Gianluigi Donnarumma pourrait faire son retour en Italie l'été prochain... et trahir l'AC Milan",
-    "summary": "Gianluigi Donnarumma, qui a quitté l'AC Milan en juillet 2021 pour le PSG, et qui évolue aujourd'hui à Manchester City, pourrait faire son retour en Italie l'été prochain.",
-    "summary_short": "Gianluigi Donnarumma, qui a quitté l'AC Milan en juillet 2021 pour le PSG, et qui évolue aujourd'hui à Manchester City, pourrait faire son retour en Italie l'été prochain.",
-    "content": "Gianluigi Donnarumma, qui a quitté l'AC Milan en juillet 2021 pour le PSG, et qui évolue aujourd'hui à Manchester City, pourrait faire son retour en Italie l'été prochain.",
-    "paragraphs": [
-      "Gianluigi Donnarumma, qui a quitté l'AC Milan en juillet 2021 pour le PSG, et qui évolue aujourd'hui à Manchester City, pourrait faire son retour en Italie l'été prochain."
-    ],
-    "key_points": [
-      "Gianluigi Donnarumma, qui a quitté l'AC Milan en juillet 2021 pour le PSG, et qui évolue aujourd'hui à Manchester City, pourrait faire son retour en Italie l'été prochain."
-    ],
-    "telegram_summary": "Gianluigi Donnarumma, qui a quitté l'AC Milan en juillet 2021 pour le PSG, et qui évolue aujourd'hui à Manchester City, pourrait faire son retour en Italie l'été prochain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-gianluigi-donnarumma-pourrait-faire-son-retour-en-italie-l-ete-prochain-et-trahir-l-ac-milan-550288.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-gianluigi-donnarumma-pourrait-faire-son-retour-en-italie-l-ete-prochain-et-trahir-l-ac-milan-550288.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b1aa11634d69d8b2",
-    "published": "2026-12-27T09:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227091833-4851.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227091833-4851.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
