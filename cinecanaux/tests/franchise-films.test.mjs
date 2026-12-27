@@ -144,7 +144,7 @@ test("CineRadar saga link queues only stored films, delivers owner's copies and 
   assert.equal(accepted.planned,2);
   assert.equal((await handleFranchiseDownloadStart(env,userStart(90))).duplicate,true);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_franchise_jobs").get().n,1);
-  // No pre-video Telegram notice: quota storage is lazily created at the first copy.
+  // A separate card precedes each distinct film in the saga.
   const output=await processFranchiseQueue(env);
   assert.equal(output.processed,2);
   assert.equal((await processFranchiseQueue(env)).processed,0);
@@ -156,7 +156,9 @@ test("CineRadar saga link queues only stored films, delivers owner's copies and 
   ]);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_franchise_job_items WHERE delete_after IS NOT NULL").get().n,2);
   for(const copy of sends)assert.equal(Object.hasOwn(copy.body,'caption'),false);
-  assert.deepEqual(calls.map(x=>x.method),['copyMessage','copyMessage','sendMessage']);
+  assert.deepEqual(calls.map(x=>x.method),['sendMessage','copyMessage','sendMessage','copyMessage','sendMessage']);
+  assert.match(calls[0].body.text,/Film 1/);
+  assert.match(calls[2].body.text,/Film 3/);
   assert.match(calls.at(-1).body.text,/Ces 2 vidéos seront supprimées/);
   assert.equal((await processExpiryNotices(env)).sent,0);
   db.exec("UPDATE cine_franchise_job_items SET sent_at=datetime('now','-13 hours'),delete_after=datetime('now','-1 hour'),delete_retry_at=datetime('now','-1 hour')");
@@ -221,7 +223,7 @@ test('owner draft bot link delivers a private test while non-owner cannot access
   assert.equal(calls.at(-1).method,'sendMessage');
   assert.match(calls.at(-1).body.text,/Cette vidéo sera supprimée automatiquement/);
   assert.deepEqual(copyPayloads,[
-   {chat_id:OWNER,from_chat_id:String(OWNER),message_id:40,protect_content:false}
+   {chat_id:OWNER,from_chat_id:String(OWNER),message_id:40,protect_content:false,reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}}
   ]);
  }finally{globalThis.fetch=old;db.close()}
 });

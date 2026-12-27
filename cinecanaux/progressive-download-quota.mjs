@@ -124,8 +124,8 @@ export async function reserveDownload(env,request){
 export async function settleDownload(env,family,job,part,answer){
  if(!active(env))return;
  const code=Number(answer?.error_code||answer?.code||0);
- // Only a definitive refusal is safe to release. Timeouts and 5xx are ambiguous.
- if(answer?.ok===false&&[400,401,403,404,429].includes(code)){
+ // A failed card cannot have sent the video. Ambiguous video sends keep the slot.
+ if(answer?.ok===false&&(answer.cardOnly===true||[400,401,403,404,429].includes(code))){
   await env.DB.prepare("DELETE FROM cine_download_slots WHERE slot_key=?").bind(family+':'+job+':'+part).run().catch(()=>console.warn("cine_quota_release_unconfirmed"));
  }
 }

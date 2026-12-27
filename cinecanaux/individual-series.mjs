@@ -1,3 +1,4 @@
+import {copyAfterCard} from './delivery-card.mjs';
 import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 import {delivery44Enabled,remoteCopyMessage} from './delivery44-client.mjs';
@@ -248,7 +249,9 @@ export async function processSeriesQueue(env,{limit=5,updateId=null,repairStale=
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_series_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_series_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_series_jobs WHERE status='needs_review')").run();
  const batch=(await env.DB.prepare(
-  "SELECT j.id,j.telegram_chat_id,c.title AS series_title,p.chat_id AS source_chat_id FROM cine_series_jobs j JOIN cine_series_publications p ON p.token=j.token JOIN cine_series_channels c ON c.chat_id=p.chat_id WHERE j.status='queued'"+quotaFilter(env,'series','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND p.state='published' AND c.enabled=1 AND c.rights_attested=1 AND (c.radar_access='verified' OR NOT EXISTS("+
+  "SELECT j.id,j.telegram_chat_id,c.title AS series_title,j.planned_items,p.chat_id AS source_chat_id,"+
+  "CASE WHEN c.radar_access='verified' THEN (SELECT s.source_message_id FROM cine_series_posters s WHERE s.chat_id=p.chat_id "+
+  "AND s.season=(SELECT MIN(e.season) FROM cine_series_episodes e WHERE e.chat_id=p.chat_id)) END AS poster_id FROM cine_series_jobs j JOIN cine_series_publications p ON p.token=j.token JOIN cine_series_channels c ON c.chat_id=p.chat_id WHERE j.status='queued'"+quotaFilter(env,'series','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND p.state='published' AND c.enabled=1 AND c.rights_attested=1 AND (c.radar_access='verified' OR NOT EXISTS("+
   "SELECT 1 FROM cine_series_job_items x WHERE x.job_id=j.id AND x.source_chat_id=p.chat_id"+
   ")) ORDER BY j.created_at,j.id LIMIT 2"
  ).all()).results||[];
@@ -279,10 +282,14 @@ export async function processSeriesQueue(env,{limit=5,updateId=null,repairStale=
    let answer;
    try{
     const payload={chat_id:job.telegram_chat_id,from_chat_id:item.source_chat_id,message_id:item.source_message_id,protect_content:false,
-     };
-    answer=delivery44Enabled(env)
-      ? await remoteCopyMessage(env,'series:'+job.id+':'+item.ordinal,payload)
-      : await telegram(env,'copyMessage',payload);
+     reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}};
+    answer=await copyAfterCard(env,telegram,{
+     family:'series',job:job.id,chat:job.telegram_chat_id,title:job.series_title,
+     detail:job.planned_items+' épisode'+(job.planned_items>1?'s':''),
+     poster:{chat:job.source_chat_id,message:job.poster_id},
+    },()=>delivery44Enabled(env)
+      ? remoteCopyMessage(env,'series:'+job.id+':'+item.ordinal,payload)
+      : telegram(env,'copyMessage',payload));
    }
    catch{await env.DB.prepare("UPDATE cine_series_job_items SET state='needs_review' WHERE job_id=? AND ordinal=?").bind(job.id,item.ordinal).run();await env.DB.prepare("UPDATE cine_series_jobs SET status='needs_review' WHERE id=?").bind(job.id).run();errors++;break}
    await settleDownload(env,'series',job.id,item.ordinal,answer);

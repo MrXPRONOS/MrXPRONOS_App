@@ -1,3 +1,4 @@
+import {pruneDeliveryCards} from './delivery-card.mjs';
 import {resumeDownload,pruneDownloadQuota,quotaEnabled} from './progressive-download-quota.mjs';
 import {serveChannelAvatar} from "./channel-avatar.mjs";
 import {pruneTelegramQuota} from "./telegram-global-quota.mjs";
@@ -563,6 +564,7 @@ export default {
   else if(controller.cron==="0 3 * * *"){
    ctx.waitUntil(runLoggedJob(env,'link_check',()=>checkDailyLinks(env,10)));
    ctx.waitUntil(purgeOldPublicEventBuckets(env).catch(e=>console.warn('cine_public_limits_expiry_failed',String(e?.name||'error'))));
+    ctx.waitUntil(pruneDeliveryCards(env).catch(()=>console.warn('cine_card_prune_failed')));
     ctx.waitUntil(pruneDownloadQuota(env).catch(()=>console.warn('cine_download_quota_prune_failed')));
     ctx.waitUntil(pruneTelegramQuota(env).catch(e=>console.warn('cine_telegram_quota_prune_failed',String(e?.name||'error'))));
    ctx.waitUntil(pruneFinalizedCineReceipts(env).catch(e=>console.warn('cine_receipt_retention_failed',String(e?.name||'error'))));

@@ -1,3 +1,4 @@
+import {copyAfterCard} from './delivery-card.mjs';
 import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {sourceFromPrivateStock} from './private-stock.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
@@ -267,7 +268,7 @@ export async function processFranchiseQueue(env,{limit=2,updateId=null,repairSta
   "UPDATE cine_franchise_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_franchise_jobs WHERE status='needs_review')"
  ).run();
  const rows=(await env.DB.prepare(
-  "SELECT j.id,j.slug,j.telegram_chat_id,c.title AS franchise_title,c.source_chat_id AS original_chat "+
+  "SELECT j.id,j.slug,j.telegram_chat_id,c.title AS franchise_title,c.poster_source_message_id,c.source_chat_id AS original_chat "+
   "FROM cine_franchise_jobs j JOIN cine_franchise_catalog c ON c.slug=j.slug "+
   "WHERE j.status='queued'"+quotaFilter(env,'franchise','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND c.rights_attested=1 "+
   "AND (c.status='published' OR (c.status='draft' AND EXISTS(SELECT 1 FROM admin_users a WHERE a.user_id=j.telegram_chat_id AND a.role='owner'))) "+
@@ -287,7 +288,7 @@ export async function processFranchiseQueue(env,{limit=2,updateId=null,repairSta
   for(const item of items){
    if(!isId(item.source_message_id)||!isId(job.telegram_chat_id)){errors++;break}
    const verified=await env.DB.prepare(
-    "SELECT 1 AS ok FROM cine_franchise_films f LEFT JOIN cine_owner_vault v ON "+
+    "SELECT 1 AS ok,f.title FROM cine_franchise_films f LEFT JOIN cine_owner_vault v ON "+
     "v.source_chat_id=f.source_chat_id AND v.source_message_id=f.source_message_id AND v.status='stored' "+
     "LEFT JOIN admin_users a ON a.role='owner' AND a.user_id=v.owner_chat_id "+
     "WHERE f.slug=? AND f.part=? AND ( (f.source_chat_id=? AND f.source_message_id=?) OR "+
@@ -308,11 +309,15 @@ export async function processFranchiseQueue(env,{limit=2,updateId=null,repairSta
    try{const stock=await sourceFromPrivateStock(env,item.source_chat_id,item.source_message_id);
     const payload={
     chat_id:job.telegram_chat_id,from_chat_id:stock.chatId,message_id:stock.messageId,
-    protect_content:false
+    protect_content:false,reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}
    };
-   answer=delivery44Enabled(env)
-    ? await remoteCopyMessage(env,'franchise:'+job.id+':'+item.part,payload)
-    : await telegram(env,'copyMessage',payload)}catch{
+   answer=await copyAfterCard(env,telegram,{
+    family:'franchise',job:job.id,part:item.part,chat:job.telegram_chat_id,
+    title:verified.title||job.franchise_title,detail:'Film '+Number(item.part),
+    poster:{chat:job.original_chat,message:job.poster_source_message_id,customCaption:true},
+   },()=>delivery44Enabled(env)
+    ? remoteCopyMessage(env,'franchise:'+job.id+':'+item.part,payload)
+    : telegram(env,'copyMessage',payload))}catch{
     await env.DB.prepare("UPDATE cine_franchise_job_items SET state='needs_review' WHERE job_id=? AND part=?").bind(job.id,item.part).run();
     await env.DB.prepare("UPDATE cine_franchise_jobs SET status='needs_review' WHERE id=?").bind(job.id).run();
     errors++;break;

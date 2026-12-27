@@ -87,14 +87,16 @@ test('queue copies only from a verified negative library id into a positive priv
   assert.equal(Date.parse(record.delete_after.replace(' ','T')+'Z')-Date.parse(record.sent_at.replace(' ','T')+'Z'),12*3600000);
   const copy=calls.find(x=>x.method==='copyMessage');
   assert.equal(Object.hasOwn(copy.body,'caption'),false);
-  assert.deepEqual(calls.map(x=>x.method),['copyMessage','sendMessage']);
+  assert.deepEqual(calls.map(x=>x.method),['sendMessage','copyMessage','sendMessage']);
+  assert.match(calls[0].body.text,/<b>Film autorisé<\/b>/);
+  assert.equal(calls[0].body.parse_mode,'HTML');
   const notice=calls.at(-1).body;
   assert.equal(notice.chat_id,321);
   assert.match(notice.text,/Cette vidéo sera supprimée automatiquement de ce chat 12 heures après son envoi/);
   assert.match(notice.text,/Suppression prévue/);
   assert.match(notice.text,/Messages enregistrés/);
   assert.equal((await processExpiryNotices(env)).sent,0);
-  assert.equal(calls.filter(x=>x.method==='sendMessage').length,1);
+  assert.equal(calls.filter(x=>x.method==='sendMessage'&&x.body.text.includes('12 heures')).length,1);
   assert.deepEqual({to:copy.body.chat_id,from:copy.body.from_chat_id,id:copy.body.message_id},
    {to:321,from:'-1004392607284',id:238});
   assert.equal((await processClassicDeliveryQueue(env)).processed,0);
@@ -129,5 +131,22 @@ test('classic film delivers from owner bot-chat mirror when stored',async()=>{
   assert.equal(report.processed,1);
   const copy=calls.find(x=>x.method==='copyMessage').body;
   assert.deepEqual({to:copy.chat_id,from:copy.from_chat_id,id:copy.message_id},{to:321,from:500,id:902});
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('a registered classic poster is copied without links before its video',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ db.exec("UPDATE cine_classic_links SET public_poster_message_id=43");
+ globalThis.fetch=async(url,opt)=>{
+  calls.push({method:String(url).split('/').at(-1),body:JSON.parse(opt.body)});
+  return Response.json({ok:true,result:{message_id:600+calls.length}});
+ };
+ try{
+  await handleClassicDeliveryStart(env,request());
+  assert.equal((await processClassicDeliveryQueue(env)).processed,1);
+  assert.deepEqual(calls.map(c=>c.method),['copyMessage','copyMessage','sendMessage']);
+  assert.deepEqual(calls[0].body,{from_chat_id:'@CineXFilms_vf',message_id:43,chat_id:123,reply_markup:{inline_keyboard:[]}});
+  assert.equal(calls[1].body.message_id,238);
+  assert.equal(db.prepare("SELECT delivered_message_id FROM cine_classic_deliveries").get().delivered_message_id,602);
  }finally{globalThis.fetch=old;db.close()}
 });

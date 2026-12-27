@@ -1,3 +1,4 @@
+import {copyAfterCard,bundlePoster} from './delivery-card.mjs';
 import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 import {queueExpiryNotice,processExpiryNotices} from './expiry-notice-outbox.mjs';
@@ -48,7 +49,7 @@ export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=
  if(!env?.DB||!env?.TELEGRAM_TOKEN||!await enabled(env))return {processed:0,disabled:true};
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_bundle_jobs WHERE status='needs_review')").run();
- const jobs=(await env.DB.prepare("SELECT j.id,j.telegram_chat_id,j.token,j.planned_items,b.items_json,b.source_key FROM cine_bundle_jobs j JOIN cine_archive_bundles b ON b.token=j.token WHERE j.status='queued'"+quotaFilter(env,'bundles','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND b.status='published' AND b.rights_attested=1 ORDER BY j.id LIMIT 2").all()).results||[];
+ const jobs=(await env.DB.prepare("SELECT j.id,j.telegram_chat_id,j.token,j.planned_items,b.items_json,b.source_key,b.title FROM cine_bundle_jobs j JOIN cine_archive_bundles b ON b.token=j.token WHERE j.status='queued'"+quotaFilter(env,'bundles','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND b.status='published' AND b.rights_attested=1 ORDER BY j.id LIMIT 2").all()).results||[];
  let processed=0,errors=0;
  for(const j of jobs){
   const items=(await env.DB.prepare("SELECT ordinal,source_chat_id,source_message_id,state FROM cine_bundle_job_items WHERE job_id=? ORDER BY ordinal").bind(j.id).all()).results||[];
@@ -62,7 +63,10 @@ export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=
    if(!await reserveDownload(env,{family:'bundles',job:j.id,part:item.ordinal,chat:j.telegram_chat_id,origin:String(j.source_key||'').split(':')[0]}))break;
    const locked=await env.DB.prepare("UPDATE cine_bundle_job_items SET state='sending' WHERE job_id=? AND ordinal=? AND state='queued'").bind(j.id,item.ordinal).run();
    if(Number(locked.meta?.changes||0)!==1){await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE id=?").bind(j.id).run();break;}
-   let answer;try{answer=await telegram(env,'copyMessage',{chat_id:j.telegram_chat_id,from_chat_id:item.source_chat_id,message_id:item.source_message_id,protect_content:false,reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}})}catch{}
+   let answer;try{answer=await copyAfterCard(env,telegram,{
+    family:'bundles',job:j.id,chat:j.telegram_chat_id,title:j.title,
+    detail:items.length===1?'Film':items.length+' vidéos',poster:bundlePoster(j.source_key,manifest),
+   },()=>telegram(env,'copyMessage',{chat_id:j.telegram_chat_id,from_chat_id:item.source_chat_id,message_id:item.source_message_id,protect_content:false,reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}}))}catch{}
    await settleDownload(env,'bundles',j.id,item.ordinal,answer);
    const delivered=Number(answer?.result?.message_id);
    if(answer?.ok&&validId(delivered)){
@@ -74,7 +78,7 @@ export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=
     errors++;break;
    }
    const state=await env.DB.prepare("SELECT status FROM cine_bundle_jobs WHERE id=?").bind(j.id).first();
-   if(state?.status==='complete'){try{await queueExpiryNotice(env,'bundles',j.id);await new Promise(resolve=>setTimeout(resolve,1100));await processExpiryNotices(env,{family:'bundles',jobId:j.id,limit:1})}catch{}break;}
+   if(state?.status==='complete'){try{await queueExpiryNotice(env,'bundles',j.id);await processExpiryNotices(env,{family:'bundles',jobId:j.id,limit:1})}catch{}break;}
    await new Promise(resolve=>setTimeout(resolve,1100));
   }
  }

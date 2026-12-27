@@ -1,3 +1,4 @@
+import {copyAfterCard} from './delivery-card.mjs';
 import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {sourceFromPrivateStock} from './private-stock.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
@@ -165,9 +166,12 @@ export async function processDeliveryQueue(env,{limit=4,updateId=null,repairStal
    const payload={chat_id:job.telegram_chat_id,
     from_chat_id:stock.chatId,message_id:stock.messageId,
     protect_content:false,reply_markup:keyboard()};
-   response=delivery44Enabled(env)
-    ? await remoteCopyMessage(env,'library:'+job.id+':'+pending.ordinal,payload)
-    : await telegram(env,'copyMessage',payload);
+   response=await copyAfterCard(env,telegram,{
+    family:'libraries',job:job.id,chat:job.telegram_chat_id,title:job.display_title,
+    detail:job.season_key?'Saison '+Number(job.season_key)+' · '+items.length+' épisode'+(items.length>1?'s':''):'Film',
+   },()=>delivery44Enabled(env)
+    ? remoteCopyMessage(env,'library:'+job.id+':'+pending.ordinal,payload)
+    : telegram(env,'copyMessage',payload));
   }catch{
    // Ambiguous response: Telegram may have sent the file. No automatic retry!
    await env.DB.prepare("UPDATE cine_delivery_jobs SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(job.id).run();

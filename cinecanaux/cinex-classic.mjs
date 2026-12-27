@@ -1,3 +1,4 @@
+import {copyAfterCard} from './delivery-card.mjs';
 import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {sourceFromPrivateStock} from './private-stock.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
@@ -65,7 +66,7 @@ export async function processClassicDeliveryQueue(env,{limit=3,updateId=null,rep
  // Expired leases are ambiguous: Telegram may have sent despite a lost response.
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_classic_deliveries SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  const rows=await env.DB.prepare(
-  "SELECT d.id,d.telegram_chat_id,l.title,l.source_chat_id,l.source_message_id,l.public_handle,"+
+  "SELECT d.id,d.telegram_chat_id,l.title,l.source_chat_id,l.source_message_id,l.public_handle,l.public_poster_message_id,"+
   "CASE WHEN a.user_id IS NOT NULL THEN v.owner_chat_id END AS owner_chat_id,"+
   "CASE WHEN a.user_id IS NOT NULL THEN v.owner_message_id END AS owner_message_id "+
   "FROM cine_classic_deliveries d JOIN cine_classic_links l ON l.token=d.token "+
@@ -90,9 +91,12 @@ export async function processClassicDeliveryQueue(env,{limit=3,updateId=null,rep
     chat_id:row.telegram_chat_id,from_chat_id:sendSource,message_id:sendMessageId,protect_content:false,
     reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}
    };
-   response=delivery44Enabled(env)
-    ? await remoteCopyMessage(env,'classic:'+row.id,payload)
-    : await telegram(env,'copyMessage',payload);
+   response=await copyAfterCard(env,telegram,{
+    family:'classics',job:row.id,chat:row.telegram_chat_id,title:row.title,detail:'Film',
+    poster:{chat:row.public_handle,message:row.public_poster_message_id},
+   },()=>delivery44Enabled(env)
+    ? remoteCopyMessage(env,'classic:'+row.id,payload)
+    : telegram(env,'copyMessage',payload));
   }catch{
    await env.DB.prepare("UPDATE cine_classic_deliveries SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(row.id).run();errors++;continue;
   }

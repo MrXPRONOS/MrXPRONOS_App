@@ -59,10 +59,11 @@ test('catalogue SQL enforces the same atomic no-repeat condition',async()=>{
  assert.match(src,/INSERT OR IGNORE INTO cine_delivery_jobs[\s\S]*?WHERE NOT EXISTS \(SELECT 1 FROM cine_delivery_jobs/);
  assert.match(src,/status IN \('queued','sending','complete','needs_review'\)/);
 });
-test('single-film request does not require a preparatory sendMessage before media',async()=>{
+test('catalogue uses the shared card gate with a separate expiry notice',async()=>{
  const {readFile} = await import('node:fs/promises');
  const src = await readFile(new URL('../cinex-delivery.mjs',import.meta.url),'utf8');
  assert.doesNotMatch(src,/if\(media\.length>1\)\{[\s\S]*?await say\(env,chat/);
+ assert.match(src,/await copyAfterCard/);
  assert.match(src,/reply_markup:keyboard\(\)/);
  assert.doesNotMatch(src,/caption:copyExpiryCaption/);
  assert.match(src,/queueExpiryNotice\(env,'libraries',job\.id\)/);
@@ -70,4 +71,48 @@ test('single-film request does not require a preparatory sendMessage before medi
 test('worker cron stops without even touching Telegram when disabled',async()=>{
  const DB={prepare(sql){return{first:async()=>({value:'0'})}}};
  assert.deepEqual(await processDeliveryQueue({DB,TELEGRAM_TOKEN:'fake'}),{processed:0,errors:0,disabled:true});
+});
+
+test('site film link sends a safe title card, then the exact private file and one 12h reminder',async()=>{
+ const {DatabaseSync}=await import('node:sqlite');
+ const {readFileSync}=await import('node:fs');
+ const db=new DatabaseSync(':memory:'),old=globalThis.fetch,calls=[];
+ for(const file of ['014_cinex_delivery_catalog','015_cinex_delivery_jobs','016_cinex_delivery_expiry',
+  '017_cinex_season_evidence','019_cinex_individual_series','020_cinex_owner_chat_vault']){
+  db.exec(readFileSync(new URL('../migrations/'+file+'.sql',import.meta.url),'utf8'));
+ }
+ db.exec(`
+  CREATE TABLE admin_users(user_id INTEGER PRIMARY KEY,role TEXT);
+  CREATE TABLE bot_settings(setting_key TEXT PRIMARY KEY,value TEXT);
+  INSERT INTO bot_settings VALUES('cine_delivery_enabled','1');
+  INSERT INTO cine_delivery_libraries(category,public_handle,private_chat_id,rights_attested,owner_access,bot_access,last_scanned_at)
+   VALUES('action','@sample','-1001234567890',1,'verified','verified',CURRENT_TIMESTAMP);
+  INSERT INTO cine_delivery_titles(title_key,category,normalized_title,display_title,content_kind,rights_attested)
+   VALUES('sample','action','sample','A & B <VF> https://t.me/c/123/20','film',1);
+  INSERT INTO cine_delivery_media(category,source_message_id,title_key,media_kind) VALUES('action',77,'sample','document');
+ `);
+ db.prepare("INSERT INTO cine_delivery_links(token,title_key,category,enabled) VALUES(?,'sample','action',1)").run(TOKEN);
+ const DB={prepare(sql){
+  let args=[];return {bind(...x){args=x;return this},
+   async first(){return db.prepare(sql).get(...args)||null},
+   async all(){return {results:db.prepare(sql).all(...args)}},
+   async run(){return {meta:{changes:Number(db.prepare(sql).run(...args).changes)}}}};
+ },async batch(stmts){for(const stmt of stmts)await stmt.run()}};
+ const env={DB,TELEGRAM_TOKEN:'fake'};
+ globalThis.fetch=async(url,opt)=>{
+  calls.push({method:String(url).split('/').at(-1),body:JSON.parse(opt.body)});
+  return Response.json({ok:true,result:{message_id:900+calls.length}});
+ };
+ try{
+  assert.equal((await handleDeliveryStart(env,message('/start d_'+TOKEN))).accepted,true);
+  assert.equal((await processDeliveryQueue(env)).processed,1);
+  assert.deepEqual(calls.map(c=>c.method),['sendMessage','copyMessage','sendMessage']);
+  assert.ok(calls.every(c=>c.body.chat_id===123));
+  assert.match(calls[0].body.text,/<b>A &amp; B &lt;VF&gt;<\/b>/);
+  assert.doesNotMatch(calls[0].body.text,/t\.me/);
+  assert.equal(calls[1].body.message_id,77);
+  assert.equal(calls[1].body.reply_markup.inline_keyboard[0][0].callback_data,'cinex:save_help');
+  assert.match(calls[2].body.text,/12 heures/);
+  assert.equal(db.prepare("SELECT delivered_message_id FROM cine_delivery_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().delivered_message_id,902);
+ }finally{globalThis.fetch=old;db.close()}
 });

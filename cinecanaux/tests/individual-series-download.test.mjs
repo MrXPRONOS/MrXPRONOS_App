@@ -82,19 +82,19 @@ test('CineRadar deep-link queues only indexed S3 episodes, delivers once and exp
    {ordinal:1,source_chat_id:CHANNEL,source_message_id:101},
    {ordinal:2,source_chat_id:CHANNEL,source_message_id:102},
   ]);
-  // No introductory warning: the videos must come first.
+  // Starting a job only queues it. The worker sends the card after validation.
   assert.equal(calls.length,0);
-  // No pre-video Telegram notice: quota storage is lazily created at the first copy.
+  // The card comes once, even when two episodes are delivered.
   assert.equal((await processSeriesQueue(env)).processed,2);
   assert.equal((await processSeriesQueue(env)).processed,0);
   assert.equal(db.prepare('SELECT status,delivered_items FROM cine_series_jobs').get().status,'complete');
   assert.equal(db.prepare('SELECT delivered_items FROM cine_series_jobs').get().delivered_items,2);
   const copies=calls.filter(x=>x.method==='copyMessage');
   assert.deepEqual(copies.map(x=>({dest:x.body.chat_id,source:x.body.from_chat_id,id:x.body.message_id})),[
-   {dest:321,source:CHANNEL,id:101},{dest:321,source:CHANNEL,id:102},
+   {dest:321,source:CHANNEL,id:5},{dest:321,source:CHANNEL,id:101},{dest:321,source:CHANNEL,id:102},
   ]);
   for(const copy of copies)assert.equal(Object.hasOwn(copy.body,'caption'),false);
-  assert.deepEqual(calls.map(x=>x.method),['copyMessage','copyMessage','sendMessage']);
+  assert.deepEqual(calls.map(x=>x.method),['copyMessage','copyMessage','copyMessage','sendMessage']);
   const notice=calls.at(-1).body;
   assert.match(notice.text,/Ces 2 vidéos seront supprimées automatiquement de ce chat 12 heures après chaque envoi/);
   assert.match(notice.text,/Première suppression prévue/);
@@ -113,7 +113,7 @@ test('CineRadar deep-link queues only indexed S3 episodes, delivers once and exp
   assert.equal(expired.deleted,2);
   assert.equal(db.prepare("SELECT COUNT(*) AS n FROM cine_series_job_items WHERE delete_state='deleted'").get().n,2);
   assert.deepEqual(calls.filter(x=>x.method==='deleteMessage').map(x=>({chat:x.body.chat_id,id:x.body.message_id})),[
-   {chat:321,id:900},{chat:321,id:901},
+   {chat:321,id:901},{chat:321,id:902},
   ]);
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM cine_series_episodes').get().n,2);
  }finally{globalThis.fetch=oldFetch;db.close()}

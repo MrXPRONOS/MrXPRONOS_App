@@ -11,7 +11,7 @@ function fixture(){
  db.exec(readFileSync(new URL('../migrations/031_archive_bundles.sql',import.meta.url),'utf8'));
  db.exec("CREATE TABLE bot_settings(setting_key TEXT PRIMARY KEY,value TEXT NOT NULL)");
  db.exec("INSERT INTO bot_settings VALUES('cine_delivery_enabled','1')");
- db.prepare("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested) VALUES(?,?,?,?,1)").run(TOKEN,'test','Saga',JSON.stringify(items));
+ db.prepare("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested) VALUES(?,?,?,?,1)").run(TOKEN,CHANNEL+':99','Saga',JSON.stringify(items));
   const wrap=sql=>{
   let params=[];
   return {
@@ -41,12 +41,12 @@ test('five ordered files, one request, one 12h notice, only private copies remov
   await new Promise(resolve=>setTimeout(resolve,1100));calls.length=0;
   assert.equal((await processBundleQueue(env)).processed,5);
   assert.equal((await processBundleQueue(env)).processed,0);
-  assert.deepEqual(calls.filter(x=>x.method==='copyMessage').map(x=>x.body.message_id),[101,102,103,104,105]);
+  assert.deepEqual(calls.filter(x=>x.method==='copyMessage').map(x=>x.body.message_id),[99,101,102,103,104,105]);
   assert.equal(calls.filter(x=>x.method==='sendMessage').length,1);assert.match(calls.at(-1).body.text,/Ces 5 vidéos.*12 heures/);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().n,5);
   db.exec("UPDATE cine_bundle_job_items SET sent_at=datetime('now','-13 hours'),delete_after=datetime('now','-1 hour'),delete_retry_at=datetime('now','-1 hour')");
   assert.equal((await cleanupBundleCopies(env)).deleted,5);
-  assert.ok(calls.filter(x=>x.method==='deleteMessage').every(x=>x.body.chat_id===321));
+  assert.deepEqual(calls.filter(x=>x.method==='deleteMessage').map(x=>[x.body.chat_id,x.body.message_id]),[901,902,903,904,905].map(id=>[321,id]));
   assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_archive_bundles').get().n,1);
  }finally{globalThis.fetch=old;db.close()}
 });
@@ -65,7 +65,10 @@ test('one video is delivered by the same Radar route and expires after 12h',asyn
  try{
   assert.equal((await handleBundleStart(env,request())).accepted,true);
   assert.equal((await processBundleQueue(env)).processed,1);
-  assert.equal(calls.filter(x=>x.method==='copyMessage').length,1);
+  assert.deepEqual(calls.map(x=>x.method),['copyMessage','copyMessage','sendMessage']);
+  assert.deepEqual(calls.slice(0,2).map(x=>x.body.message_id),[99,101]);
+  assert.deepEqual(calls[0].body.reply_markup,{inline_keyboard:[]});
+  assert.equal(calls[1].body.reply_markup.inline_keyboard[0][0].callback_data,'cinex:save_help');
   assert.match(calls.find(x=>x.method==='sendMessage').body.text,/Cette vidéo.*12 heures/);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().n,1);
  }finally{globalThis.fetch=old;db.close()}
@@ -78,7 +81,10 @@ test('one-file download uses the same queue and private expiry',async()=>{
  try{
   assert.equal((await handleBundleStart(env,request())).accepted,true);
   assert.equal((await processBundleQueue(env)).processed,1);
-  assert.equal(calls.filter(x=>x.method==='copyMessage').length,1);
+  assert.deepEqual(calls.map(x=>x.method),['copyMessage','copyMessage','sendMessage']);
+  assert.deepEqual(calls.slice(0,2).map(x=>x.body.message_id),[99,101]);
+  assert.deepEqual(calls[0].body.reply_markup,{inline_keyboard:[]});
+  assert.equal(calls[1].body.reply_markup.inline_keyboard[0][0].callback_data,'cinex:save_help');
   assert.match(calls.find(x=>x.method==='sendMessage').body.text,/Cette vidéo sera supprimée automatiquement/);
   db.exec("UPDATE cine_bundle_job_items SET sent_at=datetime('now','-13 hours'),delete_after=datetime('now','-1 hour'),delete_retry_at=datetime('now','-1 hour')");
   assert.equal((await cleanupBundleCopies(env)).deleted,1);
@@ -110,8 +116,80 @@ test('active progressive policy sends only the free video, resumes remaining ord
   const cb={callback_query:{id:'1',data:prompt.body.reply_markup.inline_keyboard.at(-1)[0].callback_data,from:{id:321},message:{chat:{type:'private',id:321}}}};
   assert.equal(await resumeDownload(env,cb,{bundles:processBundleQueue}),true);
   assert.equal(db.prepare("SELECT status FROM cine_bundle_jobs").get().status,'complete');
-  assert.deepEqual(calls.filter(x=>x.method==='copyMessage').map(x=>x.body.message_id),[101,102,103,104,105]);
+  assert.deepEqual(calls.filter(x=>x.method==='copyMessage').map(x=>x.body.message_id),[99,101,102,103,104,105]);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_download_slots").get().n,5);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().n,5);
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('ambiguous card receipt blocks the video, releases the film quota and is not retried',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ env.CINEX_PROGRESSIVE_QUOTA='1';
+ db.exec(readFileSync(new URL('../migrations/20261207_progressive_download_quota.sql',import.meta.url),'utf8'));
+ globalThis.fetch=async(url,opt)=>{calls.push(JSON.parse(opt.body).message_id);throw Error('timeout')};
+ try{
+  assert.equal((await handleBundleStart(env,request())).accepted,true);
+  assert.equal((await processBundleQueue(env)).errors,1);
+  assert.equal((await processBundleQueue(env)).processed,0);
+  assert.deepEqual(calls,[99]);
+  assert.equal(db.prepare('SELECT status FROM cine_bundle_jobs').get().status,'needs_review');
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_download_slots').get().n,0);
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after IS NOT NULL').get().n,0);
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('rate limits before and after card confirmation resume in order with one confirmed card',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ db.prepare("UPDATE cine_archive_bundles SET source_key=?,items_json=?").run(CHANNEL+':99:video:101',JSON.stringify([items[0]]));
+ globalThis.fetch=async(url,opt)=>{
+  const body=JSON.parse(opt.body);calls.push(body.message_id||'notice');
+  if(calls.length===1||calls.length===3)return Response.json({ok:false,error_code:429,parameters:{retry_after:3}},{status:429});
+  return Response.json({ok:true,result:{message_id:800+calls.length}});
+ };
+ try{
+  await handleBundleStart(env,request());
+  for(const expected of [[99],[99,99,101]]){
+   assert.equal((await processBundleQueue(env)).processed,0);
+   assert.deepEqual(calls,expected);
+   assert.equal(db.prepare("SELECT status FROM cine_bundle_jobs").get().status,'queued');
+   db.exec("DELETE FROM cine_telegram_send_quota; UPDATE cine_bundle_jobs SET not_before=CURRENT_TIMESTAMP");
+  }
+  assert.equal((await processBundleQueue(env)).processed,1);
+  assert.deepEqual(calls,[99,99,101,101,'notice']);
+  assert.equal(db.prepare('SELECT message_id FROM cine_delivery_cards').get().message_id,802);
+  assert.equal(db.prepare('SELECT delivered_message_id FROM cine_bundle_job_items').get().delivered_message_id,804);
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('a disabled switch after the poster stops a film in flight',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ globalThis.fetch=async(url,opt)=>{
+  calls.push(JSON.parse(opt.body).message_id);
+  db.exec("UPDATE bot_settings SET value='0' WHERE setting_key='cine_delivery_enabled'");
+  return Response.json({ok:true,result:{message_id:200}});
+ };
+ try{
+  await handleBundleStart(env,request());
+  assert.equal((await processBundleQueue(env)).processed,0);
+  assert.deepEqual(calls,[99]);
+  assert.equal(db.prepare('SELECT delivered_items FROM cine_bundle_jobs').get().delivered_items,0);
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('missing poster falls back only on a definite rejection and rights are rechecked before video',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ globalThis.fetch=async(url,opt)=>{
+  const method=String(url).split('/').at(-1);
+  calls.push([method,JSON.parse(opt.body)]);
+  if(calls.length===1)return Response.json({ok:false,error_code:400,description:'Bad Request: message to copy not found'},{status:400});
+  db.exec("UPDATE cine_archive_bundles SET rights_attested=0");
+  return Response.json({ok:true,result:{message_id:800}});
+ };
+ try{
+  await handleBundleStart(env,request());
+  assert.equal((await processBundleQueue(env)).processed,0);
+  assert.deepEqual(calls.map(x=>x[0]),['copyMessage','sendMessage']);
+  assert.match(calls[1][1].text,/<b>Saga<\/b>/);
+  assert.equal(db.prepare("SELECT delivered_items FROM cine_bundle_jobs").get().delivered_items,0);
  }finally{globalThis.fetch=old;db.close()}
 });
