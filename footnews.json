@@ -1,5 +1,103 @@
 [
   {
+    "slug": "c0ec89bcb86e1fc2",
+    "title": "Mercato Monaco : Liverpool sur le point de faire une offre pour Lamine Camara",
+    "summary": "Liverpool s'apprête à passer à l'action pour Lamine Camara, mais l'AS Monaco espère encore conserver son milieu de terrain jusqu'à l'été.",
+    "summary_short": "Liverpool s'apprête à passer à l'action pour Lamine Camara, mais l'AS Monaco espère encore conserver son milieu de terrain jusqu'à l'été.",
+    "content": "Liverpool s'apprête à passer à l'action pour Lamine Camara, mais l'AS Monaco espère encore conserver son milieu de terrain jusqu'à l'été.",
+    "paragraphs": [
+      "Liverpool s'apprête à passer à l'action pour Lamine Camara, mais l'AS Monaco espère encore conserver son milieu de terrain jusqu'à l'été."
+    ],
+    "key_points": [
+      "Liverpool s'apprête à passer à l'action pour Lamine Camara, mais l'AS Monaco espère encore conserver son milieu de terrain jusqu'à l'été."
+    ],
+    "telegram_summary": "Liverpool s'apprête à passer à l'action pour Lamine Camara, mais l'AS Monaco espère encore conserver son milieu de terrain jusqu'à l'été.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-liverpool-sur-le-point-de-faire-une-offre-pour-lamine-camara-550285.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-liverpool-sur-le-point-de-faire-une-offre-pour-lamine-camara-550285.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c0ec89bcb86e1fc2",
+    "published": "2026-12-27T09:06:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113610-6814.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113610-6814.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50315695",
+      "url": "https://www.espn.com/soccer/story/_/id/50315695/transfer-rumors-news-everton-eye-loan-man-uniteds-rashford",
+      "published": "2026-10-29T20:20:34Z",
+      "score": 0.333,
+      "matched_terms": [
+        "camara",
+        "liverpool",
+        "monaco"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AS Monaco",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Lamine Camara"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "a7df5a6eb188649e",
+    "title": "Mercato Real Madrid : Les Merengue négocient pour prêter ce milieu de terrain dans un autre club de Liga",
+    "summary": "En manque de temps de jeu depuis le début de saison, le jeune milieu de terrain du Real Madrid, Thiago Pitarch, pourrait être prêté au Racing Santander cet hiver.",
+    "summary_short": "En manque de temps de jeu depuis le début de saison, le jeune milieu de terrain du Real Madrid, Thiago Pitarch, pourrait être prêté au Racing Santander cet hiver.",
+    "content": "En manque de temps de jeu depuis le début de saison, le jeune milieu de terrain du Real Madrid, Thiago Pitarch, pourrait être prêté au Racing Santander cet hiver.",
+    "paragraphs": [
+      "En manque de temps de jeu depuis le début de saison, le jeune milieu de terrain du Real Madrid, Thiago Pitarch, pourrait être prêté au Racing Santander cet hiver."
+    ],
+    "key_points": [
+      "En manque de temps de jeu depuis le début de saison, le jeune milieu de terrain du Real Madrid, Thiago Pitarch, pourrait être prêté au Racing Santander cet hiver."
+    ],
+    "telegram_summary": "En manque de temps de jeu depuis le début de saison, le jeune milieu de terrain du Real Madrid, Thiago Pitarch, pourrait être prêté au Racing Santander cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-les-merengue-negocient-pour-preter-ce-milieu-de-terrain-dans-un-autre-club-de-liga-550284.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-les-merengue-negocient-pour-preter-ce-milieu-de-terrain-dans-un-autre-club-de-liga-550284.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a7df5a6eb188649e",
+    "published": "2026-12-27T08:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261123163141-2143.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261123163141-2143.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "c73cd605cd8190b5",
     "title": "Mercato - Barça : énorme retournement de situation pour Baldé ?",
     "summary": "Alejandro Baldé est annoncé depuis maintenant plusieurs semaines sur le départ du FC Barcelone. Toutefois, un énorme rebondissement dans ce dossier ne serait pas à exclure.",
@@ -196,7 +294,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -309,7 +407,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -491,40 +589,6 @@
     "quality_score": 88
   },
   {
-    "slug": "990835c6f324f608",
-    "title": "Mercato Barça : Flick bloque le départ de Balde !",
-    "summary": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
-    "summary_short": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
-    "content": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
-    "paragraphs": [
-      "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......"
-    ],
-    "key_points": [
-      "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......"
-    ],
-    "telegram_summary": "En raison d'un temps de jeu limité, le latéral gauche Alejandro Balde (23 ans, 9 apparitions toutes compétitions cette sa......",
-    "link": "https://www.maxifoot.fr/barca/flick-bloque-le-depart-de-balde-foot-470288.htm",
-    "source_url": "https://www.maxifoot.fr/barca/flick-bloque-le-depart-de-balde-foot-470288.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=990835c6f324f608",
-    "published": "2026-12-26T19:41:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470288.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470288.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "f680efbb23d64494",
     "title": "Rétrospective 2026: «Ce que nous avons accompli, c'est immense», l'année inoubliable du Mamelodi Sundowns",
     "summary": "L'année 2026 restera, pour sûr, une année dorée pour le Mamelodi Sundowns sur la scène internationale.",
@@ -633,6 +697,76 @@
     "quality_score": 90
   },
   {
+    "slug": "6175960dd67e5132",
+    "title": "Al-Hilal : grosse frayeur pour Simone Inzaghi",
+    "summary": "Drôle de réveillon de fin d’année pour Simone Inzaghi. Ce samedi soir, Al-Hilal a officiellement annoncé que son entraîneur italien avait subi une intervention chirurgicale d’urgence.",
+    "summary_short": "Drôle de réveillon de fin d’année pour Simone Inzaghi. Ce samedi soir, Al-Hilal a officiellement annoncé que son entraîneur italien avait subi une intervention chirurgicale d’urgence.",
+    "content": "Drôle de réveillon de fin d’année pour Simone Inzaghi. Ce samedi soir, Al-Hilal a officiellement annoncé que son entraîneur italien avait subi une intervention chirurgicale d’urgence. Si le club (…)",
+    "paragraphs": [
+      "Drôle de réveillon de fin d’année pour Simone Inzaghi. Ce samedi soir, Al-Hilal a officiellement annoncé que son entraîneur italien avait subi une intervention chirurgicale d’urgence. Si le club (…)"
+    ],
+    "key_points": [
+      "Drôle de réveillon de fin d’année pour Simone Inzaghi.",
+      "Ce samedi soir, Al-Hilal a officiellement annoncé que son entraîneur italien avait subi une intervention chirurgicale d’urgence."
+    ],
+    "telegram_summary": "Drôle de réveillon de fin d’année pour Simone Inzaghi. Ce samedi soir, Al-Hilal a officiellement annoncé que son entraîneur italien avait subi une intervention chirurgicale d’urgence.",
+    "link": "https://www.footmercato.net/a3472192909158222314-al-hilal-grosse-frayeur-pour-simone-inzaghi",
+    "source_url": "https://www.footmercato.net/a3472192909158222314-al-hilal-grosse-frayeur-pour-simone-inzaghi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6175960dd67e5132",
+    "published": "2026-12-27T09:00:38+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/simone-inzaghi.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/simone-inzaghi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f598a4165af34a1a",
+    "title": "Mercato : un club fonce sur le souffrant Gianluigi Donnarumma",
+    "summary": "La nouvelle bourde de Donnarumma face à Newcastle (2-1) hier soir relance les interrogations autour de son avenir. Un club serait déjà sur le coup pour l’attirer dans les prochains mois.Il y avait eu (…)",
+    "summary_short": "La nouvelle bourde de Donnarumma face à Newcastle (2-1) hier soir relance les interrogations autour de son avenir. Un club serait déjà sur le coup pour l’attirer dans les prochains mois.Il y avait eu (…)",
+    "content": "La nouvelle bourde de Donnarumma face à Newcastle (2-1) hier soir relance les interrogations autour de son avenir. Un club serait déjà sur le coup pour l’attirer dans les prochains mois.Il y avait eu (…)",
+    "paragraphs": [
+      "La nouvelle bourde de Donnarumma face à Newcastle (2-1) hier soir relance les interrogations autour de son avenir. Un club serait déjà sur le coup pour l’attirer dans les prochains mois.Il y avait eu (…)"
+    ],
+    "key_points": [
+      "La nouvelle bourde de Donnarumma face à Newcastle (2-1) hier soir relance les interrogations autour de son avenir.",
+      "Un club serait déjà sur le coup pour l’attirer dans les prochains mois.Il y avait eu (…)"
+    ],
+    "telegram_summary": "La nouvelle bourde de Donnarumma face à Newcastle (2-1) hier soir relance les interrogations autour de son avenir. Un club serait déjà sur le coup pour l’attirer dans les prochains mois.Il y avait eu (…)",
+    "link": "https://www.footmercato.net/a4727873461180011808-manchester-city-un-club-fonce-sur-le-souffrant-gianluigi-donnarumma",
+    "source_url": "https://www.footmercato.net/a4727873461180011808-manchester-city-un-club-fonce-sur-le-souffrant-gianluigi-donnarumma",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f598a4165af34a1a",
+    "published": "2026-12-27T08:50:18+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine545438-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine545438-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "9faadcc40ff87c6e",
     "title": "Real Madrid : Yan Diomandé évacué en urgence d’un concert",
     "summary": "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension. Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)",
@@ -689,13 +823,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "6878288218eeed4a",
+    "title": "Five WSL players we should all know about for 2027",
+    "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+    "summary_short": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+    "content": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+    "paragraphs": [
+      "BBC Sport takes a look at five under-the-radar players in the Women's Super League."
+    ],
+    "key_points": [
+      "BBC Sport takes a look at five under-the-radar players in the Women's Super League."
+    ],
+    "telegram_summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6878288218eeed4a",
+    "published": "2026-12-27T08:35:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "8f1ffb006e98acf7",
@@ -753,7 +921,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -847,7 +1015,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -981,7 +1149,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1045,7 +1213,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1175,7 +1343,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1374,7 +1542,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1502,7 +1670,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1557,7 +1725,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1616,7 +1784,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1851,7 +2019,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1921,69 +2089,6 @@
     "quality_score": 97
   },
   {
-    "slug": "658760ca5f9de3c9",
-    "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-    "summary": "How Newcastle and Man City players rated following their Premier League match.",
-    "summary_short": "How Newcastle and Man City players rated following their Premier League match.",
-    "content": "How Newcastle and Man City players rated following their Premier League match.",
-    "paragraphs": [
-      "How Newcastle and Man City players rated following their Premier League match."
-    ],
-    "key_points": [
-      "How Newcastle and Man City players rated following their Premier League match."
-    ],
-    "telegram_summary": "How Newcastle and Man City players rated following their Premier League match.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=658760ca5f9de3c9",
-    "published": "2026-12-26T22:00:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50886794",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "published": "2026-12-26T22:39:33Z",
-      "score": 0.2,
-      "matched_terms": [
-        "city",
-        "donnarumma",
-        "newcastle"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City",
-        "Newcastle United"
-      ],
-      "athletes": [
-        "Gianluigi Donnarumma"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 90
-  },
-  {
     "slug": "d9124aa488960cc2",
     "title": "Premier League : Porté par Erling Haaland, Manchester City s'impose à Newcastle et revient à trois points d'Arsenal (résumé)",
     "summary": "Le résumé du match entre Newcastle et Manchester City (1-2 ; J17, Premier League).",
@@ -2020,16 +2125,16 @@
   {
     "slug": "0c94eada68206e86",
     "title": "Premier League : malgré l’erreur de Gianluigi Donnarumma, Manchester City s’impose à Newcastle",
-    "summary": "City glane ce dernier match du Boxing Day 2027 !",
-    "summary_short": "City glane ce dernier match du Boxing Day 2027 !",
-    "content": "City glane ce dernier match du Boxing Day 2027 !",
+    "summary": "City glane ce dernier match du Boxing Day 2026 !",
+    "summary_short": "City glane ce dernier match du Boxing Day 2026 !",
+    "content": "City glane ce dernier match du Boxing Day 2026 !",
     "paragraphs": [
-      "City glane ce dernier match du Boxing Day 2027 !"
+      "City glane ce dernier match du Boxing Day 2026 !"
     ],
     "key_points": [
-      "City glane ce dernier match du Boxing Day 2027 !"
+      "City glane ce dernier match du Boxing Day 2026 !"
     ],
-    "telegram_summary": "City glane ce dernier match du Boxing Day 2027 !",
+    "telegram_summary": "City glane ce dernier match du Boxing Day 2026 !",
     "link": "https://www.sofoot.com/breves/premier-league-malgre-lerreur-de-gianluigi-donnarumma-manchester-city-simpose-a-newcastle",
     "source_url": "https://www.sofoot.com/breves/premier-league-malgre-lerreur-de-gianluigi-donnarumma-manchester-city-simpose-a-newcastle",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c94eada68206e86",
@@ -2070,7 +2175,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2131,7 +2236,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2190,7 +2295,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2254,7 +2359,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2319,7 +2424,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2383,7 +2488,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2480,7 +2585,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2603,7 +2708,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T08:40:43.304363+00:00"
+      "checked_at": "2026-12-27T09:10:13.589638+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2644,110 +2749,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "e35db4bf17f63bdd",
-    "title": "Mercato - Bayern : Rashford, la bonne idée ?",
-    "summary": "Confronté à plusieurs blessures sur le plan offensif, le Bayern Munich étudie ses options sur le marché pour potentielleme...",
-    "summary_short": "Confronté à plusieurs blessures sur le plan offensif, le Bayern Munich étudie ses options sur le marché pour potentielleme...",
-    "content": "Confronté à plusieurs blessures sur le plan offensif, le Bayern Munich étudie ses options sur le marché pour potentielleme...",
-    "paragraphs": [
-      "Confronté à plusieurs blessures sur le plan offensif, le Bayern Munich étudie ses options sur le marché pour potentielleme..."
-    ],
-    "key_points": [
-      "Confronté à plusieurs blessures sur le plan offensif, le Bayern Munich étudie ses options sur le marché pour potentielleme..."
-    ],
-    "telegram_summary": "Confronté à plusieurs blessures sur le plan offensif, le Bayern Munich étudie ses options sur le marché pour potentielleme...",
-    "link": "https://m.maxifoot.fr/football/article-66981.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66981.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e35db4bf17f63bdd",
-    "published": "2026-12-26T20:44:32+00:00",
-    "image": "https://photo.maxifoot.fr/manchest-utd-rashford-41.jpg",
-    "source_image": "https://photo.maxifoot.fr/manchest-utd-rashford-41.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "7e642edbc7242150",
-    "title": "PSG : le chèque inattendu reçu par le LOSC pour Chevalier",
-    "summary": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
-    "summary_short": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
-    "content": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck. Reste à savoir si elle verra le jour.",
-    "paragraphs": [
-      "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck. Reste à savoir si elle verra le jour."
-    ],
-    "key_points": [
-      "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC.",
-      "Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
-      "Reste à savoir si elle verra le jour."
-    ],
-    "telegram_summary": "Lucas Chevalier a quitté Lille pour Paris, mais il pourrait encore rapporter au LOSC. Une réforme défendue par les clubs européens offrirait près de 380 000 euros aux Dogues, et plus de 200 000 euros à son tout premier club, l'AS Marck.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-le-cheque-inattendu-par-le-losc-pour-chevalier-1017503",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-le-cheque-inattendu-par-le-losc-pour-chevalier-1017503",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e642edbc7242150",
-    "published": "2026-12-26T20:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017503/413154/1200-L-psg-le-chque-inattendu-par-le-losc-pour-chevalier.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017503/413154/1200-L-psg-le-chque-inattendu-par-le-losc-pour-chevalier.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "db65453d87374508",
-    "title": "Manchester United : un grand d’Europe se positionne sur Marcus Rashford",
-    "summary": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
-    "summary_short": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
-    "content": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
-    "paragraphs": [
-      "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)"
-    ],
-    "key_points": [
-      "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier.",
-      "Le club allemand a déjà pris des (…)"
-    ],
-    "telegram_summary": "Selon The Athletic, Marcus Rashford figure parmi les joueurs étudiés par les dirigeants du Bayern Munich pour renforcer leur secteur offensif en janvier. Le club allemand a déjà pris des (…)",
-    "link": "https://www.footmercato.net/a2387481843362142670-manchester-united-un-grand-deurope-se-positionne-sur-marcus-rashford",
-    "source_url": "https://www.footmercato.net/a2387481843362142670-manchester-united-un-grand-deurope-se-positionne-sur-marcus-rashford",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db65453d87374508",
-    "published": "2026-12-26T20:25:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
