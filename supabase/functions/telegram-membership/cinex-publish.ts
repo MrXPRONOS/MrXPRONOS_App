@@ -2,10 +2,10 @@ import { fold, searchLists, paginate, stateLabel, theme, expectedRange, prefligh
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner, durableNotice, drainNotices } from "./cinex-control.ts";
-import { historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
+import { bundleManifest,registryManifestMatches,historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 import { createRelayEngine, validRelayItem, relaySourceMatches, relayCaptionEntities } from "./cinex-relay.ts";
-import { filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
+import { filmDownloadButtons,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -83,6 +83,9 @@ async function change(s:R,state:string,payload:R,renew=false){
  return r[0];
 }
 async function channels(){return db("channels",{order:"title.asc"});}
+export async function filmPostReceipts(chat:string,message:number){
+ return db("receipts",{chat_id:"eq."+chat,message_id:"eq."+message,stage:"eq.confirmed",item_key:"like.g*:main",limit:2});
+}
 const PROFILE_PREFIX="channel_profile:";
 async function readChannelProfile(uid:number,chat:string){
  const r=(await db("settings",{key:"eq."+PROFILE_PREFIX+chat,limit:1}))[0];if(!r)return {};
@@ -451,7 +454,7 @@ export function verifiedUrlButtons(expected:R,actual:R|undefined){
  const wanted=expected?.inline_keyboard,got=actual?.inline_keyboard;
  if(!Array.isArray(wanted)||!Array.isArray(got)||wanted.length!==got.length)return false;
  return wanted.every((row:R[],i:number)=>Array.isArray(got[i])&&row.length===got[i].length&&row.every((b:R,k:number)=>{
-  const a=got[i][k];return !!a&&a.url===b.url&&a.text===b.text&&(a.style||"")===(b.style||"")&&(a.icon_custom_emoji_id||"")===(b.icon_custom_emoji_id||"");
+  const a=got[i][k];return !!a&&a.url===b.url&&a.callback_data===b.callback_data&&a.text===b.text&&(a.style||"")===(b.style||"")&&(a.icon_custom_emoji_id||"")===(b.icon_custom_emoji_id||"");
  }));
 }
 
@@ -657,7 +660,7 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
  }
  verifyMessage(m,i,chat,markup,profile||j.config);
  const copy=publicCopyProof(j,chat,key,i,m,markup),campaignExpiry=campaignCopyExpiryProof(j,chat,key,m,copy);
- const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{}),...campaignExpiry}});
+ const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url).filter(Boolean),...(j.config.film_relay&&/^g\d+:main$/.test(key)&&markup?.inline_keyboard?.[0]?.[0]?.callback_data?{film_click:1}:{}),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{}),...campaignExpiry}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
  await new Promise(resolve=>setTimeout(resolve,1100));
  return r[0];
@@ -1939,6 +1942,62 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  return false;
 }
 
+// Bounded upgrade for existing main-channel cards. No caller-supplied destinations,
+// URLs, media or message IDs. Only the keyboard on a confirmed film post can change.
+export function existingFilmPlan(r:R,j:R,proofs:R[],hub:string,stock:string,ownerId:number,registry:R|undefined){
+ const m=/^g(\d+):main$/.exec(String(r.item_key)),url=r.proof?.urls?.[0];
+ if(!m||!registry||!verifiedFilmPost(r,hub,r.message_id,registry.token)||!Number.isSafeInteger(r.message_id)||r.message_id<=0||
+    !Number.isSafeInteger(r.proof.date)||r.proof.date*1000<Date.parse("2026-12-27T00:00:00Z")||
+    r.proof.date*1000>=Date.parse("2026-12-27T17:35:00Z")||r.proof.film_click||
+    !j||!eq(j.id,r.job_id)||!eq(j.owner_id,ownerId)||!["complete","partial"].includes(j.state)||
+    j.config?.film_relay!==true||j.config.bundle_v2!==true||j.config.mode!=="smart"||
+    !eq(j.config.film_main,hub)||!eq(j.config.archive_chat,stock)||eq(hub,stock))return null;
+ const g=smartGroups(j.items)[Number(m[1])];
+ if(!g||g.poster.unique!==r.proof.unique)return null;
+ const {cover,records}=verifiedBundleRecords(g,proofs.filter(p=>eq(p.job_id,j.id)&&!p.proof?.withdrawn_at),"g"+m[1]+":",stock);
+ if(registry.source_key!==stock+":"+cover.message_id||!registryManifestMatches(registry,JSON.stringify(bundleManifest(records))))return null;
+ const label=g.videos.some((v:R)=>/^S\d+E\d+$/i.test(v.verified_label||""))?"la série":"le film";
+ return {chat_id:hub,message_id:r.message_id,reply_markup:kb(filmDownloadButtons(url,label))};
+}
+
+export async function upgradeFilmButtons(api:Api){
+ const totals={candidates:0,updated:0,skipped:0,unconfirmed:0};
+ const ownerId=Number(await setting("manager_owner_id"));
+ const hubs=(await channels()).filter(filmMain);
+ if(!await owner(api,ownerId)||hubs.length!==1)throw new Review("Canal ou propriétaire indisponible.");
+ const hub=String(hubs[0].chat_id),live=await checkChannel(api,hubs[0],"distribution");
+ if(String(live.username||"").toLowerCase()!=="mrxpronosfr"||!eq(live.id,hub))throw new Review("Canal principal non confirmé.");
+ const rows=await db("receipts",{chat_id:"eq."+hub,stage:"eq.confirmed",item_key:"like.g*:main",order:"message_id.desc",limit:100});
+ const candidates=rows.filter(r=>!r.proof?.film_click&&!r.proof?.withdrawn_at&&r.proof?.date*1000>=Date.parse("2026-12-27T00:00:00Z")&&r.proof?.date*1000<Date.parse("2026-12-27T17:35:00Z"));
+ totals.candidates=candidates.length;
+ if(!candidates.length)return totals;
+ if(candidates.length>10)throw new Review("Lot à vérifier.");
+ const stock=String(await radarStock(api));
+ for(const r of candidates){
+  try{
+   const token=String(r.proof?.urls?.[0]||"").split("?start=ab_")[1];
+   if(!verifiedFilmPost(r,hub,r.message_id,token)||rows.filter(x=>eq(x.message_id,r.message_id)).length!==1){totals.skipped++;continue;}
+   const [jobs,proofs,registry]=await Promise.all([
+    db("jobs",{id:"eq."+r.job_id,owner_id:"eq."+ownerId,limit:1}),
+    db("receipts",{job_id:"eq."+r.job_id,chat_id:"eq."+stock,stage:"eq.confirmed",limit:500}),
+    d1("SELECT token,source_key,items_json,rights_attested,status FROM cine_archive_bundles WHERE token=? LIMIT 1",[token])
+   ]);
+   const plan=existingFilmPlan(r,jobs[0],proofs,hub,stock,ownerId,registry[0]);
+   if(!plan){totals.skipped++;continue;}
+   const match={job_id:"eq."+r.job_id,item_key:"eq."+r.item_key,chat_id:"eq."+hub,message_id:"eq."+r.message_id,stage:"eq.confirmed"};
+   const reserved=await db("receipts",{...match,"proof->>film_click":"is.null","proof->>withdrawn_at":"is.null"},"PATCH",{proof:{...r.proof,film_click:"updating"}});
+   if(reserved.length!==1){totals.skipped++;continue;}
+   const changed=await api("editMessageReplyMarkup",plan);
+   if(!eq(changed?.chat?.id,hub)||changed.message_id!==r.message_id||!posterMatches(changed,r.proof.unique)||
+      !verifiedUrlButtons(plan.reply_markup,changed.reply_markup))throw new Review("Boutons non confirmés.");
+   const saved=await db("receipts",{...match,"proof->>film_click":"eq.updating"},"PATCH",{proof:{...r.proof,film_click:1}});
+   if(saved.length!==1)throw new Review("Reçu non confirmé.");
+   totals.updated++;
+   await new Promise(resolve=>setTimeout(resolve,1100));
+  }catch{totals.unconfirmed++;}
+ }
+ return totals;
+}
 export async function publishPreflight(api:Api){
  const cs=await channels();
  const ready=!!await schedulerKey()&&await bootstrapOwner(api);

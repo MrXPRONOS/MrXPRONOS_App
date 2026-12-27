@@ -42,11 +42,11 @@ COMMANDS = [
     {"command":"annuler_archivage","description":"Annuler le lot en attente"},
 ]
 
-def post(url, payload, headers=None):
+def post(url, payload, headers=None, timeout=25):
     request = urllib.request.Request(url, data=json.dumps(payload).encode(),
         headers={"Content-Type":"application/json", **(headers or {})}, method="POST")
     try:
-        with urllib.request.urlopen(request,timeout=25) as result:
+        with urllib.request.urlopen(request,timeout=timeout) as result:
             return json.load(result)
     except urllib.error.HTTPError as exc:
         raise RuntimeError("HTTP "+str(exc.code)) from None
@@ -102,6 +102,13 @@ def main():
     confirmed=call(token,"getMyCommands",{"scope":scope}) or []
     if not {c["command"] for c in COMMANDS}.issubset({c["command"] for c in confirmed}):
         raise RuntimeError("Menu propriétaire non confirmé")
+    # Verify the authenticated path without requesting a private film.
+    click = post(URL, {"cinex_film_click_setup_v1":True},
+                 {"X-Telegram-Bot-Api-Secret-Token":secret}, timeout=90)
+    if click.get("ok") is not True or click.get("ready") is not True:
+        raise RuntimeError("Liaison de téléchargement non confirmée")
+    summary = click.get("summary") or {}
+    print("CINEX_DIRECT_READY", json.dumps({k:int(summary.get(k,0)) for k in ("candidates","updated","skipped","unconfirmed")}))
     print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True,"publish_ready":report.get("publish_ready"),"publish_channels":report.get("publish_channel_count"),"publish_archives":report.get("publish_archive_count"),"radar_stock_ready":report.get("radar_stock_ready"),"scheduler_configured":report.get("scheduler_configured")},ensure_ascii=False))
 if __name__=="__main__":
     main()

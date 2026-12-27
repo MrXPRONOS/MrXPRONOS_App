@@ -751,10 +751,11 @@ Deno.test("relay keeps Telegram emphasis and source protections without allowing
   {type:"italic",offset:1,length:2},{type:"bold",offset:14,length:40},{type:"blockquote",offset:12,length:4}]),spans);
 });
 
-import {deliverFilmStep,filmCaptionSafe,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
+import {existingFilmPlan} from "./cinex-publish.ts";
+import {filmDownloadButtons,handleFilmClick,deliverFilmStep,filmCaptionSafe,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
 import {preflightTargets as filmPreflight} from "./cinex-manager-ui.ts";
 
-Deno.test("Relais films: only the stock sees the file, the main post opens CineRadar, each other post opens its exact main post",async()=>{
+Deno.test("Relais films: one-click delivery and first-start link on main post only, other channels link to the exact main post",async()=>{
  type Row=Record<string,any>;
  const stock="-1005555555555",main="-1006666666666",a="-1007777777777",b="-1008888888888";
  const inventory=[{chat_id:main,role:"distribution",username:"MrXPronosFr"},{chat_id:a,role:"distribution",username:"films"},
@@ -786,7 +787,7 @@ Deno.test("Relais films: only the stock sees the file, the main post opens CineR
   },
   save:async(key:string,i:Row,buttons?:Row[][])=>{
    saved.push({job_id:j.id,chat_id:t.chat,item_key:key,stage:"confirmed",message_id:101+saved.length,
-    kind:i.kind,raw:i.raw,buttons,proof:{unique:i.unique,urls:(buttons||[]).flat().map(x=>x.url)}});
+    kind:i.kind,raw:i.raw,buttons,proof:{unique:i.unique,urls:(buttons||[]).flat().map(x=>x.url).filter(Boolean)}});
   },...overrides
  });
  const reject=async(t:Row,overrides:Row={})=>{const n=saved.length;let rejected=false;try{await runStep(t,overrides);}catch{rejected=true;}eq(rejected,true);eq(saved.length,n);};
@@ -800,7 +801,9 @@ Deno.test("Relais films: only the stock sees the file, the main post opens CineR
  await reject(parts[3],{confirmed:async()=>[{...saved[2],message_id:0}]});
  for(const t of parts.slice(3))await runStep(t);
  for(const ix of [0,5]){
-  const hub=saved[ix+2];eq(hub.buttons,[[{text:"⬇️ Télécharger le film",url:bot,style:"success"}]]);
+  const hub=saved[ix+2];eq(hub.buttons,[[{text:"⬇️ Télécharger le film",callback_data:"cinex:film:"+"x".repeat(24),style:"success"}],
+   [{text:"Première visite ? Démarrer CinéRadar",url:bot}]]);
+  eq(hub.proof.urls,[bot]);
   for(const r of saved.slice(ix+3,ix+5)){
    eq(r.kind,"poster");eq(r.raw,hub.raw);
    eq(r.buttons,[[{text:"🎬 Voir le film",url:"https://t.me/mrxpronosfr/"+hub.message_id,style:"success"}]]);
@@ -808,4 +811,49 @@ Deno.test("Relais films: only the stock sees the file, the main post opens CineR
  }
  eq(saved.filter(r=>r.kind!=="poster").map(r=>r.chat_id),[stock,stock]);
  eq(saved.some(r=>JSON.stringify(r.buttons||[]).includes("t.me/c/")),false);
+});
+
+Deno.test("A main-channel click binds the signed-in viewer to the unique confirmed post, never to callback-supplied files",async()=>{
+ type Row=Record<string,any>;
+ const token="a".repeat(24),url="https://t.me/CineRadarFr_Bot?start=ab_"+token;
+ const chat={type:"channel",id:-1001234567890,username:"MrXpronosFR"},message={chat,message_id:20};
+ const cb={id:"id",from:{is_bot:false,id:77},message,data:"cinex:film:"+token};
+ const proof={unique:"A",urls:[url]},r={stage:"confirmed",item_key:"g0:main",chat_id:String(chat.id),message_id:20,proof};
+ const answers:Row[]=[],requests:Row[]=[];
+ const click=(patch:Row={},rows:Row[]=[r],result="queued")=>handleFilmClick({update_id:505,callback_query:{...cb,...patch}},
+  async(method,data)=>{eq(method,"answerCallbackQuery");answers.push(data);},
+  async(id,mid)=>{eq(id,String(chat.id));eq(mid,20);return rows;},
+  async data=>{requests.push(data);return result;});
+ eq(await click({data:"pub:menu"}),false);eq(answers.length,0);
+ await click();eq(requests,[{event:505,viewer:77,token}]);eq(answers[0].show_alert,false);
+ await click({},[r],"start");eq(answers.at(-1)!.show_alert,true);eq(answers.at(-1)!.text.includes("Démarrer"),true);
+ for(const patch of [{from:{id:77,is_bot:true}},{message:{...message,chat:{...chat,username:"other"}}},{message:null},
+  {data:"cinex:film:bad"},{data:"cinex:film:"+"b".repeat(24)}])await click(patch);
+ for(const rows of [[],[r,r],[{...r,item_key:"g0:poster"}],[{...r,stage:"reserved"}],
+   [{...r,message_id:21}],[{...r,proof:{...proof,withdrawn_at:"date"}}]])await click({},rows);
+ eq(requests.length,2);
+ const markup={inline_keyboard:filmDownloadButtons(url,"le film")};
+ eq(verifiedUrlButtons(markup,structuredClone(markup)),true);
+ const swapped=structuredClone(markup);swapped.inline_keyboard[0][0].callback_data="cinex:film:"+"b".repeat(24);
+ eq(verifiedUrlButtons(markup,swapped),false);
+});
+
+Deno.test("only an exact confirmed existing dynamic post with attested stock references can have its keyboard upgraded",()=>{
+ const hub="-1001234567890",stock="-1001111111111",token="a".repeat(24),url="https://t.me/CineRadarFr_Bot?start=ab_"+token;
+ const j={id:"job",owner_id:42,state:"complete",config:{film_relay:true,bundle_v2:true,mode:"smart",film_main:hub,archive_chat:stock},
+  items:[{id:1,kind:"poster",unique:"p",file:"poster",raw:"Film"},{id:2,kind:"video",media_type:"video",file:"movie",unique:"v"}]};
+ const proof={unique:"p",date:Date.parse("2026-12-27T17:22:02Z")/1000,urls:[url]};
+ const r={chat_id:hub,message_id:310,job_id:j.id,stage:"confirmed",item_key:"g0:main",proof};
+ const rows=["poster","v0"].map((part,i)=>({job_id:j.id,item_key:"g0:"+part,stage:"confirmed",chat_id:stock,message_id:55+i,proof:{unique:i?"v":"p"}}));
+ const registry={status:"published",token,source_key:stock+":55",rights_attested:1,items_json:JSON.stringify([{chat:stock,message:56,label:"Film"}])};
+ const valid=existingFilmPlan(r,j,rows,hub,stock,42,registry);
+ eq(valid,{chat_id:hub,message_id:310,reply_markup:{inline_keyboard:filmDownloadButtons(url,"le film")}});
+ for(const bad of [{...r,chat_id:stock},{...r,proof:{...proof,film_click:1}},{...r,proof:{...proof,unique:"other"}},{...r,item_key:"g0:poster"}]){
+  eq(existingFilmPlan(bad,j,rows,hub,stock,42,registry),null);
+ }
+ for(const bad of [{...registry,rights_attested:0},{...registry,token:"x".repeat(24)},{...registry,source_key:stock+":57"},{...registry,items_json:"[]"}]){
+  eq(existingFilmPlan(r,j,rows,hub,stock,42,bad),null);
+ }
+ eq(existingFilmPlan(r,j,rows,hub,stock,43,registry),null);
+ eq(existingFilmPlan(r,{...j,config:{...j.config,film_relay:false}},rows,hub,stock,42,registry),null);
 });
