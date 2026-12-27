@@ -25,7 +25,7 @@ import {ingestRadarPost,radarApi,runTrendRefresh,reconcileRadarPosts} from "./tr
 import {bindPrimaryRadarChannels,notifyOwnerMissingRadarTitles} from "./radar-owner-ops.mjs";
 import {auditCineRadarLibraryMembership} from "./delivery-catalog.mjs";
 import {handleDeliveryStart,handleSaveHelp,processDeliveryQueue} from "./cinex-delivery.mjs";
-import {handleBundleStart,processBundleQueue,cleanupBundleCopies} from "./archive-bundles.mjs";
+import {handleBundleStart,processBundleQueue,cleanupBundleCopies,receiveFilmClick} from "./archive-bundles.mjs";
 import {handleClassicDeliveryStart,processClassicDeliveryQueue} from "./cinex-classic.mjs";
 import {runDelivery44SmokeOnce} from "./delivery44-smoke.mjs";
 import {processExpiryNotices} from "./expiry-notice-outbox.mjs";
@@ -492,6 +492,7 @@ export default {
     return Response.json({ok:true},{headers:{"Cache-Control":"no-store"}});
   }
   if(u.pathname.startsWith("/api/"))return await miniAppAPI(env,request,channelPreview);
+  if(request.method==="POST"&&u.pathname==="/internal/film-click")return await receiveFilmClick(request,env,ctx);
   if(request.method==="POST"&&u.pathname==="/telegram")return await receiveTelegram(request,env,ctx);
   // Public bot identity only: Telegram bot ID and username are not secrets.
   // Separate path avoids Cloudflare rules that reject /health?telegram=1.

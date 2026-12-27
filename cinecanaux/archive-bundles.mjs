@@ -33,18 +33,57 @@ export async function handleBundleStart(env,update){
  const m=update?.message,match=START.exec(String(m?.text||'').trim());if(!match)return {handled:false};
  const chat=m?.chat?.id,token=match[1];
  if(m?.chat?.type!=='private'||chat!==m?.from?.id||!validId(chat)||!Number.isSafeInteger(update.update_id)||update.update_id<0)return {handled:true,accepted:false};
+ return enqueueBundle(env,chat,token,update.update_id);
+}
+async function enqueueBundle(env,chat,token,updateId){
  try{
   if(!await enabled(env)){await notify(env,chat,'Téléchargements temporairement suspendus.');return {handled:true,accepted:false};}
   const row=await env.DB.prepare("SELECT items_json FROM cine_archive_bundles WHERE token=? AND rights_attested=1 AND status='published'").bind(token).first(),items=parseBundle(row?.items_json);
   if(!items){await notify(env,chat,'Cet ensemble est indisponible.');return {handled:true,accepted:false};}
   // Job and all items are inserted in a single transactional D1 batch; no partial job.
-  const stmts=[env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_jobs(token,telegram_chat_id,telegram_update_id,planned_items) SELECT ?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes'))"+(quotaEnabled(env)?"":" AND (SELECT COUNT(*) FROM cine_bundle_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour'))<2")).bind(token,chat,update.update_id,items.length,chat,token,...(quotaEnabled(env)?[]:[chat])),
-   env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_job_items(job_id,ordinal,source_chat_id,source_message_id) SELECT j.id,CAST(x.key AS INTEGER)+1,json_extract(x.value,'$.chat'),json_extract(x.value,'$.message') FROM cine_bundle_jobs j,json_each(?) x WHERE j.telegram_update_id=? AND j.telegram_chat_id=? AND j.token=? AND j.status='queued' AND j.planned_items=? AND NOT EXISTS (SELECT 1 FROM cine_bundle_job_items i WHERE i.job_id=j.id)").bind(JSON.stringify(items),update.update_id,chat,token,items.length)];
+  const stmts=[env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_jobs(token,telegram_chat_id,telegram_update_id,planned_items) SELECT ?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes'))"+(quotaEnabled(env)?"":" AND (SELECT COUNT(*) FROM cine_bundle_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour'))<2")).bind(token,chat,updateId,items.length,chat,token,...(quotaEnabled(env)?[]:[chat])),
+   env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_job_items(job_id,ordinal,source_chat_id,source_message_id) SELECT j.id,CAST(x.key AS INTEGER)+1,json_extract(x.value,'$.chat'),json_extract(x.value,'$.message') FROM cine_bundle_jobs j,json_each(?) x WHERE j.telegram_update_id=? AND j.telegram_chat_id=? AND j.token=? AND j.status='queued' AND j.planned_items=? AND NOT EXISTS (SELECT 1 FROM cine_bundle_job_items i WHERE i.job_id=j.id)").bind(JSON.stringify(items),updateId,chat,token,items.length)];
   const out=await env.DB.batch(stmts);
-  if(Number(out[0]?.meta?.changes||0)!==1){const existing=await env.DB.prepare("SELECT id FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') LIMIT 1").bind(chat,token).first();if(!existing)await notify(env,chat,'Limite de téléchargements atteinte.');return {handled:true,accepted:false,duplicate:!!existing};}
+  if(Number(out[0]?.meta?.changes||0)!==1){const existing=await env.DB.prepare("SELECT id,status FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') LIMIT 1").bind(chat,token).first();if(!existing)await notify(env,chat,'Limite de téléchargements atteinte.');return {handled:true,accepted:false,duplicate:!!existing,review:existing?.status==='needs_review'};}
   return {handled:true,accepted:true};
  }catch(e){console.warn('cine_bundle_start_failed',String(e?.name||'Error'));await notify(env,chat,'Service temporairement indisponible.');return {handled:true,accepted:false}}
 }
+// A channel click is a separate, authenticated event. It never fabricates a
+// Telegram /start, records an opt-in, or accepts a caller-supplied media source.
+export async function receiveFilmClick(request,env,ctx){
+ const reply=(result,status=200)=>Response.json({result},{status,headers:{'cache-control':'no-store'}});
+ const secret=env.CANAL_BOT_TOKEN,signature=request.headers.get('x-cinex-signature')||'';
+ if(request.method!=='POST'||!secret||!env.TELEGRAM_TOKEN||!env.DB||
+    !/^[a-f0-9]{64}$/.test(signature)||Number(request.headers.get('content-length'))>512)return reply('denied',403);
+ const raw=await request.text();
+ if(raw.length>512)return reply('denied',403);
+ const enc=new TextEncoder();
+ const key=await crypto.subtle.importKey('raw',enc.encode(secret),{name:'HMAC',hash:'SHA-256'},false,['verify']);
+ const sig=Uint8Array.from(signature.match(/../g),v=>parseInt(v,16));
+ if(!await crypto.subtle.verify('HMAC',key,sig,enc.encode('cinex/film-click/v1\n'+raw)))return reply('denied',403);
+ let data;try{data=JSON.parse(raw)}catch{return reply('denied',400)}
+ if(!Number.isSafeInteger(data?.at)||Math.abs(Date.now()-data.at)>30000)return reply('denied',403);
+ if(data.probe===true)return reply('ready');
+ const {viewer,token,event}=data;
+ if(!Number.isSafeInteger(viewer)||viewer<=0||!Number.isSafeInteger(event)||event<0||event>=Number.MAX_SAFE_INTEGER||
+    typeof token!=='string'||!/^[A-Za-z0-9_-]{24}$/.test(token))return reply('denied',400);
+ // Disjoint from this bot's non-negative Telegram update IDs, including on resume.
+ const updateId=-1-event;
+ if(!await enabled(env))return reply('paused');
+ const registered=await env.DB.prepare("SELECT 1 AS ok FROM cine_archive_bundles WHERE token=? AND status='published' AND rights_attested=1").bind(token).first();
+ if(!registered)return reply('unavailable');
+ const previous=await env.DB.prepare("SELECT status FROM cine_bundle_jobs WHERE telegram_update_id=? OR (telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes')) ORDER BY id DESC LIMIT 1").bind(updateId,viewer,token).first();
+ if(previous)return reply(previous.status==='needs_review'?'review':'duplicate');
+ // Telegram is authoritative about write access, including users who blocked the bot.
+ const action=await telegram(env,'sendChatAction',{chat_id:viewer,action:'upload_video'}).catch(()=>null);
+ if(!action?.ok||action.result!==true)return reply([400,403].includes(action?.code)?'start':'busy');
+ const accepted=await enqueueBundle(env,viewer,token,updateId);
+ if(!accepted.accepted)return reply(accepted.review?'review':accepted.duplicate?'duplicate':'busy');
+ const work=processBundleQueue(env,{updateId,repairStale:false}).catch(()=>console.warn('cine_click_delivery_deferred'));
+ if(ctx?.waitUntil)ctx.waitUntil(work);else await work;
+ return reply('queued');
+}
+
 export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=true}={}){
  if(!env?.DB||!env?.TELEGRAM_TOKEN||!await enabled(env))return {processed:0,disabled:true};
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();

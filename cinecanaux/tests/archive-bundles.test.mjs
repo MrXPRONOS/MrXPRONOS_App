@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
-import {parseBundle,handleBundleStart,processBundleQueue,cleanupBundleCopies} from '../archive-bundles.mjs';
+import {receiveFilmClick,parseBundle,handleBundleStart,processBundleQueue,cleanupBundleCopies} from '../archive-bundles.mjs';
 import {resumeDownload} from '../progressive-download-quota.mjs';
 const TOKEN='abcdefghijklmnopqrstuvwx',CHANNEL='-1001234567890';
 const items=Array.from({length:5},(_,i)=>({chat:CHANNEL,message:101+i,label:'Partie '+(i+1)}));
@@ -191,5 +191,65 @@ test('missing poster falls back only on a definite rejection and rights are rech
   assert.deepEqual(calls.map(x=>x[0]),['copyMessage','sendMessage']);
   assert.match(calls[1][1].text,/<b>Saga<\/b>/);
   assert.equal(db.prepare("SELECT delivered_items FROM cine_bundle_jobs").get().delivered_items,0);
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+function clickBody(extra={}){
+ return JSON.stringify({token:TOKEN,viewer:321,event:77,at:Date.now(),...extra});
+}
+async function clickRequest(raw,secret='sample-canal',signatureFor=raw){
+ const enc=new TextEncoder(),key=await crypto.subtle.importKey('raw',enc.encode(secret),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+ const signature=Buffer.from(await crypto.subtle.sign('HMAC',key,enc.encode('cinex/film-click/v1\n'+signatureFor))).toString('hex');
+ return new Request('https://test.invalid/internal/film-click',{method:'POST',body:raw,headers:{'x-cinex-signature':signature}});
+}
+test('direct channel click delivers through the same private queue, once, with no start message',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[],pending=[];
+ env.CANAL_BOT_TOKEN='sample-canal';env.CINEX_PROGRESSIVE_QUOTA='1';
+ db.exec(readFileSync(new URL('../migrations/20261207_progressive_download_quota.sql',import.meta.url),'utf8'));
+ db.prepare("UPDATE cine_archive_bundles SET items_json=?").run(JSON.stringify([items[0]]));
+ globalThis.fetch=async(url,opts)=>{
+  const method=String(url).split('/').at(-1),body=JSON.parse(opts.body);
+  calls.push({method,body});
+  return Response.json({ok:true,result:method==='sendChatAction'?true:{message_id:900+calls.length}});
+ };
+ try{
+  const click=async extra=>(await receiveFilmClick(await clickRequest(clickBody(extra)),env,{waitUntil:x=>pending.push(x)})).json();
+  assert.equal((await click({probe:true})).result,'ready');assert.equal(calls.length,0);
+  assert.equal((await click({})).result,'queued');
+  assert.equal((await click({})).result,'duplicate');
+  assert.equal((await click({event:78})).result,'duplicate');
+  await Promise.all(pending);
+  assert.equal((await handleBundleStart(env,request())).duplicate,true);
+  assert.deepEqual(calls.map(x=>x.method),['sendChatAction','copyMessage','copyMessage','sendMessage']);
+  assert.ok(calls.every(c=>c.body.chat_id===321));
+  assert.deepEqual(calls.slice(1,3).map(c=>c.body.message_id),[99,101]);
+  assert.match(calls.at(-1).body.text,/12 heures/);
+  assert.equal(db.prepare("SELECT telegram_update_id FROM cine_bundle_jobs WHERE status='complete'").get().telegram_update_id,-78);
+  assert.equal(db.prepare('SELECT count(*) n FROM cine_download_slots').get().n,1);
+  assert.equal(db.prepare("SELECT delivered_message_id FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().delivered_message_id,903);
+ }finally{globalThis.fetch=old;db.close()}
+});
+test('unsigned, stale, modified, invalid or disabled clicks never dispatch, first contact needs Telegram consent',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ env.CANAL_BOT_TOKEN='sample-canal';
+ globalThis.fetch=async(url,opts)=>{
+  calls.push(String(url).split('/').at(-1));
+  return Response.json({ok:false,error_code:403,description:'Forbidden'},{status:403});
+ };
+ try{
+  const request=clickBody();
+  for(const r of [new Request('https://test.invalid',{method:'POST',body:request}),
+   await clickRequest(request,'wrong'),await clickRequest(clickBody({at:Date.now()-90000})),
+   await clickRequest(clickBody({viewer:77}),'sample-canal',request),await clickRequest(clickBody({viewer:-1})),
+   await clickRequest(clickBody({token:'invalid'})),await clickRequest(clickBody({event:-1}))]){
+   assert.ok((await receiveFilmClick(r,env)).status>=400);
+  }
+  const click=async ()=>(await receiveFilmClick(await clickRequest(clickBody()),env)).json();
+  db.exec("UPDATE bot_settings SET value='0'");assert.equal((await click()).result,'paused');
+  db.exec("UPDATE bot_settings SET value='1';UPDATE cine_archive_bundles SET rights_attested=0");
+  assert.equal((await click()).result,'unavailable');assert.equal(calls.length,0);
+  db.exec("UPDATE cine_archive_bundles SET rights_attested=1");
+  assert.equal((await click()).result,'start');assert.deepEqual(calls,['sendChatAction']);
+  assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_jobs").get().n,0);
  }finally{globalThis.fetch=old;db.close()}
 });
