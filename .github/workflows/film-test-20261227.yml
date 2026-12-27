@@ -1,4 +1,4 @@
-name: Relais films - Tester uniquement une fiche principale existante dans le canal de test
+name: Relais films - Vérifier les deux boutons uniquement dans le canal de test
 on:
   push:
     branches: ['test/cinex-film-relay-20261227']
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   single:
-    if: github.run_attempt == '1' && github.event.before == '62e0132d439b68341f8e1c653e1fb4ab3b7746f1'
+    if: github.run_attempt == '1' && github.event.before == '6045614eba422001553c1674d667b6daba8b833d'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -26,11 +26,11 @@ jobs:
         run: |
           test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
           python3 -m pip install --disable-pip-version-check requests==2.32.5
-      - name: Tester uniquement une fiche principale existante dans le canal de test
+      - name: Vérifier les deux boutons uniquement dans le canal de test
         env:
           PYTHONUNBUFFERED: '1'
           PYTHONPATH: scripts
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           CINEX_CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN }}
-        run: python3 scripts/film_demo_20261227/existing.py
+        run: python3 scripts/film_demo_20261227/test_only.py
