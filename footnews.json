@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -167,7 +167,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -607,7 +607,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -794,6 +794,40 @@
     "quality_score": 86
   },
   {
+    "slug": "a41f11aac4f898c0",
+    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+    "summary_short": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+    "content": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+    "paragraphs": [
+      "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+    ],
+    "key_points": [
+      "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+    ],
+    "telegram_summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+    "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a41f11aac4f898c0",
+    "published": "2026-12-26T23:41:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "16f18887841a4bc9",
     "title": "Arsenal : l’incroyable réveillon de Noël d’un fan avec la statue de Thierry Henry",
     "summary": "Certains supporters ne manquent décidément pas d’imagination pour témoigner leur admiration à leurs idoles. À l’occasion du réveillon de Noël, un fan d’Arsenal a décidé de partager son repas avec (…)",
@@ -829,69 +863,6 @@
     "quality_score": 92
   },
   {
-    "slug": "a21ec8b0600973de",
-    "title": "'You have to think to change something' - Maresca on Donnarumma error",
-    "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-    "summary_short": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-    "content": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-    "paragraphs": [
-      "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League."
-    ],
-    "key_points": [
-      "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League."
-    ],
-    "telegram_summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a21ec8b0600973de",
-    "published": "2026-12-26T23:02:03+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50886794",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "published": "2026-12-26T23:15:41Z",
-      "score": 0.214,
-      "matched_terms": [
-        "donnarumma",
-        "error",
-        "maresca"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City",
-        "Newcastle United"
-      ],
-      "athletes": [
-        "Gianluigi Donnarumma"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "751cb796ce815888",
     "title": "Man City : la terrible statistique de Donnarumma",
     "summary": "Gianluigi Donnarumma traverse une période particulièrement compliquée avec Manchester City. Coupable d’une nouvelle erreur face à Newcastle, samedi soir, après une relance manquée à la main qui a (…)",
@@ -920,11 +891,35 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50887438",
+      "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+      "published": "2026-12-26T23:59:46Z",
+      "score": 0.25,
+      "matched_terms": [
+        "city",
+        "donnarumma"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester City",
+        "Newcastle United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "a96f148464925273",
@@ -1040,7 +1035,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1220,7 +1215,7 @@
   },
   {
     "slug": "1ea47b8fb0e06910",
-    "title": "Manchester City : Enzo Maresca veut mettre de côté Gianluigi Donnarumma !",
+    "title": "« Peut-être on doit le mettre au repos » : Enzo Maresca veut mettre de côté Gianluigi Donnarumma !",
     "summary": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
     "summary_short": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
     "content": "Les boulettes s’enchaînent pour Gianluigi Donnarumma à Manchester City. Après Hull City, le gardien italien a encore plombé les siens face à Newcastle, de quoi sérieusement interroger sur son (…)",
@@ -1252,8 +1247,8 @@
       "source": "ESPN News API",
       "article_id": "50886794",
       "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "published": "2026-12-26T23:15:41Z",
-      "score": 0.267,
+      "published": "2026-12-26T23:40:42Z",
+      "score": 0.235,
       "matched_terms": [
         "donnarumma",
         "enzo",
@@ -1275,7 +1270,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1494,7 +1489,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1555,7 +1550,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1614,7 +1609,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1678,7 +1673,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1743,7 +1738,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1807,7 +1802,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1904,7 +1899,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2008,37 +2003,32 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50886794",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "published": "2026-12-26T22:39:33Z",
-      "score": 0.25,
+      "article_id": "50887438",
+      "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+      "published": "2026-12-26T23:59:46Z",
+      "score": 0.222,
       "matched_terms": [
         "city",
-        "donnarumma",
-        "gianluigi"
+        "donnarumma"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
         "Manchester City",
         "Newcastle United"
       ],
-      "athletes": [
-        "Gianluigi Donnarumma"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:10:37.606329+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
-    "quality_score": 97
+    "quality_score": 100
   },
   {
     "slug": "7c5f89ade553de39",
@@ -2442,7 +2432,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2535,7 +2525,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2628,7 +2618,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2687,7 +2677,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-26T23:40:46.859401+00:00"
+      "checked_at": "2026-12-27T00:10:40.169386+00:00"
     },
     "quality_sources": [
       "So Foot",
