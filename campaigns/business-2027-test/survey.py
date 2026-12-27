@@ -53,8 +53,9 @@ def ancillary(channel):
 
 def survey():
     channel,row,owner=identify()
-    lists=query("lists",{"owner_id":"eq."+owner,"select":"id,targets,mode,active,category_rule,protected","limit":1000})
-    print("GUIDE27_LISTS total",len(lists),"hit",dict(Counter((l["mode"],l["active"],len(l["targets"]),bool(l["category_rule"]),l["protected"]) for l in lists if contains(l["targets"],channel))))
+    ancillary(channel)
+    lists=query("lists",{"owner_id":"eq."+owner,"select":"*","limit":1000})
+    print("GUIDE27_LISTS total",len(lists),"hit",dict(Counter((l["mode"],l["active"],len(l["targets"]),bool(l.get("category_rule")),l.get("protected")) for l in lists if contains(l["targets"],channel))))
     for label,p,m in campaign_data(owner):
         cfg=p["config"]
         if not contains(cfg["targets"],channel) and not contains(m["target_ids"],channel) and label=="other": continue
@@ -63,7 +64,6 @@ def survey():
     print("GUIDE27_INFLIGHT",sum(contains(j["targets"],channel) for j in jobs))
     rec=query("receipts",{"chat_id":"eq."+channel,"job_id":"eq."+JOB,"item_key":"eq.item:1","select":"message_id,stage,proof"})
     print("GUIDE27_PRIOR",[(r["stage"],r["message_id"]) for r in rec if (r.get("proof") or {}).get("urls")==[URL]])
-    ancillary(channel)
 
 if __name__=="__main__":
     run(survey)

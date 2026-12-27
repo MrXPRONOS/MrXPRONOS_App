@@ -1,4 +1,4 @@
-name: Business 2027 - Identifier le canal dédié aux actualités crypto et contrôler les listes
+name: Business 2027 - Vérifier les destinataires et les reçus du canal crypto
 on:
   push:
     branches: ['campaign/business-2027-live-20261227']
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   guide:
-    if: github.event.before == '77b46b3ed6c3a1e2274dcb6a0e2a1fcba66636da' && github.run_attempt == '1'
+    if: github.event.before == '187e50d2df22b67c29bc1b4bfdf83ba8ee99ce27' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
@@ -30,7 +30,7 @@ jobs:
           test "$(git hash-object scripts/telegram_test_guard.py)" = "328eaee4d74001c21207158a3a18f70f0213f01b"
           python3 -m pip install --disable-pip-version-check 'requests==2.32.5'
           python3 -c 'from preview_business import preflight; preflight()'
-      - name: Identifier le canal dédié aux actualités crypto et contrôler les listes
+      - name: Vérifier les destinataires et les reçus du canal crypto
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
