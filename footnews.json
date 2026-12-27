@@ -295,7 +295,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -373,7 +373,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -490,6 +490,305 @@
     "quality_score": 90
   },
   {
+    "slug": "dd48d63c1a969a51",
+    "title": "Disasi header earns Palace deserved draw against Arsenal",
+    "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "summary_short": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "content": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "paragraphs": [
+      "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
+    ],
+    "key_points": [
+      "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
+    ],
+    "telegram_summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd48d63c1a969a51",
+    "published": "2026-12-27T21:32:28+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851408",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "published": "2026-12-27T21:12:17Z",
+      "score": 0.214,
+      "matched_terms": [
+        "arsenal",
+        "draw",
+        "palace"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "edd5335de7714604",
+    "title": "Rashford scores stunner as Man Utd beat Forest",
+    "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+    "summary_short": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+    "content": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+    "paragraphs": [
+      "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
+    ],
+    "key_points": [
+      "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
+    ],
+    "telegram_summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edd5335de7714604",
+    "published": "2026-12-27T21:32:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "0d7e109f83779294",
+    "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+    "summary_short": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+    "content": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+    "paragraphs": [
+      "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
+    ],
+    "key_points": [
+      "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
+    ],
+    "telegram_summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d7e109f83779294",
+    "published": "2026-12-27T21:32:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "0ec1bfc8e0c166b7",
+    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+    "summary_short": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+    "content": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+    "paragraphs": [
+      "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?"
+    ],
+    "key_points": [
+      "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?"
+    ],
+    "telegram_summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ec1bfc8e0c166b7",
+    "published": "2026-12-27T21:32:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "afbd0b5f51a93e3f",
+    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+    "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+    "summary_short": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+    "content": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+    "paragraphs": [
+      "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
+    ],
+    "key_points": [
+      "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
+    ],
+    "telegram_summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afbd0b5f51a93e3f",
+    "published": "2026-12-27T21:30:29+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "51cd0113becab0e5",
+    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+    "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+    "summary_short": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+    "content": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+    "paragraphs": [
+      "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
+    ],
+    "key_points": [
+      "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
+    ],
+    "telegram_summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51cd0113becab0e5",
+    "published": "2026-12-27T21:30:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "2893cc5c33bde52a",
+    "title": "Arsenal : Mikel Arteta ne s'est toujours pas remis de la finale de Ligue des Champions perdue face au PSG !",
+    "summary": "Mikel Arteta n'a toujours pas digéré la défaite d'Arsenal face au PSG en finale de la Ligue des champions.",
+    "summary_short": "Mikel Arteta n'a toujours pas digéré la défaite d'Arsenal face au PSG en finale de la Ligue des champions.",
+    "content": "Mikel Arteta n'a toujours pas digéré la défaite d'Arsenal face au PSG en finale de la Ligue des champions.",
+    "paragraphs": [
+      "Mikel Arteta n'a toujours pas digéré la défaite d'Arsenal face au PSG en finale de la Ligue des champions."
+    ],
+    "key_points": [
+      "Mikel Arteta n'a toujours pas digéré la défaite d'Arsenal face au PSG en finale de la Ligue des champions."
+    ],
+    "telegram_summary": "Mikel Arteta n'a toujours pas digéré la défaite d'Arsenal face au PSG en finale de la Ligue des champions.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-arsenal-mikel-arteta-ne-s-est-toujours-pas-remis-de-la-finale-de-ligue-des-champions-perdue-face-au-psg-550342.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-arsenal-mikel-arteta-ne-s-est-toujours-pas-remis-de-la-finale-de-ligue-des-champions-perdue-face-au-psg-550342.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2893cc5c33bde52a",
+    "published": "2026-12-27T21:23:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2025/une/pl-20250424085507-7004.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2025/une/pl-20250424085507-7004.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "24679f2632f9cce8",
+    "title": "Mercato - Rennes : une première grosse décision prise par Nagida ?",
+    "summary": "Très convoité sur le marché des transferts, le jeune Mahamadou Nagida est pisté par plusieurs grosses écuries européennes.",
+    "summary_short": "Très convoité sur le marché des transferts, le jeune Mahamadou Nagida est pisté par plusieurs grosses écuries européennes.",
+    "content": "Très convoité sur le marché des transferts, le jeune Mahamadou Nagida est pisté par plusieurs grosses écuries européennes.",
+    "paragraphs": [
+      "Très convoité sur le marché des transferts, le jeune Mahamadou Nagida est pisté par plusieurs grosses écuries européennes."
+    ],
+    "key_points": [
+      "Très convoité sur le marché des transferts, le jeune Mahamadou Nagida est pisté par plusieurs grosses écuries européennes."
+    ],
+    "telegram_summary": "Très convoité sur le marché des transferts, le jeune Mahamadou Nagida est pisté par plusieurs grosses écuries européennes.",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-rennes-une-premiere-grosse-decision-prise-par-nagida-1017664",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-rennes-une-premiere-grosse-decision-prise-par-nagida-1017664",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24679f2632f9cce8",
+    "published": "2026-12-27T21:23:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017664/413194/1200-L-mercato-rennes-une-premire-grosse-dcision-prise-par-nagida.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017664/413194/1200-L-mercato-rennes-une-premire-grosse-dcision-prise-par-nagida.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "1987b3276a4a1810",
     "title": "Arsenal : Mikel Arteta réclame des renforts dès cet hiver",
     "summary": "À quelques jours de l’ouverture du mercato hivernal, Mikel Arteta a clairement envoyé un message à sa direction. Avant le duel face à Crystal Palace ce dimanche, l’entraîneur d’Arsenal a affirmé que (…)",
@@ -542,7 +841,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -741,7 +1040,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -803,7 +1102,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -865,7 +1164,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -927,7 +1226,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1042,7 +1341,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1136,7 +1435,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1177,40 +1476,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "afbd0b5f51a93e3f",
-    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-    "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "summary_short": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "content": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "paragraphs": [
-      "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
-    ],
-    "key_points": [
-      "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
-    ],
-    "telegram_summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afbd0b5f51a93e3f",
-    "published": "2026-12-27T20:11:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "13e068029c3b9692",
@@ -1267,7 +1532,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1638,7 +1903,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1700,47 +1965,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "51cd0113becab0e5",
-    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-    "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "summary_short": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "content": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "paragraphs": [
-      "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
-    ],
-    "key_points": [
-      "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
-    ],
-    "telegram_summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51cd0113becab0e5",
-    "published": "2026-12-27T18:24:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "b6c3abd8fd1b7531",
@@ -1796,7 +2027,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1859,7 +2090,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1954,47 +2185,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "0ec1bfc8e0c166b7",
-    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-    "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-    "summary_short": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-    "content": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-    "paragraphs": [
-      "Joao Pedro marked his Chelsea return after two months out with a goal."
-    ],
-    "key_points": [
-      "Joao Pedro marked his Chelsea return after two months out with a goal."
-    ],
-    "telegram_summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ec1bfc8e0c166b7",
-    "published": "2026-12-27T18:07:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "50d2f18c6663b654",
@@ -2086,7 +2283,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2282,7 +2479,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2345,7 +2542,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2404,48 +2601,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T21:24:27.712915+00:00"
+      "checked_at": "2026-12-27T21:40:25.209200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "91ca500fba6d4790",
-    "title": "Mercato : un jeune attaquant anglais pisté par l'OM et l'ASM !",
-    "summary": "A l'approche de l'ouverture du mercato d'hiver, l'Olympique de Marseille et l'AS Monaco scrutent le marché pour dénicher de belles opportunités. Dans l'incapacité de faire son trou à Liverpool, le jeune attaquant Jayden Danns est pisté par les deux clubs de Ligue 1....",
-    "summary_short": "A l'approche de l'ouverture du mercato d'hiver, l'Olympique de Marseille et l'AS Monaco scrutent le marché pour dénicher de belles opportunités. Dans l'incapacité de faire son trou à Liverpool, le jeune attaquant Jayden Danns est pisté par les deux clubs de Ligue 1....",
-    "content": "A l'approche de l'ouverture du mercato d'hiver, l'Olympique de Marseille et l'AS Monaco scrutent le marché pour dénicher de belles opportunités. Dans l'incapacité de faire son trou à Liverpool, le jeune attaquant Jayden Danns est pisté par les deux clubs de Ligue 1....",
-    "paragraphs": [
-      "A l'approche de l'ouverture du mercato d'hiver, l'Olympique de Marseille et l'AS Monaco scrutent le marché pour dénicher de belles opportunités. Dans l'incapacité de faire son trou à Liverpool, le jeune attaquant Jayden Danns est pisté par les deux clubs de Ligue 1...."
-    ],
-    "key_points": [
-      "A l'approche de l'ouverture du mercato d'hiver, l'Olympique de Marseille et l'AS Monaco scrutent le marché pour dénicher de belles opportunités.",
-      "Dans l'incapacité de faire son trou à Liverpool, le jeune attaquant Jayden Danns est pisté par les deux clubs de Ligue 1...."
-    ],
-    "telegram_summary": "A l'approche de l'ouverture du mercato d'hiver, l'Olympique de Marseille et l'AS Monaco scrutent le marché pour dénicher de belles opportunités. Dans l'incapacité de faire son trou à Liverpool, le jeune attaquant Jayden Danns est pisté par les deux clubs de Ligue 1....",
-    "link": "https://m.maxifoot.fr/football/article-66988.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66988.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=91ca500fba6d4790",
-    "published": "2026-12-27T17:13:44+00:00",
-    "image": "https://photo.maxifoot.fr/danns-liverpool-21ans-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/danns-liverpool-21ans-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "c3ce13d5fe87d08f",
@@ -2476,143 +2638,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "44ce6762ef5f7e6f",
-    "title": "Mercato LOSC : Lille veut sécuriser l'avenir de son prodige Maxima Goffi et contrer les premiers assauts anglais",
-    "summary": "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre.",
-    "summary_short": "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre.",
-    "content": "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre.",
-    "paragraphs": [
-      "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre."
-    ],
-    "key_points": [
-      "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre."
-    ],
-    "telegram_summary": "Révélé cet automne après la grave blessure de Tiago Santos, le défenseur central du LOSC repositionné arrière-droit, Maxima Goffi, fait déjà l'objet de sollicitations en Angleterre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-losc-lille-veut-securiser-l-avenir-de-son-prodige-maxima-goffi-et-contrer-les-premiers-assauts-anglais-550321.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-losc-lille-veut-securiser-l-avenir-de-son-prodige-maxima-goffi-et-contrer-les-premiers-assauts-anglais-550321.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44ce6762ef5f7e6f",
-    "published": "2026-12-27T16:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227172859-7431.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227172859-7431.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1fd91aea6bde8883",
-    "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-    "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-    "summary_short": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-    "content": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-    "paragraphs": [
-      "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English."
-    ],
-    "key_points": [
-      "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English."
-    ],
-    "telegram_summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fd91aea6bde8883",
-    "published": "2026-12-27T16:20:12+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "22afdafd35ebef50",
-    "title": "Mercato OL : Le président de River Plate fait un point important sur le dossier Nicolas Tagliafico",
-    "summary": "Sur les tablettes de plusieurs clubs argentins, à six mois de la fin de son contrat avec l'OL, Nicolas Tagliafico pourrait plier bagage cet hiver, si un prétendant décide de passer à l'action.",
-    "summary_short": "Sur les tablettes de plusieurs clubs argentins, à six mois de la fin de son contrat avec l'OL, Nicolas Tagliafico pourrait plier bagage cet hiver, si un prétendant décide de passer à l'action.",
-    "content": "Sur les tablettes de plusieurs clubs argentins, à six mois de la fin de son contrat avec l'OL, Nicolas Tagliafico pourrait plier bagage cet hiver, si un prétendant décide de passer à l'action.",
-    "paragraphs": [
-      "Sur les tablettes de plusieurs clubs argentins, à six mois de la fin de son contrat avec l'OL, Nicolas Tagliafico pourrait plier bagage cet hiver, si un prétendant décide de passer à l'action."
-    ],
-    "key_points": [
-      "Sur les tablettes de plusieurs clubs argentins, à six mois de la fin de son contrat avec l'OL, Nicolas Tagliafico pourrait plier bagage cet hiver, si un prétendant décide de passer à l'action."
-    ],
-    "telegram_summary": "Sur les tablettes de plusieurs clubs argentins, à six mois de la fin de son contrat avec l'OL, Nicolas Tagliafico pourrait plier bagage cet hiver, si un prétendant décide de passer à l'action.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-le-president-de-river-plate-fait-un-point-important-sur-le-dossier-nicolas-tagliafico-550319.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-le-president-de-river-plate-fait-un-point-important-sur-le-dossier-nicolas-tagliafico-550319.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=22afdafd35ebef50",
-    "published": "2026-12-27T16:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261216202657-1440.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261216202657-1440.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "85bc839f3e0a821b",
-    "title": "47%, l'incroyable \"Haaland-dépendance\" de Manchester City",
-    "summary": "Erling Haaland a encore frappé contre Newcastle ce samedi soir (2-1) en marquant le premier but de Manchester City. Les Citizens sont dépendants de leur cyborg en Premier League.",
-    "summary_short": "Erling Haaland a encore frappé contre Newcastle ce samedi soir (2-1) en marquant le premier but de Manchester City. Les Citizens sont dépendants de leur cyborg en Premier League.",
-    "content": "Erling Haaland a encore frappé contre Newcastle ce samedi soir (2-1) en marquant le premier but de Manchester City. Les Citizens sont dépendants de leur cyborg en Premier League.",
-    "paragraphs": [
-      "Erling Haaland a encore frappé contre Newcastle ce samedi soir (2-1) en marquant le premier but de Manchester City. Les Citizens sont dépendants de leur cyborg en Premier League."
-    ],
-    "key_points": [
-      "Erling Haaland a encore frappé contre Newcastle ce samedi soir (2-1) en marquant le premier but de Manchester City.",
-      "Les Citizens sont dépendants de leur cyborg en Premier League."
-    ],
-    "telegram_summary": "Erling Haaland a encore frappé contre Newcastle ce samedi soir (2-1) en marquant le premier but de Manchester City. Les Citizens sont dépendants de leur cyborg en Premier League.",
-    "link": "https://www.onzemondial.com/premier-league/47-lincroyable-haaland-dependance-de-manchester-city-1017622",
-    "source_url": "https://www.onzemondial.com/premier-league/47-lincroyable-haaland-dependance-de-manchester-city-1017622",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=85bc839f3e0a821b",
-    "published": "2026-12-27T16:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017622/413183/1200-L-47-l-incroyable-haaland-dpendance-de-manchester-city.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017622/413183/1200-L-47-l-incroyable-haaland-dpendance-de-manchester-city.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
