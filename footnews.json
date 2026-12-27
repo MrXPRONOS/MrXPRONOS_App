@@ -230,7 +230,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -466,7 +466,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -755,7 +755,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -870,6 +870,71 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "00eb0df2b1ffab40",
+    "title": "Real Madrid : un prêt à l’étude pour Thiago Pitarch",
+    "summary": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
+    "summary_short": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
+    "content": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
+    "paragraphs": [
+      "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison.",
+      "Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)"
+    ],
+    "telegram_summary": "Le Real Madrid et le Racing de Santander discutent actuellement d’un prêt de Thiago Pitarch pour la seconde partie de saison. Selon The Athletic, il s’agirait d’un prêt simple, sans option d’achat, (…)",
+    "link": "https://www.footmercato.net/a6584525184400430672-real-madrid-un-pret-a-letude-pour-thiago-pitarch",
+    "source_url": "https://www.footmercato.net/a6584525184400430672-real-madrid-un-pret-a-letude-pour-thiago-pitarch",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=00eb0df2b1ffab40",
+    "published": "2026-12-27T12:54:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-pitarch-69b1ee96cf048.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-pitarch-69b1ee96cf048.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "21b91adbf3ea3c24",
@@ -1101,7 +1166,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1166,7 +1231,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1231,7 +1296,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1363,7 +1428,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1510,7 +1575,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1831,71 +1896,6 @@
     "quality_score": 92
   },
   {
-    "slug": "9faadcc40ff87c6e",
-    "title": "Real Madrid : Yan Diomandé évacué en urgence d’un concert",
-    "summary": "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension. Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)",
-    "summary_short": "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension. Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)",
-    "content": "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension. Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)",
-    "paragraphs": [
-      "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension. Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)"
-    ],
-    "key_points": [
-      "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension.",
-      "Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)"
-    ],
-    "telegram_summary": "Devenu l’une des nouvelles stars du football mondial, Yan Diomandé mesure désormais l’ampleur de son changement de dimension. Débarqué au Real Madrid l’été dernier pour un montant astronomique avant (…)",
-    "link": "https://www.footmercato.net/a7236982717475318785-real-madrid-yan-diomande-evacue-en-urgence-dun-concert",
-    "source_url": "https://www.footmercato.net/a7236982717475318785-real-madrid-yan-diomande-evacue-en-urgence-dun-concert",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9faadcc40ff87c6e",
-    "published": "2026-12-27T08:36:07+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yan-diomande-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yan-diomande-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "6878288218eeed4a",
     "title": "Five WSL players we should all know about for 2027",
     "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
@@ -1985,7 +1985,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2088,7 +2088,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2152,7 +2152,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2247,7 +2247,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2446,7 +2446,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2535,7 +2535,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T12:40:14.262857+00:00"
+      "checked_at": "2026-12-27T13:10:42.729108+00:00"
     },
     "quality_sources": [
       "BBC Sport",
