@@ -1,6 +1,8 @@
 """No-network safeguards for French translation failover and Telegram editorial format."""
 import json
+import os
 import unittest
+from unittest.mock import patch
 
 from crypto import news_translation_v1 as tr
 from crypto import news_media_v1 as media
@@ -26,6 +28,12 @@ class FakeResponse:
 
 
 class FrenchNewsTests(unittest.TestCase):
+    def setUp(self):
+        guard=patch.dict(os.environ, {"GOOGLE_TRANSLATE_API_KEY":"", "CLOUDFLARE_TRANSLATION_TOKEN":"",
+                                      "CLOUDFLARE_ACCOUNT_ID":"", "NVIDIA_API_KEY":""})
+        guard.start()
+        self.addCleanup(guard.stop)
+
     def test_french_translation_and_per_run_cache(self):
         calls = []
         def fake_post(*args, **kwargs):
@@ -209,6 +217,26 @@ class FrenchNewsTests(unittest.TestCase):
         self.assertEqual(worker.translate(ENGLISH),FR)
         self.assertEqual(seen,[*tr.MODELS,"google_cloud"])
         self.assertEqual(worker.last_provider,"mymemory")
+
+    def test_cloudflare_translation_after_all_nvidia_fail(self):
+        seen=[]
+        class Cloudflare(FakeResponse):
+            def json(self):
+                return {"success":True,"result":{"translated_text":self.payload}}
+        def post(url, **k):
+            if url == tr.ENDPOINT:
+                seen.append(k["json"]["model"])
+                return FakeResponse(status=503)
+            self.assertTrue(url.endswith("/ai/run/"+tr.CLOUDFLARE_MODEL))
+            self.assertEqual(k["headers"]["Authorization"],"Bearer cf-test")
+            self.assertEqual(k["json"]["target_lang"],"fr")
+            return Cloudflare(FR["title_fr"] if k["json"]["text"]==ENGLISH["title"] else FR["summary_fr"])
+        worker=tr.FrenchTranslator(api_key="fake",google_key="",cloudflare_token="cf-test",
+                                   cloudflare_account="a"*32,post=post,
+                                   get=lambda *a, **k: self.fail("Unneeded public fallback"))
+        self.assertEqual(worker.translate(ENGLISH),FR)
+        self.assertEqual(seen,list(tr.MODELS))
+        self.assertEqual(worker.last_provider,"cloudflare_workers_ai")
 
 
 if __name__=="__main__":

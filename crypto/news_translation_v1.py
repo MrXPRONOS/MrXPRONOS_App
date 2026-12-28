@@ -19,9 +19,10 @@ ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions"
 # Retired or unresponsive models are not production defaults.
 MODELS = ("nvidia/nemotron-3.5-lightning-30b-a3b",
           "qwen/qwen4-35b-a3b",
-          "minimaxai/minimax-m3.1-flash")
+          "z-ai/glm-5.3-flash")
 GOOGLE_ENDPOINT = "https://translation.googleapis.com/language/translate/v2"
 MYMEMORY_ENDPOINT = "https://api.mymemory.translated.net/get"
+CLOUDFLARE_MODEL = "@cf/meta/m2m100-1.2b"
 TICKERS = {"BTC", "ETH", "USDT", "USDC", "SOL", "XRP", "BNB", "ETF", "NFT"}
 ENTITY_NAMES = ("Binance", "Coinbase", "Kraken", "BlackRock", "Tether",
                 "Circle", "Solana", "Ethereum", "Bitcoin", "Ripple",
@@ -117,8 +118,7 @@ def _model_translate(title, summary, model, key, post=requests.post):
     }
     if model in ("nvidia/nemotron-3.5-lightning-30b-a3b", "qwen/qwen4-35b-a3b"):
         payload["chat_template_kwargs"] = {"enable_thinking": False}
-    if model == "minimaxai/minimax-m3.1-flash":
-        payload["temperature"] = 0.1
+    if model in ("z-ai/glm-5.3-flash", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"):
         payload["max_tokens"] = 2048
     try:
         r = post(ENDPOINT, headers={
@@ -200,6 +200,35 @@ def _google_translate(title, summary, api_key, post=requests.post):
         raise TranslationHold("google_invalid_reply") from None
 
 
+def _cloudflare_translate(value, account, token, post=requests.post):
+    """Use the already-configured Cloudflare Workers AI translation model."""
+    if is_french(value):
+        return value
+    if not re.fullmatch(r"[0-9a-fA-F]{32}", account):
+        raise TranslationHold("cloudflare_invalid_account")
+    endpoint = "https://api.cloudflare.com/client/v4/accounts/" + account + "/ai/run/" + CLOUDFLARE_MODEL
+    try:
+        r = post(endpoint, headers={"Authorization": "Bearer " + token},
+                 json={"text": value, "source_lang": "en", "target_lang": "fr"},
+                 timeout=(5, 15), allow_redirects=False)
+    except requests.RequestException:
+        raise TranslationHold("cloudflare_network_unavailable") from None
+    if r.status_code != 200:
+        raise TranslationHold("cloudflare_http_" + str(r.status_code))
+    if len(r.content) > 32000:
+        raise TranslationHold("cloudflare_reply_too_large")
+    try:
+        payload = r.json()
+        if payload.get("success") is not True:
+            raise ValueError("unsuccessful inference")
+        result = payload["result"]["translated_text"]
+        if not isinstance(result, str) or not result.strip():
+            raise ValueError("empty translation")
+        return result
+    except (ValueError, KeyError, TypeError, IndexError, AttributeError):
+        raise TranslationHold("cloudflare_invalid_reply") from None
+
+
 def _mymemory_translate(value, get=requests.get):
     """Documented, keyless fallback for PUBLIC RSS text only (no private data).
     
@@ -242,10 +271,15 @@ def _provider_unavailable(reason):
 
 
 class FrenchTranslator:
-    def __init__(self, api_key=None, post=requests.post, get=requests.get, google_key=None):
+    def __init__(self, api_key=None, post=requests.post, get=requests.get, google_key=None,
+                 cloudflare_token=None, cloudflare_account=None):
         self.api_key = os.getenv("NVIDIA_API_KEY","").strip() if api_key is None else api_key
         self.google_key = (os.getenv("GOOGLE_TRANSLATE_API_KEY","").strip()
                            if google_key is None else google_key)
+        self.cloudflare_token = (os.getenv("CLOUDFLARE_TRANSLATION_TOKEN","").strip()
+                                 if cloudflare_token is None else cloudflare_token)
+        self.cloudflare_account = (os.getenv("CLOUDFLARE_ACCOUNT_ID","").strip()
+                                   if cloudflare_account is None else cloudflare_account)
         self.post = post
         self.get = get
         self.cache = {}
@@ -269,6 +303,12 @@ class FrenchTranslator:
             self.last_provider = "french_original"
             return translated
 
+        def cloudflare():
+            t = _cloudflare_translate(title, self.cloudflare_account, self.cloudflare_token, self.post)
+            s = (_cloudflare_translate(source_summary, self.cloudflare_account, self.cloudflare_token, self.post)
+                 if source_summary else t)
+            return t, s
+
         def mymemory():
             t = _mymemory_translate(title, self.get)
             s = _mymemory_translate(source_summary, self.get) if source_summary else t
@@ -284,6 +324,8 @@ class FrenchTranslator:
         if self.google_key:
             providers.append(("google_cloud", lambda: _google_translate(
                 title, source_summary, self.google_key, self.post)))
+        if self.cloudflare_token and self.cloudflare_account:
+            providers.append(("cloudflare_workers_ai", cloudflare))
         providers.append(("mymemory", mymemory))
 
         for provider, attempt in providers:

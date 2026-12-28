@@ -23,6 +23,8 @@ jobs:
     env:
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+      CLOUDFLARE_TRANSLATION_TOKEN: ${{ secrets.CLOUDFLARE_TRANSLATION_TOKEN || secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
       ACTU_CRYPTO_CHAT_ID: ${{ secrets.ACTU_CRYPTO_CHAT_ID || vars.ACTU_CRYPTO_CHAT_ID }}
       FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
       TELEGRAM_ACTU_FOOT_BOT_TOKEN: ${{ secrets.TELEGRAM_ACTU_FOOT_BOT_TOKEN }}
@@ -101,10 +103,17 @@ jobs:
           summary="Coinbase says the new crypto payments service reaches 500 companies in Ghana."
           key=os.getenv("NVIDIA_API_KEY","")
           tests=[(m,lambda m=m:t._model_translate(title,summary,m,key)) for m in t.MODELS]
-          # A catalogue-listed reserve candidate is probed separately, never used by production.
-          tests.append(("google/gemma-3-12b-it",lambda:t._model_translate(title,summary,"google/gemma-3-12b-it",key)))
+          # Probe an extra catalogue model only for diagnosis, not production.
+          extra="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+          tests.append((extra,lambda:t._model_translate(title,summary,extra,key)))
           if os.getenv("GOOGLE_TRANSLATE_API_KEY"):
               tests.append(("google_cloud",lambda:t._google_translate(title,summary,os.environ["GOOGLE_TRANSLATE_API_KEY"])))
+          cf_account=os.getenv("CLOUDFLARE_ACCOUNT_ID","")
+          cf_token=os.getenv("CLOUDFLARE_TRANSLATION_TOKEN","")
+          if cf_token and cf_account:
+              tests.append(("cloudflare_workers_ai",lambda:(t._cloudflare_translate(title,cf_account,cf_token), t._cloudflare_translate(summary,cf_account,cf_token))))
+          else:
+              print("CRYPTO_PROVIDER_LIVE_SKIPPED cloudflare_workers_ai missing_credentials")
           tests.append(("mymemory",lambda:(t._mymemory_translate(title),t._mymemory_translate(summary))))
           for provider,test in tests:
               try:
@@ -120,4 +129,10 @@ jobs:
           from crypto.production_seed_v1 import verify_production_route
           verify_production_route()
           print("CRYPTO_MAIN_CHANNEL_READONLY_OK")
+          import os
+          from crypto.news_multichannel_v1 import Telegram, legacy_route
+          _,status=legacy_route(Telegram(),os.getenv("ACTU_CRYPTO_CHAT_ID","").strip())
+          print("CRYPTO_HISTORICAL_ROUTE_READONLY",status)
+          if status != "verified":
+              raise RuntimeError("Historical crypto routing still requires identity verification")
           PY
