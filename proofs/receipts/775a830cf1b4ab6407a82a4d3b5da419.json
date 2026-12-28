@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-c081bb37319ea7b8:UNDER_35",
+    "recorded_at_utc": "2026-12-28T21:40:09+00:00",
+    "kickoff_utc": "2026-12-30T20:00:00+00:00",
+    "fixture": {
+      "home_team": "RS Berkane",
+      "away_team": "Fath Union Sport",
+      "league": "The Botola Pro"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "e4bb8a895edb194610d6a0f572425562b7379fc0a7e02c3d6e540724ea1655ea"
+}
