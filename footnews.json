@@ -52,7 +52,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -285,7 +285,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -724,7 +724,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -819,7 +819,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -880,7 +880,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1108,6 +1108,76 @@
     "quality_score": 90
   },
   {
+    "slug": "c0a29c8cf2b112f7",
+    "title": "Le Paris FC va tenter le coup Luis Henrique",
+    "summary": "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver. L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)",
+    "summary_short": "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver. L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)",
+    "content": "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver. L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)",
+    "paragraphs": [
+      "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver. L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)"
+    ],
+    "key_points": [
+      "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver.",
+      "L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)"
+    ],
+    "telegram_summary": "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver. L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)",
+    "link": "https://www.footmercato.net/a9149776097893207187-le-paris-fc-va-tenter-le-coup-luis-henrique",
+    "source_url": "https://www.footmercato.net/a9149776097893207187-le-paris-fc-va-tenter-le-coup-luis-henrique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c0a29c8cf2b112f7",
+    "published": "2026-12-28T13:08:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine815415-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine815415-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e803c3c5abe16d62",
+    "title": "La Fiorentina hausse le ton dans le dossier Franco Mastantuono",
+    "summary": "Le feuilleton Franco Mastantuono prend une nouvelle tournure. Alors que des tensions sont apparues entre le jeune Argentin et la Fiorentina concernant son temps de jeu, le directeur sportif Fabio (…)",
+    "summary_short": "Le feuilleton Franco Mastantuono prend une nouvelle tournure. Alors que des tensions sont apparues entre le jeune Argentin et la Fiorentina concernant son temps de jeu, le directeur sportif Fabio (…)",
+    "content": "Le feuilleton Franco Mastantuono prend une nouvelle tournure. Alors que des tensions sont apparues entre le jeune Argentin et la Fiorentina concernant son temps de jeu, le directeur sportif Fabio (…)",
+    "paragraphs": [
+      "Le feuilleton Franco Mastantuono prend une nouvelle tournure. Alors que des tensions sont apparues entre le jeune Argentin et la Fiorentina concernant son temps de jeu, le directeur sportif Fabio (…)"
+    ],
+    "key_points": [
+      "Le feuilleton Franco Mastantuono prend une nouvelle tournure.",
+      "Alors que des tensions sont apparues entre le jeune Argentin et la Fiorentina concernant son temps de jeu, le directeur sportif Fabio (…)"
+    ],
+    "telegram_summary": "Le feuilleton Franco Mastantuono prend une nouvelle tournure. Alors que des tensions sont apparues entre le jeune Argentin et la Fiorentina concernant son temps de jeu, le directeur sportif Fabio (…)",
+    "link": "https://www.footmercato.net/a256860329585323355-la-fiorentina-hausse-le-ton-dans-le-dossier-franco-mastantuono",
+    "source_url": "https://www.footmercato.net/a256860329585323355-la-fiorentina-hausse-le-ton-dans-le-dossier-franco-mastantuono",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e803c3c5abe16d62",
+    "published": "2026-12-28T12:52:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine513000-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine513000-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "f2b1f8befb88e325",
     "title": "5 anecdotes sur le foot à Cuba, visé par une frappe des États-Unis de Donald Trump",
     "summary": "Cuba est visé par une opération militaire des États-Unis.",
@@ -1191,7 +1261,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1834,7 +1904,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2002,7 +2072,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
+      "checked_at": "2026-12-28T13:10:20.471865+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2043,106 +2113,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "82d294ee828e8769",
-    "title": "Lorient va casser le prêt d’Isak Jensen",
-    "summary": "Selon nos informations, le prêt d’Isak Jensen au FC Lorient va prendre fin prématurément. Arrivé en août dernier en provenance de l’AZ Alkmaar, l’ailier danois de 23 ans n’a pas réussi à s’imposer (…)",
-    "summary_short": "Selon nos informations, le prêt d’Isak Jensen au FC Lorient va prendre fin prématurément. Arrivé en août dernier en provenance de l’AZ Alkmaar, l’ailier danois de 23 ans n’a pas réussi à s’imposer (…)",
-    "content": "Selon nos informations, le prêt d’Isak Jensen au FC Lorient va prendre fin prématurément. Arrivé en août dernier en provenance de l’AZ Alkmaar, l’ailier danois de 23 ans n’a pas réussi à s’imposer (…)",
-    "paragraphs": [
-      "Selon nos informations, le prêt d’Isak Jensen au FC Lorient va prendre fin prématurément. Arrivé en août dernier en provenance de l’AZ Alkmaar, l’ailier danois de 23 ans n’a pas réussi à s’imposer (…)"
-    ],
-    "key_points": [
-      "Selon nos informations, le prêt d’Isak Jensen au FC Lorient va prendre fin prématurément.",
-      "Arrivé en août dernier en provenance de l’AZ Alkmaar, l’ailier danois de 23 ans n’a pas réussi à s’imposer (…)"
-    ],
-    "telegram_summary": "Selon nos informations, le prêt d’Isak Jensen au FC Lorient va prendre fin prématurément. Arrivé en août dernier en provenance de l’AZ Alkmaar, l’ailier danois de 23 ans n’a pas réussi à s’imposer (…)",
-    "link": "https://www.footmercato.net/a3709736404109755494-lorient-va-casser-le-pret-disak-jensen",
-    "source_url": "https://www.footmercato.net/a3709736404109755494-lorient-va-casser-le-pret-disak-jensen",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82d294ee828e8769",
-    "published": "2026-12-28T08:35:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo706090-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo706090-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9840326a6cf7d39b",
-    "title": "Le FC Barcelone est en train de dégoûter le Real Madrid pour Erling Halaand",
-    "summary": "Le FC Barcelone rêve d’Erling Haaland et surveille de près la situation explosive de Manchester City. Une perspective qui commence à inquiéter le Real Madrid, convaincu que le Norvégien pourrait (…)",
-    "summary_short": "Le FC Barcelone rêve d’Erling Haaland et surveille de près la situation explosive de Manchester City. Une perspective qui commence à inquiéter le Real Madrid, convaincu que le Norvégien pourrait (…)",
-    "content": "Le FC Barcelone rêve d’Erling Haaland et surveille de près la situation explosive de Manchester City. Une perspective qui commence à inquiéter le Real Madrid, convaincu que le Norvégien pourrait (…)",
-    "paragraphs": [
-      "Le FC Barcelone rêve d’Erling Haaland et surveille de près la situation explosive de Manchester City. Une perspective qui commence à inquiéter le Real Madrid, convaincu que le Norvégien pourrait (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone rêve d’Erling Haaland et surveille de près la situation explosive de Manchester City.",
-      "Une perspective qui commence à inquiéter le Real Madrid, convaincu que le Norvégien pourrait (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone rêve d’Erling Haaland et surveille de près la situation explosive de Manchester City. Une perspective qui commence à inquiéter le Real Madrid, convaincu que le Norvégien pourrait (…)",
-    "link": "https://www.footmercato.net/a5183322691961212941-le-fc-barcelone-est-en-train-de-degouter-le-real-madrid-pour-erling-halaand",
-    "source_url": "https://www.footmercato.net/a5183322691961212941-le-fc-barcelone-est-en-train-de-degouter-le-real-madrid-pour-erling-halaand",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9840326a6cf7d39b",
-    "published": "2026-12-28T08:30:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T12:40:36.098383+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "af5ae6c3e39315ed",
