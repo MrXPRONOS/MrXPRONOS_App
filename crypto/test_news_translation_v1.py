@@ -1,4 +1,4 @@
-"""No-network safeguards for NVIDIA French translations and Telegram editorial format."""
+"""No-network safeguards for French translation failover and Telegram editorial format."""
 import json
 import unittest
 
@@ -52,8 +52,10 @@ class FrenchNewsTests(unittest.TestCase):
                          {"title_fr":a["title"],"summary_fr":a["summary"]})
 
     def test_missing_key_never_posts_english(self):
-        with self.assertRaisesRegex(tr.TranslationHold,"NVIDIA_API_KEY_missing"):
-            tr.FrenchTranslator(api_key="").translate(ENGLISH)
+        def bad_get(*args, **kwargs):
+            return FakeResponse(status=503)
+        with self.assertRaisesRegex(tr.TranslationHold,"all_translation_providers_unverified"):
+            tr.FrenchTranslator(api_key="", google_key="", get=bad_get).translate(ENGLISH)
 
     def test_english_output_refused(self):
         with self.assertRaises(tr.TranslationHold):
@@ -100,7 +102,8 @@ class FrenchNewsTests(unittest.TestCase):
         def bad_post(*args,**kwargs):
             return Bad()
         with self.assertRaises(tr.TranslationHold):
-            tr.FrenchTranslator(api_key="mock-key",post=bad_post).translate(ENGLISH)
+            tr.FrenchTranslator(api_key="mock-key", google_key="", post=bad_post,
+                                get=lambda *a, **k: FakeResponse(status=503)).translate(ENGLISH)
 
     def test_unavailable_model_falls_back_to_documented_backup(self):
         seen=[]
@@ -111,6 +114,102 @@ class FrenchNewsTests(unittest.TestCase):
             tr.FrenchTranslator(api_key="mock-key",post=fake_post).translate(ENGLISH),
             FR)
         self.assertEqual(seen,[tr.RIVA_MODEL,tr.MODELS[0]])
+
+    def test_three_nvidia_models_fall_through_on_unavailable_or_invalid_output(self):
+        seen=[]
+        def fake_post(*args, **kwargs):
+            model = kwargs["json"]["model"]
+            seen.append(model)
+            if model == tr.RIVA_MODEL:
+                return FakeResponse(status=503)
+            if model == tr.MODELS[0]:
+                return FakeResponse({**FR,"summary_fr":FR["summary_fr"].replace("500","600")})
+            return FakeResponse()
+        worker = tr.FrenchTranslator(api_key="mock-key", google_key="", post=fake_post,
+                                     get=lambda *a, **k: self.fail("External fallback called"))
+        self.assertEqual(worker.translate(ENGLISH), FR)
+        self.assertEqual(seen, [tr.RIVA_MODEL, *tr.MODELS])
+        self.assertEqual(worker.last_provider, tr.MODELS[1])
+        self.assertEqual(worker.translate(ENGLISH), FR)
+        self.assertEqual(len(seen), 3)
+
+    def test_all_nvidia_fail_then_official_google(self):
+        seen=[]
+        class Google(FakeResponse):
+            def json(self):
+                return {"data":{"translations":[{"translatedText":FR["title_fr"]},
+                                                 {"translatedText":FR["summary_fr"]}]}}
+        def post(url, **k):
+            if url == tr.GOOGLE_ENDPOINT:
+                self.assertEqual(k["headers"]["X-Goog-Api-Key"], "google-test")
+                self.assertEqual(k["json"]["q"],[ENGLISH["title"],ENGLISH["summary"]])
+                return Google()
+            seen.append(k["json"]["model"])
+            return FakeResponse(status=503)
+        worker = tr.FrenchTranslator(api_key="mock-key",google_key="google-test",post=post,
+                                     get=lambda *a, **k: self.fail("MyMemory unnecessarily called"))
+        self.assertEqual(worker.translate(ENGLISH), FR)
+        self.assertEqual(seen,[tr.RIVA_MODEL,*tr.MODELS])
+        self.assertEqual(worker.last_provider,"google_cloud")
+
+    def test_mymemory_works_without_any_api_key(self):
+        seen=[]
+        class MyMemory(FakeResponse):
+            def json(self):
+                return {"responseStatus":200,"responseData":{"translatedText":self.payload}}
+        def get(url, **k):
+            self.assertEqual(url,tr.MYMEMORY_ENDPOINT)
+            self.assertEqual(k["params"]["langpair"],"en|fr")
+            seen.append(k["params"]["q"])
+            return MyMemory(FR["title_fr"] if seen[-1]==ENGLISH["title"] else FR["summary_fr"])
+        worker=tr.FrenchTranslator(api_key="",google_key="",get=get,
+                                   post=lambda *a, **k: self.fail("No credentials"))
+        self.assertEqual(worker.translate(ENGLISH),FR)
+        self.assertEqual(seen,[ENGLISH["title"],ENGLISH["summary"]])
+        self.assertEqual(worker.last_provider,"mymemory")
+
+    def test_mymemory_fact_changes_and_quota_cannot_be_published(self):
+        class MyMemory(FakeResponse):
+            def json(self):
+                return self.payload
+        def get(url, **k):
+            value = FR["title_fr"] if k["params"]["q"]==ENGLISH["title"] else FR["summary_fr"].replace("500","600")
+            return MyMemory({"responseStatus":200,"responseData":{"translatedText":value}})
+        with self.assertRaises(tr.TranslationHold):
+            tr.FrenchTranslator(api_key="",google_key="",get=get).translate(ENGLISH)
+        def over_quota(*a, **k):
+            return MyMemory({"responseStatus":429,"responseData":{"translatedText":"Quota exceeded"}})
+        worker=tr.FrenchTranslator(api_key="",google_key="",get=over_quota)
+        with self.assertRaises(tr.TranslationHold):
+            worker.translate(ENGLISH)
+        self.assertIn("mymemory",worker.disabled)
+
+    def test_provider_outage_not_repeated_for_each_article(self):
+        seen=[]
+        def post(url, **k):
+            seen.append(k["json"]["model"])
+            return FakeResponse(status=503)
+        worker=tr.FrenchTranslator(api_key="fake",google_key="",post=post,
+                                   get=lambda *a, **k: FakeResponse(status=503))
+        for item in (ENGLISH,{**ENGLISH,"title":ENGLISH["title"]+" today"}):
+            with self.assertRaises(tr.TranslationHold):
+                worker.translate(item)
+        self.assertEqual(seen,[tr.RIVA_MODEL,*tr.MODELS])
+
+    def test_external_fallback_after_nvidia_and_google_failure(self):
+        seen=[]
+        class MyMemory(FakeResponse):
+            def json(self):
+                return {"responseStatus":200,"responseData":{"translatedText":self.payload}}
+        def post(url, **k):
+            seen.append(k["json"].get("model","google_cloud"))
+            return FakeResponse(status=503)
+        def get(url, **k):
+            return MyMemory(FR["title_fr"] if k["params"]["q"]==ENGLISH["title"] else FR["summary_fr"])
+        worker=tr.FrenchTranslator(api_key="fake",google_key="fake",post=post,get=get)
+        self.assertEqual(worker.translate(ENGLISH),FR)
+        self.assertEqual(seen,[tr.RIVA_MODEL,*tr.MODELS,"google_cloud"])
+        self.assertEqual(worker.last_provider,"mymemory")
 
 
 if __name__=="__main__":
