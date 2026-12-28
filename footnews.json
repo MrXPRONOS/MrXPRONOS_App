@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +248,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -552,7 +552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -630,7 +630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -745,6 +745,83 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "23a12ff02d79cd13",
+    "title": "Who has made Troy's Premier League team of the week?",
+    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "summary_short": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "content": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "paragraphs": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
+    ],
+    "key_points": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week."
+    ],
+    "telegram_summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=23a12ff02d79cd13",
+    "published": "2026-12-27T23:56:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-26T12:12:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "1fe5677738f7b348",
@@ -867,7 +944,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1114,7 +1191,7 @@
       "source": "ESPN News API",
       "article_id": "50895000",
       "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
-      "published": "2026-12-27T23:21:05Z",
+      "published": "2026-12-28T00:04:49Z",
       "score": 0.214,
       "matched_terms": [
         "arsenal",
@@ -1134,7 +1211,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1227,7 +1304,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1458,7 +1535,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1657,7 +1734,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1719,7 +1796,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1781,7 +1858,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1843,7 +1920,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1958,7 +2035,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2052,7 +2129,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2149,7 +2226,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2520,74 +2597,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
+      "checked_at": "2026-12-28T00:10:27.284053+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "9265171cb7b5f525",
-    "title": "Premier League : Manchester United retrouve des couleurs contre Nottingham Forest et sort de la zone rouge !",
-    "summary": "Les Red Devils ont enfin gagné un match de Premier League grâce notamment à un bijou de Marcus Rashford.",
-    "summary_short": "Les Red Devils ont enfin gagné un match de Premier League grâce notamment à un bijou de Marcus Rashford.",
-    "content": "Les Red Devils ont enfin gagné un match de Premier League grâce notamment à un bijou de Marcus Rashford.",
-    "paragraphs": [
-      "Les Red Devils ont enfin gagné un match de Premier League grâce notamment à un bijou de Marcus Rashford."
-    ],
-    "key_points": [
-      "Les Red Devils ont enfin gagné un match de Premier League grâce notamment à un bijou de Marcus Rashford."
-    ],
-    "telegram_summary": "Les Red Devils ont enfin gagné un match de Premier League grâce notamment à un bijou de Marcus Rashford.",
-    "link": "https://www.onzemondial.com/premier-league/premier-league-manchester-united-retrouve-des-couleurs-contre-nottingham-forest-et-sort-de-la-zone-rouge-1017705",
-    "source_url": "https://www.onzemondial.com/premier-league/premier-league-manchester-united-retrouve-des-couleurs-contre-nottingham-forest-et-sort-de-la-zone-rouge-1017705",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9265171cb7b5f525",
-    "published": "2026-12-27T18:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017705/413205/1200-L-premier-league-manchester-united-retrouve-des-couleurs-contre-nottingham-forest-et-sort-de-la-zone-rouge.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017705/413205/1200-L-premier-league-manchester-united-retrouve-des-couleurs-contre-nottingham-forest-et-sort-de-la-zone-rouge.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.25,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-27T23:40:45.583690+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
