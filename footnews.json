@@ -53,8 +53,8 @@
     "published": "2026-12-28T08:55:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162841-9841.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162841-9841.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -122,8 +122,8 @@
     "published": "2026-12-28T08:40:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260818220234-2635.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260818220234-2635.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -190,7 +190,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -217,8 +217,8 @@
     "published": "2026-12-28T08:20:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -321,7 +321,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -418,8 +418,8 @@
     "published": "2026-12-28T07:30:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217151051-8488.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217151051-8488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -432,6 +432,69 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "37cf6126b65e68f0",
+    "title": "Arsenal concède un nouveau match nul et voit son avance en Premier League fondre",
+    "summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "summary_short": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "content": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "paragraphs": [
+      "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "key_points": [
+      "Ce n’est pas la fin d’année espérée par les Gunners.",
+      "Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute.",
+      "Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "telegram_summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37cf6126b65e68f0",
+    "published": "2026-12-28T06:48:57+00:00",
+    "image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "source_image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851408",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "published": "2026-12-27T21:12:17Z",
+      "score": 0.2,
+      "matched_terms": [
+        "arsenal",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
   },
   {
     "slug": "2985166aaf8f66c7",
@@ -555,7 +618,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -619,7 +682,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -682,7 +745,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -831,7 +894,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,6 +971,134 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "314037263b18cb36",
+    "title": "OL : la priorité absolue de Louis-Jean bientôt signée grâce à... Paulo Fonseca !",
+    "summary": "L'OL s'active déjà sur le mercato hivernal, avec une grande priorité qui se dessine.",
+    "summary_short": "L'OL s'active déjà sur le mercato hivernal, avec une grande priorité qui se dessine.",
+    "content": "L'OL s'active déjà sur le mercato hivernal, avec une grande priorité qui se dessine.",
+    "paragraphs": [
+      "L'OL s'active déjà sur le mercato hivernal, avec une grande priorité qui se dessine."
+    ],
+    "key_points": [
+      "L'OL s'active déjà sur le mercato hivernal, avec une grande priorité qui se dessine."
+    ],
+    "telegram_summary": "L'OL s'active déjà sur le mercato hivernal, avec une grande priorité qui se dessine.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-la-priorite-absolue-de-louis-jean-bientot-signee-grace-a-paulo-fonseca-1017743",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-la-priorite-absolue-de-louis-jean-bientot-signee-grace-a-paulo-fonseca-1017743",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=314037263b18cb36",
+    "published": "2026-12-28T09:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017743/413214/1200-L-ol-la-priorit-absolue-de-louis-jean-bientt-signe-grce-paulo-fonseca.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017743/413214/1200-L-ol-la-priorit-absolue-de-louis-jean-bientt-signe-grce-paulo-fonseca.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f5ec115c7dfb6b3c",
+    "title": "Manchester United tranche pour l’avenir de Marcus Rashford, le PSG veut finir l’année en beauté",
+    "summary": "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)",
+    "summary_short": "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)",
+    "content": "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)",
+    "paragraphs": [
+      "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)"
+    ],
+    "key_points": [
+      "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)"
+    ],
+    "telegram_summary": "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)",
+    "link": "https://www.footmercato.net/a3823529977184666367-manchester-united-tranche-pour-lavenir-de-marcus-rashford-le-psg-veut-finir-lannee-en-beaute",
+    "source_url": "https://www.footmercato.net/a3823529977184666367-manchester-united-tranche-pour-lavenir-de-marcus-rashford-le-psg-veut-finir-lannee-en-beaute",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5ec115c7dfb6b3c",
+    "published": "2026-12-28T09:23:35+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-281226.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-281226.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50894003",
+      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
+      "published": "2026-12-27T20:51:44Z",
+      "score": 0.231,
+      "matched_terms": [
+        "manchester",
+        "rashford",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United",
+        "Nottingham Forest"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "2ce2de1c23e6a127",
+    "title": "Brésil : le constat sans appel de Lula",
+    "summary": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
+    "summary_short": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
+    "content": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
+    "paragraphs": [
+      "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception...."
+    ],
+    "key_points": [
+      "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée.",
+      "Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception...."
+    ],
+    "telegram_summary": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
+    "link": "https://m.maxifoot.fr/football/article-66992.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66992.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ce2de1c23e6a127",
+    "published": "2026-12-28T09:14:28+00:00",
+    "image": "https://photo.maxifoot.fr/lula-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/lula-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "321d1f961d443370",
@@ -1000,7 +1191,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1134,7 +1325,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1243,40 +1434,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "40073079eef20cdf",
-    "title": "Mercato OL : En plus d'un attaquant, l'OL n'exclut pas de recruter un autre joueur à ce poste clé cet hiver",
-    "summary": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
-    "summary_short": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
-    "content": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
-    "paragraphs": [
-      "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison."
-    ],
-    "key_points": [
-      "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison."
-    ],
-    "telegram_summary": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-en-plus-d-un-attaquant-l-ol-n-exclut-pas-de-recruter-un-autre-joueur-a-ce-poste-cle-cet-hiver-550352.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-en-plus-d-un-attaquant-l-ol-n-exclut-pas-de-recruter-un-autre-joueur-a-ce-poste-cle-cet-hiver-550352.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40073079eef20cdf",
-    "published": "2026-12-28T07:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251207215810-3334.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251207215810-3334.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "621ea91e48fbc216",
@@ -1625,40 +1782,6 @@
     "quality_score": 92
   },
   {
-    "slug": "4c13d32b13a381a8",
-    "title": "Foot ce soir : Le programme TV complet des matchs du jour (28/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-28-12-2026-550350.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-28-12-2026-550350.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c13d32b13a381a8",
-    "published": "2026-12-28T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "e6a2e63d6adada37",
     "title": "Mercato : un énorme duel entre l'OM et Monaco pour un jeune attaquant de Liverpool, Lorenzi a déjà trouvé la bonne formule",
     "summary": "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique.",
@@ -1861,7 +1984,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1990,7 +2113,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2101,75 +2224,6 @@
     "quality_score": 80
   },
   {
-    "slug": "09e1c6024149d750",
-    "title": "Man City : une légende italienne vole au secours de Gianluigi Donnarumma",
-    "summary": "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche. Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)",
-    "summary_short": "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche. Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)",
-    "content": "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche. Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)",
-    "paragraphs": [
-      "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche. Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)"
-    ],
-    "key_points": [
-      "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche.",
-      "Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)"
-    ],
-    "telegram_summary": "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche. Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)",
-    "link": "https://www.footmercato.net/a3552284441264323640-man-city-une-legende-italienne-vole-au-secours-de-gianluigi-donnarumma",
-    "source_url": "https://www.footmercato.net/a3552284441264323640-man-city-une-legende-italienne-vole-au-secours-de-gianluigi-donnarumma",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09e1c6024149d750",
-    "published": "2026-12-27T22:33:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/donnarumma-italie.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/donnarumma-italie.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d071a7f1f661f77b",
-    "title": "Mercato PSG : Énorme coup de froid dans le dossier Kenan Yildiz !",
-    "summary": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
-    "summary_short": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
-    "content": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
-    "paragraphs": [
-      "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG."
-    ],
-    "key_points": [
-      "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG."
-    ],
-    "telegram_summary": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-enorme-coup-de-froid-dans-le-dossier-kenan-yildiz-550345.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-enorme-coup-de-froid-dans-le-dossier-kenan-yildiz-550345.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d071a7f1f661f77b",
-    "published": "2026-12-27T21:57:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224338-3251.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224338-3251.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "dd48d63c1a969a51",
     "title": "Disasi header earns Palace deserved draw against Arsenal",
     "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
@@ -2222,7 +2276,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2315,7 +2369,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:12:12.233235+00:00"
+      "checked_at": "2026-12-28T09:42:28.074733+00:00"
     },
     "quality_sources": [
       "BBC Sport",
