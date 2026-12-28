@@ -876,3 +876,41 @@ Deno.test("only the exact relay copy of the same main poster can be upgraded wit
  eq(existingRelayPlan(relay,{...main,message_id:312},j,dest),null);
  eq(existingRelayPlan(relay,main,{...j,config:{...j.config,targets:[]}},dest),null);
 });
+
+Deno.test("ActuCrypto24H has its own verified main post, correct two-button keyboards and no default annexes",async()=>{
+ type Row=Record<string,any>;
+ const stock="-1001111111111",main="-1002222222222",other="-1003333333333",annex="-1004444444444";
+ const config={film_relay:true,film_hub:"ActuCrypto24H",owner_id:12,film_main:main,targets:[annex],mode:"smart",bundle_v2:true,archive_chat:stock,hours:null};
+ const j={id:"actu-test",config,owner_id:12},g={poster:{kind:"poster",unique:"p"},videos:[{kind:"video"}]};
+ const original={role:"distribution",chat_id:other,username:"mrxpronosfr"};
+ const inv=[original,{role:"distribution",chat_id:annex,username:"Films"}];
+ const hub={role:"distribution",chat_id:main,username:"actucrypto24h"};
+ eq(validFilmRelay(config,inv,12,true),true);eq(validFilmRelay(config,[...inv,hub],12,true),true);
+ eq(validFilmRelay({...config,film_hub:undefined},[...inv,hub],12,true),false);
+ eq(validFilmRelay({...config,film_hub:undefined,film_main:other},[...inv,hub],12,true),true);
+ for(const patch of [{targets:[]},{targets:[main]},{targets:[stock]},{film_hub:"rogue"},{film_main:other},{film_main:stock}]){
+  eq(validFilmRelay({...config,...patch},[...inv,hub],12,true),false);
+ }
+ for(const bad of [{...hub,role:"protected"},{...hub,username:"renamed"},{...hub,chat_id:"-1004444444445"},{...hub,role:"archive"}]){
+  eq(validFilmRelay(config,[...inv,bad],12,true),false);
+ }
+ const url="https://t.me/CineRadarFr_Bot?start=ab_"+"y".repeat(24),saved:Row[]=[];
+ const run=(kind:string,chat:string,override:Row={})=>deliverFilmStep(j,{g,chat,i:0,kind},inv,{
+  stop:(msg:string):never=>{throw new Error(msg)},stock:async()=>stock,check:async(c:Row)=>({...c,id:c.chat_id}),
+  reuse:async()=>false,confirmed:async(id:string)=>saved.filter(r=>r.chat_id===id),register:async()=>url,
+  save:async(key:string,item:Row,b:Row[][]=[])=>saved.push({stage:"confirmed",job_id:j.id,chat_id:chat,message_id:950+saved.length,
+    item_key:key,buttons:b,proof:{unique:item.unique,urls:b.flat().map(x=>x.url)}}),...override
+ });
+ const refuse=async(check:(c:Row)=>Promise<Row>)=>{
+  const count=saved.length;let rejected=false;try{await run("smart_poster",annex,{check});}catch{rejected=true;}eq(rejected,true);eq(saved.length,count);
+ };
+ await run("film_main",main);eq(saved[0].buttons,filmDownloadButtons(url,"le film"));
+ await refuse(async()=>({id:main,username:"mrxpronosfr"}));
+ await refuse(async()=>({id:other,username:"ActuCrypto24H"}));
+ await refuse(async(c:Row)=>({id:c.chat_id,username:c.chat_id===main?"ActuCrypto24H":"fastdealexchange"}));
+ await run("smart_poster",annex);
+ eq(saved.map(r=>r.chat_id),[main,annex]);
+ eq(saved[1].buttons,[[{text:"🎬 Voir le film",url:"https://t.me/ActuCrypto24H/950",style:"success"}],
+   [{text:"📁 Rejoindre le dossier",url:"https://t.me/addlist/ZmW4vfwcrMAwNzJk",style:"primary"}]]);
+ eq(saved[1].buttons[1],saved[0].buttons[1]);eq(JSON.stringify(saved[1]).includes("CineRadarFr_Bot"),false);
+});

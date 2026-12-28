@@ -5,7 +5,7 @@ import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, se
 import { bundleManifest,registryManifestMatches,historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 import { createRelayEngine, validRelayItem, relaySourceMatches, relayCaptionEntities } from "./cinex-relay.ts";
-import { FILM_FOLDER as FOLDER,filmDownloadButtons,filmViewButtons,filmLabel,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
+import { ACTU,filmHandle,filmHub,filmAnnex,FILM_FOLDER as FOLDER,filmDownloadButtons,filmViewButtons,filmLabel,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -242,11 +242,32 @@ const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
 async function promptFilm(api:Api,s:R){
  const l=s.payload.list,n=l.targets.length;
- await say(api,s.owner_id,"🎬 "+l.name+" · "+n+(n===1?" canal":" canaux")+"\nEnvoie l’affiche avec sa description, puis la vidéo ou le fichier du film.\n\n🎬 Voir le film → la fiche sur @mrxpronosfr\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n\nLes fichiers restent dans le stock privé. Vérifie l’aperçu avant de confirmer.",kb([
+ await say(api,s.owner_id,"🎬 "+l.name+" · "+n+(n===1?" canal":" canaux")+"\nEnvoie l’affiche avec sa description, puis la vidéo ou le fichier du film.\n\n🎬 Voir le film → la fiche sur @"+filmHandle(l)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n\nLes fichiers restent dans le stock privé. Vérifie l’aperçu avant de confirmer.",kb([
   [btn("Vérifier le relais",action(s,"finish"))],[btn("Annuler","pub:cancel")]
  ]));
 }
-const relayEngine=createRelayEngine({db,channels,lists,listBy,begin,change,say,btn,kb,preview,promptFilm,Review});
+// Verify a public hub by username AND stable ID. No global enrolment:
+ // a dedicated film relay does not opt the channel into other campaigns.
+async function verifyActu(api:Api,uid:number,inventory:R[]):Promise<{status:string,id?:string}>{
+ const chat=await api("getChat",{chat_id:"@"+ACTU}).catch(()=>null);
+ if(!chat||chat.type!=="channel"||!validChannelId(chat.id)||String(chat.username||"").toLowerCase()!==ACTU.toLowerCase())return {status:"channel_unavailable"};
+ if(chat.has_protected_content)return {status:"protected"};
+ const route={film_hub:ACTU,film_main:String(chat.id)};
+ if(!filmHub(route,inventory))return {status:"inventory_conflict"};
+ const member=await api("getChatMember",{chat_id:chat.id,user_id:BOT}).catch(()=>null);
+ if(!verifiedPostingMember(member,BOT))return {status:"bot_post_required"};
+ if(!inventory.some(c=>eq(c.chat_id,chat.id)&&c.role==="distribution")){
+  const admin=await api("getChatMember",{chat_id:chat.id,user_id:uid}).catch(()=>null);
+  if(!admin||!eq(admin.user?.id,uid)||!(admin.status==="creator"||admin.status==="administrator"&&admin.can_post_messages===true))return {status:"owner_post_required"};
+ }
+ return {status:"verified",id:route.film_main};
+}
+export async function setupActuRelay(api:Api){
+ const uid=Number(await setting("manager_owner_id"));
+ if(!await owner(api,uid))throw new Review("Propriétaire non confirmé.");
+ return relayEngine.ensureActu(api,uid);
+}
+const relayEngine=createRelayEngine({db,verifyActu,channels,lists,listBy,begin,change,say,btn,kb,preview,promptFilm,Review});
 const campaignEngine=createCampaignEngine({db,channels,listBy,lists,expiryEnabled:campaignExpiryEnabled,wake:(id:string)=>background(kick(id)),totals:campaignTotals,channelTotals:campaignChannelTotals,profileSnapshot:snapshotProfiles,notify:durableNotice,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function selectedSourceLists(uid:number,config:R){
  const ids=publicationListIds(config),all=await lists(uid);
@@ -275,6 +296,7 @@ async function filmMenu(api:Api,uid:number,page=0,byChannel=false){
  const p=paginate(choices,page,9),kind=byChannel?"filmroutes":"filmchoose";
  await say(api,uid,"🎬 Publier des films — "+(byChannel?"canaux avec vidéothèque connue":"profils existants")+"\nLes fichiers resteront dans la vidéothèque privée, seules les affiches seront diffusées.\n"+(choices.length?"Choisis la destination.":"Aucune destination éligible. Configure une liste intelligente avec vidéothèque."),kb([
  [btn("🎬 Film unique via @mrxpronosfr","pub:filmrelay")],
+ [btn("🎬 Films · @ActuCrypto24H","pub:relay:profile:actu")],
  ...p.rows.map(x=>[btn(shorten(byChannel?x.channel.title:x.config.name,40),byChannel?"pub:filmchannel:"+x.channel.chat_id:"pub:filmlist:"+x.config.id)]),
  [...(p.page>0?[btn("◀","pub:"+kind+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:"+kind+":"+(p.page+1))]:[])],
  [btn(byChannel?"Par listes":"Par canal","pub:"+(byChannel?"filmchoose":"filmroutes")+":0"),btn("Mes listes","pub:lists")],[btn("Menu","pub:menu")]
@@ -295,7 +317,7 @@ async function showDrafts(api:Api,uid:number,page=0){
 }
 async function draftDestinationInventory(s:R){
  const list=s.payload.list,all=await channels();
- if(list.film_relay)return all.filter(filmDestination).sort((a,b)=>Number(channelTheme(b)==="films")-Number(channelTheme(a)==="films"));
+ if(list.film_relay)return all.filter(c=>filmAnnex(c,list)).sort((a,b)=>Number(channelTheme(b)==="films")-Number(channelTheme(a)==="films"));
  let allowed:Set<string>|null=null;
  if(list.source_list_ids){
   const selected=await selectedSourceLists(s.owner_id,list);
@@ -311,7 +333,7 @@ async function draftDestinationInventory(s:R){
 async function draftTargets(api:Api,s:R,page=0){
  const rows=await draftDestinationInventory(s),p=paginate(rows,page,10),selected=new Set((s.payload.target_edit||[]).map(String));
  const prompt=s.payload.list.film_relay?
-  "🎬 Relais dynamique · "+selected.size+" sélectionné(s) · page "+(p.page+1)+"/"+p.pages+"\nChoisis les canaux qui afficheront « Voir le film ».\nLa fiche sur @mrxpronosfr proposera « Télécharger le film » via @CineRadarFr_Bot.\n📁 Rejoindre le dossier figurera sous les deux affiches.":
+  "🎬 Relais dynamique · "+selected.size+" sélectionné(s) · page "+(p.page+1)+"/"+p.pages+"\nChoisis les canaux qui afficheront « Voir le film ».\nLa fiche sur @"+filmHandle(s.payload.list)+" proposera « Télécharger le film » via @CineRadarFr_Bot.\n📁 Rejoindre le dossier figurera sous les deux affiches.":
   "Destinataires de CE lot : "+selected.size+" · page "+(p.page+1)+"/"+p.pages+"\nLa liste enregistrée ne sera pas modifiée.";
  await say(api,s.owner_id,prompt,kb([...p.rows.map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"drafttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"draftpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"draftpage",String(p.page+1)))]:[])],[btn("Valider",action(s,"draftdestok")),btn("Annuler",action(s,"draftdestcancel"))]].filter(row=>row.length)));
 }
@@ -1019,7 +1041,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  let stats={...j.stats,notes:[...(j.stats?.notes||[])],completed:[...(j.stats?.completed||[])],failed_tasks:[...(j.stats?.failed_tasks||[])]};
  try{
   if(!await owner(api,j.owner_id))throw new Review("Propriétaire non confirmé.");
-  if(j.config.film_relay&&!validFilmRelay(j.config,await channels(),j.owner_id,true))throw new Review("Destination du relais modifiée. Aucune nouvelle diffusion.");
+  if(j.config.film_relay&&(!validFilmRelay(j.config,await channels(),j.owner_id,true)||!await relayEngine.pinned(j.owner_id,j.config)))throw new Review("Destination du relais modifiée. Aucune nouvelle diffusion.");
   if(j.config.film_entry&&!filmConfigAllowed(j.config,await listBy(j.owner_id,j.config.id),await channels(),j.owner_id))throw new Review("Profil cinéma modifié ; aucun nouvel envoi.");
   if(j.config.source_list_ids&&!snapshotTargetsAllowed(j.config,await selectedSourceLists(j.owner_id,j.config),await channels(),j.owner_id))throw new Review("Destinations ou listes modifiées ; aucun nouvel envoi.");
   if(j.config.category_rule&&!j.config.source_list_ids){
@@ -1041,12 +1063,14 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
    const plan=preflightTargets(j.config),idx=Number(stats.preflight_cursor||0);
    try{
     if(idx<plan.length){
-     const entry=plan[idx],c=(await channels()).find(x=>eq(x.chat_id,entry.chat));
+     const entry=plan[idx],inventory=await channels();
+     const isHub=j.config.film_relay&&eq(entry.chat,j.config.film_main);
+     const c=isHub?filmHub(j.config,inventory):inventory.find(x=>eq(x.chat_id,entry.chat));
      if(!c)throw new Review("Canal absent de l’inventaire.");
      const info=await checkChannel(api,c,entry.role,entry.role==="distribution"&&!!(j.config.hours||j.config.campaign_expiry_hours));
      if(j.config.film_relay){
       const live={...c,username:info.username};
-      if(!(eq(entry.chat,j.config.film_main)?filmMain(live):filmDestination(live)))throw new Review("Destination du relais non confirmée.");
+      if(!(isHub?filmHub(j.config,[live]):filmAnnex(live,j.config)))throw new Review("Destination du relais non confirmée.");
      }
      stats.preflight_cursor=idx+1;
      await updateJob(j,{state:"queued",stats});return j.id;
@@ -1119,7 +1143,7 @@ async function queueDraft(api:Api,uid:number,s:R,auto:boolean,massConfirmed=fals
    const standalone=p.list.film_relay===true;
    const base=standalone?undefined:await listBy(uid,p.list.id);
    if(standalone){
-    if(!validFilmRelay(p.list,await channels(),uid))throw new Review("Sélection de canaux invalide. Reprends le relais dynamique.");
+    if(!validFilmRelay(p.list,await channels(),uid)||!await relayEngine.pinned(uid,p.list))throw new Review("Sélection de canaux invalide. Reprends le relais dynamique.");
    }else if(!base)throw new Review("Liste supprimée ou indisponible ; aucune diffusion.");
     if(p.list.category_rule&&!p.list.source_list_ids&&(!base||base.category_rule!==p.list.category_rule||!Array.isArray(p.list.targets)||p.list.targets.some((id:unknown)=>!base.targets.some((x:unknown)=>eq(x,id)))))throw new Review("Destinations dynamiques modifiées ; recrée le brouillon.");
    if(p.list.film_entry&&!filmConfigAllowed(p.list,base,await channels(),uid))throw new Review("Profil cinéma modifié ou non autorisé.");
@@ -1168,7 +1192,7 @@ async function preview(api:Api,s:R){
   const names=inventory.filter(c=>l.targets.map(String).includes(String(c.chat_id))).map(c=>shorten(c.title,30));
   const groups=smartGroups(items);
   await say(api,s.owner_id,"🎬 "+l.name+"\n"+groups.length+(groups.length===1?" affiche":" affiches")+" · "+groups.reduce((n,g)=>n+g.videos.length,0)+" fichier(s) en stock privé\n"+
-   "Canaux sélectionnés ("+names.length+")\n"+names.join(", ")+"\n\n🎬 Voir le film → la fiche sur @mrxpronosfr\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n"+
+   "Canaux sélectionnés ("+names.length+")\n"+names.join(", ")+"\n\n🎬 Voir le film → la fiche sur @"+filmHandle(l)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n"+
    (s.payload.run_at?"Envoi prévu le "+s.payload.run_at+"\n":"")+"Confirmer atteste tes droits de diffusion.",kb([
     [btn("👁 Examiner les contenus",action(s,"inspect","0"))],[btn("Modifier les canaux",action(s,"draftdest"))],
     [btn(s.payload.run_at?"✅ Confirmer la programmation":"✅ Publier le relais",action(s,"quickconfirm"))],
@@ -1193,7 +1217,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(m?.chat?.type!=="private")return false;
  const uid=cb?.from?.id||m.from?.id;if(uid!==m.chat.id||!Number.isSafeInteger(uid))return false;
  const txt=String(m.text||"").trim(),cmd=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const raw=cb?.data||({"/relais":"pub:relay:home:0","🔗 Mes relais":"pub:relay:home:0","📤 Publier":"pub:publishmenu","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:publishmenu","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/publication_intelligente":"pub:contentfirst","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","/relais_dynamique":"pub:relay:dynamic:0","/relais_films":"pub:filmrelay","/films":"pub:filmchoose:0","🎬 Publier des films":"pub:filmchoose:0","⚙️ Contrôle":"pub:control","⚙️ Outils":"pub:tools","📊 Activité":"pub:dashboard","🏠 Menu":"pub:menu","/aide":"pub:help","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
+ const raw=cb?.data||({"/relais":"pub:relay:home:0","🔗 Mes relais":"pub:relay:home:0","📤 Publier":"pub:publishmenu","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:publishmenu","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/publication_intelligente":"pub:contentfirst","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","/relais_dynamique":"pub:relay:dynamic:0","/relais_actu":"pub:relay:profile:actu","/relais_films":"pub:filmrelay","/films":"pub:filmchoose:0","🎬 Publier des films":"pub:filmchoose:0","⚙️ Contrôle":"pub:control","⚙️ Outils":"pub:tools","📊 Activité":"pub:dashboard","🏠 Menu":"pub:menu","/aide":"pub:help","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  const relayActive=String(current?.state||"").startsWith("relay_"),relayInput=relayActive&&!cb&&!relevant&&(!cmd.startsWith("/")||["/annuler","/annuler_archivage"].includes(cmd))&&!["📦 Archivage","📊 Statut","📦 Statut archivage","✅ Terminer et archiver"].includes(cmd);
  if(String(raw).startsWith("pub:relay:")||relayActive&&["pub:keepdraft","pub:cancel"].includes(String(raw))||relayInput){

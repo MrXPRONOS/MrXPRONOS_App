@@ -49,8 +49,15 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   throw Error("Unhandled mock "+method+" "+u.pathname);
  };
  try{
-  const {handlePublish}=await import("./cinex-publish.ts");
+  const {handlePublish,setupActuRelay}=await import("./cinex-publish.ts");
+  const actuId="-1005222222222";
+  let activeActu=actuId,botAllowed=true;
   const api=async(method:string,data:R)=>{
+   if(method==="getChat"&&data.chat_id==="@ActuCrypto24H")return {id:Number(activeActu),type:"channel",username:"ActuCrypto24H"};
+   if(method==="getChatMember"&&String(data.chat_id)===activeActu){
+    if(data.user_id===uid)return {user:{id:uid,is_bot:false},status:"creator"};
+    return {user:{id:8586885516,is_bot:true},status:"administrator",can_post_messages:botAllowed};
+   }
    if(method==="getMe")return {id:8586885516,username:"mrxpronos_canal_bot"};
    if(method==="sendMessage"){messages.push(data);return {message_id:100};}
    if(method==="answerCallbackQuery")return true;
@@ -218,6 +225,38 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   eq(messages.at(-1)!.text.includes("https://t.me/films0/45"),true);
   await click(":home:0");await click(":new");eq(row.state,"relay_source");
   await handlePublish(cb("pub:cancel"),api);await click(":discard");eq(row.state,"idle");
+  // Independent public hub, registered without changing the global inventory or starting a send.
+  const beforeActu=JSON.stringify(inventory),routeKey="relay_actu_v1:"+uid,originalRoute=savedRoutes()[0][1];
+  botAllowed=false;eq((await setupActuRelay(api)).status,"bot_post_required");eq(cards.has(routeKey),false);
+  botAllowed=true;eq((await setupActuRelay(api)).status,"ready");eq(JSON.stringify(inventory),beforeActu);
+  const readActu=()=>JSON.parse(cards.get(routeKey)!);
+  eq(readActu().targets,[]);eq(readActu().film_main,actuId);
+  await handlePublish(msg("/relais_dynamique"),api);await click(":profile:actu");
+  eq(messages.at(-1)!.reply_markup.inline_keyboard.flat().some((b:R)=>b.callback_data.endsWith(":movie:actu")),false);
+  await click(":annexes:actu");eq(row.state,"relay_dynamic_targets");eq(row.payload.targets,[]);
+  // Database JSON can reorder object keys.
+  row.payload.card=Object.fromEntries(Object.entries(row.payload.card).reverse());
+  await click(":all");eq(row.payload.targets.includes("-1004444444444"),false);eq(row.payload.targets.includes(privateId),false);
+  await click(":none");await click(":toggle:"+inventory[2].chat_id+",0");await click(":done");
+  eq(row.state,"idle");eq(readActu().targets,[inventory[2].chat_id]);
+  await handlePublish(msg("/relais_actu"),api);await click(":annexes:actu");
+  eq(row.payload.targets,[inventory[2].chat_id]);await click(":toggle:"+inventory[3].chat_id+",0");await click(":done");
+  eq(readActu().targets,[inventory[2].chat_id,inventory[3].chat_id]);
+  eq((await setupActuRelay(api)).annexes,2);eq(savedRoutes()[0][1],originalRoute);
+  await click(":movie:actu");eq(row.state,"collect");eq(row.payload.list.film_hub,"ActuCrypto24H");
+  eq(row.payload.list.film_main,actuId);eq(row.payload.items,[]);
+  await handlePublish(dm({message_id:745,photo:[{file_id:"posterD",file_unique_id:"D"}],caption:"Film D"}),api);
+  await handlePublish(dm({message_id:746,video:{file_id:"fileD",file_unique_id:"videoD"}}),api);
+  await click(":finish");eq(row.state,"preview");eq(messages.at(-1)!.text.includes("@ActuCrypto24H"),true);
+  eq(messages.at(-1)!.text.includes("@mrxpronosfr"),false);
+  await click(":draftdest");eq(messages.at(-1)!.text.includes("@ActuCrypto24H"),true);
+  await click(":draftdestcancel");await handlePublish(cb("pub:cancel"),api);await click(":discard");
+  activeActu="-1005222222223";eq((await setupActuRelay(api)).status,"identity_conflict");eq(readActu().film_main,actuId);
+  activeActu=actuId;await handlePublish(msg("/relais_actu"),api);await click(":annexes:actu");
+  await click(":none");await click(":done");eq(readActu().targets,[]);eq(row.state,"idle");
+  eq(savedRoutes()[0][1],originalRoute);eq(jobs.length,initialJobs);eq(cards.get(cardKeys[0]),fixedBefore);
+  await openFilm();eq(row.payload.list.film_hub,undefined);
+  await handlePublish(cb("pub:cancel"),api);await click(":discard");
   inventory.splice(-2);
 
   // Race between initial check and begin(): active row must not be replaced.

@@ -16,6 +16,7 @@ COMMANDS = [
     {"command":"liste_rapide","description":"Créer une liste avec sélection groupée"},
     {"command":"publication_rapide","description":"Publier dans une liste habituelle"},
     {"command":"relais_dynamique","description":"Garder les mêmes canaux pour de nouveaux films"},
+    {"command":"relais_actu","description":"Films via @ActuCrypto24H et choix des annexes"},
     {"command":"relais_films","description":"Relayer un seul film via @mrxpronosfr et CinéRadar"},
     {"command":"films","description":"Publier des films avec archivage automatique"},
     {"command":"campagnes","description":"Gérer les publications récurrentes"},
@@ -111,6 +112,13 @@ def main():
             raise RuntimeError("Mise à jour des boutons non confirmée")
         if setup["summary"] is not None:
             print("CINEX_FILM_LINKS", json.dumps({k:int(setup["summary"][k]) for k in ("mains","relays","skipped","unconfirmed")}))
+    # Read back the dedicated route without sending a Telegram message.
+    setup = post(URL, {"cinex_actu_relay_setup_v1":True},
+                 {"X-Telegram-Bot-Api-Secret-Token":secret}, timeout=60)
+    route = setup.get("actu") or {}
+    if not setup.get("ok") or not route.get("status"):
+        raise RuntimeError("Configuration du relais Actu Crypto non confirmée")
+    print("CINEX_ACTU_RELAY", json.dumps({k:route.get(k) for k in ("status","created","annexes","eligible")}))
     print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True,"publish_ready":report.get("publish_ready"),"publish_channels":report.get("publish_channel_count"),"publish_archives":report.get("publish_archive_count"),"radar_stock_ready":report.get("radar_stock_ready"),"scheduler_configured":report.get("scheduler_configured")},ensure_ascii=False))
 if __name__=="__main__":
     main()

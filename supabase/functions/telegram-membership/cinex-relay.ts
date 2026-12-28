@@ -1,10 +1,11 @@
 // Owner-only permanent link cards and reusable film routes. Neither stores a recurring job.
-import {filmMain,filmDestination,validFilmRelay} from "./cinex-film-relay.ts";
+import {ACTU,filmHandle,filmHub,filmMain,filmAnnex,validFilmRelay} from "./cinex-film-relay.ts";
 import {paginate} from "./cinex-manager-ui.ts";
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
 type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise<R[]>;
 type Deps={
+ verifyActu:(api:Api,uid:number,inventory:R[])=>Promise<{status:string,id?:string}>;
  db:DB; channels:()=>Promise<R[]>; lists:(uid:number)=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R; kb:(rows:R[][])=>R;
@@ -18,16 +19,16 @@ const cut=(v:unknown,n:number)=>[...String(v??"")].slice(0,n).join("");
 const eq=(a:unknown,b:unknown)=>String(a)===String(b);
 const key=(uid:number,id="")=>"relay_card_v1:"+uid+":"+id;
 // A dynamic relay stores routing only. Never hydrate a draft from a prior film or job.
-const dynamicKey=(uid:number,id="")=>"relay_dynamic_v1:"+uid+":"+id;
+const dynamicKey=(uid:number,id="")=>id==="actu"?"relay_actu_v1:"+uid:"relay_dynamic_v1:"+uid+":"+id;
 function dynamicList(c:R){
- return {film_relay:true,film_main:c.film_main,owner_id:c.owner_id,name:"Relais dynamique · "+c.name,
-  mode:"smart",hours:null,targets:[...c.targets],clean:false,style:false,silent:false};
+ return {film_relay:true,film_main:c.film_main,...(c.id==="actu"?{film_hub:ACTU}:{}),owner_id:c.owner_id,name:"Relais dynamique · "+c.name,
+  mode:"smart",hours:null,targets:[...(c.targets||[])],clean:false,style:false,silent:false};
 }
 function dynamicRecord(value:unknown,uid:number,id?:string):R|null{
  let c:R;
  try{c=JSON.parse(String(value));}catch{return null;}
- if(!c||c.type!=="film_dynamic"||!uuid(c.id)||id&&id!==c.id||!eq(c.owner_id,uid)||!chatId(c.film_main)||
-    typeof c.name!=="string"||!c.name.trim()||c.name.length>40||!Array.isArray(c.targets)||!c.targets.length||
+ if(!c||c.type!=="film_dynamic"||!(uuid(c.id)||id==="actu"&&c.id===id)||id&&id!==c.id||!eq(c.owner_id,uid)||!chatId(c.film_main)||
+    typeof c.name!=="string"||!c.name.trim()||c.name.length>40||!Array.isArray(c.targets)||(!c.targets.length&&id!=="actu")||
     c.targets.length>100||!c.targets.every(chatId)||new Set(c.targets.map(String)).size!==c.targets.length)return null;
  return {type:"film_dynamic",id:c.id,owner_id:uid,name:c.name,film_main:String(c.film_main),targets:c.targets.map(String)};
 }
@@ -120,31 +121,63 @@ export function createRelayEngine(d:Deps){
    const c=dynamicRecord(r.value,uid);
    return c&&dynamicKey(uid,c.id)===r.key?[[btn("🎬 "+c.name,"pub:relay:profile:"+c.id)]]:[];
   });
-  await say(api,uid,"🎬 Relais dynamiques · Films\n\nEnregistre une fois tes canaux. Pour chaque film, envoie une nouvelle affiche avec sa description, puis le fichier. Chaque film aura sa propre fiche sur @mrxpronosfr.\n\n"+
-   (profiles.length?"Choisis un relais pour ajouter un film.":"Aucun relais dynamique sur cette page."),kb([
-   [btn("➕ Créer un relais dynamique","pub:relay:dynamicnew")],...profiles,
+  await say(api,uid,"🎬 Relais dynamiques · Films\n\nChaque relais garde ses propres canaux annexes. Choisis ton relais, puis envoie l’affiche avec sa description et le fichier du film.",kb([
+   [btn("🎬 Films · @ActuCrypto24H","pub:relay:profile:actu")],
+   [btn("➕ Nouveau groupe · @mrxpronosfr","pub:relay:dynamicnew")],...profiles,
    [...(page?[btn("◀","pub:relay:dynamic:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:relay:dynamic:"+(page+1))]:[])],
-   [btn("Film unique sans enregistrer les canaux","pub:filmrelay")],[back()]
+   [btn("Film unique · @mrxpronosfr","pub:filmrelay")],[back()]
   ]));
  }
  async function readDynamic(uid:number,id:string){
   const row=(await db("settings",{key:"eq."+dynamicKey(uid,id),limit:1}))[0];
   return dynamicRecord(row?.value,uid,id);
  }
+ // A fixed settings key is separate from the original UUID-based profiles.
+ // Re-running setup only reads an existing selection, never replaces it.
+ async function ensureActu(api:Api,uid:number){
+  const inventory=await channels();
+  const verified=await d.verifyActu(api,uid,inventory);
+  if(!verified.id)return {status:verified.status};
+  const card={type:"film_dynamic",id:"actu",owner_id:uid,name:"Films · @"+ACTU,film_main:String(verified.id),targets:[]};
+  const key=dynamicKey(uid,"actu");
+  if(!filmHub(dynamicList(card),inventory))return {status:"inventory_conflict"};
+  const old=await readDynamic(uid,"actu");
+  if(!old)await db("settings",{on_conflict:"key"},"POST",{key,value:JSON.stringify(card)},"resolution=ignore-duplicates,return=representation");
+  const c=await readDynamic(uid,"actu");
+  if(!c||c.film_main!==card.film_main)return {status:"identity_conflict"};
+  const eligible=inventory.filter(x=>filmAnnex(x,dynamicList(c))).length;
+  return {status:"ready",created:!old,annexes:c.targets.length,eligible};
+ }
+ async function pinned(uid:number,list:R){
+  if(list.film_hub===undefined)return true;
+  const c=await readDynamic(uid,"actu");
+  return list.film_hub===ACTU&&!!c&&eq(c.film_main,list.film_main);
+ }
  async function dynamicDetail(api:Api,uid:number,c:R,inventory:R[]){
-  const ready=validFilmRelay(dynamicList(c),inventory,uid);
-  const names=inventory.filter(x=>filmDestination(x)&&c.targets.includes(String(x.chat_id))).map(x=>cut(x.title,32));
-  await say(api,uid,"🎬 "+c.name+" · Relais dynamique\n\nCanaux enregistrés ("+c.targets.length+")\n"+names.slice(0,25).join(", ")+(names.length>25?" …":"")+
-   "\n\nChaque film passe par @mrxpronosfr puis @CineRadarFr_Bot.\n"+
-   (ready?"Nouveau film ouvre un brouillon vide. Rien ne part sans ta confirmation.":"La sélection a changé. Recrée le relais avec les canaux disponibles."),kb([
-    ready?[btn("🎬 Nouveau film","pub:relay:movie:"+c.id)]:[btn("➕ Créer un relais dynamique","pub:relay:dynamicnew")],
+  const list=dynamicList(c),ready=validFilmRelay(list,inventory,uid),actu=c.id==="actu";
+  const names=inventory.filter(x=>filmAnnex(x,list)&&c.targets.includes(String(x.chat_id))).map(x=>cut(x.title,32));
+  await say(api,uid,"🎬 "+c.name+" · Relais dynamique\n\nCanal principal · @"+filmHandle(list)+
+   "\nCanaux annexes ("+c.targets.length+")\n"+(c.targets.length?names.slice(0,25).join(", ")+(names.length>25?" …":""):"Aucun canal sélectionné.")+
+   "\n\n🎬 Voir le film → @"+filmHandle(list)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous chaque affiche.\n\n"+
+   (ready?"Chaque nouveau film commence par un brouillon vide. Tu confirmes avant la diffusion.":actu?"Choisis les annexes pour commencer.":"Vérifie les canaux de ton relais."),kb([
+    ...(ready?[[btn("🎬 Nouveau film","pub:relay:movie:"+c.id)]]:[]),
+    ...(actu?[[btn(c.targets.length?"⚙️ Modifier les annexes":"➕ Ajouter les annexes","pub:relay:annexes:actu")]]:
+     ready?[]:[[btn("➕ Créer un relais dynamique","pub:relay:dynamicnew")]]),
     [btn("Mes relais dynamiques","pub:relay:dynamic:0")],[back()]
    ]));
  }
  async function saveDynamic(api:Api,s:R,inventory:R[]){
-  const uid=s.owner_id,p=s.payload,c=dynamicRecord(JSON.stringify({...p.card,targets:p.targets}),uid);
-  if(!c||!validFilmRelay(dynamicList(c),inventory,uid))return reject("Sélection invalide. Vérifie les canaux du relais dynamique.");
-  await db("settings",{on_conflict:"key"},"POST",{key:dynamicKey(uid,c.id),value:JSON.stringify(c)},"resolution=ignore-duplicates,return=representation");
+  const uid=s.owner_id,p=s.payload,actu=p.card?.id==="actu";
+  const c=dynamicRecord(JSON.stringify({...p.card,targets:p.targets}),uid,actu?"actu":undefined);
+  if(!c||!filmHub(dynamicList(c),inventory)||(!(actu&&!c.targets.length)&&!validFilmRelay(dynamicList(c),inventory,uid)))return reject("Sélection invalide. Vérifie les canaux du relais dynamique.");
+  if(actu){
+   const current=await readDynamic(uid,"actu");
+   if(!current||JSON.stringify(current)!==JSON.stringify(dynamicRecord(JSON.stringify(p.card),uid,"actu")))return reject("Les annexes ont changé. Rouvre /relais_actu avant d’enregistrer.");
+   const written=await db("settings",{key:"eq."+dynamicKey(uid,"actu"),value:"eq."+JSON.stringify(current)},"PATCH",{value:JSON.stringify(c)});
+   if(written.length!==1)return reject("La sélection a changé. Aucune modification confirmée.");
+  }else{
+   await db("settings",{on_conflict:"key"},"POST",{key:dynamicKey(uid,c.id),value:JSON.stringify(c)},"resolution=ignore-duplicates,return=representation");
+  }
   const saved=await readDynamic(uid,c.id);
   if(!saved||JSON.stringify(saved)!==JSON.stringify(c))return reject("Enregistrement non confirmé. Ta sélection est conservée.");
   await next(s,"idle",{});
@@ -174,11 +207,11 @@ export function createRelayEngine(d:Deps){
  }
  async function targets(api:Api,s:R,page=0){
   const c=s.payload.card,dynamic=s.state==="relay_dynamic_targets",inventory=await channels();
-  const all=dynamic?inventory.filter(filmDestination):relayEligible(inventory,c.source.chat_id),p=paginate(all,page,10),selected=s.payload.targets||[];
-  await say(api,s.owner_id,dynamic?"🎬 "+c.name+" · "+selected.length+(selected.length===1?" canal sélectionné":" canaux sélectionnés")+"\nChoisis où relayer les prochains films. Enregistrer les canaux ne publie rien.":"Destinations de « "+c.name+" » — "+selected.length+" sélectionnée(s)\nLe canal source, les vidéothèques et les canaux protégés sont exclus. Vérifie les destinataires avant d’autoriser une diffusion.",kb([
+  const all=dynamic?inventory.filter(x=>filmAnnex(x,dynamicList(c))):relayEligible(inventory,c.source.chat_id),p=paginate(all,page,10),selected=s.payload.targets||[];
+  await say(api,s.owner_id,dynamic?"🎬 "+c.name+" · "+selected.length+(selected.length===1?" canal sélectionné":" canaux sélectionnés")+"\nCanal principal · @"+filmHandle(dynamicList(c))+"\nChoisis les annexes. Enregistrer les canaux ne publie rien.":"Destinations de « "+c.name+" » — "+selected.length+" sélectionnée(s)\nLe canal source, les vidéothèques et les canaux protégés sont exclus. Vérifie les destinataires avant d’autoriser une diffusion.",kb([
    ...p.rows.map(x=>[btn((selected.includes(String(x.chat_id))?"✅ ":"☐ ")+cut(x.title,42),action(s,"toggle",String(x.chat_id)+","+p.page))]),
    [...(p.page>0?[btn("◀",action(s,"targets",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"targets",String(p.page+1)))]:[])],
-   [btn("Tous les canaux éligibles",action(s,"all")),btn("Vider",action(s,"none"))],[btn(dynamic?"💾 Enregistrer le relais":"Valider la sélection",action(s,"done"))],[cancel()]
+   [btn("Tous les canaux éligibles",action(s,"all")),btn("Vider",action(s,"none"))],[btn(dynamic?(c.id==="actu"?"💾 Enregistrer les annexes":"💾 Enregistrer le relais"):"Valider la sélection",action(s,"done"))],[cancel()]
   ]));
  }
  async function resume(api:Api,s:R){
@@ -210,14 +243,24 @@ export function createRelayEngine(d:Deps){
    s=await begin(uid,"relay_dynamic_name",{card:{type:"film_dynamic",owner_id:uid,id:crypto.randomUUID(),film_main:String(hubs[0].chat_id)}});
    await resume(api,s);return true;
   }
-  const dynamicOpen=raw.match(/^pub:relay:(profile|movie):([a-f0-9-]{36})$/);
-  if(dynamicOpen&&uuid(dynamicOpen[2])){
+  const dynamicOpen=raw.match(/^pub:relay:(profile|movie|annexes):(actu|[a-f0-9-]{36})$/);
+  if(dynamicOpen&&(dynamicOpen[2]==="actu"||uuid(dynamicOpen[2]))){
+   if(dynamicOpen[2]==="actu"&&dynamicOpen[1]==="profile"){
+    const check=await ensureActu(api,uid);
+    if(check.status!=="ready")return reject("Accès à @ActuCrypto24H non confirmé. Vérifie le nom du canal et les droits de publication de @mrxpronos_canal_bot, puis rouvre /relais_actu.");
+   }
    const c=await readDynamic(uid,dynamicOpen[2]);
    if(!c)return reject("Relais dynamique indisponible.");
    const inventory=await channels();
    if(dynamicOpen[1]==="profile"){await dynamicDetail(api,uid,c,inventory);return true;}
    idle(s);
    const list=dynamicList(c);
+   if(dynamicOpen[1]==="annexes"){
+    if(c.id!=="actu"||!filmHub(list,inventory))return reject("Canal principal non confirmé.");
+    const selected=c.targets.filter((id:string)=>inventory.some(x=>eq(x.chat_id,id)&&filmAnnex(x,list)));
+    s=await begin(uid,"relay_dynamic_targets",{card:c,targets:selected});
+    await targets(api,s);return true;
+   }
    if(!validFilmRelay(list,inventory,uid))return reject("Canaux du relais modifiés. Vérifie les destinations.");
    s=await begin(uid,"collect",{list,items:[]});
    await d.promptFilm(api,s);return true;
@@ -255,7 +298,7 @@ export function createRelayEngine(d:Deps){
    }
    if(s!.state==="relay_targets"||s!.state==="relay_dynamic_targets"){
     const dynamic=s!.state==="relay_dynamic_targets",inventory=await channels();
-    const eligible=(dynamic?inventory.filter(filmDestination):relayEligible(inventory,c.source.chat_id)).map(x=>String(x.chat_id));
+    const eligible=(dynamic?inventory.filter(x=>filmAnnex(x,dynamicList(c))):relayEligible(inventory,c.source.chat_id)).map(x=>String(x.chat_id));
     if(op==="targets"){await targets(api,s!,Number(v)||0);return true;}
     if(["toggle","all","none"].includes(op)){
      let ids=(p.targets||[]).filter((x:string)=>eligible.includes(x)),page=0;
@@ -304,5 +347,5 @@ export function createRelayEngine(d:Deps){
   }
   await resume(api,s!);return true;
  }
- return {handle,resume};
+ return {handle,resume,ensureActu,pinned};
 }

@@ -1,5 +1,5 @@
 import { guarded, TelegramFailure, isOwner } from "./cinex-control.ts";
-import { upgradeFilmButtons,handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
+import { setupActuRelay,upgradeFilmButtons,handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
 
@@ -110,6 +110,10 @@ serve(async (req) => {
   if (update?.cinex_archive_preflight === true) {
     try { const report = await archivePreflight(telegram); const publication = await publishPreflight(telegram); return json({...report,...publication}, report.ok && publication.publish_ready ? 200 : 503); }
     catch { return json({ ok: false, error: 'archive_preflight_failed' }, 503); }
+  }
+  if (update?.cinex_actu_relay_setup_v1===true) {
+    try { return json({ok:true,actu:await setupActuRelay(mediaApi)}); }
+    catch { return json({ok:false,error:"actu_setup_failed"},503); }
   }
   if (update?.cinex_film_links_setup_v2===true) {
     try {

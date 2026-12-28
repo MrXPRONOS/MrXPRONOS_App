@@ -2,6 +2,12 @@
 // The stock ID is resolved by the existing CineRadar access check, never chosen by a viewer.
 type Row=Record<string,any>;
 const MAIN="mrxpronosfr";
+export const ACTU="ActuCrypto24H";
+// Saved jobs from the first relay predate film_hub. Never infer a new
+// destination for them from a username change in the inventory.
+export function filmHandle(route:Row){
+ return route.film_hub===undefined?MAIN:route.film_hub===ACTU?ACTU:"";
+}
 const handle=(c:Row)=>String(c?.username||"").replace(/^@/,"").toLowerCase();
 const channel=(x:unknown)=>/^-100\d{10,}$/.test(String(x));
 const download=(s:unknown)=>typeof s==="string"&&/^https:\/\/t\.me\/CineRadarFr_Bot\?start=ab_[A-Za-z0-9_-]{24}$/.test(s);
@@ -15,9 +21,10 @@ export function filmDownloadButtons(url:string,label:string):Row[][]{
  if(!download(url))throw Error("invalid_radar_url");
  return filmButtons("⬇️ Télécharger "+label,url);
 }
-export function filmViewButtons(mainId:number,label:string):Row[][]{
+export function filmViewButtons(mainId:number,label:string,hub=MAIN):Row[][]{
+ if(hub!==MAIN&&hub!==ACTU)throw Error("invalid_film_channel");
  if(!Number.isSafeInteger(mainId)||mainId<=0)throw Error("invalid_main_post");
- return filmButtons("🎬 Voir "+label,"https://t.me/"+MAIN+"/"+mainId);
+ return filmButtons("🎬 Voir "+label,"https://t.me/"+hub+"/"+mainId);
 }
 export function filmLabel(group:Row){
  return group.videos.some((v:Row)=>/^S\d+E\d+$/i.test(v.verified_label||""))?"la série":"le film";
@@ -35,16 +42,29 @@ export function verifiedFilmPost(row:Row|undefined,chat:unknown,message:unknown,
 export function filmMain(c:Row){
  return c?.role==="distribution"&&channel(c.chat_id)&&handle(c)===MAIN;
 }
-export function filmDestination(c:Row){
- return c?.role==="distribution"&&channel(c.chat_id)&&handle(c)!==MAIN&&
-  handle(c)!=="fastdealexchange"&&String(c.chat_id)!=="-1002657182249";
+function allowedPublic(c:Row){
+ return c?.role==="distribution"&&channel(c.chat_id)&&handle(c)!=="fastdealexchange"&&String(c.chat_id)!=="-1002657182249";
+}
+export function filmAnnex(c:Row,route:Row){
+ const username=filmHandle(route);
+ return !!username&&allowedPublic(c)&&String(c.chat_id)!==String(route.film_main)&&handle(c)!==username.toLowerCase();
+}
+export function filmDestination(c:Row){return filmAnnex(c,{});}
+export function filmHub(route:Row,inventory:Row[]):Row|undefined{
+ const username=filmHandle(route);
+ if(!username||!channel(route.film_main))return;
+ const matches=inventory.filter(c=>String(c.chat_id)===String(route.film_main)||handle(c)===username.toLowerCase());
+ // The secondary hub is pinned by its owner-only profile. It can be used
+ // without enrolling it in global lists or automatic campaigns.
+ const hub=matches.length===0&&username===ACTU?
+  {chat_id:route.film_main,username:ACTU,title:ACTU,role:"distribution"}:matches.length===1?matches[0]:undefined;
+ if(hub&&allowedPublic(hub)&&handle(hub)===username.toLowerCase()&&String(hub.chat_id)===String(route.film_main))return hub;
 }
 export function validFilmRelay(l:Row,inventory:Row[],owner:unknown,queued=false){
  if(l.film_relay!==true||l.mode!=="smart"||l.hours||l.film_entry||l.id!=null||l.source_list_ids||l.category_rule||
     l.campaign_expiry_hours||String(l.owner_id)!==String(owner)||!Array.isArray(l.targets)||!l.targets.length||l.targets.length>100)return false;
- const hub=inventory.filter(filmMain);
- if(hub.length!==1||String(hub[0].chat_id)!==String(l.film_main))return false;
- const ids=l.targets.map(String),routes=new Set(inventory.filter(filmDestination).map(c=>String(c.chat_id)));
+ if(!filmHub(l,inventory))return false;
+ const ids=l.targets.map(String),routes=new Set(inventory.filter(c=>filmAnnex(c,l)).map(c=>String(c.chat_id)));
  return ids.length===new Set(ids).size&&ids.every((id:string)=>routes.has(id))&&
   (!queued||l.bundle_v2===true&&channel(l.archive_chat)&&!ids.includes(String(l.archive_chat))&&String(l.archive_chat)!==String(l.film_main));
 }
@@ -88,9 +108,9 @@ export async function deliverFilmStep(job:Row,t:Row,inventory:Row[],ops:Operatio
   if(!await ops.reuse(k,v))await ops.save(k,v);
   return;
  }
- const main=inventory.find(filmMain)!;
+ const main=filmHub(l,inventory)!;
  const live=await ops.check(main);
- if(handle(live)!==MAIN||String(live.id)!==String(l.film_main))stop("Le canal principal a changé. Relais suspendu.");
+ if(handle(live)!==filmHandle(l).toLowerCase()||String(live.id)!==String(l.film_main))stop("Le canal principal a changé. Relais suspendu.");
  const label=filmLabel(t.g);
  if(t.kind==="film_main"&&String(t.chat)===String(l.film_main)){
   if(String(await ops.stock())!==String(l.archive_chat))stop("Stock non confirmé.");
@@ -100,12 +120,12 @@ export async function deliverFilmStep(job:Row,t:Row,inventory:Row[],ops:Operatio
   return;
  }
  const dest=inventory.find(c=>String(c.chat_id)===String(t.chat));
- if(t.kind!=="smart_poster"||!dest||!filmDestination(dest)||!l.targets.map(String).includes(String(t.chat)))
+ if(t.kind!=="smart_poster"||!dest||!filmAnnex(dest,l)||!l.targets.map(String).includes(String(t.chat)))
   return stop("Destination du relais invalide.");
  const receipt=(await ops.confirmed(l.film_main)).find(r=>r.item_key===key);
  if(!receipt||String(receipt.job_id)!==String(job.id)||receipt.proof?.unique!==poster.unique||
     !verifiedFilmPost(receipt,l.film_main,receipt.message_id))stop("Fiche principale non confirmée. Aucun relais envoyé.");
  const current=await ops.check(dest);
- if(!filmDestination({...dest,username:current.username}))stop("Canal réservé. Aucun relais envoyé.");
- await ops.save(prefix+"poster",poster,filmViewButtons(receipt!.message_id,label));
+ if(String(current.id)!==String(t.chat)||!filmAnnex({...dest,username:current.username},l))stop("Canal réservé. Aucun relais envoyé.");
+ await ops.save(prefix+"poster",poster,filmViewButtons(receipt!.message_id,label,filmHandle(l)));
 }
