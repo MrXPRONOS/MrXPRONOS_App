@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +248,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -552,7 +552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -630,7 +630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -745,6 +745,40 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "3bc0d7fb7861ec3e",
+    "title": "Mercato : le Barça veut piocher à Arsenal, grosse réponse des Gunners",
+    "summary": "Intéressé par Cristhian Mosquera pour renforcer sa défense, le Barça a reçu une réponse catégorique d'Arsenal, qui ne compte pas lâcher son jeune défenseur cet hiver.",
+    "summary_short": "Intéressé par Cristhian Mosquera pour renforcer sa défense, le Barça a reçu une réponse catégorique d'Arsenal, qui ne compte pas lâcher son jeune défenseur cet hiver.",
+    "content": "Intéressé par Cristhian Mosquera pour renforcer sa défense, le Barça a reçu une réponse catégorique d'Arsenal, qui ne compte pas lâcher son jeune défenseur cet hiver.",
+    "paragraphs": [
+      "Intéressé par Cristhian Mosquera pour renforcer sa défense, le Barça a reçu une réponse catégorique d'Arsenal, qui ne compte pas lâcher son jeune défenseur cet hiver."
+    ],
+    "key_points": [
+      "Intéressé par Cristhian Mosquera pour renforcer sa défense, le Barça a reçu une réponse catégorique d'Arsenal, qui ne compte pas lâcher son jeune défenseur cet hiver."
+    ],
+    "telegram_summary": "Intéressé par Cristhian Mosquera pour renforcer sa défense, le Barça a reçu une réponse catégorique d'Arsenal, qui ne compte pas lâcher son jeune défenseur cet hiver.",
+    "link": "https://www.onzemondial.com/transferts/mercato-le-barca-veut-piocher-a-arsenal-grosse-reponse-des-gunners-1017690",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-le-barca-veut-piocher-a-arsenal-grosse-reponse-des-gunners-1017690",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3bc0d7fb7861ec3e",
+    "published": "2026-12-28T05:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017690/413200/1200-L-mercato-le-bara-veut-piocher-arsenal-grosse-rponse-des-gunners.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017690/413200/1200-L-mercato-le-bara-veut-piocher-arsenal-grosse-rponse-des-gunners.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "3d85e9706729f06f",
@@ -881,7 +915,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1010,7 +1044,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1277,7 +1311,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1370,7 +1404,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1601,7 +1635,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1800,7 +1834,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1862,7 +1896,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1924,7 +1958,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1986,7 +2020,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2101,7 +2135,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2195,7 +2229,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2292,7 +2326,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:10:20.926013+00:00"
+      "checked_at": "2026-12-28T05:40:27.196822+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2539,39 +2573,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "5bba26c380db8bd5",
-    "title": "Mercato ASSE : Le Séville FC a pris une première décision importante pour Lucas Stassin !",
-    "summary": "Prêté au Séville FC par l'ASSE, Lucas Stassin devrait bel et bien terminer la saison en Andalousie.",
-    "summary_short": "Prêté au Séville FC par l'ASSE, Lucas Stassin devrait bel et bien terminer la saison en Andalousie.",
-    "content": "Prêté au Séville FC par l'ASSE, Lucas Stassin devrait bel et bien terminer la saison en Andalousie.",
-    "paragraphs": [
-      "Prêté au Séville FC par l'ASSE, Lucas Stassin devrait bel et bien terminer la saison en Andalousie."
-    ],
-    "key_points": [
-      "Prêté au Séville FC par l'ASSE, Lucas Stassin devrait bel et bien terminer la saison en Andalousie."
-    ],
-    "telegram_summary": "Prêté au Séville FC par l'ASSE, Lucas Stassin devrait bel et bien terminer la saison en Andalousie.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-le-seville-fc-a-pris-une-premiere-decision-importante-pour-lucas-stassin-550334.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-le-seville-fc-a-pris-une-premiere-decision-importante-pour-lucas-stassin-550334.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5bba26c380db8bd5",
-    "published": "2026-12-27T18:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217161522-2241.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217161522-2241.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
