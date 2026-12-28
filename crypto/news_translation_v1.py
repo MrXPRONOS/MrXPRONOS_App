@@ -19,7 +19,7 @@ ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions"
 # Retired or unresponsive models are not production defaults.
 MODELS = ("nvidia/nemotron-3.5-lightning-30b-a3b",
           "qwen/qwen4-35b-a3b",
-          "z-ai/glm-5.3-flash")
+          "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning")
 GOOGLE_ENDPOINT = "https://translation.googleapis.com/language/translate/v2"
 MYMEMORY_ENDPOINT = "https://api.mymemory.translated.net/get"
 CLOUDFLARE_MODEL = "@cf/meta/m2m100-1.2b"
@@ -118,7 +118,7 @@ def _model_translate(title, summary, model, key, post=requests.post):
     }
     if model in ("nvidia/nemotron-3.5-lightning-30b-a3b", "qwen/qwen4-35b-a3b"):
         payload["chat_template_kwargs"] = {"enable_thinking": False}
-    if model in ("z-ai/glm-5.3-flash", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"):
+    if model == "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning":
         payload["max_tokens"] = 2048
     try:
         r = post(ENDPOINT, headers={
