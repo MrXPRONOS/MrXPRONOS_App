@@ -115,9 +115,9 @@ serve(async (req) => {
     try { return json({ok:true,actu:await setupActuRelay(mediaApi)}); }
     catch { return json({ok:false,error:"actu_setup_failed"},503); }
   }
-  if (update?.cinex_film_links_setup_v2===true) {
+  if (["audit","apply"].includes(update?.cinex_film_cta_v3)) {
     try {
-      const summary=Date.now()<Date.parse("2026-12-28T00:00:00Z")?await upgradeFilmButtons(mediaApi):null;
+      const summary=Date.now()<Date.parse("2026-12-28T04:00:00Z")?await upgradeFilmButtons(mediaApi,update.cinex_film_cta_v3==="apply"):null;
       return json({ok:true,summary});
     }catch{return json({ok:false},503);}
   }

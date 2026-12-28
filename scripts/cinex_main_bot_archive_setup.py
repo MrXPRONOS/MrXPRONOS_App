@@ -1,6 +1,7 @@
 """Production setup: extend only the verified principal bot's existing webhook."""
 from datetime import datetime, timezone
 import hashlib
+import time
 import json
 import os
 import urllib.request
@@ -104,14 +105,30 @@ def main():
     confirmed=call(token,"getMyCommands",{"scope":scope}) or []
     if not {c["command"] for c in COMMANDS}.issubset({c["command"] for c in confirmed}):
         raise RuntimeError("Menu propriétaire non confirmé")
-    if datetime.now(timezone.utc).date().isoformat() == "2026-12-27":
-        # The server limits this rollout to the original confirmed dynamic cards.
-        setup = post(URL, {"cinex_film_links_setup_v2":True},
-                     {"X-Telegram-Bot-Api-Secret-Token":secret}, timeout=120)
-        if setup.get("ok") is not True or "summary" not in setup:
-            raise RuntimeError("Mise à jour des boutons non confirmée")
-        if setup["summary"] is not None:
-            print("CINEX_FILM_LINKS", json.dumps({k:int(setup["summary"][k]) for k in ("mains","relays","skipped","unconfirmed")}))
+    # Only old dynamic film keyboards. The server computes IDs from validated receipts.
+    if datetime.now(timezone.utc) < datetime(2026, 12, 28, 4, tzinfo=timezone.utc):
+        def film_pass(mode):
+            result = post(URL, {"cinex_film_cta_v3": mode},
+                          {"X-Telegram-Bot-Api-Secret-Token": secret}, timeout=110)
+            if not result.get("ok") or not isinstance(result.get("summary"), dict):
+                raise RuntimeError("Contrôle des anciennes affiches indisponible")
+            fields = ("mrx_main", "mrx_annex", "actu_main", "actu_annex", "pending",
+                      "changed", "skipped", "unconfirmed", "denied", "limited")
+            counts = {k:int(result["summary"][k]) for k in fields}
+            print("CINEX_CTA", mode, json.dumps(counts), flush=True)
+            return counts
+        scan = film_pass("audit")
+        if scan["pending"]:
+            for _ in range(5 + scan["pending"]):
+                batch = film_pass("apply")
+                if batch["limited"]:
+                    time.sleep(12)
+                    continue
+                if not batch["pending"] or not batch["changed"]:
+                    break
+        final = film_pass("audit")
+        if any(final[k] for k in ("pending", "unconfirmed", "denied", "skipped")):
+            print("CINEX_CTA_REVIEW")
     # Read back the dedicated route without sending a Telegram message.
     setup = post(URL, {"cinex_actu_relay_setup_v1":True},
                  {"X-Telegram-Bot-Api-Secret-Token":secret}, timeout=60)
