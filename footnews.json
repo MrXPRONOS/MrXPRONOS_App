@@ -1,5 +1,39 @@
 [
   {
+    "slug": "d4d76c5e22262d72",
+    "title": "Mercato Lorient : Le FC Lorient annonce un départ en prêt en Ligue 1 (officiel)",
+    "summary": "Formose Mendy quitte le FC Lorient mais reste en Ligue 1.",
+    "summary_short": "Formose Mendy quitte le FC Lorient mais reste en Ligue 1.",
+    "content": "Formose Mendy quitte le FC Lorient mais reste en Ligue 1.",
+    "paragraphs": [
+      "Formose Mendy quitte le FC Lorient mais reste en Ligue 1."
+    ],
+    "key_points": [
+      "Formose Mendy quitte le FC Lorient mais reste en Ligue 1."
+    ],
+    "telegram_summary": "Formose Mendy quitte le FC Lorient mais reste en Ligue 1.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lorient-le-fc-lorient-annonce-un-depart-en-pret-en-ligue-1-officiel-550401.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lorient-le-fc-lorient-annonce-un-depart-en-pret-en-ligue-1-officiel-550401.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d4d76c5e22262d72",
+    "published": "2026-12-28T18:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2020/une/l1-20200928184635-5229.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2020/une/l1-20200928184635-5229.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "c3fd511bef353341",
     "title": "Barça, PSG : la story lunaire de Lamine Yamal à l’entraînement avec Vitinha",
     "summary": "Alors qu’il avait annoncé la couleur en octobre dernier en conférence de presse avant le choc de Ligue des Champions face au Barça, assurant ne pas avoir peur de Lamine Yamal tout en saluant « l’un (…)",
@@ -262,7 +296,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -373,42 +407,6 @@
     "quality_score": 88
   },
   {
-    "slug": "4250782e980fdf3f",
-    "title": "Cinq Parisiens, le podium du Ballon d'Or... L'équipe type 2026 des lecteurs de Maxifoot !",
-    "summary": "En se basant en partie sur la liste des joueurs nommés pour le Ballon d'Or, Maxifoot a proposé à ses lecteurs d'élire sa propre équipe type de l'année 2026. Safonov, Hakimi, Vitinha, Olise, Yamal, Kane, Mbappé...",
-    "summary_short": "En se basant en partie sur la liste des joueurs nommés pour le Ballon d'Or, Maxifoot a proposé à ses lecteurs d'élire sa propre équipe type de l'année 2026. Safonov, Hakimi, Vitinha, Olise, Yamal, Kane, Mbappé...",
-    "content": "En se basant en partie sur la liste des joueurs nommés pour le Ballon d'Or, Maxifoot a proposé à ses lecteurs d'élire sa propre équipe type de l'année 2026. Safonov, Hakimi, Vitinha, Olise, Yamal, Kane, Mbappé... Découvrez l'équipe type 2026 élue par les lecteurs de Maxifoot....",
-    "paragraphs": [
-      "En se basant en partie sur la liste des joueurs nommés pour le Ballon d'Or, Maxifoot a proposé à ses lecteurs d'élire sa propre équipe type de l'année 2026. Safonov, Hakimi, Vitinha, Olise, Yamal, Kane, Mbappé... Découvrez l'équipe type 2026 élue par les lecteurs de Maxifoot...."
-    ],
-    "key_points": [
-      "En se basant en partie sur la liste des joueurs nommés pour le Ballon d'Or, Maxifoot a proposé à ses lecteurs d'élire sa propre équipe type de l'année 2026.",
-      "Safonov, Hakimi, Vitinha, Olise, Yamal, Kane, Mbappé...",
-      "Découvrez l'équipe type 2026 élue par les lecteurs de Maxifoot...."
-    ],
-    "telegram_summary": "En se basant en partie sur la liste des joueurs nommés pour le Ballon d'Or, Maxifoot a proposé à ses lecteurs d'élire sa propre équipe type de l'année 2026. Safonov, Hakimi, Vitinha, Olise, Yamal, Kane, Mbappé...",
-    "link": "https://m.maxifoot.fr/football/article-66997.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66997.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4250782e980fdf3f",
-    "published": "2026-12-28T14:07:21+00:00",
-    "image": "https://photo.maxifoot.fr/hakimi-yamal-kane-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/hakimi-yamal-kane-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "7b7bea514c8d11be",
     "title": "Mercato : Pochettino ferme la porte à un départ de Rashford malgré l'intérêt du Bayern",
     "summary": "Manchester United et Mauricio Pochettino ne laisseront pas partir Marcus Rashford cet hiver.",
@@ -494,7 +492,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -555,7 +553,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -755,7 +753,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -851,7 +849,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1077,6 +1075,207 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "dcafc5d50eb1207a",
+    "title": "Monday Night Club",
+    "summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+    "summary_short": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+    "content": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+    "paragraphs": [
+      "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton."
+    ],
+    "key_points": [
+      "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton."
+    ],
+    "telegram_summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+    "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dcafc5d50eb1207a",
+    "published": "2026-12-28T21:00:00+00:00",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
+    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "52be8fbee7b87c2f",
+    "title": "CAN 2028 : le pays hôte bientôt dévoilé ?",
+    "summary": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
+    "summary_short": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
+    "content": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
+    "paragraphs": [
+      "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations."
+    ],
+    "key_points": [
+      "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations."
+    ],
+    "telegram_summary": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
+    "link": "https://www.onzemondial.com/can/can-2028-le-pays-hote-bientot-devoile-1017817",
+    "source_url": "https://www.onzemondial.com/can/can-2028-le-pays-hote-bientot-devoile-1017817",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52be8fbee7b87c2f",
+    "published": "2026-12-28T19:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017817/413232/1200-L-can-2028-le-pays-hte-bientt-dvoil.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017817/413232/1200-L-can-2028-le-pays-hte-bientt-dvoil.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "e5731ad9f0df3733",
+    "title": "Droits TV : Disney+ n’a pas dit son dernier mot pour la Ligue 1",
+    "summary": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
+    "summary_short": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
+    "content": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
+    "paragraphs": [
+      "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)"
+    ],
+    "key_points": [
+      "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict.",
+      "Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)"
+    ],
+    "telegram_summary": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
+    "link": "https://www.footmercato.net/a1545800076174739436-droits-tv-disney-na-pas-dit-son-dernier-mot-pour-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a1545800076174739436-droits-tv-disney-na-pas-dit-son-dernier-mot-pour-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5731ad9f0df3733",
+    "published": "2026-12-28T19:00:18+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5fda6492710059d4",
+    "title": "PSG : le domicile de Marquinhos cambriolé",
+    "summary": "Le domicile de Marquinhos, capitaine du Paris Saint-Germain, a été cambriolé dans la nuit du 25 au 26 décembre, dans les Yvelines. Le parquet de Versailles a confirmé l’ouverture d’une enquête pour « (…)",
+    "summary_short": "Le domicile de Marquinhos, capitaine du Paris Saint-Germain, a été cambriolé dans la nuit du 25 au 26 décembre, dans les Yvelines. Le parquet de Versailles a confirmé l’ouverture d’une enquête pour « (…)",
+    "content": "Le domicile de Marquinhos, capitaine du Paris Saint-Germain, a été cambriolé dans la nuit du 25 au 26 décembre, dans les Yvelines. Le parquet de Versailles a confirmé l’ouverture d’une enquête pour « (…)",
+    "paragraphs": [
+      "Le domicile de Marquinhos, capitaine du Paris Saint-Germain, a été cambriolé dans la nuit du 25 au 26 décembre, dans les Yvelines. Le parquet de Versailles a confirmé l’ouverture d’une enquête pour « (…)"
+    ],
+    "key_points": [
+      "Le domicile de Marquinhos, capitaine du Paris Saint-Germain, a été cambriolé dans la nuit du 25 au 26 décembre, dans les Yvelines.",
+      "Le parquet de Versailles a confirmé l’ouverture d’une enquête pour « (…)"
+    ],
+    "telegram_summary": "Le domicile de Marquinhos, capitaine du Paris Saint-Germain, a été cambriolé dans la nuit du 25 au 26 décembre, dans les Yvelines. Le parquet de Versailles a confirmé l’ouverture d’une enquête pour « (…)",
+    "link": "https://www.footmercato.net/a8916488459903860797-psg-le-domicile-de-marquinhos-cambriole",
+    "source_url": "https://www.footmercato.net/a8916488459903860797-psg-le-domicile-de-marquinhos-cambriole",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fda6492710059d4",
+    "published": "2026-12-28T18:46:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine090116-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine090116-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1861db65f87c2f68",
+    "title": "Real Madrid : Kylian Mbappé fait coup double aux Globe Soccer Awards !",
+    "summary": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "summary_short": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "content": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "paragraphs": [
+      "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards."
+    ],
+    "key_points": [
+      "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards."
+    ],
+    "telegram_summary": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-fait-coup-double-aux-globe-soccer-awards-550400.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-fait-coup-double-aux-globe-soccer-awards-550400.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1861db65f87c2f68",
+    "published": "2026-12-28T18:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260705004206-4390.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260705004206-4390.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50796709",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "published": "2026-12-16T22:39:14Z",
+      "score": 0.333,
+      "matched_terms": [
+        "kylian",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "b76f967fcc9cbee5",
@@ -1340,7 +1539,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1473,7 +1672,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1635,7 +1834,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1698,7 +1897,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1909,7 +2108,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2075,7 +2274,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2112,41 +2311,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d9f858512778c9e7",
-    "title": "Kader Méité, grand agitateur annoncé du mercato hivernal",
-    "summary": "Transféré à prix d’or à Al-Hilal après des débuts fracassants au Stade Rennais, Kader Méité ronge son frein en Arabie saoudite. À l’approche du mercato hivernal, le jeune attaquant de 19 ans s’annonce (…)",
-    "summary_short": "Transféré à prix d’or à Al-Hilal après des débuts fracassants au Stade Rennais, Kader Méité ronge son frein en Arabie saoudite. À l’approche du mercato hivernal, le jeune attaquant de 19 ans s’annonce (…)",
-    "content": "Transféré à prix d’or à Al-Hilal après des débuts fracassants au Stade Rennais, Kader Méité ronge son frein en Arabie saoudite. À l’approche du mercato hivernal, le jeune attaquant de 19 ans s’annonce (…)",
-    "paragraphs": [
-      "Transféré à prix d’or à Al-Hilal après des débuts fracassants au Stade Rennais, Kader Méité ronge son frein en Arabie saoudite. À l’approche du mercato hivernal, le jeune attaquant de 19 ans s’annonce (…)"
-    ],
-    "key_points": [
-      "Transféré à prix d’or à Al-Hilal après des débuts fracassants au Stade Rennais, Kader Méité ronge son frein en Arabie saoudite.",
-      "À l’approche du mercato hivernal, le jeune attaquant de 19 ans s’annonce (…)"
-    ],
-    "telegram_summary": "Transféré à prix d’or à Al-Hilal après des débuts fracassants au Stade Rennais, Kader Méité ronge son frein en Arabie saoudite. À l’approche du mercato hivernal, le jeune attaquant de 19 ans s’annonce (…)",
-    "link": "https://www.footmercato.net/a729715178970397149-kader-meite-grand-agitateur-annonce-du-mercato-hivernal",
-    "source_url": "https://www.footmercato.net/a729715178970397149-kader-meite-grand-agitateur-annonce-du-mercato-hivernal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d9f858512778c9e7",
-    "published": "2026-12-28T16:03:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/meite-visu.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/meite-visu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
@@ -2206,47 +2370,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
+      "checked_at": "2026-12-28T19:11:17.971692+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "bd15b76213c68f76",
-    "title": "JT Foot Mercato : le PSG s’attaque à une nouvelle piste",
-    "summary": "Au programme de ce JT Foot Mercato : le PSG lorgne Amad Diallo, le Paris FC pense à Luis Henrique et les officiels du jour.",
-    "summary_short": "Au programme de ce JT Foot Mercato : le PSG lorgne Amad Diallo, le Paris FC pense à Luis Henrique et les officiels du jour.",
-    "content": "Au programme de ce JT Foot Mercato : le PSG lorgne Amad Diallo, le Paris FC pense à Luis Henrique et les officiels du jour.",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : le PSG lorgne Amad Diallo, le Paris FC pense à Luis Henrique et les officiels du jour."
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : le PSG lorgne Amad Diallo, le Paris FC pense à Luis Henrique et les officiels du jour."
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : le PSG lorgne Amad Diallo, le Paris FC pense à Luis Henrique et les officiels du jour.",
-    "link": "https://www.footmercato.net/a3182931951928125217-jt-foot-mercato-le-psg-sattaque-a-une-nouvelle-piste",
-    "source_url": "https://www.footmercato.net/a3182931951928125217-jt-foot-mercato-le-psg-sattaque-a-une-nouvelle-piste",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd15b76213c68f76",
-    "published": "2026-12-28T15:41:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "171d808e694df6e4",
@@ -2349,156 +2479,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "da33376f53713b34",
-    "title": "Mercato : Faitout Maouassa mis à l'essai par ce club de Ligue 1",
-    "summary": "Sans club depuis la saison dernière, le latéral ou piston gauche franco-congoloais Faitout Maouassa, passé par le Stade Rennais, le MHSC ou l'AS Nancy-Lorraine, a été mis à l'essai par le SCO…",
-    "summary_short": "Sans club depuis la saison dernière, le latéral ou piston gauche franco-congoloais Faitout Maouassa, passé par le Stade Rennais, le MHSC ou l'AS Nancy-Lorraine, a été mis à l'essai par le SCO…",
-    "content": "Sans club depuis la saison dernière, le latéral ou piston gauche franco-congoloais Faitout Maouassa, passé par le Stade Rennais, le MHSC ou l'AS Nancy-Lorraine, a été mis à l'essai par le SCO…",
-    "paragraphs": [
-      "Sans club depuis la saison dernière, le latéral ou piston gauche franco-congoloais Faitout Maouassa, passé par le Stade Rennais, le MHSC ou l'AS Nancy-Lorraine, a été mis à l'essai par le SCO…"
-    ],
-    "key_points": [
-      "Sans club depuis la saison dernière, le latéral ou piston gauche franco-congoloais Faitout Maouassa, passé par le Stade Rennais, le MHSC ou l'AS Nancy-Lorraine, a été mis à l'essai par le SCO…"
-    ],
-    "telegram_summary": "Sans club depuis la saison dernière, le latéral ou piston gauche franco-congoloais Faitout Maouassa, passé par le Stade Rennais, le MHSC ou l'AS Nancy-Lorraine, a été mis à l'essai par le SCO…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-faitout-maouassa-mis-a-l-essai-par-ce-club-de-ligue-1-550384.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-faitout-maouassa-mis-a-l-essai-par-ce-club-de-ligue-1-550384.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da33376f53713b34",
-    "published": "2026-12-28T15:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228155319-9268.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228155319-9268.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c0c502ae8fb51949",
-    "title": "PSG : Amad Diallo, la nouvelle grande priorité de Luis Enrique ?",
-    "summary": "Amad Diallo serait également dans le viseur du PSG pour cet hiver.",
-    "summary_short": "Amad Diallo serait également dans le viseur du PSG pour cet hiver.",
-    "content": "Amad Diallo serait également dans le viseur du PSG pour cet hiver.",
-    "paragraphs": [
-      "Amad Diallo serait également dans le viseur du PSG pour cet hiver."
-    ],
-    "key_points": [
-      "Amad Diallo serait également dans le viseur du PSG pour cet hiver."
-    ],
-    "telegram_summary": "Amad Diallo serait également dans le viseur du PSG pour cet hiver.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-amad-diallo-la-nouvelle-grande-priorite-de-luis-enrique-1017763",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-amad-diallo-la-nouvelle-grande-priorite-de-luis-enrique-1017763",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c0c502ae8fb51949",
-    "published": "2026-12-28T15:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017763/413219/1200-L-psg-amad-diallo-la-nouvelle-grande-priorit-de-luis-enrique.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017763/413219/1200-L-psg-amad-diallo-la-nouvelle-grande-priorit-de-luis-enrique.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b47795d0acea9095",
-    "title": "Real Madrid : un nouveau départ encore bloqué par Mourinho",
-    "summary": "José Mourinho n'entend vraiment pas se séparer du moindre joueur cet hiver.",
-    "summary_short": "José Mourinho n'entend vraiment pas se séparer du moindre joueur cet hiver.",
-    "content": "José Mourinho n'entend vraiment pas se séparer du moindre joueur cet hiver.",
-    "paragraphs": [
-      "José Mourinho n'entend vraiment pas se séparer du moindre joueur cet hiver."
-    ],
-    "key_points": [
-      "José Mourinho n'entend vraiment pas se séparer du moindre joueur cet hiver."
-    ],
-    "telegram_summary": "José Mourinho n'entend vraiment pas se séparer du moindre joueur cet hiver.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-un-nouveau-depart-encore-bloque-par-mourinho-1017746",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-un-nouveau-depart-encore-bloque-par-mourinho-1017746",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b47795d0acea9095",
-    "published": "2026-12-28T14:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017746/413215/1200-L-real-madrid-un-nouveau-dpart-encore-bloqu-par-mourinho.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017746/413215/1200-L-real-madrid-un-nouveau-dpart-encore-bloqu-par-mourinho.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.273,
-      "matched_terms": [
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T18:40:34.486905+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
