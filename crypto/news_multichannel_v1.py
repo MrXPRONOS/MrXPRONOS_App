@@ -323,7 +323,7 @@ def blocked_primary(target, original, original_id, status):
 
 
 def publish():
-    """One half-hourly run: zero or one verified photo per selected channel."""
+    """One scheduled run: zero or one verified source photo per selected channel."""
     from crypto import production_live_v1 as live
     from crypto import production_seed_v1 as seed
 
