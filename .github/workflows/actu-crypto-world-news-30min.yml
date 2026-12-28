@@ -1,8 +1,8 @@
-name: Actu Crypto - NEWS FIRST every 30 minutes
+name: Actu Crypto - NEWS FIRST every 2 hours
 
 on:
   schedule:
-    - cron: '0,30 * * * *'
+    - cron: '0 */2 * * *'
   workflow_dispatch:
     inputs:
       confirm_real_production:
@@ -34,6 +34,7 @@ jobs:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
