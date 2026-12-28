@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +248,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -552,7 +552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -630,7 +630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -747,6 +747,72 @@
     "quality_score": 90
   },
   {
+    "slug": "3d85e9706729f06f",
+    "title": "Top 50 – les presque buts de légende (1er) : quand Coupet écœure Rivaldo",
+    "summary": "Un gardien, une tête, une barre.",
+    "summary_short": "Un gardien, une tête, une barre.",
+    "content": "Un gardien, une tête, une barre.",
+    "paragraphs": [
+      "Un gardien, une tête, une barre."
+    ],
+    "key_points": [],
+    "telegram_summary": "Un gardien, une tête, une barre.",
+    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-1er-quand-coupet-ecoeure-rivaldo",
+    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-1er-quand-coupet-ecoeure-rivaldo",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d85e9706729f06f",
+    "published": "2026-12-28T05:00:33+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24135844/ICONSPORT_011049_0013-1-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24135844/ICONSPORT_011049_0013-1-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "73e5b45531d834b5",
+    "title": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
+    "summary": "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
+    "summary_short": "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
+    "content": "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
+    "paragraphs": [
+      "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective."
+    ],
+    "key_points": [
+      "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs."
+    ],
+    "telegram_summary": "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
+    "link": "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=73e5b45531d834b5",
+    "published": "2026-12-28T04:54:48+00:00",
+    "image": "https://www.franceinfo.fr/pictures/TxJnB8_EkbxepONUmfeEqECX2Bo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2bb2bfdc6ee219215235.png",
+    "source_image": "https://www.franceinfo.fr/pictures/TxJnB8_EkbxepONUmfeEqECX2Bo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2bb2bfdc6ee219215235.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
     "slug": "23a12ff02d79cd13",
     "title": "Who has made Troy's Premier League team of the week?",
     "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -815,7 +881,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -944,7 +1010,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1211,7 +1277,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1304,7 +1370,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1535,7 +1601,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1734,7 +1800,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1796,7 +1862,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1858,7 +1924,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1920,7 +1986,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2035,7 +2101,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2129,7 +2195,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2226,7 +2292,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
+      "checked_at": "2026-12-28T05:10:20.926013+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2507,102 +2573,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4bb6b77fe11651f3",
-    "title": "Man City : une ancienne photo de Donnarumma avec le maillot de l’Inter enflamme le mercato",
-    "summary": "Une ancienne photo de Gianluigi Donnarumma avec le maillot de l’Inter Milan fait sensation en Italie. Et pour cause, le gardien de Manchester City pourrait bien rejoindre les Nerazzurri lors du (…)",
-    "summary_short": "Une ancienne photo de Gianluigi Donnarumma avec le maillot de l’Inter Milan fait sensation en Italie. Et pour cause, le gardien de Manchester City pourrait bien rejoindre les Nerazzurri lors du (…)",
-    "content": "Une ancienne photo de Gianluigi Donnarumma avec le maillot de l’Inter Milan fait sensation en Italie. Et pour cause, le gardien de Manchester City pourrait bien rejoindre les Nerazzurri lors du (…)",
-    "paragraphs": [
-      "Une ancienne photo de Gianluigi Donnarumma avec le maillot de l’Inter Milan fait sensation en Italie. Et pour cause, le gardien de Manchester City pourrait bien rejoindre les Nerazzurri lors du (…)"
-    ],
-    "key_points": [
-      "Une ancienne photo de Gianluigi Donnarumma avec le maillot de l’Inter Milan fait sensation en Italie.",
-      "Et pour cause, le gardien de Manchester City pourrait bien rejoindre les Nerazzurri lors du (…)"
-    ],
-    "telegram_summary": "Une ancienne photo de Gianluigi Donnarumma avec le maillot de l’Inter Milan fait sensation en Italie. Et pour cause, le gardien de Manchester City pourrait bien rejoindre les Nerazzurri lors du (…)",
-    "link": "https://www.footmercato.net/a5886896638595062001-man-city-une-ancienne-photo-de-donnarumma-avec-le-maillot-de-linter-enflamme-le-mercato",
-    "source_url": "https://www.footmercato.net/a5886896638595062001-man-city-une-ancienne-photo-de-donnarumma-avec-le-maillot-de-linter-enflamme-le-mercato",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4bb6b77fe11651f3",
-    "published": "2026-12-27T18:56:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine524440-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine524440-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9176230a681c1f9a",
-    "title": "Premier League : Manchester United domine Nottingham Forest et sort de la zone rouge ! (résumé)",
-    "summary": "Le résumé du match entre Manchester United et Nottingham Forest (2-0, J17 Premier League).",
-    "summary_short": "Le résumé du match entre Manchester United et Nottingham Forest (2-0, J17 Premier League).",
-    "content": "Le résumé du match entre Manchester United et Nottingham Forest (2-0, J17 Premier League).",
-    "paragraphs": [
-      "Le résumé du match entre Manchester United et Nottingham Forest (2-0, J17 Premier League)."
-    ],
-    "key_points": [
-      "Le résumé du match entre Manchester United et Nottingham Forest (2-0, J17 Premier League)."
-    ],
-    "telegram_summary": "Le résumé du match entre Manchester United et Nottingham Forest (2-0, J17 Premier League).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-manchester-united-domine-nottingham-forest-et-sort-de-la-zone-rouge-resume-550329.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-manchester-united-domine-nottingham-forest-et-sort-de-la-zone-rouge-resume-550329.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9176230a681c1f9a",
-    "published": "2026-12-27T18:26:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2022/une/pl-20221030191430-7576.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2022/une/pl-20221030191430-7576.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.267,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T04:41:07.751269+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   }
 ]
