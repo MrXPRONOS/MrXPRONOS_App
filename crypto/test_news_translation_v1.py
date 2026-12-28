@@ -30,18 +30,17 @@ class FrenchNewsTests(unittest.TestCase):
         calls = []
         def fake_post(*args, **kwargs):
             calls.append(kwargs)
-            self.assertEqual(kwargs["json"]["model"],tr.RIVA_MODEL)
-            english_input = kwargs["json"]["messages"][-1]["content"]
-            return FakeResponse(FR["title_fr"] if english_input==ENGLISH["title"]
-                                else FR["summary_fr"])
-        worker = tr.FrenchTranslator(api_key="fake-secret",post=fake_post)
+            self.assertEqual(kwargs["json"]["model"],tr.MODELS[0])
+            return FakeResponse()
+        worker = tr.FrenchTranslator(api_key="fake-secret",google_key="",post=fake_post,
+                                     get=lambda *a, **k: self.fail("No external fallback"))
         one = worker.translate(ENGLISH)
         two = worker.translate(ENGLISH)
         self.assertEqual(one,FR)
         self.assertEqual(two,FR)
-        self.assertEqual(len(calls),2)
-        self.assertEqual(calls[0]["json"]["messages"][0]["content"],"en-fr")
+        self.assertEqual(len(calls),1)
         self.assertNotIn("fake-secret",str(one))
+        self.assertEqual(worker.last_provider,tr.MODELS[0])
 
     def test_only_french_already_is_not_sent_to_nvidia(self):
         a={"title":"Coinbase annonce un nouveau service de paiements crypto au Ghana",
@@ -113,23 +112,23 @@ class FrenchNewsTests(unittest.TestCase):
         self.assertEqual(
             tr.FrenchTranslator(api_key="mock-key",post=fake_post).translate(ENGLISH),
             FR)
-        self.assertEqual(seen,[tr.RIVA_MODEL,tr.MODELS[0]])
+        self.assertEqual(seen,[tr.MODELS[0],tr.MODELS[1]])
 
     def test_three_nvidia_models_fall_through_on_unavailable_or_invalid_output(self):
         seen=[]
         def fake_post(*args, **kwargs):
             model = kwargs["json"]["model"]
             seen.append(model)
-            if model == tr.RIVA_MODEL:
-                return FakeResponse(status=503)
             if model == tr.MODELS[0]:
+                return FakeResponse(status=503)
+            if model == tr.MODELS[1]:
                 return FakeResponse({**FR,"summary_fr":FR["summary_fr"].replace("500","600")})
             return FakeResponse()
         worker = tr.FrenchTranslator(api_key="mock-key", google_key="", post=fake_post,
                                      get=lambda *a, **k: self.fail("External fallback called"))
         self.assertEqual(worker.translate(ENGLISH), FR)
-        self.assertEqual(seen, [tr.RIVA_MODEL, *tr.MODELS])
-        self.assertEqual(worker.last_provider, tr.MODELS[1])
+        self.assertEqual(seen, list(tr.MODELS))
+        self.assertEqual(worker.last_provider, tr.MODELS[2])
         self.assertEqual(worker.translate(ENGLISH), FR)
         self.assertEqual(len(seen), 3)
 
@@ -149,7 +148,7 @@ class FrenchNewsTests(unittest.TestCase):
         worker = tr.FrenchTranslator(api_key="mock-key",google_key="google-test",post=post,
                                      get=lambda *a, **k: self.fail("MyMemory unnecessarily called"))
         self.assertEqual(worker.translate(ENGLISH), FR)
-        self.assertEqual(seen,[tr.RIVA_MODEL,*tr.MODELS])
+        self.assertEqual(seen,list(tr.MODELS))
         self.assertEqual(worker.last_provider,"google_cloud")
 
     def test_mymemory_works_without_any_api_key(self):
@@ -194,7 +193,7 @@ class FrenchNewsTests(unittest.TestCase):
         for item in (ENGLISH,{**ENGLISH,"title":ENGLISH["title"]+" today"}):
             with self.assertRaises(tr.TranslationHold):
                 worker.translate(item)
-        self.assertEqual(seen,[tr.RIVA_MODEL,*tr.MODELS])
+        self.assertEqual(seen,list(tr.MODELS))
 
     def test_external_fallback_after_nvidia_and_google_failure(self):
         seen=[]
@@ -208,7 +207,7 @@ class FrenchNewsTests(unittest.TestCase):
             return MyMemory(FR["title_fr"] if k["params"]["q"]==ENGLISH["title"] else FR["summary_fr"])
         worker=tr.FrenchTranslator(api_key="fake",google_key="fake",post=post,get=get)
         self.assertEqual(worker.translate(ENGLISH),FR)
-        self.assertEqual(seen,[tr.RIVA_MODEL,*tr.MODELS,"google_cloud"])
+        self.assertEqual(seen,[*tr.MODELS,"google_cloud"])
         self.assertEqual(worker.last_provider,"mymemory")
 
 

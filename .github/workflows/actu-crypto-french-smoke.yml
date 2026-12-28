@@ -100,8 +100,9 @@ jobs:
           title="Coinbase launches a new USDT crypto payment service in Ghana"
           summary="Coinbase says the new crypto payments service reaches 500 companies in Ghana."
           key=os.getenv("NVIDIA_API_KEY","")
-          tests=[(t.RIVA_MODEL, lambda: (t._riva_translate(title,key),t._riva_translate(summary,key)))]
-          tests += [(m,lambda m=m:t._model_translate(title,summary,m,key)) for m in t.MODELS]
+          tests=[(m,lambda m=m:t._model_translate(title,summary,m,key)) for m in t.MODELS]
+          # A catalogue-listed reserve candidate is probed separately, never used by production.
+          tests.append(("google/gemma-3-12b-it",lambda:t._model_translate(title,summary,"google/gemma-3-12b-it",key)))
           if os.getenv("GOOGLE_TRANSLATE_API_KEY"):
               tests.append(("google_cloud",lambda:t._google_translate(title,summary,os.environ["GOOGLE_TRANSLATE_API_KEY"])))
           tests.append(("mymemory",lambda:(t._mymemory_translate(title),t._mymemory_translate(summary))))

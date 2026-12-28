@@ -15,14 +15,13 @@ from langdetect import DetectorFactory, LangDetectException, detect_langs
 
 DetectorFactory.seed = 0
 ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions"
-# 2026 NVIDIA API catalog: older Llama IDs can return HTTP 410.
-# Verified by GET /v1/models using this repository's NVIDIA_API_KEY (2026-11-18).
-# Other historical Mistral/Llama IDs returned HTTP 410 on this account.
-MODELS = ("mistralai/mistral-large-4-1t-a52b",
-          "nvidia/nemotron-3.5-lightning-30b-a3b")
+# This order is based on the repository's live NVIDIA catalogue on 2026-12-28.
+# Retired or unresponsive models are not production defaults.
+MODELS = ("nvidia/nemotron-3.5-lightning-30b-a3b",
+          "qwen/qwen4-35b-a3b",
+          "minimaxai/minimax-m3.1-flash")
 GOOGLE_ENDPOINT = "https://translation.googleapis.com/language/translate/v2"
 MYMEMORY_ENDPOINT = "https://api.mymemory.translated.net/get"
-RIVA_MODEL = "nvidia/riva-translate-4b-instruct-v2"
 TICKERS = {"BTC", "ETH", "USDT", "USDC", "SOL", "XRP", "BNB", "ETF", "NFT"}
 ENTITY_NAMES = ("Binance", "Coinbase", "Kraken", "BlackRock", "Tether",
                 "Circle", "Solana", "Ethereum", "Bitcoin", "Ripple",
@@ -92,40 +91,6 @@ def validate(original_title, original_summary, title_fr, summary_fr):
     return {"title_fr": title_fr, "summary_fr": summary_fr}
 
 
-def _riva_translate(value, api_key, post=requests.post):
-    """Neural machine translation with NVIDIA's documented en-fr prompt."""
-    req = {
-        "model": RIVA_MODEL,
-        "messages": [
-            {"role": "system", "content": "en-fr"},
-            {"role": "user", "content": value}
-        ],
-        "temperature": 0, "max_tokens": 520, "stream": False
-    }
-    try:
-        r = post(ENDPOINT, headers={
-            "Authorization": "Bearer " + api_key,
-            "Content-Type": "application/json",
-            "Accept": "application/json"
-        }, json=req, timeout=(5, 18), allow_redirects=False)
-    except requests.RequestException:
-        raise TranslationHold("riva_network_unavailable") from None
-    if r.status_code != 200:
-        raise TranslationHold("riva_http_" + str(r.status_code))
-    if len(r.content) > 12000:
-        raise TranslationHold("riva_reply_too_large")
-    try:
-        v = r.json()["choices"][0]["message"]["content"]
-        if not isinstance(v,str) or not v.strip():
-            raise ValueError("no text")
-        out = v.strip().strip('"')
-        if "\n" in out and len(out) > 330:
-            raise ValueError("long")
-        return out
-    except (ValueError,TypeError,KeyError,IndexError,AttributeError):
-        raise TranslationHold("riva_invalid_text") from None
-
-
 def _model_translate(title, summary, model, key, post=requests.post):
     instruction = (
         "Tu traduis fidèlement des dépêches crypto en FRANÇAIS. "
@@ -150,8 +115,11 @@ def _model_translate(title, summary, model, key, post=requests.post):
         ],
         "temperature":0, "max_tokens":1000, "stream":False,
     }
-    if model == "nvidia/nemotron-3.5-lightning-30b-a3b":
+    if model in ("nvidia/nemotron-3.5-lightning-30b-a3b", "qwen/qwen4-35b-a3b"):
         payload["chat_template_kwargs"] = {"enable_thinking": False}
+    if model == "minimaxai/minimax-m3.1-flash":
+        payload["temperature"] = 0.1
+        payload["max_tokens"] = 2048
     try:
         r = post(ENDPOINT, headers={
             "Authorization":"Bearer "+key, "Content-Type":"application/json",
@@ -301,12 +269,6 @@ class FrenchTranslator:
             self.last_provider = "french_original"
             return translated
 
-        def riva():
-            t = title if is_french(title) else _riva_translate(title,self.api_key,self.post)
-            s = (source_summary if is_french(source_summary) else
-                 _riva_translate(source_summary,self.api_key,self.post)) if source_summary else t
-            return t, s
-
         def mymemory():
             t = _mymemory_translate(title, self.get)
             s = _mymemory_translate(source_summary, self.get) if source_summary else t
@@ -314,7 +276,6 @@ class FrenchTranslator:
 
         providers = []
         if self.api_key:
-            providers.append((RIVA_MODEL, riva))
             for model in MODELS:
                 providers.append((model, lambda model=model: _model_translate(
                     title, source_summary, model, self.api_key, self.post)))
