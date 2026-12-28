@@ -1,5 +1,39 @@
 [
   {
+    "slug": "1ef284fa9ac893d0",
+    "title": "Mercato PSG : Paris veut rapidement boucler le transfert de Kenan Yildiz, des échanges ont eu lieu avec son entourage",
+    "summary": "Malgré l'absence de négociations concètes entre le PSG et la Juventus pour Kenan Yildiz à l'instant T, le club de la capitale veut bel et bien tenter de recruter l'ailier turc cet hiver, et reste…",
+    "summary_short": "Malgré l'absence de négociations concètes entre le PSG et la Juventus pour Kenan Yildiz à l'instant T, le club de la capitale veut bel et bien tenter de recruter l'ailier turc cet hiver, et reste…",
+    "content": "Malgré l'absence de négociations concètes entre le PSG et la Juventus pour Kenan Yildiz à l'instant T, le club de la capitale veut bel et bien tenter de recruter l'ailier turc cet hiver, et reste…",
+    "paragraphs": [
+      "Malgré l'absence de négociations concètes entre le PSG et la Juventus pour Kenan Yildiz à l'instant T, le club de la capitale veut bel et bien tenter de recruter l'ailier turc cet hiver, et reste…"
+    ],
+    "key_points": [
+      "Malgré l'absence de négociations concètes entre le PSG et la Juventus pour Kenan Yildiz à l'instant T, le club de la capitale veut bel et bien tenter de recruter l'ailier turc cet hiver, et reste…"
+    ],
+    "telegram_summary": "Malgré l'absence de négociations concètes entre le PSG et la Juventus pour Kenan Yildiz à l'instant T, le club de la capitale veut bel et bien tenter de recruter l'ailier turc cet hiver, et reste…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-veut-rapidement-boucler-le-transfert-de-kenan-yildiz-des-echanges-ont-eu-lieu-avec-son-entourage-550359.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-veut-rapidement-boucler-le-transfert-de-kenan-yildiz-des-echanges-ont-eu-lieu-avec-son-entourage-550359.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ef284fa9ac893d0",
+    "published": "2026-12-28T09:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224338-3251.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224338-3251.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "2b63af8fb562e93b",
     "title": "Juventus : le PSG continue de préparer son offre pour Kenan Yildiz",
     "summary": "Le PSG ne compte pas lâcher Kenan Yildiz. Selon les informations de la Gazzetta dello Sport, le club parisien reste convaincu de pouvoir trouver un accord avec la Juventus pour attirer l’international (…)",
@@ -53,8 +87,8 @@
     "published": "2026-12-28T08:55:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162841-9841.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162841-9841.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -122,8 +156,8 @@
     "published": "2026-12-28T08:40:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260818220234-2635.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260818220234-2635.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -190,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -217,8 +251,8 @@
     "published": "2026-12-28T08:20:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -321,7 +355,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -418,8 +452,8 @@
     "published": "2026-12-28T07:30:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217151051-8488.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217151051-8488.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -488,48 +522,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
-  },
-  {
-    "slug": "2985166aaf8f66c7",
-    "title": "Coupe de France : la colère des supporters de Concarneau avant le choc face au PSG",
-    "summary": "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)",
-    "summary_short": "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)",
-    "content": "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)",
-    "paragraphs": [
-      "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)"
-    ],
-    "key_points": [
-      "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau.",
-      "Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)"
-    ],
-    "telegram_summary": "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)",
-    "link": "https://www.footmercato.net/a498950139405322663-coupe-de-france-la-colere-des-supporters-de-concarneau-avant-le-choc-face-au-psg",
-    "source_url": "https://www.footmercato.net/a498950139405322663-coupe-de-france-la-colere-des-supporters-de-concarneau-avant-le-choc-face-au-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2985166aaf8f66c7",
-    "published": "2026-12-27T23:04:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "f8c46199cd87838f",
@@ -618,7 +617,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -682,7 +681,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -745,7 +744,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -900,7 +899,7 @@
       "RFI",
       "ESPN"
     ],
-    "quality_score": 94
+    "quality_score": 91
   },
   {
     "slug": "f680efbb23d64494",
@@ -971,6 +970,110 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "d4a9333ab17e4e37",
+    "title": "Mercato PSG : Paris a pris la température pour Amad Diallo !",
+    "summary": "En manque de temps de jeu du côté de Manchester United, Amad Diallo (24 ans) fait l'objet de sollicitations de la part de grands clubs européens, pour cet hiver.",
+    "summary_short": "En manque de temps de jeu du côté de Manchester United, Amad Diallo (24 ans) fait l'objet de sollicitations de la part de grands clubs européens, pour cet hiver.",
+    "content": "En manque de temps de jeu du côté de Manchester United, Amad Diallo (24 ans) fait l'objet de sollicitations de la part de grands clubs européens, pour cet hiver.",
+    "paragraphs": [
+      "En manque de temps de jeu du côté de Manchester United, Amad Diallo (24 ans) fait l'objet de sollicitations de la part de grands clubs européens, pour cet hiver."
+    ],
+    "key_points": [
+      "En manque de temps de jeu du côté de Manchester United, Amad Diallo (24 ans) fait l'objet de sollicitations de la part de grands clubs européens, pour cet hiver."
+    ],
+    "telegram_summary": "En manque de temps de jeu du côté de Manchester United, Amad Diallo (24 ans) fait l'objet de sollicitations de la part de grands clubs européens, pour cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-a-pris-la-temperature-pour-amad-diallo-550361.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-a-pris-la-temperature-pour-amad-diallo-550361.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d4a9333ab17e4e37",
+    "published": "2026-12-28T10:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-8492.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-8492.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3e2a144936751e14",
+    "title": "La mère d’Adrien Rabiot rend encore fou l’AC Milan",
+    "summary": "L’AC Milan veut rapidement prolonger Adrien Rabiot, mais le dossier est loin d’être réglé. Selon La Gazzetta dello Sport, Véronique Rabiot préfère attendre le printemps pour évaluer les ambitions (…)",
+    "summary_short": "L’AC Milan veut rapidement prolonger Adrien Rabiot, mais le dossier est loin d’être réglé. Selon La Gazzetta dello Sport, Véronique Rabiot préfère attendre le printemps pour évaluer les ambitions (…)",
+    "content": "L’AC Milan veut rapidement prolonger Adrien Rabiot, mais le dossier est loin d’être réglé. Selon La Gazzetta dello Sport, Véronique Rabiot préfère attendre le printemps pour évaluer les ambitions (…)",
+    "paragraphs": [
+      "L’AC Milan veut rapidement prolonger Adrien Rabiot, mais le dossier est loin d’être réglé. Selon La Gazzetta dello Sport, Véronique Rabiot préfère attendre le printemps pour évaluer les ambitions (…)"
+    ],
+    "key_points": [
+      "L’AC Milan veut rapidement prolonger Adrien Rabiot, mais le dossier est loin d’être réglé.",
+      "Selon La Gazzetta dello Sport, Véronique Rabiot préfère attendre le printemps pour évaluer les ambitions (…)"
+    ],
+    "telegram_summary": "L’AC Milan veut rapidement prolonger Adrien Rabiot, mais le dossier est loin d’être réglé. Selon La Gazzetta dello Sport, Véronique Rabiot préfère attendre le printemps pour évaluer les ambitions (…)",
+    "link": "https://www.footmercato.net/a8918823990320218080-la-mere-dadrien-rabiot-rend-encore-fou-lac-milan",
+    "source_url": "https://www.footmercato.net/a8918823990320218080-la-mere-dadrien-rabiot-rend-encore-fou-lac-milan",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e2a144936751e14",
+    "published": "2026-12-28T10:02:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/reabi.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/reabi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c8484326627fe9c4",
+    "title": "Barça : la vidéo virale d’Anthony Gordon qui s’essaie à la boxe",
+    "summary": "Débarqué l’été dernier en provenance de Newcastle, Anthony Gordon réalise des débuts plutôt prometteurs sous ses nouvelles couleurs. Souvent titularisé sur l’aile gauche, l’international anglais s’est (…)",
+    "summary_short": "Débarqué l’été dernier en provenance de Newcastle, Anthony Gordon réalise des débuts plutôt prometteurs sous ses nouvelles couleurs. Souvent titularisé sur l’aile gauche, l’international anglais s’est (…)",
+    "content": "Débarqué l’été dernier en provenance de Newcastle, Anthony Gordon réalise des débuts plutôt prometteurs sous ses nouvelles couleurs. Souvent titularisé sur l’aile gauche, l’international anglais s’est (…)",
+    "paragraphs": [
+      "Débarqué l’été dernier en provenance de Newcastle, Anthony Gordon réalise des débuts plutôt prometteurs sous ses nouvelles couleurs. Souvent titularisé sur l’aile gauche, l’international anglais s’est (…)"
+    ],
+    "key_points": [
+      "Débarqué l’été dernier en provenance de Newcastle, Anthony Gordon réalise des débuts plutôt prometteurs sous ses nouvelles couleurs.",
+      "Souvent titularisé sur l’aile gauche, l’international anglais s’est (…)"
+    ],
+    "telegram_summary": "Débarqué l’été dernier en provenance de Newcastle, Anthony Gordon réalise des débuts plutôt prometteurs sous ses nouvelles couleurs. Souvent titularisé sur l’aile gauche, l’international anglais s’est (…)",
+    "link": "https://www.footmercato.net/a1400417435369959846-barca-la-video-virale-danthony-gordon-qui-sessaie-a-la-boxe",
+    "source_url": "https://www.footmercato.net/a1400417435369959846-barca-la-video-virale-danthony-gordon-qui-sessaie-a-la-boxe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8484326627fe9c4",
+    "published": "2026-12-28T09:43:41+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine447141.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine447141.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "314037263b18cb36",
@@ -1057,13 +1160,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "3e215b7043ff31b5",
+    "title": "Mercato Monaco : La révélation française Steve Ngoura devrait signer à l'AS Monaco l'été prochain",
+    "summary": "L'AS Monaco compte profiter de son partenariat stratégique avec le Cercle Bruges, en Belgique, pour recruter le buteur français de 21 ans, Steve Ngoura.",
+    "summary_short": "L'AS Monaco compte profiter de son partenariat stratégique avec le Cercle Bruges, en Belgique, pour recruter le buteur français de 21 ans, Steve Ngoura.",
+    "content": "L'AS Monaco compte profiter de son partenariat stratégique avec le Cercle Bruges, en Belgique, pour recruter le buteur français de 21 ans, Steve Ngoura.",
+    "paragraphs": [
+      "L'AS Monaco compte profiter de son partenariat stratégique avec le Cercle Bruges, en Belgique, pour recruter le buteur français de 21 ans, Steve Ngoura."
+    ],
+    "key_points": [
+      "L'AS Monaco compte profiter de son partenariat stratégique avec le Cercle Bruges, en Belgique, pour recruter le buteur français de 21 ans, Steve Ngoura."
+    ],
+    "telegram_summary": "L'AS Monaco compte profiter de son partenariat stratégique avec le Cercle Bruges, en Belgique, pour recruter le buteur français de 21 ans, Steve Ngoura.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-la-revelation-francaise-steve-ngoura-devrait-signer-a-l-as-monaco-l-ete-prochain-550358.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-la-revelation-francaise-steve-ngoura-devrait-signer-a-l-as-monaco-l-ete-prochain-550358.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e215b7043ff31b5",
+    "published": "2026-12-28T09:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261203083611-5205.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261203083611-5205.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "2ce2de1c23e6a127",
@@ -1191,7 +1328,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1325,7 +1462,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1434,6 +1571,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "40073079eef20cdf",
+    "title": "Mercato OL : En plus d'un attaquant, l'OL n'exclut pas de recruter un autre joueur à ce poste clé cet hiver",
+    "summary": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
+    "summary_short": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
+    "content": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
+    "paragraphs": [
+      "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison."
+    ],
+    "key_points": [
+      "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison."
+    ],
+    "telegram_summary": "Sur le flanc jusqu'au mois de mars, après son opération à l'adducteur gauche en novembre et sa pubalgie, Tyler Morton va encore beaucoup manquer à l'OL cette saison.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-en-plus-d-un-attaquant-l-ol-n-exclut-pas-de-recruter-un-autre-joueur-a-ce-poste-cle-cet-hiver-550352.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-en-plus-d-un-attaquant-l-ol-n-exclut-pas-de-recruter-un-autre-joueur-a-ce-poste-cle-cet-hiver-550352.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40073079eef20cdf",
+    "published": "2026-12-28T07:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251207215810-3334.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251207215810-3334.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "621ea91e48fbc216",
@@ -1747,39 +1918,38 @@
     "quality_score": 80
   },
   {
-    "slug": "3c021d4d7c06ce67",
-    "title": "«Nous n’avons pas de Mbappé ou Dembélé » : le président Lula démonte le foot brésilien",
-    "summary": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
-    "summary_short": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
-    "content": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
+    "slug": "4c13d32b13a381a8",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (28/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
     "paragraphs": [
-      "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)"
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
     ],
     "key_points": [
-      "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr.",
-      "En direct, le chef d’État a affirmé que l’actuel (…)"
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
     ],
-    "telegram_summary": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
-    "link": "https://www.footmercato.net/a5629642235970842015-le-president-lula-demonte-le-foot-bresilien",
-    "source_url": "https://www.footmercato.net/a5629642235970842015-le-president-lula-demonte-le-foot-bresilien",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c021d4d7c06ce67",
-    "published": "2026-12-28T06:20:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-bresil-cdm-2026.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-bresil-cdm-2026.jpg",
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-28-12-2026-550350.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-28-12-2026-550350.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c13d32b13a381a8",
+    "published": "2026-12-28T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "Foot Mercato"
+      "MadeInFoot"
     ],
-    "quality_score": 92
+    "quality_score": 88
   },
   {
     "slug": "e6a2e63d6adada37",
@@ -1946,37 +2116,18 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-26T12:12:29Z",
-      "score": 0.222,
+      "article_id": "50895292",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "published": "2026-12-27T23:36:19Z",
+      "score": 0.2,
       "matched_terms": [
         "league",
         "premier"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
         "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland"
+        "Coventry City"
       ],
       "athletes": [],
       "leagues": [
@@ -1984,7 +2135,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2113,7 +2264,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-28T10:10:18.449714+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2224,259 +2375,37 @@
     "quality_score": 80
   },
   {
-    "slug": "dd48d63c1a969a51",
-    "title": "Disasi header earns Palace deserved draw against Arsenal",
-    "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-    "summary_short": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-    "content": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "slug": "d071a7f1f661f77b",
+    "title": "Mercato PSG : Énorme coup de froid dans le dossier Kenan Yildiz !",
+    "summary": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
+    "summary_short": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
+    "content": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
     "paragraphs": [
-      "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
+      "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG."
     ],
     "key_points": [
-      "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
+      "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG."
     ],
-    "telegram_summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd48d63c1a969a51",
-    "published": "2026-12-27T21:32:28+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+    "telegram_summary": "La direction de la Juventus a jeté un gros coup de froid dans le dossier Kenan Yildiz au PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-enorme-coup-de-froid-dans-le-dossier-kenan-yildiz-550345.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-enorme-coup-de-froid-dans-le-dossier-kenan-yildiz-550345.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d071a7f1f661f77b",
+    "published": "2026-12-27T21:57:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224338-3251.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224338-3251.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50895000",
-      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
-      "published": "2026-12-28T00:19:32Z",
-      "score": 0.214,
-      "matched_terms": [
-        "arsenal",
-        "draw",
-        "palace"
-      ],
-      "topics": [
-        "blog - the match"
-      ],
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "edd5335de7714604",
-    "title": "Rashford scores stunner as Man Utd beat Forest",
-    "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-    "summary_short": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-    "content": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-    "paragraphs": [
-      "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
-    ],
-    "key_points": [
-      "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
-    ],
-    "telegram_summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edd5335de7714604",
-    "published": "2026-12-27T21:32:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "0d7e109f83779294",
-    "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-    "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-    "summary_short": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-    "content": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-    "paragraphs": [
-      "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
-    ],
-    "key_points": [
-      "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
-    ],
-    "telegram_summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d7e109f83779294",
-    "published": "2026-12-27T21:32:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50895292",
-      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
-      "published": "2026-12-27T23:36:19Z",
-      "score": 0.3,
-      "matched_terms": [
-        "chelsea",
-        "joao",
-        "pedro"
-      ],
-      "topics": [],
-      "teams": [
-        "Chelsea",
-        "Coventry City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "0ec1bfc8e0c166b7",
-    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-    "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-    "summary_short": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-    "content": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-    "paragraphs": [
-      "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?"
-    ],
-    "key_points": [
-      "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?"
-    ],
-    "telegram_summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ec1bfc8e0c166b7",
-    "published": "2026-12-27T21:32:06+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "afbd0b5f51a93e3f",
-    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-    "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "summary_short": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "content": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "paragraphs": [
-      "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
-    ],
-    "key_points": [
-      "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
-    ],
-    "telegram_summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afbd0b5f51a93e3f",
-    "published": "2026-12-27T21:30:29+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 1,
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "BBC Sport"
+      "MadeInFoot"
     ],
-    "quality_score": 85
-  },
-  {
-    "slug": "51cd0113becab0e5",
-    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-    "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "summary_short": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "content": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "paragraphs": [
-      "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
-    ],
-    "key_points": [
-      "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
-    ],
-    "telegram_summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51cd0113becab0e5",
-    "published": "2026-12-27T21:30:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
+    "quality_score": 88
   }
 ]
