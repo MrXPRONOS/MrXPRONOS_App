@@ -1,5 +1,65 @@
 [
   {
+    "slug": "27ad9d4cacc1c320",
+    "title": "Chelsea : Wesley Fofana doit « s'excuser pour ses erreurs » selon Xabi Alonso",
+    "summary": "Sifflé par ses propres supporters lors de son entrée en jeu à Coventry, Wesley Fofana a encore aggravé son cas en offrant un but à l'adversaire. Après la rencontre, Xabi Alonso n'a pas protégé son défenseur et lui a demandé de présenter ses excuses en conférence de presse.",
+    "summary_short": "Sifflé par ses propres supporters lors de son entrée en jeu à Coventry, Wesley Fofana a encore aggravé son cas en offrant un but à l'adversaire. Après la rencontre, Xabi Alonso n'a pas protégé son défenseur et lui a demandé de présenter ses excuses en conférence de presse.",
+    "content": "Sifflé par ses propres supporters lors de son entrée en jeu à Coventry, Wesley Fofana a encore aggravé son cas en offrant un but à l'adversaire. Après la rencontre, Xabi Alonso n'a pas protégé son défenseur et lui a demandé de présenter ses excuses en conférence de presse.",
+    "paragraphs": [
+      "Sifflé par ses propres supporters lors de son entrée en jeu à Coventry, Wesley Fofana a encore aggravé son cas en offrant un but à l'adversaire. Après la rencontre, Xabi Alonso n'a pas protégé son défenseur et lui a demandé de présenter ses excuses en conférence de presse."
+    ],
+    "key_points": [
+      "Sifflé par ses propres supporters lors de son entrée en jeu à Coventry, Wesley Fofana a encore aggravé son cas en offrant un but à l'adversaire.",
+      "Après la rencontre, Xabi Alonso n'a pas protégé son défenseur et lui a demandé de présenter ses excuses en conférence de presse."
+    ],
+    "telegram_summary": "Sifflé par ses propres supporters lors de son entrée en jeu à Coventry, Wesley Fofana a encore aggravé son cas en offrant un but à l'adversaire. Après la rencontre, Xabi Alonso n'a pas protégé son défenseur et lui a demandé de présenter ses excuses en conférence de presse.",
+    "link": "https://www.onzemondial.com/premier-league/chelsea-wesley-fofana-doit-sexcuser-pour-ses-erreurs-selon-xabi-alonso-1017762",
+    "source_url": "https://www.onzemondial.com/premier-league/chelsea-wesley-fofana-doit-sexcuser-pour-ses-erreurs-selon-xabi-alonso-1017762",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27ad9d4cacc1c320",
+    "published": "2026-12-28T13:06:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017762/413218/1200-L-chelsea-wesley-fofana-doit-s-excuser-pour-ses-erreurs-selon-xabi-alonso.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017762/413218/1200-L-chelsea-wesley-fofana-doit-s-excuser-pour-ses-erreurs-selon-xabi-alonso.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50892651",
+      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
+      "published": "2026-12-27T18:32:35Z",
+      "score": 0.231,
+      "matched_terms": [
+        "alonso",
+        "chelsea",
+        "fofana"
+      ],
+      "topics": [],
+      "teams": [
+        "Chelsea",
+        "Coventry City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "f4eefadf7584964e",
     "title": "Mercato Real Madrid : Cette pépite madrilène va quitter le club, José Mourinho a donné son accord",
     "summary": "En discussions depuis plusieurs heures avec le Racing Santander pour prêter six mois son milieu de terrain Thaigo Pitarch, le Real Madrid a trouvé un accord avec le promu espagnol.",
@@ -52,7 +112,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -285,7 +345,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -707,7 +767,7 @@
       "source": "ESPN News API",
       "article_id": "50899323",
       "url": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
-      "published": "2026-12-28T12:22:35Z",
+      "published": "2026-12-28T13:35:29Z",
       "score": 0.214,
       "matched_terms": [
         "arsenal",
@@ -724,7 +784,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -819,7 +879,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -880,7 +940,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1108,6 +1168,71 @@
     "quality_score": 90
   },
   {
+    "slug": "5ef3d9a72c4873a2",
+    "title": "Real Madrid : les anciennes stars réunies à Dubaï",
+    "summary": "Moment de pure nostalgie pour les supporters du Real Madrid. À l’occasion d’une vente aux enchères caritative organisée à Dubaï en cette fin d’année, plusieurs anciens visages bien connus de la Casa (…)",
+    "summary_short": "Moment de pure nostalgie pour les supporters du Real Madrid. À l’occasion d’une vente aux enchères caritative organisée à Dubaï en cette fin d’année, plusieurs anciens visages bien connus de la Casa (…)",
+    "content": "Moment de pure nostalgie pour les supporters du Real Madrid. À l’occasion d’une vente aux enchères caritative organisée à Dubaï en cette fin d’année, plusieurs anciens visages bien connus de la Casa (…)",
+    "paragraphs": [
+      "Moment de pure nostalgie pour les supporters du Real Madrid. À l’occasion d’une vente aux enchères caritative organisée à Dubaï en cette fin d’année, plusieurs anciens visages bien connus de la Casa (…)"
+    ],
+    "key_points": [
+      "Moment de pure nostalgie pour les supporters du Real Madrid.",
+      "À l’occasion d’une vente aux enchères caritative organisée à Dubaï en cette fin d’année, plusieurs anciens visages bien connus de la Casa (…)"
+    ],
+    "telegram_summary": "Moment de pure nostalgie pour les supporters du Real Madrid. À l’occasion d’une vente aux enchères caritative organisée à Dubaï en cette fin d’année, plusieurs anciens visages bien connus de la Casa (…)",
+    "link": "https://www.footmercato.net/a4406717691679027085-real-madrid-les-anciennes-stars-reunies-a-dubai",
+    "source_url": "https://www.footmercato.net/a4406717691679027085-real-madrid-les-anciennes-stars-reunies-a-dubai",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5ef3d9a72c4873a2",
+    "published": "2026-12-28T13:13:17+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gareth-bale-2122.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gareth-bale-2122.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "c0a29c8cf2b112f7",
     "title": "Le Paris FC va tenter le coup Luis Henrique",
     "summary": "Selon nos informations, le Paris FC va sonder l’Inter Milan au sujet de Luis Henrique cet hiver. L’AS Roma est aussi intéressée, mais Alejandro Garnacho reste sa priorité.Luis Henrique pourrait bien (…)",
@@ -1141,6 +1266,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "38ec4b1477823e83",
+    "title": "Arsenal : prisonnier de son propre jeu ?",
+    "summary": "Toujours en tête de la Premier League malgré un net ralentissement ces dernières semaines, Arsenal peine à convaincre dans ...",
+    "summary_short": "Toujours en tête de la Premier League malgré un net ralentissement ces dernières semaines, Arsenal peine à convaincre dans ...",
+    "content": "Toujours en tête de la Premier League malgré un net ralentissement ces dernières semaines, Arsenal peine à convaincre dans ...",
+    "paragraphs": [
+      "Toujours en tête de la Premier League malgré un net ralentissement ces dernières semaines, Arsenal peine à convaincre dans ..."
+    ],
+    "key_points": [
+      "Toujours en tête de la Premier League malgré un net ralentissement ces dernières semaines, Arsenal peine à convaincre dans ..."
+    ],
+    "telegram_summary": "Toujours en tête de la Premier League malgré un net ralentissement ces dernières semaines, Arsenal peine à convaincre dans ...",
+    "link": "https://m.maxifoot.fr/football/article-66995.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66995.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38ec4b1477823e83",
+    "published": "2026-12-28T13:04:48+00:00",
+    "image": "https://photo.maxifoot.fr/arsenal-arteta-31.jpg",
+    "source_image": "https://photo.maxifoot.fr/arsenal-arteta-31.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "e803c3c5abe16d62",
@@ -1261,7 +1420,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1904,7 +2063,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
+      "checked_at": "2026-12-28T13:40:49.937860+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1947,41 +2106,6 @@
     "quality_score": 88
   },
   {
-    "slug": "2ce2de1c23e6a127",
-    "title": "Brésil : le constat sans appel de Lula",
-    "summary": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
-    "summary_short": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
-    "content": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
-    "paragraphs": [
-      "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception...."
-    ],
-    "key_points": [
-      "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée.",
-      "Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception...."
-    ],
-    "telegram_summary": "Éliminé en huitièmes de finale de la dernière Coupe du monde, le Brésil peine à retrouver sa grandeur passée. Le président brésilien, Luiz Inacio Lula da Silva, s'interroge notamment sur la capacité de son pays à former des joueurs d'exception....",
-    "link": "https://m.maxifoot.fr/football/article-66992.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66992.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ce2de1c23e6a127",
-    "published": "2026-12-28T09:14:28+00:00",
-    "image": "https://photo.maxifoot.fr/lula-11.jpg",
-    "source_image": "https://photo.maxifoot.fr/lula-11.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "321d1f961d443370",
     "title": "Mercato - PSG : la réponse ferme de la Juventus pour Yildiz, coup de froid sur Paris",
     "summary": "Alors que la presse italienne parlait d'un intérêt du PSG pour Kenan Yildiz, la Juventus est venue climatiser la capitale.",
@@ -2014,71 +2138,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "2ca580b5da93292f",
-    "title": "Real Madrid : le Bayern Munich a tenté le coup Jude Bellingham",
-    "summary": "Alors qu’il a déjà remporté la Ligue des Champions et qu’il excelle à Madrid, surtout sur cette première partie de saison sous les ordres de José Mourinho, Jude Bellingham est devenu un élément (…)",
-    "summary_short": "Alors qu’il a déjà remporté la Ligue des Champions et qu’il excelle à Madrid, surtout sur cette première partie de saison sous les ordres de José Mourinho, Jude Bellingham est devenu un élément (…)",
-    "content": "Alors qu’il a déjà remporté la Ligue des Champions et qu’il excelle à Madrid, surtout sur cette première partie de saison sous les ordres de José Mourinho, Jude Bellingham est devenu un élément (…)",
-    "paragraphs": [
-      "Alors qu’il a déjà remporté la Ligue des Champions et qu’il excelle à Madrid, surtout sur cette première partie de saison sous les ordres de José Mourinho, Jude Bellingham est devenu un élément (…)"
-    ],
-    "key_points": [
-      "Alors qu’il a déjà remporté la Ligue des Champions et qu’il excelle à Madrid, surtout sur cette première partie de saison sous les ordres de José Mourinho, Jude Bellingham est devenu un élément (…)"
-    ],
-    "telegram_summary": "Alors qu’il a déjà remporté la Ligue des Champions et qu’il excelle à Madrid, surtout sur cette première partie de saison sous les ordres de José Mourinho, Jude Bellingham est devenu un élément (…)",
-    "link": "https://www.footmercato.net/a8089953980959944803-real-madrid-le-bayern-munich-a-tente-le-coup-jude-bellingham",
-    "source_url": "https://www.footmercato.net/a8089953980959944803-real-madrid-le-bayern-munich-a-tente-le-coup-jude-bellingham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ca580b5da93292f",
-    "published": "2026-12-28T08:53:23+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine485116-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine485116-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50469742",
-      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
-      "published": "2026-11-20T15:52:40Z",
-      "score": 0.308,
-      "matched_terms": [
-        "bayern",
-        "madrid",
-        "munich",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Michael Olise"
-      ],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-28T13:10:20.471865+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "3c12fbe7a7c2ee0c",
@@ -2283,39 +2342,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "a5e7135afb51a7e6",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5e7135afb51a7e6",
-    "published": "2026-12-28T06:38:24+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
