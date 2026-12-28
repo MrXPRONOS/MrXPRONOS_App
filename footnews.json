@@ -1,5 +1,68 @@
 [
   {
+    "slug": "37cf6126b65e68f0",
+    "title": "Arsenal concède un nouveau match nul et voit son avance en Premier League fondre",
+    "summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace, malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "summary_short": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace, malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "content": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace, malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "paragraphs": [
+      "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace, malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "key_points": [
+      "Ce n’est pas la fin d’année espérée par les Gunners.",
+      "Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace, malgré une ouverture du score à la 71e minute.",
+      "Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "telegram_summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace, malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37cf6126b65e68f0",
+    "published": "2026-12-28T06:48:57+00:00",
+    "image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "source_image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851408",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "published": "2026-12-27T21:12:17Z",
+      "score": 0.2,
+      "matched_terms": [
+        "arsenal",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
     "slug": "2985166aaf8f66c7",
     "title": "Coupe de France : la colère des supporters de Concarneau avant le choc face au PSG",
     "summary": "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)",
@@ -121,7 +184,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +248,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +311,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -398,41 +461,6 @@
     "quality_score": 90
   },
   {
-    "slug": "190ae56fed39d2e2",
-    "title": "Accord trouvé entre Cambuur et Villarreal pour Ilyes Hamache",
-    "summary": "Ilyes Hamache va s’engager en Liga. Selon nos informations, un accord a été trouvé entre le SC Cambuur et Villarreal pour le transfert de l’ancien international U20 français (1 sélection).",
-    "summary_short": "Ilyes Hamache va s’engager en Liga. Selon nos informations, un accord a été trouvé entre le SC Cambuur et Villarreal pour le transfert de l’ancien international U20 français (1 sélection).",
-    "content": "Ilyes Hamache va s’engager en Liga. Selon nos informations, un accord a été trouvé entre le SC Cambuur et Villarreal pour le transfert de l’ancien international U20 français (1 sélection). Passé par (…)",
-    "paragraphs": [
-      "Ilyes Hamache va s’engager en Liga. Selon nos informations, un accord a été trouvé entre le SC Cambuur et Villarreal pour le transfert de l’ancien international U20 français (1 sélection). Passé par (…)"
-    ],
-    "key_points": [
-      "Ilyes Hamache va s’engager en Liga.",
-      "Selon nos informations, un accord a été trouvé entre le SC Cambuur et Villarreal pour le transfert de l’ancien international U20 français (1 sélection)."
-    ],
-    "telegram_summary": "Ilyes Hamache va s’engager en Liga. Selon nos informations, un accord a été trouvé entre le SC Cambuur et Villarreal pour le transfert de l’ancien international U20 français (1 sélection).",
-    "link": "https://www.footmercato.net/a3724060809754564194-accord-trouve-entre-cambuur-et-villarreal-pour-ilyes-hamache",
-    "source_url": "https://www.footmercato.net/a3724060809754564194-accord-trouve-entre-cambuur-et-villarreal-pour-ilyes-hamache",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=190ae56fed39d2e2",
-    "published": "2026-12-27T18:40:10+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo445773-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo445773-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "34c9a5adee0106c8",
     "title": "Mercato OM : La condition que doit remplir Emerson Palmieri pour prolonger automatiquement d'une saison à Marseille",
     "summary": "Alors qu'il pourrait quitter l'OM cet hiver pour retourner au Brésil, à Santos, où il a évolué par le passé, Emerson Palmieri, latéral gauche marseillais, dispose d'une condition insérée dans son…",
@@ -536,7 +564,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -653,6 +681,145 @@
     "quality_score": 90
   },
   {
+    "slug": "defb42e44d5af049",
+    "title": "La Juventus fait tout pour climatiser le PSG dans le dossier Kenan Yildiz",
+    "summary": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
+    "summary_short": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
+    "content": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
+    "paragraphs": [
+      "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)"
+    ],
+    "key_points": [
+      "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz.",
+      "Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)"
+    ],
+    "telegram_summary": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
+    "link": "https://www.footmercato.net/a4654819051227998223-la-juventus-fait-tout-pour-climatiser-le-psg-dans-le-dossier-kenan-yildiz",
+    "source_url": "https://www.footmercato.net/a4654819051227998223-la-juventus-fait-tout-pour-climatiser-le-psg-dans-le-dossier-kenan-yildiz",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=defb42e44d5af049",
+    "published": "2026-12-28T07:10:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526cl.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526cl.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "147e61112df556a4",
+    "title": "AC Milan : la pépite Alphadjo Cissè bientôt prolongée ?",
+    "summary": "L’AC Milan entend poursuivre son opération de sécurisation de ses jeunes talents. Après avoir prolongé les contrats de Pavlovic et Pulisic au second semestre 2026, les dirigeants rossoneri ont (…)",
+    "summary_short": "L’AC Milan entend poursuivre son opération de sécurisation de ses jeunes talents. Après avoir prolongé les contrats de Pavlovic et Pulisic au second semestre 2026, les dirigeants rossoneri ont (…)",
+    "content": "L’AC Milan entend poursuivre son opération de sécurisation de ses jeunes talents. Après avoir prolongé les contrats de Pavlovic et Pulisic au second semestre 2026, les dirigeants rossoneri ont (…)",
+    "paragraphs": [
+      "L’AC Milan entend poursuivre son opération de sécurisation de ses jeunes talents. Après avoir prolongé les contrats de Pavlovic et Pulisic au second semestre 2026, les dirigeants rossoneri ont (…)"
+    ],
+    "key_points": [
+      "L’AC Milan entend poursuivre son opération de sécurisation de ses jeunes talents.",
+      "Après avoir prolongé les contrats de Pavlovic et Pulisic au second semestre 2026, les dirigeants rossoneri ont (…)"
+    ],
+    "telegram_summary": "L’AC Milan entend poursuivre son opération de sécurisation de ses jeunes talents. Après avoir prolongé les contrats de Pavlovic et Pulisic au second semestre 2026, les dirigeants rossoneri ont (…)",
+    "link": "https://www.footmercato.net/a4491374444658397770-ac-milan-la-pepite-alphadjo-cisse-bientot-prolongee",
+    "source_url": "https://www.footmercato.net/a4491374444658397770-ac-milan-la-pepite-alphadjo-cisse-bientot-prolongee",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=147e61112df556a4",
+    "published": "2026-12-28T07:06:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alphadjo-cisse-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alphadjo-cisse-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "61a18cb6668d9892",
+    "title": "Paulo Duarte, le sélectionneur de la Guinée, démissionne de son poste \"en raison de plusieurs mois de salaires impayés\"",
+    "summary": "Paulo Duarte a annoncé personnellement sa démission de son poste de sélectionneur de la Guinée.",
+    "summary_short": "Paulo Duarte a annoncé personnellement sa démission de son poste de sélectionneur de la Guinée.",
+    "content": "Paulo Duarte a annoncé personnellement sa démission de son poste de sélectionneur de la Guinée.",
+    "paragraphs": [
+      "Paulo Duarte a annoncé personnellement sa démission de son poste de sélectionneur de la Guinée."
+    ],
+    "key_points": [
+      "Paulo Duarte a annoncé personnellement sa démission de son poste de sélectionneur de la Guinée."
+    ],
+    "telegram_summary": "Paulo Duarte a annoncé personnellement sa démission de son poste de sélectionneur de la Guinée.",
+    "link": "https://www.onzemondial.com/can/paulo-duarte-le-selectionneur-de-la-guinee-demissionne-de-son-poste-en-raison-de-plusieurs-mois-de-salaires-impayes-1017730",
+    "source_url": "https://www.onzemondial.com/can/paulo-duarte-le-selectionneur-de-la-guinee-demissionne-de-son-poste-en-raison-de-plusieurs-mois-de-salaires-impayes-1017730",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=61a18cb6668d9892",
+    "published": "2026-12-28T06:54:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017730/413211/1200-L-paulo-duarte-le-slectionneur-de-la-guine-dmissionne-de-son-poste-en-raison-de-plusieurs-mois-de-salaires-impays.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017730/413211/1200-L-paulo-duarte-le-slectionneur-de-la-guine-dmissionne-de-son-poste-en-raison-de-plusieurs-mois-de-salaires-impays.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "42df569589768d78",
+    "title": "Le PSG cartonne dans une compétition en Espagne",
+    "summary": "Le PSG réalise un excellent début de tournoi à la LaLiga FC Futures International, en Espagne. Engagés dans cette compétition internationale réservée aux jeunes de moins de 13 ans, les Parisiens ont (…)",
+    "summary_short": "Le PSG réalise un excellent début de tournoi à la LaLiga FC Futures International, en Espagne. Engagés dans cette compétition internationale réservée aux jeunes de moins de 13 ans, les Parisiens ont (…)",
+    "content": "Le PSG réalise un excellent début de tournoi à la LaLiga FC Futures International, en Espagne. Engagés dans cette compétition internationale réservée aux jeunes de moins de 13 ans, les Parisiens ont (…)",
+    "paragraphs": [
+      "Le PSG réalise un excellent début de tournoi à la LaLiga FC Futures International, en Espagne. Engagés dans cette compétition internationale réservée aux jeunes de moins de 13 ans, les Parisiens ont (…)"
+    ],
+    "key_points": [
+      "Le PSG réalise un excellent début de tournoi à la LaLiga FC Futures International, en Espagne.",
+      "Engagés dans cette compétition internationale réservée aux jeunes de moins de 13 ans, les Parisiens ont (…)"
+    ],
+    "telegram_summary": "Le PSG réalise un excellent début de tournoi à la LaLiga FC Futures International, en Espagne. Engagés dans cette compétition internationale réservée aux jeunes de moins de 13 ans, les Parisiens ont (…)",
+    "link": "https://www.footmercato.net/a5248236400641232368-le-psg-cartonne-dans-une-competition-en-espagne",
+    "source_url": "https://www.footmercato.net/a5248236400641232368-le-psg-cartonne-dans-une-competition-en-espagne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42df569589768d78",
+    "published": "2026-12-28T06:44:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrtwo748710.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrtwo748710.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "a5e7135afb51a7e6",
     "title": "Who am I? Plus today's other quizzes",
     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -722,7 +889,7 @@
   },
   {
     "slug": "3c021d4d7c06ce67",
-    "title": "Le président Lula démonte le foot brésilien",
+    "title": "«Nous n’avons pas de Mbappé ou Dembélé » : le président Lula démonte le foot brésilien",
     "summary": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
     "summary_short": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
     "content": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
@@ -1026,7 +1193,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1155,7 +1322,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1422,7 +1589,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1515,7 +1682,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1746,7 +1913,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1945,7 +2112,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2007,7 +2174,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2069,7 +2236,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2131,7 +2298,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2246,7 +2413,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2340,7 +2507,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
+      "checked_at": "2026-12-28T07:10:17.752426+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2375,171 +2542,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "13e068029c3b9692",
-    "title": "Premier League : Manchester United succombe au retour en grâce de Marcus Rashford !",
-    "summary": "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau. Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)",
-    "summary_short": "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau. Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)",
-    "content": "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau. Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)",
-    "paragraphs": [
-      "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau. Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)"
-    ],
-    "key_points": [
-      "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau.",
-      "Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)"
-    ],
-    "telegram_summary": "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau. Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)",
-    "link": "https://www.footmercato.net/a7638647764945537324-premier-league-manchester-united-succombe-au-retour-en-grace-de-marcus-rashford",
-    "source_url": "https://www.footmercato.net/a7638647764945537324-premier-league-manchester-united-succombe-au-retour-en-grace-de-marcus-rashford",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13e068029c3b9692",
-    "published": "2026-12-27T20:08:54+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.308,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T06:41:03.251278+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "39e88c4d8c4d6f77",
-    "title": "Coupe de France : jusqu'à 70€ pour Concarneau - PSG, l'énorme coup de gueule des supporters bretons",
-    "summary": "Alors que la billetterie pour Concarneau - PSG en Coupe de France a ouvert, les prix des places choquent déjà les supporters.",
-    "summary_short": "Alors que la billetterie pour Concarneau - PSG en Coupe de France a ouvert, les prix des places choquent déjà les supporters.",
-    "content": "Alors que la billetterie pour Concarneau - PSG en Coupe de France a ouvert, les prix des places choquent déjà les supporters.",
-    "paragraphs": [
-      "Alors que la billetterie pour Concarneau - PSG en Coupe de France a ouvert, les prix des places choquent déjà les supporters."
-    ],
-    "key_points": [
-      "Alors que la billetterie pour Concarneau - PSG en Coupe de France a ouvert, les prix des places choquent déjà les supporters."
-    ],
-    "telegram_summary": "Alors que la billetterie pour Concarneau - PSG en Coupe de France a ouvert, les prix des places choquent déjà les supporters.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-jusqua-70e-pour-concarneau-psg-lenorme-coup-de-gueule-des-supporters-bretons-1017711",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-jusqua-70e-pour-concarneau-psg-lenorme-coup-de-gueule-des-supporters-bretons-1017711",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39e88c4d8c4d6f77",
-    "published": "2026-12-27T20:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017711/413206/1200-L-coupe-de-france-jusqu-70-pour-concarneau-psg-l-norme-coup-de-gueule-des-supporters-bretons.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017711/413206/1200-L-coupe-de-france-jusqu-70-pour-concarneau-psg-l-norme-coup-de-gueule-des-supporters-bretons.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e7c108bb87f7e92e",
-    "title": "Mercato Monaco : Un célèbre agent prend les devants pour la vente de Folarin Balogun",
-    "summary": "L’AS Monaco pourrait se séparer de Folarin Balogun cet hiver afin de renflouer ses caisses, avec Jorge Mendes chargé de lui trouver une porte de sortie.",
-    "summary_short": "L’AS Monaco pourrait se séparer de Folarin Balogun cet hiver afin de renflouer ses caisses, avec Jorge Mendes chargé de lui trouver une porte de sortie.",
-    "content": "L’AS Monaco pourrait se séparer de Folarin Balogun cet hiver afin de renflouer ses caisses, avec Jorge Mendes chargé de lui trouver une porte de sortie.",
-    "paragraphs": [
-      "L’AS Monaco pourrait se séparer de Folarin Balogun cet hiver afin de renflouer ses caisses, avec Jorge Mendes chargé de lui trouver une porte de sortie."
-    ],
-    "key_points": [
-      "L’AS Monaco pourrait se séparer de Folarin Balogun cet hiver afin de renflouer ses caisses, avec Jorge Mendes chargé de lui trouver une porte de sortie."
-    ],
-    "telegram_summary": "L’AS Monaco pourrait se séparer de Folarin Balogun cet hiver afin de renflouer ses caisses, avec Jorge Mendes chargé de lui trouver une porte de sortie.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-un-celebre-agent-prend-les-devants-pour-la-vente-de-folarin-balogun-550338.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-un-celebre-agent-prend-les-devants-pour-la-vente-de-folarin-balogun-550338.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e7c108bb87f7e92e",
-    "published": "2026-12-27T19:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227204602-1578.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227204602-1578.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f2d33ed04dbb6f02",
-    "title": "MHSC : Les supporters du MHSC déploient une banderole au centre d'entraînement et lancent le derby face au Nîmes Olympique",
-    "summary": "À l'occasion de la reprise de l'entraînement pour le MHSC, ce dimanche 27 décembre, les supporters montpelliérains ont déployé une banderole pour lancer le derby face au Nîmes Olympique.",
-    "summary_short": "À l'occasion de la reprise de l'entraînement pour le MHSC, ce dimanche 27 décembre, les supporters montpelliérains ont déployé une banderole pour lancer le derby face au Nîmes Olympique.",
-    "content": "À l'occasion de la reprise de l'entraînement pour le MHSC, ce dimanche 27 décembre, les supporters montpelliérains ont déployé une banderole pour lancer le derby face au Nîmes Olympique.",
-    "paragraphs": [
-      "À l'occasion de la reprise de l'entraînement pour le MHSC, ce dimanche 27 décembre, les supporters montpelliérains ont déployé une banderole pour lancer le derby face au Nîmes Olympique."
-    ],
-    "key_points": [
-      "À l'occasion de la reprise de l'entraînement pour le MHSC, ce dimanche 27 décembre, les supporters montpelliérains ont déployé une banderole pour lancer le derby face au Nîmes Olympique."
-    ],
-    "telegram_summary": "À l'occasion de la reprise de l'entraînement pour le MHSC, ce dimanche 27 décembre, les supporters montpelliérains ont déployé une banderole pour lancer le derby face au Nîmes Olympique.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mhsc-les-supporters-du-mhsc-deploient-une-banderole-au-centre-d-entrainement-et-lancent-le-derby-face-au-nimes-olympique-550337.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mhsc-les-supporters-du-mhsc-deploient-une-banderole-au-centre-d-entrainement-et-lancent-le-derby-face-au-nimes-olympique-550337.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f2d33ed04dbb6f02",
-    "published": "2026-12-27T19:29:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220657-8686.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220657-8686.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
