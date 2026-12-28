@@ -292,7 +292,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -423,7 +423,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -536,6 +536,69 @@
     "quality_score": 88
   },
   {
+    "slug": "37cf6126b65e68f0",
+    "title": "Arsenal concède un nouveau match nul et voit son avance en Premier League fondre",
+    "summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "summary_short": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "content": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "paragraphs": [
+      "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "key_points": [
+      "Ce n’est pas la fin d’année espérée par les Gunners.",
+      "Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute.",
+      "Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "telegram_summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37cf6126b65e68f0",
+    "published": "2026-12-28T06:48:57+00:00",
+    "image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "source_image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851408",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "published": "2026-12-27T21:12:17Z",
+      "score": 0.2,
+      "matched_terms": [
+        "arsenal",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
     "slug": "f8c46199cd87838f",
     "title": "Le sélectionneur de la Guinée, Paulo Duarte, démissionne sur fond de salaires impayés",
     "summary": "Paulo Duarte a démissionné de son poste de sélectionneur de la Guinée ce dimanche 27 décembre. Le Portugais explique son choix par des salaires impayés de la part de la Fédération, alors que le Sily National a encore deux matches hautement importants à disputer dans les éliminatoires de la CAN.",
@@ -622,7 +685,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -686,7 +749,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -749,7 +812,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -977,32 +1040,68 @@
     "quality_score": 90
   },
   {
-    "slug": "46a091bf22314090",
-    "title": "Grenoble va signer un attaquant de MLS",
-    "summary": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
-    "summary_short": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
-    "content": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
+    "slug": "3aa3ae043d7488ea",
+    "title": "Le PSG a pris des renseignements sur un nouveau crack offensif !",
+    "summary": "En manque de temps de jeu à Manchester United, Amad Diallo attise les convoitises de plusieurs cadors européens. Parmi eux, le PSG, qui pourrait bien voir en l’international ivoirien une opportunité à (…)",
+    "summary_short": "En manque de temps de jeu à Manchester United, Amad Diallo attise les convoitises de plusieurs cadors européens. Parmi eux, le PSG, qui pourrait bien voir en l’international ivoirien une opportunité à (…)",
+    "content": "En manque de temps de jeu à Manchester United, Amad Diallo attise les convoitises de plusieurs cadors européens. Parmi eux, le PSG, qui pourrait bien voir en l’international ivoirien une opportunité à (…)",
     "paragraphs": [
-      "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)"
+      "En manque de temps de jeu à Manchester United, Amad Diallo attise les convoitises de plusieurs cadors européens. Parmi eux, le PSG, qui pourrait bien voir en l’international ivoirien une opportunité à (…)"
     ],
     "key_points": [
-      "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison."
+      "En manque de temps de jeu à Manchester United, Amad Diallo attise les convoitises de plusieurs cadors européens.",
+      "Parmi eux, le PSG, qui pourrait bien voir en l’international ivoirien une opportunité à (…)"
     ],
-    "telegram_summary": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
-    "link": "https://www.footmercato.net/a5112010030383073409-grenoble-va-signer-un-attaquant-de-mls",
-    "source_url": "https://www.footmercato.net/a5112010030383073409-grenoble-va-signer-un-attaquant-de-mls",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46a091bf22314090",
-    "published": "2026-12-28T10:25:15+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo791006-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo791006-1920x1080.jpg",
+    "telegram_summary": "En manque de temps de jeu à Manchester United, Amad Diallo attise les convoitises de plusieurs cadors européens. Parmi eux, le PSG, qui pourrait bien voir en l’international ivoirien une opportunité à (…)",
+    "link": "https://www.footmercato.net/a8149679983483072151-le-psg-a-pris-des-renseignements-sur-un-nouveau-crack-offensif",
+    "source_url": "https://www.footmercato.net/a8149679983483072151-le-psg-a-pris-des-renseignements-sur-un-nouveau-crack-offensif",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3aa3ae043d7488ea",
+    "published": "2026-12-28T11:02:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecial784551.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecial784551.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
     "source_priority": 92,
     "source_region": "international",
     "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "4bcb9e6d1ee81cb5",
+    "title": "LOSC : Rio Mavuba intègre le staff de l’équipe première",
+    "summary": "Du mouvement dans l’encadrement du LOSC. En ce jour de reprise de l’entraînement ce 28 décembre 2026, le club nordiste a officialisé une réorganisation de son staff technique professionnel marquée par (…)",
+    "summary_short": "Du mouvement dans l’encadrement du LOSC. En ce jour de reprise de l’entraînement ce 28 décembre 2026, le club nordiste a officialisé une réorganisation de son staff technique professionnel marquée par (…)",
+    "content": "Du mouvement dans l’encadrement du LOSC. En ce jour de reprise de l’entraînement ce 28 décembre 2026, le club nordiste a officialisé une réorganisation de son staff technique professionnel marquée par (…)",
+    "paragraphs": [
+      "Du mouvement dans l’encadrement du LOSC. En ce jour de reprise de l’entraînement ce 28 décembre 2026, le club nordiste a officialisé une réorganisation de son staff technique professionnel marquée par (…)"
+    ],
+    "key_points": [
+      "Du mouvement dans l’encadrement du LOSC.",
+      "En ce jour de reprise de l’entraînement ce 28 décembre 2026, le club nordiste a officialisé une réorganisation de son staff technique professionnel marquée par (…)"
+    ],
+    "telegram_summary": "Du mouvement dans l’encadrement du LOSC. En ce jour de reprise de l’entraînement ce 28 décembre 2026, le club nordiste a officialisé une réorganisation de son staff technique professionnel marquée par (…)",
+    "link": "https://www.footmercato.net/a1873990406440378685-losc-rio-mavuba-integre-le-staff-de-lequipe-premiere",
+    "source_url": "https://www.footmercato.net/a1873990406440378685-losc-rio-mavuba-integre-le-staff-de-lequipe-premiere",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4bcb9e6d1ee81cb5",
+    "published": "2026-12-28T10:47:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-08-18-at-15-08-47-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-08-18-at-15-08-47-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
@@ -1286,6 +1385,40 @@
     "quality_score": 80
   },
   {
+    "slug": "46a091bf22314090",
+    "title": "Grenoble va signer un attaquant de MLS",
+    "summary": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
+    "summary_short": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
+    "content": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
+    "paragraphs": [
+      "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)"
+    ],
+    "key_points": [
+      "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison."
+    ],
+    "telegram_summary": "Actuel dernier de Ligue 2 et disposant de la plus mauvaise attaque du championnat, le GF 38 se doit de recruter cet hiver sous peine de descendre en Ligue 3 en fin de saison. Et le club isérois n’a (…)",
+    "link": "https://www.footmercato.net/a5112010030383073409-grenoble-va-signer-un-attaquant-de-mls",
+    "source_url": "https://www.footmercato.net/a5112010030383073409-grenoble-va-signer-un-attaquant-de-mls",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46a091bf22314090",
+    "published": "2026-12-28T09:25:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo791006-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo791006-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "f5ec115c7dfb6b3c",
     "title": "Manchester United tranche pour l’avenir de Marcus Rashford, le PSG veut finir l’année en beauté",
     "summary": "Manchester United veut garder Rashford, le PSG veut encore gagner des titres et l’inquiétude pour João Pedro, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse (…)",
@@ -1336,7 +1469,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1504,7 +1637,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1638,7 +1771,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1818,41 +1951,6 @@
     "quality_score": 92
   },
   {
-    "slug": "9173194178a0efe7",
-    "title": "Inter Miami : Lionel Messi devrait être élu « Roi d’Amérique »",
-    "summary": "Lionel Messi est en passe de compléter encore un peu plus son immense palmarès. À 39 ans, le capitaine de l’Argentine pourrait décrocher le dernier trophée individuel qui lui manque, celui de « Roi (…)",
-    "summary_short": "Lionel Messi est en passe de compléter encore un peu plus son immense palmarès. À 39 ans, le capitaine de l’Argentine pourrait décrocher le dernier trophée individuel qui lui manque, celui de « Roi (…)",
-    "content": "Lionel Messi est en passe de compléter encore un peu plus son immense palmarès. À 39 ans, le capitaine de l’Argentine pourrait décrocher le dernier trophée individuel qui lui manque, celui de « Roi (…)",
-    "paragraphs": [
-      "Lionel Messi est en passe de compléter encore un peu plus son immense palmarès. À 39 ans, le capitaine de l’Argentine pourrait décrocher le dernier trophée individuel qui lui manque, celui de « Roi (…)"
-    ],
-    "key_points": [
-      "Lionel Messi est en passe de compléter encore un peu plus son immense palmarès.",
-      "À 39 ans, le capitaine de l’Argentine pourrait décrocher le dernier trophée individuel qui lui manque, celui de « Roi (…)"
-    ],
-    "telegram_summary": "Lionel Messi est en passe de compléter encore un peu plus son immense palmarès. À 39 ans, le capitaine de l’Argentine pourrait décrocher le dernier trophée individuel qui lui manque, celui de « Roi (…)",
-    "link": "https://www.footmercato.net/a4839472977625420351-inter-miami-lionel-messi-devrait-etre-elu-roi-damerique",
-    "source_url": "https://www.footmercato.net/a4839472977625420351-inter-miami-lionel-messi-devrait-etre-elu-roi-damerique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9173194178a0efe7",
-    "published": "2026-12-28T07:27:31+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-wm26-6ab6198374ca8.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-wm26-6ab6198374ca8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "4a0d085f06d42da8",
     "title": "Mercato - Barça : un assaut pour un joueur cet été déjà annoncé",
     "summary": "Le Barça prépare déjà son prochain mercato estival et aurait fait de Ruud Nijstad l'une de ses pistes prioritaires pour renforcer sa charnière.",
@@ -1885,41 +1983,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "defb42e44d5af049",
-    "title": "La Juventus fait tout pour climatiser le PSG dans le dossier Kenan Yildiz",
-    "summary": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
-    "summary_short": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
-    "content": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
-    "paragraphs": [
-      "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)"
-    ],
-    "key_points": [
-      "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz.",
-      "Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)"
-    ],
-    "telegram_summary": "La Juventus a rapidement refroidi les ardeurs du PSG dans le dossier Kenan Yildiz. Le club turinois ne veut pas se séparer de son numéro 10 et compte bien le placer au cœur de son projet à long (…)",
-    "link": "https://www.footmercato.net/a4654819051227998223-la-juventus-fait-tout-pour-climatiser-le-psg-dans-le-dossier-kenan-yildiz",
-    "source_url": "https://www.footmercato.net/a4654819051227998223-la-juventus-fait-tout-pour-climatiser-le-psg-dans-le-dossier-kenan-yildiz",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=defb42e44d5af049",
-    "published": "2026-12-28T07:10:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526cl.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526cl.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "61a18cb6668d9892",
@@ -2126,38 +2189,6 @@
     "quality_score": 80
   },
   {
-    "slug": "3d85e9706729f06f",
-    "title": "Top 50 – les presque buts de légende (1er) : quand Coupet écœure Rivaldo",
-    "summary": "Un gardien, une tête, une barre.",
-    "summary_short": "Un gardien, une tête, une barre.",
-    "content": "Un gardien, une tête, une barre.",
-    "paragraphs": [
-      "Un gardien, une tête, une barre."
-    ],
-    "key_points": [],
-    "telegram_summary": "Un gardien, une tête, une barre.",
-    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-1er-quand-coupet-ecoeure-rivaldo",
-    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-1er-quand-coupet-ecoeure-rivaldo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d85e9706729f06f",
-    "published": "2026-12-28T05:00:33+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24135844/ICONSPORT_011049_0013-1-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24135844/ICONSPORT_011049_0013-1-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
     "slug": "73e5b45531d834b5",
     "title": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
     "summary": "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
@@ -2241,7 +2272,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2370,7 +2401,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T10:40:44.316040+00:00"
+      "checked_at": "2026-12-28T11:10:24.243212+00:00"
     },
     "quality_sources": [
       "BBC Sport",
