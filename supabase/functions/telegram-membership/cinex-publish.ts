@@ -5,7 +5,7 @@ import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, se
 import { bundleManifest,registryManifestMatches,historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 import { createRelayEngine, validRelayItem, relaySourceMatches, relayCaptionEntities } from "./cinex-relay.ts";
-import { ACTU,filmHandle,filmHub,filmAnnex,FILM_FOLDER as FOLDER,filmDownloadButtons,filmViewButtons,filmLabel,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
+import { ACTU,filmHandle,filmHub,filmAnnex,FILM_FOLDER_LABEL,FILM_FOLDER as FOLDER,filmDownloadButtons,filmViewButtons,filmLabel,verifiedFilmPost,filmMain, filmDestination, validFilmRelay, filmCaptionSafe, filmRelaySteps, deliverFilmStep } from "./cinex-film-relay.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -242,7 +242,7 @@ const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
 async function promptFilm(api:Api,s:R){
  const l=s.payload.list,n=l.targets.length;
- await say(api,s.owner_id,"🎬 "+l.name+" · "+n+(n===1?" canal":" canaux")+"\nEnvoie l’affiche avec sa description, puis la vidéo ou le fichier du film.\n\n🎬 Voir le film → la fiche sur @"+filmHandle(l)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n\nLes fichiers restent dans le stock privé. Vérifie l’aperçu avant de confirmer.",kb([
+ await say(api,s.owner_id,"🎬 "+l.name+" · "+n+(n===1?" canal":" canaux")+"\nEnvoie l’affiche avec sa description, puis la vidéo ou le fichier du film.\n\n🎬 Voir le film → la fiche sur @"+filmHandle(l)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n"+FILM_FOLDER_LABEL+" → dossier Telegram\n\nLes fichiers restent dans le stock privé. Vérifie l’aperçu avant de confirmer.",kb([
   [btn("Vérifier le relais",action(s,"finish"))],[btn("Annuler","pub:cancel")]
  ]));
 }
@@ -333,7 +333,7 @@ async function draftDestinationInventory(s:R){
 async function draftTargets(api:Api,s:R,page=0){
  const rows=await draftDestinationInventory(s),p=paginate(rows,page,10),selected=new Set((s.payload.target_edit||[]).map(String));
  const prompt=s.payload.list.film_relay?
-  "🎬 Relais dynamique · "+selected.size+" sélectionné(s) · page "+(p.page+1)+"/"+p.pages+"\nChoisis les canaux qui afficheront « Voir le film ».\nLa fiche sur @"+filmHandle(s.payload.list)+" proposera « Télécharger le film » via @CineRadarFr_Bot.\n📁 Rejoindre le dossier figurera sous les deux affiches.":
+  "🎬 Relais dynamique · "+selected.size+" sélectionné(s) · page "+(p.page+1)+"/"+p.pages+"\nChoisis les canaux qui afficheront « Voir le film ».\nLa fiche sur @"+filmHandle(s.payload.list)+" proposera « Télécharger le film » via @CineRadarFr_Bot.\n"+FILM_FOLDER_LABEL+" → dossier Telegram":
   "Destinataires de CE lot : "+selected.size+" · page "+(p.page+1)+"/"+p.pages+"\nLa liste enregistrée ne sera pas modifiée.";
  await say(api,s.owner_id,prompt,kb([...p.rows.map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"drafttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"draftpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"draftpage",String(p.page+1)))]:[])],[btn("Valider",action(s,"draftdestok")),btn("Annuler",action(s,"draftdestcancel"))]].filter(row=>row.length)));
 }
@@ -1192,7 +1192,7 @@ async function preview(api:Api,s:R){
   const names=inventory.filter(c=>l.targets.map(String).includes(String(c.chat_id))).map(c=>shorten(c.title,30));
   const groups=smartGroups(items);
   await say(api,s.owner_id,"🎬 "+l.name+"\n"+groups.length+(groups.length===1?" affiche":" affiches")+" · "+groups.reduce((n,g)=>n+g.videos.length,0)+" fichier(s) en stock privé\n"+
-   "Canaux sélectionnés ("+names.length+")\n"+names.join(", ")+"\n\n🎬 Voir le film → la fiche sur @"+filmHandle(l)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous les deux affiches\n"+
+   "Canaux sélectionnés ("+names.length+")\n"+names.join(", ")+"\n\n🎬 Voir le film → la fiche sur @"+filmHandle(l)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n"+FILM_FOLDER_LABEL+" → dossier Telegram\n"+
    (s.payload.run_at?"Envoi prévu le "+s.payload.run_at+"\n":"")+"Confirmer atteste tes droits de diffusion.",kb([
     [btn("👁 Examiner les contenus",action(s,"inspect","0"))],[btn("Modifier les canaux",action(s,"draftdest"))],
     [btn(s.payload.run_at?"✅ Confirmer la programmation":"✅ Publier le relais",action(s,"quickconfirm"))],

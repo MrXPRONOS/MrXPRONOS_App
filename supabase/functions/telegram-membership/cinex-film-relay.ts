@@ -13,9 +13,10 @@ const channel=(x:unknown)=>/^-100\d{10,}$/.test(String(x));
 const download=(s:unknown)=>typeof s==="string"&&/^https:\/\/t\.me\/CineRadarFr_Bot\?start=ab_[A-Za-z0-9_-]{24}$/.test(s);
 
 // Native Telegram links keep the viewer in the bot conversation when downloading.
+export const FILM_FOLDER_LABEL="🍿 Voir plus de films";
 export const FILM_FOLDER="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
 function filmButtons(text:string,url:string):Row[][]{
- return [[{text,url,style:"success"}],[{text:"📁 Rejoindre le dossier",url:FILM_FOLDER,style:"primary"}]];
+ return [[{text,url,style:"success"}],[{text:FILM_FOLDER_LABEL,url:FILM_FOLDER,style:"primary"}]];
 }
 export function filmDownloadButtons(url:string,label:string):Row[][]{
  if(!download(url))throw Error("invalid_radar_url");

@@ -171,6 +171,7 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   await handlePublish(dm({message_id:652,document:{file_id:"movie",file_unique_id:"mov",file_name:"film.mkv"}}),api);
   await click(":finish");eq(row.state,"preview");eq(jobs.length,initialJobs);
   eq(messages.at(-1)!.text.includes("@mrxpronosfr"),true);eq(messages.at(-1)!.text.includes("@CineRadarFr_Bot"),true);
+  eq(messages.at(-1)!.text.includes("🍿 Voir plus de films"),true);
   await click(":draftdest");await click(":draftdestcancel");eq(row.state,"preview");
   eq(row.payload.list.film_relay,true);eq(row.payload.items.length,2);
   await handlePublish(cb("pub:cancel"),api);await click(":discard");eq(row.state,"idle");
@@ -232,6 +233,7 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   const readActu=()=>JSON.parse(cards.get(routeKey)!);
   eq(readActu().targets,[]);eq(readActu().film_main,actuId);
   await handlePublish(msg("/relais_dynamique"),api);await click(":profile:actu");
+  eq(messages.at(-1)!.text.includes("🍿 Voir plus de films"),true);
   eq(messages.at(-1)!.reply_markup.inline_keyboard.flat().some((b:R)=>b.callback_data.endsWith(":movie:actu")),false);
   await click(":annexes:actu");eq(row.state,"relay_dynamic_targets");eq(row.payload.targets,[]);
   // Database JSON can reorder object keys.
@@ -249,7 +251,9 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   await handlePublish(dm({message_id:746,video:{file_id:"fileD",file_unique_id:"videoD"}}),api);
   await click(":finish");eq(row.state,"preview");eq(messages.at(-1)!.text.includes("@ActuCrypto24H"),true);
   eq(messages.at(-1)!.text.includes("@mrxpronosfr"),false);
+  eq(messages.at(-1)!.text.includes("🍿 Voir plus de films"),true);
   await click(":draftdest");eq(messages.at(-1)!.text.includes("@ActuCrypto24H"),true);
+  eq(messages.at(-1)!.text.includes("🍿 Voir plus de films"),true);
   await click(":draftdestcancel");await handlePublish(cb("pub:cancel"),api);await click(":discard");
   activeActu="-1005222222223";eq((await setupActuRelay(api)).status,"identity_conflict");eq(readActu().film_main,actuId);
   activeActu=actuId;await handlePublish(msg("/relais_actu"),api);await click(":annexes:actu");

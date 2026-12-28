@@ -1,5 +1,5 @@
 // Owner-only permanent link cards and reusable film routes. Neither stores a recurring job.
-import {ACTU,filmHandle,filmHub,filmMain,filmAnnex,validFilmRelay} from "./cinex-film-relay.ts";
+import {ACTU,FILM_FOLDER_LABEL,filmHandle,filmHub,filmMain,filmAnnex,validFilmRelay} from "./cinex-film-relay.ts";
 import {paginate} from "./cinex-manager-ui.ts";
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -158,7 +158,7 @@ export function createRelayEngine(d:Deps){
   const names=inventory.filter(x=>filmAnnex(x,list)&&c.targets.includes(String(x.chat_id))).map(x=>cut(x.title,32));
   await say(api,uid,"🎬 "+c.name+" · Relais dynamique\n\nCanal principal · @"+filmHandle(list)+
    "\nCanaux annexes ("+c.targets.length+")\n"+(c.targets.length?names.slice(0,25).join(", ")+(names.length>25?" …":""):"Aucun canal sélectionné.")+
-   "\n\n🎬 Voir le film → @"+filmHandle(list)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n📁 Rejoindre le dossier sous chaque affiche.\n\n"+
+   "\n\n🎬 Voir le film → @"+filmHandle(list)+"\n⬇️ Télécharger le film → @CineRadarFr_Bot\n"+FILM_FOLDER_LABEL+" → dossier Telegram\n\n"+
    (ready?"Chaque nouveau film commence par un brouillon vide. Tu confirmes avant la diffusion.":actu?"Choisis les annexes pour commencer.":"Vérifie les canaux de ton relais."),kb([
     ...(ready?[[btn("🎬 Nouveau film","pub:relay:movie:"+c.id)]]:[]),
     ...(actu?[[btn(c.targets.length?"⚙️ Modifier les annexes":"➕ Ajouter les annexes","pub:relay:annexes:actu")]]:

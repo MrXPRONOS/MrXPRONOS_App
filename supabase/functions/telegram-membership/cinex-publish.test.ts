@@ -801,7 +801,7 @@ Deno.test("Relais films: native start on main, exact card on relays, shared fold
  await reject(parts[3],{confirmed:async()=>[{...saved[2],message_id:0}]});
  for(const t of parts.slice(3))await runStep(t);
  for(const ix of [0,5]){
-  const folder={text:"📁 Rejoindre le dossier",url:"https://t.me/addlist/ZmW4vfwcrMAwNzJk",style:"primary"};
+  const folder={text:"🍿 Voir plus de films",url:"https://t.me/addlist/ZmW4vfwcrMAwNzJk",style:"primary"};
   const hub=saved[ix+2];eq(hub.buttons,[[{text:"⬇️ Télécharger le film",url:bot,style:"success"}],[folder]]);
   eq(hub.proof.urls,[bot,folder.url]);
   for(const r of saved.slice(ix+3,ix+5)){
@@ -911,6 +911,6 @@ Deno.test("ActuCrypto24H has its own verified main post, correct two-button keyb
  await run("smart_poster",annex);
  eq(saved.map(r=>r.chat_id),[main,annex]);
  eq(saved[1].buttons,[[{text:"🎬 Voir le film",url:"https://t.me/ActuCrypto24H/950",style:"success"}],
-   [{text:"📁 Rejoindre le dossier",url:"https://t.me/addlist/ZmW4vfwcrMAwNzJk",style:"primary"}]]);
+   [{text:"🍿 Voir plus de films",url:"https://t.me/addlist/ZmW4vfwcrMAwNzJk",style:"primary"}]]);
  eq(saved[1].buttons[1],saved[0].buttons[1]);eq(JSON.stringify(saved[1]).includes("CineRadarFr_Bot"),false);
 });
