@@ -741,6 +741,12 @@
       "sent_at": "2026-11-22T15:14:17.831011+00:00",
       "source": "CoinPaprika"
     },
+    "daily:01:2026-12-28:morning": {
+      "message_id": 251,
+      "number": 1,
+      "sent_at": "2026-12-28T17:43:22.937082+00:00",
+      "source": "CoinPaprika"
+    },
     "daily:02:2026-10-19:default": {
       "message_id": 12,
       "number": 2,
@@ -1095,6 +1101,12 @@
       "sent_at": "2026-11-22T15:14:19.814378+00:00",
       "source": "Alternative.me"
     },
+    "daily:05:2026-12-28:default": {
+      "message_id": 252,
+      "number": 5,
+      "sent_at": "2026-12-28T17:43:25.518997+00:00",
+      "source": "Alternative.me"
+    },
     "daily:06:2026-10-19:default": {
       "message_id": 11,
       "number": 6,
@@ -1213,6 +1225,12 @@
       "message_id": 241,
       "number": 6,
       "sent_at": "2026-11-22T15:14:21.999392+00:00",
+      "source": "CoinPaprika"
+    },
+    "daily:06:2026-12-28:default": {
+      "message_id": 253,
+      "number": 6,
+      "sent_at": "2026-12-28T17:43:31.793514+00:00",
       "source": "CoinPaprika"
     },
     "initial_history_01": {
