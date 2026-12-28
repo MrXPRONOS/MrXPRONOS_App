@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +248,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -536,7 +536,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -651,6 +651,143 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "a5e7135afb51a7e6",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5e7135afb51a7e6",
+    "published": "2026-12-28T06:38:24+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f13f74d7e9f2b8d2",
+    "title": "Mercato - PSG : Nusa ou Yildiz, quel serait le meilleur choix pour Paris ?",
+    "summary": "Entre Antonio Nusa et Kenan Yildiz, le PSG doit trancher entre deux jeunes talents au profil bien distinct, mais lequel correspondrait le mieux aux besoins de Luis Enrique ?",
+    "summary_short": "Entre Antonio Nusa et Kenan Yildiz, le PSG doit trancher entre deux jeunes talents au profil bien distinct, mais lequel correspondrait le mieux aux besoins de Luis Enrique ?",
+    "content": "Entre Antonio Nusa et Kenan Yildiz, le PSG doit trancher entre deux jeunes talents au profil bien distinct, mais lequel correspondrait le mieux aux besoins de Luis Enrique ?",
+    "paragraphs": [
+      "Entre Antonio Nusa et Kenan Yildiz, le PSG doit trancher entre deux jeunes talents au profil bien distinct, mais lequel correspondrait le mieux aux besoins de Luis Enrique ?"
+    ],
+    "key_points": [
+      "Entre Antonio Nusa et Kenan Yildiz, le PSG doit trancher entre deux jeunes talents au profil bien distinct, mais lequel correspondrait le mieux aux besoins de Luis Enrique ?"
+    ],
+    "telegram_summary": "Entre Antonio Nusa et Kenan Yildiz, le PSG doit trancher entre deux jeunes talents au profil bien distinct, mais lequel correspondrait le mieux aux besoins de Luis Enrique ?",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-psg-nusa-ou-yildiz-quel-serait-le-meilleur-choix-pour-paris-1017694",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-psg-nusa-ou-yildiz-quel-serait-le-meilleur-choix-pour-paris-1017694",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f13f74d7e9f2b8d2",
+    "published": "2026-12-28T06:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017694/413202/1200-L-mercato-psg-nusa-ou-yildiz-quel-serait-le-meilleur-choix-pour-paris.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017694/413202/1200-L-mercato-psg-nusa-ou-yildiz-quel-serait-le-meilleur-choix-pour-paris.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3c021d4d7c06ce67",
+    "title": "Le président Lula démonte le foot brésilien",
+    "summary": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
+    "summary_short": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
+    "content": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
+    "paragraphs": [
+      "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)"
+    ],
+    "key_points": [
+      "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr.",
+      "En direct, le chef d’État a affirmé que l’actuel (…)"
+    ],
+    "telegram_summary": "Le président brésilien Luiz Inácio Lula da Silva a surpris tout le monde ce samedi en encensant Neymar tout en émettant des doutes sur Vinícius Jr. En direct, le chef d’État a affirmé que l’actuel (…)",
+    "link": "https://www.footmercato.net/a5629642235970842015-le-president-lula-demonte-le-foot-bresilien",
+    "source_url": "https://www.footmercato.net/a5629642235970842015-le-president-lula-demonte-le-foot-bresilien",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c021d4d7c06ce67",
+    "published": "2026-12-28T06:20:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-bresil-cdm-2026.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-bresil-cdm-2026.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "99c125bd147dc819",
+    "title": "'Totally obsessed' Fabregas tipped for top as coach",
+    "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+    "summary_short": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+    "content": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+    "paragraphs": [
+      "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite."
+    ],
+    "key_points": [
+      "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite."
+    ],
+    "telegram_summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=99c125bd147dc819",
+    "published": "2026-12-28T06:16:24+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "4c13d32b13a381a8",
@@ -889,7 +1026,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1018,7 +1155,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1285,7 +1422,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1378,7 +1515,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1609,7 +1746,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1808,7 +1945,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1870,7 +2007,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1932,7 +2069,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1994,7 +2131,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2109,7 +2246,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2203,7 +2340,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2300,7 +2437,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T06:10:56.923302+00:00"
+      "checked_at": "2026-12-28T06:41:03.251278+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2409,143 +2546,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "bd7cd33ddfd352aa",
-    "title": "\"Il y a trop de football en ce moment\", un international tire la sonnette d’alarme face à l’accumulation des matchs",
-    "summary": "Manuel Akanji s'est insurgé contre le nombre de matchs anormal, en pleine période de fêtes.",
-    "summary_short": "Manuel Akanji s'est insurgé contre le nombre de matchs anormal, en pleine période de fêtes.",
-    "content": "Manuel Akanji s'est insurgé contre le nombre de matchs anormal, en pleine période de fêtes.",
-    "paragraphs": [
-      "Manuel Akanji s'est insurgé contre le nombre de matchs anormal, en pleine période de fêtes."
-    ],
-    "key_points": [
-      "Manuel Akanji s'est insurgé contre le nombre de matchs anormal, en pleine période de fêtes."
-    ],
-    "telegram_summary": "Manuel Akanji s'est insurgé contre le nombre de matchs anormal, en pleine période de fêtes.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/il-y-a-trop-de-football-en-ce-moment-un-international-tire-la-sonnette-dalarme-face-a-laccumulation-des-matchs-1017685",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/il-y-a-trop-de-football-en-ce-moment-un-international-tire-la-sonnette-dalarme-face-a-laccumulation-des-matchs-1017685",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd7cd33ddfd352aa",
-    "published": "2026-12-27T19:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017685/413199/1200-L-il-y-a-trop-de-football-en-ce-moment-un-international-tire-la-sonnette-dalarme-face-laccumulation-des-matchs.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017685/413199/1200-L-il-y-a-trop-de-football-en-ce-moment-un-international-tire-la-sonnette-dalarme-face-laccumulation-des-matchs.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "98212999727d6039",
-    "title": "QPR : Jonathan Varane, le frère de Raphaël, qui veut faire son trou en Championship",
-    "summary": "Longtemps présenté comme le petit frère de Raphaël Varane, Jonathan Varane aspire à écrire sa propre histoire. À 25 ans, le milieu de terrain formé au RC Lens poursuit sa progression en Championship, (…)",
-    "summary_short": "Longtemps présenté comme le petit frère de Raphaël Varane, Jonathan Varane aspire à écrire sa propre histoire. À 25 ans, le milieu de terrain formé au RC Lens poursuit sa progression en Championship, (…)",
-    "content": "Longtemps présenté comme le petit frère de Raphaël Varane, Jonathan Varane aspire à écrire sa propre histoire. À 25 ans, le milieu de terrain formé au RC Lens poursuit sa progression en Championship, (…)",
-    "paragraphs": [
-      "Longtemps présenté comme le petit frère de Raphaël Varane, Jonathan Varane aspire à écrire sa propre histoire. À 25 ans, le milieu de terrain formé au RC Lens poursuit sa progression en Championship, (…)"
-    ],
-    "key_points": [
-      "Longtemps présenté comme le petit frère de Raphaël Varane, Jonathan Varane aspire à écrire sa propre histoire.",
-      "À 25 ans, le milieu de terrain formé au RC Lens poursuit sa progression en Championship, (…)"
-    ],
-    "telegram_summary": "Longtemps présenté comme le petit frère de Raphaël Varane, Jonathan Varane aspire à écrire sa propre histoire. À 25 ans, le milieu de terrain formé au RC Lens poursuit sa progression en Championship, (…)",
-    "link": "https://www.footmercato.net/a2892944851451167501-qpr-jonathan-varane-le-frere-de-raphael-qui-veut-faire-son-trou-en-championship",
-    "source_url": "https://www.footmercato.net/a2892944851451167501-qpr-jonathan-varane-le-frere-de-raphael-qui-veut-faire-son-trou-en-championship",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=98212999727d6039",
-    "published": "2026-12-27T19:04:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour459731-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour459731-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a88ee15ba97b6ee4",
-    "title": "Ex-Real Madrid : \"Arbeloa ne passera pas les fêtes à Fulham\", son licenciement déjà acté ?",
-    "summary": "Alvaro Arbeloa est déjà au dos au mur à Fulham après une énième défaite ce samedi.",
-    "summary_short": "Alvaro Arbeloa est déjà au dos au mur à Fulham après une énième défaite ce samedi.",
-    "content": "Alvaro Arbeloa est déjà au dos au mur à Fulham après une énième défaite ce samedi.",
-    "paragraphs": [
-      "Alvaro Arbeloa est déjà au dos au mur à Fulham après une énième défaite ce samedi."
-    ],
-    "key_points": [
-      "Alvaro Arbeloa est déjà au dos au mur à Fulham après une énième défaite ce samedi."
-    ],
-    "telegram_summary": "Alvaro Arbeloa est déjà au dos au mur à Fulham après une énième défaite ce samedi.",
-    "link": "https://www.onzemondial.com/premier-league/ex-real-madrid-arbeloa-ne-passera-pas-les-fetes-a-fulham-son-licenciement-deja-acte-1017692",
-    "source_url": "https://www.onzemondial.com/premier-league/ex-real-madrid-arbeloa-ne-passera-pas-les-fetes-a-fulham-son-licenciement-deja-acte-1017692",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a88ee15ba97b6ee4",
-    "published": "2026-12-27T19:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017692/413201/1200-L-ex-real-madrid-arbeloa-ne-passera-pas-les-ftes-fulham-son-licenciement-dj-act.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017692/413201/1200-L-ex-real-madrid-arbeloa-ne-passera-pas-les-ftes-fulham-son-licenciement-dj-act.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "2e4de9731d1d07a0",
-    "title": "Paris FC : quel mercato pour conserver ses ambitions ?",
-    "summary": "Troisième de Ligue 1, le Paris FC devrait se montrer actif durant le mercato hivernal. En fonction des opportunités, les dirigeants pari...",
-    "summary_short": "Troisième de Ligue 1, le Paris FC devrait se montrer actif durant le mercato hivernal. En fonction des opportunités, les dirigeants pari...",
-    "content": "Troisième de Ligue 1, le Paris FC devrait se montrer actif durant le mercato hivernal. En fonction des opportunités, les dirigeants pari...",
-    "paragraphs": [
-      "Troisième de Ligue 1, le Paris FC devrait se montrer actif durant le mercato hivernal. En fonction des opportunités, les dirigeants pari..."
-    ],
-    "key_points": [
-      "Troisième de Ligue 1, le Paris FC devrait se montrer actif durant le mercato hivernal.",
-      "En fonction des opportunités, les dirigeants pari..."
-    ],
-    "telegram_summary": "Troisième de Ligue 1, le Paris FC devrait se montrer actif durant le mercato hivernal. En fonction des opportunités, les dirigeants pari...",
-    "link": "https://m.maxifoot.fr/football/article-66989.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66989.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e4de9731d1d07a0",
-    "published": "2026-12-27T19:02:14+00:00",
-    "image": "https://photo.maxifoot.fr/rosenior-strasbourg-21.jpg",
-    "source_image": "https://photo.maxifoot.fr/rosenior-strasbourg-21.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
