@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -185,7 +185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -248,7 +248,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -467,100 +467,6 @@
     "quality_score": 88
   },
   {
-    "slug": "8c717106ef117380",
-    "title": "Mercato Rennes : Une recrue estivale est déjà toute proche de prolonger son aventure avec le Stade Rennais !",
-    "summary": "Boulaye Dia, prêté avec obligation d'achat par la Lazio Rome au Stade Rennais FC lors du dernier mercato estival, devrait très bientôt appartenir au club breton.",
-    "summary_short": "Boulaye Dia, prêté avec obligation d'achat par la Lazio Rome au Stade Rennais FC lors du dernier mercato estival, devrait très bientôt appartenir au club breton.",
-    "content": "Boulaye Dia, prêté avec obligation d'achat par la Lazio Rome au Stade Rennais FC lors du dernier mercato estival, devrait très bientôt appartenir au club breton.",
-    "paragraphs": [
-      "Boulaye Dia, prêté avec obligation d'achat par la Lazio Rome au Stade Rennais FC lors du dernier mercato estival, devrait très bientôt appartenir au club breton."
-    ],
-    "key_points": [
-      "Boulaye Dia, prêté avec obligation d'achat par la Lazio Rome au Stade Rennais FC lors du dernier mercato estival, devrait très bientôt appartenir au club breton."
-    ],
-    "telegram_summary": "Boulaye Dia, prêté avec obligation d'achat par la Lazio Rome au Stade Rennais FC lors du dernier mercato estival, devrait très bientôt appartenir au club breton.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-une-recrue-estivale-est-deja-toute-proche-de-prolonger-son-aventure-avec-le-stade-rennais-550320.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-une-recrue-estivale-est-deja-toute-proche-de-prolonger-son-aventure-avec-le-stade-rennais-550320.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c717106ef117380",
-    "published": "2026-12-27T16:39:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162939-5897.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162939-5897.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "8a37209f788d32fe",
-    "title": "Mercato - Real Madrid : Mourinho ferme la porte à deux gros départs cet hiver",
-    "summary": "Malgré les interrogations autour de leur avenir, Trent Alexander-Arnold et Denzel Dumfries ne devraient pas quitter le Real Madrid cet hiver, mais un départ à l'été prochain reste possible.",
-    "summary_short": "Malgré les interrogations autour de leur avenir, Trent Alexander-Arnold et Denzel Dumfries ne devraient pas quitter le Real Madrid cet hiver, mais un départ à l'été prochain reste possible.",
-    "content": "Malgré les interrogations autour de leur avenir, Trent Alexander-Arnold et Denzel Dumfries ne devraient pas quitter le Real Madrid cet hiver, mais un départ à l'été prochain reste possible.",
-    "paragraphs": [
-      "Malgré les interrogations autour de leur avenir, Trent Alexander-Arnold et Denzel Dumfries ne devraient pas quitter le Real Madrid cet hiver, mais un départ à l'été prochain reste possible."
-    ],
-    "key_points": [
-      "Malgré les interrogations autour de leur avenir, Trent Alexander-Arnold et Denzel Dumfries ne devraient pas quitter le Real Madrid cet hiver, mais un départ à l'été prochain reste possible."
-    ],
-    "telegram_summary": "Malgré les interrogations autour de leur avenir, Trent Alexander-Arnold et Denzel Dumfries ne devraient pas quitter le Real Madrid cet hiver, mais un départ à l'été prochain reste possible.",
-    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-mourinho-ferme-la-porte-a-deux-gros-departs-cet-hiver-1017637",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-mourinho-ferme-la-porte-a-deux-gros-departs-cet-hiver-1017637",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a37209f788d32fe",
-    "published": "2026-12-27T16:37:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017637/413187/1200-L-mercato-real-madrid-mourinho-ferme-la-porte-deux-gros-dparts-cet-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017637/413187/1200-L-mercato-real-madrid-mourinho-ferme-la-porte-deux-gros-dparts-cet-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "e448643afc60b878",
     "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
     "summary": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
@@ -630,7 +536,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -745,6 +651,74 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "4c13d32b13a381a8",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (28/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-28-12-2026-550350.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-28-12-2026-550350.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c13d32b13a381a8",
+    "published": "2026-12-28T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e6a2e63d6adada37",
+    "title": "Mercato : un énorme duel entre l'OM et Monaco pour un jeune attaquant de Liverpool, Lorenzi a déjà trouvé la bonne formule",
+    "summary": "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique.",
+    "summary_short": "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique.",
+    "content": "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique.",
+    "paragraphs": [
+      "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique."
+    ],
+    "key_points": [
+      "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique."
+    ],
+    "telegram_summary": "Un attaquant de Liverpool pourrait finir en Ligue 1 cet hiver, avec l'OM et Monaco en pole sur le dossier selon la presse britannique.",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-un-enorme-duel-entre-lom-et-monaco-pour-un-jeune-attaquant-de-liverpool-lorenzi-a-deja-trouve-la-bonne-formule-1017701",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-un-enorme-duel-entre-lom-et-monaco-pour-un-jeune-attaquant-de-liverpool-lorenzi-a-deja-trouve-la-bonne-formule-1017701",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6a2e63d6adada37",
+    "published": "2026-12-28T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017701/413204/1200-L-mercato-un-norme-duel-entre-l-om-et-monaco-pour-un-jeune-attaquant-de-liverpool-lorenzi-a-dj-trouv-la-bonne-formule.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017701/413204/1200-L-mercato-un-norme-duel-entre-l-om-et-monaco-pour-un-jeune-attaquant-de-liverpool-lorenzi-a-dj-trouv-la-bonne-formule.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "3bc0d7fb7861ec3e",
@@ -915,7 +889,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1044,7 +1018,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1311,7 +1285,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1404,7 +1378,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1635,7 +1609,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1834,7 +1808,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1896,7 +1870,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1958,7 +1932,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2020,7 +1994,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2135,7 +2109,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2229,7 +2203,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2326,7 +2300,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T05:40:27.196822+00:00"
+      "checked_at": "2026-12-28T06:10:56.923302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
