@@ -1,5 +1,101 @@
 [
   {
+    "slug": "54e814ea0f447aaf",
+    "title": "Brest : Djylian N’Guessan va rejoindre Liverpool début janvier",
+    "summary": "Il avait fait l’objet d’un petit feuilleton cet été, avec son départ de Saint-Étienne vers Liverpool programmé pour cet hiver en échange d’environ 5 M€. Prêté à Brest durant cette première moitié de (…)",
+    "summary_short": "Il avait fait l’objet d’un petit feuilleton cet été, avec son départ de Saint-Étienne vers Liverpool programmé pour cet hiver en échange d’environ 5 M€. Prêté à Brest durant cette première moitié de (…)",
+    "content": "Il avait fait l’objet d’un petit feuilleton cet été, avec son départ de Saint-Étienne vers Liverpool programmé pour cet hiver en échange d’environ 5 M€. Prêté à Brest durant cette première moitié de (…)",
+    "paragraphs": [
+      "Il avait fait l’objet d’un petit feuilleton cet été, avec son départ de Saint-Étienne vers Liverpool programmé pour cet hiver en échange d’environ 5 M€. Prêté à Brest durant cette première moitié de (…)"
+    ],
+    "key_points": [
+      "Il avait fait l’objet d’un petit feuilleton cet été, avec son départ de Saint-Étienne vers Liverpool programmé pour cet hiver en échange d’environ 5 M€.",
+      "Prêté à Brest durant cette première moitié de (…)"
+    ],
+    "telegram_summary": "Il avait fait l’objet d’un petit feuilleton cet été, avec son départ de Saint-Étienne vers Liverpool programmé pour cet hiver en échange d’environ 5 M€. Prêté à Brest durant cette première moitié de (…)",
+    "link": "https://www.footmercato.net/a8153192179979579611-brest-djylian-nguessan-va-rejoindre-liverpool-debut-janvier",
+    "source_url": "https://www.footmercato.net/a8153192179979579611-brest-djylian-nguessan-va-rejoindre-liverpool-debut-janvier",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54e814ea0f447aaf",
+    "published": "2026-12-29T17:31:45+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/djylian.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/djylian.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "8a0007427f6ddcbf",
+    "title": "Mercato - Real Madrid : un club ne lâche rien pour Endrick",
+    "summary": "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif. Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu.",
+    "summary_short": "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif. Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu.",
+    "content": "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif. Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu.",
+    "paragraphs": [
+      "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif. Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu."
+    ],
+    "key_points": [
+      "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif.",
+      "Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu."
+    ],
+    "telegram_summary": "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif. Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu.",
+    "link": "https://www.onzemondial.com/serie-a/mercato-real-madrid-un-club-ne-lache-rien-pour-endrick-1017949",
+    "source_url": "https://www.onzemondial.com/serie-a/mercato-real-madrid-un-club-ne-lache-rien-pour-endrick-1017949",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a0007427f6ddcbf",
+    "published": "2026-12-29T17:29:00+00:00",
+    "image": "assets/images/footnews/8a0007427f6ddcbf-fallback.webp",
+    "source_image": "",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50852684",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "published": "2026-12-22T00:18:19Z",
+      "score": 0.375,
+      "matched_terms": [
+        "endrick",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish Copa del Rey",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "5917eaf8474b773e",
     "title": "Arsenal : Reims veut passer à l’action pour Ife Ibrahim",
     "summary": "Selon nos informations, le Stade de Reims souhaite passer à l’action pour tenter de recruter Ife Ibrahim lors du mercato hivernal. Les dirigeants champenois apprécient énormément le profil du jeune (…)",
@@ -90,13 +186,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "4ed02e1827d99870",
+    "title": "Journal des Transferts : le PSG s'active pour Yildiz et fait craquer Diallo, Cherki s'interroge, un départ au Real...",
+    "summary": "Le PSG va se lancer pour Yildiz, et intéresse Diallo, Cherki s'interroge, un départ annoncé au Real, Donnarumma dit oui &agra...",
+    "summary_short": "Le PSG va se lancer pour Yildiz, et intéresse Diallo, Cherki s'interroge, un départ annoncé au Real, Donnarumma dit oui &agra...",
+    "content": "Le PSG va se lancer pour Yildiz, et intéresse Diallo, Cherki s'interroge, un départ annoncé au Real, Donnarumma dit oui &agra...",
+    "paragraphs": [
+      "Le PSG va se lancer pour Yildiz, et intéresse Diallo, Cherki s'interroge, un départ annoncé au Real, Donnarumma dit oui &agra..."
+    ],
+    "key_points": [
+      "Le PSG va se lancer pour Yildiz, et intéresse Diallo, Cherki s'interroge, un départ annoncé au Real, Donnarumma dit oui &agra..."
+    ],
+    "telegram_summary": "Le PSG va se lancer pour Yildiz, et intéresse Diallo, Cherki s'interroge, un départ annoncé au Real, Donnarumma dit oui &agra...",
+    "link": "https://m.maxifoot.fr/football/article-67007.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67007.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ed02e1827d99870",
+    "published": "2026-12-29T16:12:05+00:00",
+    "image": "https://photo.maxifoot.fr/juventus-turin-yildiz-31.jpg",
+    "source_image": "https://photo.maxifoot.fr/juventus-turin-yildiz-31.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "141cf3a76bdd7a58",
@@ -218,7 +348,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -330,71 +460,6 @@
     "quality_score": 88
   },
   {
-    "slug": "5a0b1edb868559aa",
-    "title": "OFFICIEL : le Real Madrid annonce le prêt de Thiago Pitarch à Santander",
-    "summary": "Le Real Madrid vient officiellement d'annoncer le départ de Thiago Pitarch sous la forme d'un prêt. Le milieu de 19 ans évoluera du côté de Santander.",
-    "summary_short": "Le Real Madrid vient officiellement d'annoncer le départ de Thiago Pitarch sous la forme d'un prêt. Le milieu de 19 ans évoluera du côté de Santander.",
-    "content": "Le Real Madrid vient officiellement d'annoncer le départ de Thiago Pitarch sous la forme d'un prêt. Le milieu de 19 ans évoluera du côté de Santander.",
-    "paragraphs": [
-      "Le Real Madrid vient officiellement d'annoncer le départ de Thiago Pitarch sous la forme d'un prêt. Le milieu de 19 ans évoluera du côté de Santander."
-    ],
-    "key_points": [
-      "Le Real Madrid vient officiellement d'annoncer le départ de Thiago Pitarch sous la forme d'un prêt.",
-      "Le milieu de 19 ans évoluera du côté de Santander."
-    ],
-    "telegram_summary": "Le Real Madrid vient officiellement d'annoncer le départ de Thiago Pitarch sous la forme d'un prêt. Le milieu de 19 ans évoluera du côté de Santander.",
-    "link": "https://www.onzemondial.com/transferts/officiel-le-real-madrid-annonce-le-pret-de-thiago-pitarch-a-santander-1017909",
-    "source_url": "https://www.onzemondial.com/transferts/officiel-le-real-madrid-annonce-le-pret-de-thiago-pitarch-a-santander-1017909",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a0b1edb868559aa",
-    "published": "2026-12-29T10:14:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017909/413257/1200-L-officiel-le-real-madrid-annonce-le-prt-de-thiago-pitarch-santander.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017909/413257/1200-L-officiel-le-real-madrid-annonce-le-prt-de-thiago-pitarch-santander.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "30787e12bbb26bb5",
     "title": "Mercato Real Madrid : Le Real Madrid annonce le départ d'un joueur très prometteur (officiel)",
     "summary": "Thiago Pitarch, le jeune milieu de terrain de 19 ans du Real Madrid, a officiellement été prêté au Racing Santander jusqu'en fin de saison.",
@@ -450,7 +515,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -685,7 +750,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -781,7 +846,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -974,38 +1039,38 @@
     "quality_score": 90
   },
   {
-    "slug": "21f6779f33ff76da",
-    "title": "L’OL a coché le nom de Ludovic Ajorque !",
-    "summary": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
-    "summary_short": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
-    "content": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
+    "slug": "6206ba803708feb3",
+    "title": "Mercato PSG : Le PSG va passer à l'attaque dès l'ouverture du mercato pour Kenan Yildiz !",
+    "summary": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
+    "summary_short": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
+    "content": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
     "paragraphs": [
-      "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)"
+      "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin."
     ],
     "key_points": [
-      "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)"
+      "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin."
     ],
-    "telegram_summary": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
-    "link": "https://www.footmercato.net/a6509654740928189086-lol-a-coche-le-nom-de-ludovic-ajorque",
-    "source_url": "https://www.footmercato.net/a6509654740928189086-lol-a-coche-le-nom-de-ludovic-ajorque",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21f6779f33ff76da",
-    "published": "2026-12-29T17:00:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ludovic-ajorque-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ludovic-ajorque-2526.jpg",
+    "telegram_summary": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-va-passer-a-l-attaque-des-l-ouverture-du-mercato-pour-kenan-yildiz-550466.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-va-passer-a-l-attaque-des-l-ouverture-du-mercato-pour-kenan-yildiz-550466.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6206ba803708feb3",
+    "published": "2026-12-29T17:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "Foot Mercato"
+      "MadeInFoot"
     ],
-    "quality_score": 92
+    "quality_score": 88
   },
   {
     "slug": "066479cf04cfcb31",
@@ -1023,7 +1088,7 @@
     "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=066479cf04cfcb31",
-    "published": "2026-12-29T16:42:39+00:00",
+    "published": "2026-12-29T17:20:53+00:00",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg",
     "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg",
     "image_origin": "source",
@@ -1059,13 +1124,79 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "a215a35b4675d062",
+    "title": "Le PSG compte activer la piste Kenan Yildiz, la Juventus réclame 100 millions d’euros pour le jeune turc",
+    "summary": "100 millions ? OK(enan).",
+    "summary_short": "100 millions ? OK(enan).",
+    "content": "100 millions ? OK(enan).",
+    "paragraphs": [
+      "100 millions ? OK(enan)."
+    ],
+    "key_points": [],
+    "telegram_summary": "100 millions ? OK(enan).",
+    "link": "https://www.sofoot.com/breves/le-psg-compte-activer-la-piste-kenan-yildiz-la-juventus-reclame-100-millions-deuros-pour-le-jeune-turc",
+    "source_url": "https://www.sofoot.com/breves/le-psg-compte-activer-la-piste-kenan-yildiz-la-juventus-reclame-100-millions-deuros-pour-le-jeune-turc",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a215a35b4675d062",
+    "published": "2026-12-29T17:01:08+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29181319/ICONSPORT_362537_0009-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29181319/ICONSPORT_362537_0009-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "21f6779f33ff76da",
+    "title": "L’OL a coché le nom de Ludovic Ajorque !",
+    "summary": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
+    "summary_short": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
+    "content": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
+    "paragraphs": [
+      "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)"
+    ],
+    "key_points": [
+      "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)"
+    ],
+    "telegram_summary": "En fin de contrat avec Brest, Ludovic Ajorque est dans le viseur de l’OL, mais la concurrence s’annonce déjà très importante.L’Olympique Lyonnais ne veut pas voir son effectif s’affaiblir au mercato (…)",
+    "link": "https://www.footmercato.net/a6509654740928189086-lol-a-coche-le-nom-de-ludovic-ajorque",
+    "source_url": "https://www.footmercato.net/a6509654740928189086-lol-a-coche-le-nom-de-ludovic-ajorque",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21f6779f33ff76da",
+    "published": "2026-12-29T17:00:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ludovic-ajorque-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ludovic-ajorque-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "73eaa4856a068e55",
@@ -1123,7 +1254,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1360,7 +1491,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1527,7 +1658,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1658,7 +1789,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1717,7 +1848,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1775,7 +1906,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2154,7 +2285,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
+      "checked_at": "2026-12-29T17:40:50.760415+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2196,105 +2327,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "208c4f7dd2215b35",
-    "title": "Le Real Madrid veut mettre la main sur un jeune attaquant uruguayen",
-    "summary": "D’après les dernières informations de Radio Marca, le Real Madrid s’intéresse de près à Gonzalo Petit, l’attaquant du Real Betis actuellement prêté à Cadix. Le club merengue étudierait la possibilité (…)",
-    "summary_short": "D’après les dernières informations de Radio Marca, le Real Madrid s’intéresse de près à Gonzalo Petit, l’attaquant du Real Betis actuellement prêté à Cadix. Le club merengue étudierait la possibilité (…)",
-    "content": "D’après les dernières informations de Radio Marca, le Real Madrid s’intéresse de près à Gonzalo Petit, l’attaquant du Real Betis actuellement prêté à Cadix. Le club merengue étudierait la possibilité (…)",
-    "paragraphs": [
-      "D’après les dernières informations de Radio Marca, le Real Madrid s’intéresse de près à Gonzalo Petit, l’attaquant du Real Betis actuellement prêté à Cadix. Le club merengue étudierait la possibilité (…)"
-    ],
-    "key_points": [
-      "D’après les dernières informations de Radio Marca, le Real Madrid s’intéresse de près à Gonzalo Petit, l’attaquant du Real Betis actuellement prêté à Cadix.",
-      "Le club merengue étudierait la possibilité (…)"
-    ],
-    "telegram_summary": "D’après les dernières informations de Radio Marca, le Real Madrid s’intéresse de près à Gonzalo Petit, l’attaquant du Real Betis actuellement prêté à Cadix. Le club merengue étudierait la possibilité (…)",
-    "link": "https://www.footmercato.net/a3648638498285196995-le-real-madrid-veut-mettre-la-main-sur-un-jeune-attaquant-uruguayen",
-    "source_url": "https://www.footmercato.net/a3648638498285196995-le-real-madrid-veut-mettre-la-main-sur-un-jeune-attaquant-uruguayen",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=208c4f7dd2215b35",
-    "published": "2026-12-29T13:01:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florentino-perez-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florentino-perez-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.2,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "6b215246d311092a",
-    "title": "Mercato : Lens fixe un prix pour Ganiou",
-    "summary": "Suivi par l'AC Milan et plusieurs clubs européens, Ismaëlo Ganiou risque d'être une cible lors des deux prochains mercatos. ...",
-    "summary_short": "Suivi par l'AC Milan et plusieurs clubs européens, Ismaëlo Ganiou risque d'être une cible lors des deux prochains mercatos. ...",
-    "content": "Suivi par l'AC Milan et plusieurs clubs européens, Ismaëlo Ganiou risque d'être une cible lors des deux prochains mercatos. ...",
-    "paragraphs": [
-      "Suivi par l'AC Milan et plusieurs clubs européens, Ismaëlo Ganiou risque d'être une cible lors des deux prochains mercatos. ..."
-    ],
-    "key_points": [
-      "Suivi par l'AC Milan et plusieurs clubs européens, Ismaëlo Ganiou risque d'être une cible lors des deux prochains mercatos. ..."
-    ],
-    "telegram_summary": "Suivi par l'AC Milan et plusieurs clubs européens, Ismaëlo Ganiou risque d'être une cible lors des deux prochains mercatos. ...",
-    "link": "https://m.maxifoot.fr/football/article-67005.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67005.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b215246d311092a",
-    "published": "2026-12-29T12:55:36+00:00",
-    "image": "https://photo.maxifoot.fr/ganiou-lens-21.jpg",
-    "source_image": "https://photo.maxifoot.fr/ganiou-lens-21.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "e45eef3ee777b900",
@@ -2466,99 +2498,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "43f577cc2aae911d",
-    "title": "OM : le CV totalement insolite d'un ancien de l'ASSE, actuellement au club",
-    "summary": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
-    "summary_short": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
-    "content": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
-    "paragraphs": [
-      "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué."
-    ],
-    "key_points": [
-      "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV.",
-      "En interne, son investissement est loué."
-    ],
-    "telegram_summary": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-cv-totalement-insolite-dun-ancien-de-lasse-actuellement-au-club-1017898",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-cv-totalement-insolite-dun-ancien-de-lasse-actuellement-au-club-1017898",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43f577cc2aae911d",
-    "published": "2026-12-29T12:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017898/413254/1200-L-om-le-cv-totalement-insolite-d-un-ancien-de-l-asse-actuellement-au-club.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017898/413254/1200-L-om-le-cv-totalement-insolite-d-un-ancien-de-l-asse-actuellement-au-club.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1c3d749e3343ff50",
-    "title": "Premier League : Wesley Fofana coupable d’avoir été trop franc pour Chelsea et le foot",
-    "summary": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
-    "summary_short": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
-    "content": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
-    "paragraphs": [
-      "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre."
-    ],
-    "key_points": [
-      "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre."
-    ],
-    "telegram_summary": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
-    "link": "https://www.sofoot.com/articles/premier-league-wesley-fofana-coupable-davoir-ete-trop-franc-pour-chelsea-et-le-foot",
-    "source_url": "https://www.sofoot.com/articles/premier-league-wesley-fofana-coupable-davoir-ete-trop-franc-pour-chelsea-et-le-foot",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c3d749e3343ff50",
-    "published": "2026-12-29T11:45:36+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29121310/15664905.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29121310/15664905.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50895292",
-      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
-      "published": "2026-12-27T23:36:19Z",
-      "score": 0.214,
-      "matched_terms": [
-        "chelsea",
-        "league",
-        "premier"
-      ],
-      "topics": [],
-      "teams": [
-        "Chelsea",
-        "Coventry City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T17:10:53.533265+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
