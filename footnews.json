@@ -121,8 +121,8 @@
     "published": "2026-12-28T20:56:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -155,8 +155,8 @@
     "published": "2026-12-28T20:25:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -364,8 +364,8 @@
     "published": "2026-12-28T18:59:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2020/une/l1-20200928184635-5229.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2020/une/l1-20200928184635-5229.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -432,8 +432,8 @@
     "published": "2026-12-28T16:59:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162823-2116.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162823-2116.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -539,7 +539,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -566,8 +566,8 @@
     "published": "2026-12-28T16:00:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -704,7 +704,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -800,7 +800,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1153,13 +1153,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "e410392af9cf6de7",
+    "title": "Mercato Lens : Florian Thauvin a repoussé un premier courtisan !",
+    "summary": "Florian Thauvin, l'ailier et capitaine du RC Lens, aurait repoussé les avances du Besiktas JK.",
+    "summary_short": "Florian Thauvin, l'ailier et capitaine du RC Lens, aurait repoussé les avances du Besiktas JK.",
+    "content": "Florian Thauvin, l'ailier et capitaine du RC Lens, aurait repoussé les avances du Besiktas JK.",
+    "paragraphs": [
+      "Florian Thauvin, l'ailier et capitaine du RC Lens, aurait repoussé les avances du Besiktas JK."
+    ],
+    "key_points": [
+      "Florian Thauvin, l'ailier et capitaine du RC Lens, aurait repoussé les avances du Besiktas JK."
+    ],
+    "telegram_summary": "Florian Thauvin, l'ailier et capitaine du RC Lens, aurait repoussé les avances du Besiktas JK.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-florian-thauvin-a-repousse-un-premier-courtisan-550411.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-florian-thauvin-a-repousse-un-premier-courtisan-550411.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e410392af9cf6de7",
+    "published": "2026-12-28T22:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "b8c4c661418aa37d",
@@ -1228,6 +1262,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "be42d2056f131a42",
+    "title": "Mercato Reims : Le Stade de Reims tente le coup pour une pépite d'Arsenal !",
+    "summary": "Le Stade de Reims tenterait de s'offrir les services de Ife Ibrahim, jeune milieu de terrain défensif d'Arsenal.",
+    "summary_short": "Le Stade de Reims tenterait de s'offrir les services de Ife Ibrahim, jeune milieu de terrain défensif d'Arsenal.",
+    "content": "Le Stade de Reims tenterait de s'offrir les services de Ife Ibrahim, jeune milieu de terrain défensif d'Arsenal.",
+    "paragraphs": [
+      "Le Stade de Reims tenterait de s'offrir les services de Ife Ibrahim, jeune milieu de terrain défensif d'Arsenal."
+    ],
+    "key_points": [
+      "Le Stade de Reims tenterait de s'offrir les services de Ife Ibrahim, jeune milieu de terrain défensif d'Arsenal."
+    ],
+    "telegram_summary": "Le Stade de Reims tenterait de s'offrir les services de Ife Ibrahim, jeune milieu de terrain défensif d'Arsenal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-reims-le-stade-de-reims-tente-le-coup-pour-une-pepite-d-arsenal-550410.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-reims-le-stade-de-reims-tente-le-coup-pour-une-pepite-d-arsenal-550410.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be42d2056f131a42",
+    "published": "2026-12-28T21:39:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220630115907-3683.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220630115907-3683.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "becfef3bf2642a73",
@@ -1299,6 +1367,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "54617636cfb6ad39",
+    "title": "Mercato Strasbourg : Une recrue estivale serait déjà toute proche de quitter le RCSA !",
+    "summary": "Mateo Del Blanco pourrait déjà quitter le RC Strasbourg Alsace.",
+    "summary_short": "Mateo Del Blanco pourrait déjà quitter le RC Strasbourg Alsace.",
+    "content": "Mateo Del Blanco pourrait déjà quitter le RC Strasbourg Alsace.",
+    "paragraphs": [
+      "Mateo Del Blanco pourrait déjà quitter le RC Strasbourg Alsace."
+    ],
+    "key_points": [
+      "Mateo Del Blanco pourrait déjà quitter le RC Strasbourg Alsace."
+    ],
+    "telegram_summary": "Mateo Del Blanco pourrait déjà quitter le RC Strasbourg Alsace.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-une-recrue-estivale-serait-deja-toute-proche-de-quitter-le-rcsa-550409.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-une-recrue-estivale-serait-deja-toute-proche-de-quitter-le-rcsa-550409.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54617636cfb6ad39",
+    "published": "2026-12-28T21:24:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085126-9087.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085126-9087.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "9c92703130591c5d",
@@ -1543,6 +1645,40 @@
     "quality_score": 80
   },
   {
+    "slug": "0cf12a6b6aa8c7c6",
+    "title": "OM : Une bonne nouvelle se dessine pour Bruno Genesio et l'OM pour la reprise de l'entraînement !",
+    "summary": "Après huit jours de vacances, les joueurs de l'OM vont faire leur retour sur les terrains ce mardi 29 décembre.",
+    "summary_short": "Après huit jours de vacances, les joueurs de l'OM vont faire leur retour sur les terrains ce mardi 29 décembre.",
+    "content": "Après huit jours de vacances, les joueurs de l'OM vont faire leur retour sur les terrains ce mardi 29 décembre.",
+    "paragraphs": [
+      "Après huit jours de vacances, les joueurs de l'OM vont faire leur retour sur les terrains ce mardi 29 décembre."
+    ],
+    "key_points": [
+      "Après huit jours de vacances, les joueurs de l'OM vont faire leur retour sur les terrains ce mardi 29 décembre."
+    ],
+    "telegram_summary": "Après huit jours de vacances, les joueurs de l'OM vont faire leur retour sur les terrains ce mardi 29 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-une-bonne-nouvelle-se-dessine-pour-bruno-genesio-et-l-om-pour-la-reprise-de-l-entrainement-550406.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-une-bonne-nouvelle-se-dessine-pour-bruno-genesio-et-l-om-pour-la-reprise-de-l-entrainement-550406.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0cf12a6b6aa8c7c6",
+    "published": "2026-12-28T19:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816093630-6980.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816093630-6980.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "def0dc255d5b8f53",
     "title": "Kylian Mbappé dévoile le talent qu’il aimerait piquer à Cristiano Ronaldo",
     "summary": "La cérémonie des Globe Soccer Awards a été le théâtre d’une brève conversation entre deux champions, Cristiano Ronaldo et Kylian Mbappé. À cette occasion, il a été demandé aux deux joueurs de citer le (…)",
@@ -1576,6 +1712,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "ff6d300242249381",
+    "title": "Mercato Strasbourg : Le RC Strasbourg pourrait profiter de ses liens avec Chelsea pour s'offrir un très gros coup !",
+    "summary": "Geovany Quenda, l'ailier de Chelsea, pourrait terminer la saison 2026-2027 sous les couleurs du Racing Club de Strasbourg Alsace.",
+    "summary_short": "Geovany Quenda, l'ailier de Chelsea, pourrait terminer la saison 2026-2027 sous les couleurs du Racing Club de Strasbourg Alsace.",
+    "content": "Geovany Quenda, l'ailier de Chelsea, pourrait terminer la saison 2026-2027 sous les couleurs du Racing Club de Strasbourg Alsace.",
+    "paragraphs": [
+      "Geovany Quenda, l'ailier de Chelsea, pourrait terminer la saison 2026-2027 sous les couleurs du Racing Club de Strasbourg Alsace."
+    ],
+    "key_points": [
+      "Geovany Quenda, l'ailier de Chelsea, pourrait terminer la saison 2026-2027 sous les couleurs du Racing Club de Strasbourg Alsace."
+    ],
+    "telegram_summary": "Geovany Quenda, l'ailier de Chelsea, pourrait terminer la saison 2026-2027 sous les couleurs du Racing Club de Strasbourg Alsace.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-le-rc-strasbourg-pourrait-profiter-de-ses-liens-avec-chelsea-pour-s-offrir-un-tres-gros-coup-550405.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-le-rc-strasbourg-pourrait-profiter-de-ses-liens-avec-chelsea-pour-s-offrir-un-tres-gros-coup-550405.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff6d300242249381",
+    "published": "2026-12-28T19:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2025/une/-20250319235104-8607.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2025/une/-20250319235104-8607.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "c56f5a0545b0501a",
@@ -1750,6 +1920,69 @@
     "quality_score": 92
   },
   {
+    "slug": "1861db65f87c2f68",
+    "title": "Real Madrid : Kylian Mbappé fait coup double aux Globe Soccer Awards !",
+    "summary": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "summary_short": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "content": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "paragraphs": [
+      "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards."
+    ],
+    "key_points": [
+      "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards."
+    ],
+    "telegram_summary": "Kylian Mbappé, l'attaquant du Real Madrid et de l'équipe de France, a été élu meilleur attaquant et meilleur joueur de l'année aux Globe Soccer Awards.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-fait-coup-double-aux-globe-soccer-awards-550400.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-fait-coup-double-aux-globe-soccer-awards-550400.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1861db65f87c2f68",
+    "published": "2026-12-28T18:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260705004206-4390.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260705004206-4390.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50796709",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "published": "2026-12-16T22:39:14Z",
+      "score": 0.333,
+      "matched_terms": [
+        "kylian",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "fc604aa88e3b63cd",
     "title": "« Arrêtez les guerres ! »… Cristiano Ronaldo lance un message aux dirigeants du monde !",
     "summary": "Lors des Globe Soccer Awards à Dubaï, Cristiano Ronaldo a lancé un appel à la paix à destination des dirigeants du monde entier.",
@@ -1782,6 +2015,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "3fc6f47c6cea764a",
+    "title": "Mercato OM : L'OM se prépare à être attaqué par la Premier League pour Nayef Aguerd !",
+    "summary": "Nayef Aguerd, le défenseur central de l'OM, aurait la cote outre-Manche, en Premier League.",
+    "summary_short": "Nayef Aguerd, le défenseur central de l'OM, aurait la cote outre-Manche, en Premier League.",
+    "content": "Nayef Aguerd, le défenseur central de l'OM, aurait la cote outre-Manche, en Premier League.",
+    "paragraphs": [
+      "Nayef Aguerd, le défenseur central de l'OM, aurait la cote outre-Manche, en Premier League."
+    ],
+    "key_points": [
+      "Nayef Aguerd, le défenseur central de l'OM, aurait la cote outre-Manche, en Premier League."
+    ],
+    "telegram_summary": "Nayef Aguerd, le défenseur central de l'OM, aurait la cote outre-Manche, en Premier League.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-om-se-prepare-a-etre-attaque-par-la-premier-league-pour-nayef-aguerd-550397.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-om-se-prepare-a-etre-attaque-par-la-premier-league-pour-nayef-aguerd-550397.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3fc6f47c6cea764a",
+    "published": "2026-12-28T18:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212205024-9901.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212205024-9901.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "dd54bd9e2d60b48f",
@@ -1873,13 +2140,47 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "975b72817b012954",
+    "title": "PSG : Le PSG fait le plein de trophées aux Globe Soccer Awards !",
+    "summary": "Le PSG a remporté cinq trophées aux Globe Soccer Awards.",
+    "summary_short": "Le PSG a remporté cinq trophées aux Globe Soccer Awards.",
+    "content": "Le PSG a remporté cinq trophées aux Globe Soccer Awards.",
+    "paragraphs": [
+      "Le PSG a remporté cinq trophées aux Globe Soccer Awards."
+    ],
+    "key_points": [
+      "Le PSG a remporté cinq trophées aux Globe Soccer Awards."
+    ],
+    "telegram_summary": "Le PSG a remporté cinq trophées aux Globe Soccer Awards.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-psg-fait-le-plein-de-trophees-aux-globe-soccer-awards-550393.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-psg-fait-le-plein-de-trophees-aux-globe-soccer-awards-550393.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=975b72817b012954",
+    "published": "2026-12-28T17:36:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261216175115-9875.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261216175115-9875.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "ab105874214b7943",
@@ -1972,7 +2273,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
+      "checked_at": "2026-12-29T00:10:50.647627+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2008,343 +2309,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "f54068725bcb69e3",
-    "title": "Manchester United : la fin d'une série noire qui en dit long sur la saison chaotique des Red Devils",
-    "summary": "Victorieux de Nottingham Forest (2-0) dimanche, Manchester United est sorti de la zone rouge de Premier League. Les Red Devils en ont profité pour mettre fin à une série embarrassante : ils étaient le dernier des 92 clubs professionnels anglais à ne pas avoir gardé leurs cages inviolées en championnat cette saison.",
-    "summary_short": "Victorieux de Nottingham Forest (2-0) dimanche, Manchester United est sorti de la zone rouge de Premier League. Les Red Devils en ont profité pour mettre fin à une série embarrassante : ils étaient le dernier des 92 clubs professionnels anglais à ne pas avoir gardé leurs cages inviolées en championnat cette saison.",
-    "content": "Victorieux de Nottingham Forest (2-0) dimanche, Manchester United est sorti de la zone rouge de Premier League. Les Red Devils en ont profité pour mettre fin à une série embarrassante : ils étaient le dernier des 92 clubs professionnels anglais à ne pas avoir gardé leurs cages inviolées en championnat cette saison.",
-    "paragraphs": [
-      "Victorieux de Nottingham Forest (2-0) dimanche, Manchester United est sorti de la zone rouge de Premier League. Les Red Devils en ont profité pour mettre fin à une série embarrassante : ils étaient le dernier des 92 clubs professionnels anglais à ne pas avoir gardé leurs cages inviolées en championnat cette saison."
-    ],
-    "key_points": [
-      "Victorieux de Nottingham Forest (2-0) dimanche, Manchester United est sorti de la zone rouge de Premier League.",
-      "Les Red Devils en ont profité pour mettre fin à une série embarrassante : ils étaient le dernier des 92 clubs professionnels anglais à ne pas avoir gardé leurs cages inviolées en championnat cette saison."
-    ],
-    "telegram_summary": "Victorieux de Nottingham Forest (2-0) dimanche, Manchester United est sorti de la zone rouge de Premier League. Les Red Devils en ont profité pour mettre fin à une série embarrassante : ils étaient le dernier des 92 clubs professionnels anglais à ne pas avoir gardé leurs cages inviolées en championnat cette saison.",
-    "link": "https://www.onzemondial.com/ligue-1/manchester-united-la-fin-dune-serie-noire-qui-en-dit-long-sur-la-saison-chaotique-des-red-devils-1017791",
-    "source_url": "https://www.onzemondial.com/ligue-1/manchester-united-la-fin-dune-serie-noire-qui-en-dit-long-sur-la-saison-chaotique-des-red-devils-1017791",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f54068725bcb69e3",
-    "published": "2026-12-28T17:04:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017791/413226/1200-L-manchester-united-la-fin-d-une-srie-noire-qui-en-dit-long-sur-la-saison-chaotique-des-red-devils.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017791/413226/1200-L-manchester-united-la-fin-d-une-srie-noire-qui-en-dit-long-sur-la-saison-chaotique-des-red-devils.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "20b7ca70855f935d",
-    "title": "Real Madrid : « C'est incroyable »… Mbappé raconte son histoire avec Cristiano Ronaldo",
-    "summary": "Lors des Globe Soccer Awards, Kylian Mbappé a retrouvé Cristiano Ronaldo, son idole d'enfance, dans un échange rempli d'émotion et ponctué de beaux compliments du Portugais.",
-    "summary_short": "Lors des Globe Soccer Awards, Kylian Mbappé a retrouvé Cristiano Ronaldo, son idole d'enfance, dans un échange rempli d'émotion et ponctué de beaux compliments du Portugais.",
-    "content": "Lors des Globe Soccer Awards, Kylian Mbappé a retrouvé Cristiano Ronaldo, son idole d'enfance, dans un échange rempli d'émotion et ponctué de beaux compliments du Portugais.",
-    "paragraphs": [
-      "Lors des Globe Soccer Awards, Kylian Mbappé a retrouvé Cristiano Ronaldo, son idole d'enfance, dans un échange rempli d'émotion et ponctué de beaux compliments du Portugais."
-    ],
-    "key_points": [
-      "Lors des Globe Soccer Awards, Kylian Mbappé a retrouvé Cristiano Ronaldo, son idole d'enfance, dans un échange rempli d'émotion et ponctué de beaux compliments du Portugais."
-    ],
-    "telegram_summary": "Lors des Globe Soccer Awards, Kylian Mbappé a retrouvé Cristiano Ronaldo, son idole d'enfance, dans un échange rempli d'émotion et ponctué de beaux compliments du Portugais.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-cest-incroyable-mbappe-raconte-son-histoire-avec-cristiano-ronaldo-1017829",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-cest-incroyable-mbappe-raconte-son-histoire-avec-cristiano-ronaldo-1017829",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=20b7ca70855f935d",
-    "published": "2026-12-28T16:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017829/413236/1200-L-real-madrid-c-est-incroyable-mbapp-raconte-son-histoire-avec-cristiano-ronaldo.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017829/413236/1200-L-real-madrid-c-est-incroyable-mbapp-raconte-son-histoire-avec-cristiano-ronaldo.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50075485",
-      "url": "https://www.espn.com/soccer/story/_/id/50075485/cristiano-ronaldo-long-history-rows-portugal-manchester-united-real-madrid-juventus-coaches",
-      "published": "2026-11-05T16:21:16Z",
-      "score": 0.286,
-      "matched_terms": [
-        "cristiano",
-        "madrid",
-        "real",
-        "ronaldo"
-      ],
-      "topics": [
-        "blog - the toe poke"
-      ],
-      "teams": [
-        "Al Nassr",
-        "Juventus",
-        "Manchester United",
-        "Portugal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Cristiano Ronaldo"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Italian Serie A",
-        "Saudi Pro League",
-        "Soccer",
-        "Spanish LALIGA",
-        "UEFA Nations League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2ea1c2934a702107",
-    "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-    "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-    "summary_short": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-    "content": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-    "paragraphs": [
-      "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
-    ],
-    "key_points": [
-      "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
-    ],
-    "telegram_summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ea1c2934a702107",
-    "published": "2026-12-28T16:21:26+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "18ce7df076182785",
-    "title": "Sunderland great Kerr dies aged 79",
-    "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
-    "summary_short": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
-    "content": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
-    "paragraphs": [
-      "Former Sunderland captain Bobby Kerr dies at the age of 79."
-    ],
-    "key_points": [
-      "Former Sunderland captain Bobby Kerr dies at the age of 79."
-    ],
-    "telegram_summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=18ce7df076182785",
-    "published": "2026-12-28T15:41:22+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50901393",
-      "url": "https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79",
-      "published": "2026-12-28T16:23:00Z",
-      "score": 0.444,
-      "matched_terms": [
-        "aged",
-        "dies",
-        "kerr",
-        "sunderland"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Sunderland"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-28T23:40:35.088114+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "77a0cae7599e2d41",
-    "title": "Mercato : un ancien de l'OM bientôt au Paris FC, Liam Rosenior est fan",
-    "summary": "Luis Henrique est dans le viseur du Paris FC pour le mercato hivernal.",
-    "summary_short": "Luis Henrique est dans le viseur du Paris FC pour le mercato hivernal.",
-    "content": "Luis Henrique est dans le viseur du Paris FC pour le mercato hivernal.",
-    "paragraphs": [
-      "Luis Henrique est dans le viseur du Paris FC pour le mercato hivernal."
-    ],
-    "key_points": [
-      "Luis Henrique est dans le viseur du Paris FC pour le mercato hivernal."
-    ],
-    "telegram_summary": "Luis Henrique est dans le viseur du Paris FC pour le mercato hivernal.",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-un-ancien-de-lom-bientot-au-paris-fc-liam-rosenior-est-fan-1017806",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-un-ancien-de-lom-bientot-au-paris-fc-liam-rosenior-est-fan-1017806",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77a0cae7599e2d41",
-    "published": "2026-12-28T15:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017806/413230/1200-L-mercato-un-ancien-de-l-om-bientt-au-paris-fc-liam-rosenior-est-fan.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017806/413230/1200-L-mercato-un-ancien-de-l-om-bientt-au-paris-fc-liam-rosenior-est-fan.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5197ca788288d8fe",
-    "title": "Hibs hit with double stand closure over pyrotechnics displays",
-    "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-    "summary_short": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-    "content": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-    "paragraphs": [
-      "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters."
-    ],
-    "key_points": [
-      "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters."
-    ],
-    "telegram_summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5197ca788288d8fe",
-    "published": "2026-12-28T15:30:19+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "8dc8216a58407429",
-    "title": "Bristol City given permission to hold talks with Ramsey",
-    "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-    "summary_short": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-    "content": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-    "paragraphs": [
-      "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager."
-    ],
-    "key_points": [
-      "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager."
-    ],
-    "telegram_summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8dc8216a58407429",
-    "published": "2026-12-28T13:18:45+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "1798a921785ccb78",
-    "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-    "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-    "summary_short": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-    "content": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-    "paragraphs": [
-      "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season."
-    ],
-    "key_points": [
-      "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season."
-    ],
-    "telegram_summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1798a921785ccb78",
-    "published": "2026-12-28T12:02:20+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
