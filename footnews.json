@@ -1,5 +1,74 @@
 [
   {
+    "slug": "c3cda5273f1b785d",
+    "title": "Marmoush scores but Tottenham held at home by Brighton",
+    "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+    "summary_short": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+    "content": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+    "paragraphs": [
+      "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League."
+    ],
+    "key_points": [
+      "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League."
+    ],
+    "telegram_summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3cda5273f1b785d",
+    "published": "2026-12-29T22:29:05+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "eacd8c3a11afa217",
+    "title": "Fulham a identifié un successeur à Alvaro Arbeloa",
+    "summary": "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes. Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat. L’ancien coach éphémère du (…)",
+    "summary_short": "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes. Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat. L’ancien coach éphémère du (…)",
+    "content": "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes. Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat. L’ancien coach éphémère du (…)",
+    "paragraphs": [
+      "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes. Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat. L’ancien coach éphémère du (…)"
+    ],
+    "key_points": [
+      "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes.",
+      "Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat."
+    ],
+    "telegram_summary": "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes. Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat. L’ancien coach éphémère du (…)",
+    "link": "https://www.footmercato.net/a5817610925091189928-fulham-a-identifie-un-successeur-a-alvaro-arbeloa",
+    "source_url": "https://www.footmercato.net/a5817610925091189928-fulham-a-identifie-un-successeur-a-alvaro-arbeloa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eacd8c3a11afa217",
+    "published": "2026-12-29T22:24:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arbeloa-6aa67a77c23b8.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arbeloa-6aa67a77c23b8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "39f74a4f9b77e229",
     "title": "Premier League : un tout petit Manchester City déçoit à Everton",
     "summary": "Avec un Cherki très décevant, et un Rulli préféré à Donnarumma et convaincant, Manchester City a obtenu un pénible match nul sur la pelouse d’Everton (0-0). Les hommes d’Enzo Maresca sont passés à (…)",
@@ -33,7 +102,7 @@
       "source": "ESPN News API",
       "article_id": "50911531",
       "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "published": "2026-12-29T21:58:27Z",
+      "published": "2026-12-29T22:29:00Z",
       "score": 0.333,
       "matched_terms": [
         "city",
@@ -50,7 +119,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -372,41 +441,6 @@
     "quality_score": 78
   },
   {
-    "slug": "6ec6c4ea058fa1ee",
-    "title": "C’est très chaud entre le Paris FC et Kevin De Bryune !",
-    "summary": "Le Paris FC est très chaud sur le dossier Kevin De Bruyne. Le milieu belge est séduit par la perspective de rejoindre la capitale française et serait ouvert à une arrivée. Tout va désormais se jouer (…)",
-    "summary_short": "Le Paris FC est très chaud sur le dossier Kevin De Bruyne. Le milieu belge est séduit par la perspective de rejoindre la capitale française et serait ouvert à une arrivée. Tout va désormais se jouer (…)",
-    "content": "Le Paris FC est très chaud sur le dossier Kevin De Bruyne. Le milieu belge est séduit par la perspective de rejoindre la capitale française et serait ouvert à une arrivée. Tout va désormais se jouer (…)",
-    "paragraphs": [
-      "Le Paris FC est très chaud sur le dossier Kevin De Bruyne. Le milieu belge est séduit par la perspective de rejoindre la capitale française et serait ouvert à une arrivée. Tout va désormais se jouer (…)"
-    ],
-    "key_points": [
-      "Le Paris FC est très chaud sur le dossier Kevin De Bruyne.",
-      "Le milieu belge est séduit par la perspective de rejoindre la capitale française et serait ouvert à une arrivée."
-    ],
-    "telegram_summary": "Le Paris FC est très chaud sur le dossier Kevin De Bruyne. Le milieu belge est séduit par la perspective de rejoindre la capitale française et serait ouvert à une arrivée. Tout va désormais se jouer (…)",
-    "link": "https://www.footmercato.net/a3506748222385717921-cest-tres-chaud-entre-le-paris-fc-et-kevin-de-bryune",
-    "source_url": "https://www.footmercato.net/a3506748222385717921-cest-tres-chaud-entre-le-paris-fc-et-kevin-de-bryune",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ec6c4ea058fa1ee",
-    "published": "2026-12-29T18:00:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/de-br.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/de-br.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "8a0007427f6ddcbf",
     "title": "Mercato - Real Madrid : un club ne lâche rien pour Endrick",
     "summary": "L'AC Milan veut absolument Endrick et a déjà formulé plusieurs offres pour un transfert définitif. Mais José Mourinho refuse de laisser partir l'attaquant brésilien, alors que le joueur réclame plus de temps de jeu.",
@@ -459,7 +493,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -694,7 +728,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -790,7 +824,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -870,82 +904,225 @@
     "quality_score": 90
   },
   {
-    "slug": "e448643afc60b878",
-    "title": "Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
-    "summary": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
-    "summary_short": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
-    "content": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham. Tour d'horizon.",
+    "slug": "ee7024bd88365de2",
+    "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+    "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "summary_short": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "content": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
     "paragraphs": [
-      "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham. Tour d'horizon."
+      "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
     ],
     "key_points": [
-      "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour"
+      "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
     ],
-    "telegram_summary": "Le Boxing Day 2026 en Premier League a livré ses premiers verdicts ce samedi 26 décembre, avec une victoire de Manchester City, qui s'accroche au rythme de Brighton pour la place de dauphin, ainsi qu'un match nul décevant de Liverpool et une dégringolade pour Fulham.",
-    "link": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day",
-    "source_url": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e448643afc60b878",
-    "published": "2026-12-26T22:15:19+00:00",
-    "image": "https://s.rfi.fr/media/display/e886353e-0178-11f2-90aa-b345180e84f4/w:1024/p:16x9/AP26360643249611.jpg",
-    "source_image": "https://s.rfi.fr/media/display/e886353e-0178-11f2-90aa-b345180e84f4/w:1024/p:16x9/AP26360643249611.jpg",
+    "telegram_summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee7024bd88365de2",
+    "published": "2026-12-29T22:32:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "ad0194f50b713309",
+    "title": "Arsenal must use 'special talent' Dowman - Arteta",
+    "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+    "summary_short": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+    "content": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+    "paragraphs": [
+      "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League."
+    ],
+    "key_points": [
+      "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League."
+    ],
+    "telegram_summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ad0194f50b713309",
+    "published": "2026-12-29T22:31:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-26T12:12:29Z",
-      "score": 0.231,
+      "article_id": "50910249",
+      "url": "https://www.espn.com/soccer/story/_/id/50910249/mikel-arteta-max-dowman-arsenal",
+      "published": "2026-12-29T22:33:04Z",
+      "score": 0.3,
       "matched_terms": [
-        "boxing",
-        "league",
-        "premier"
+        "arsenal",
+        "arteta",
+        "dowman"
       ],
       "topics": [
         "news"
       ],
       "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland"
+        "Arsenal"
       ],
+      "athletes": [
+        "Max Dowman"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "9293bea72823236b",
+    "title": "Five star Leeds thrash Hull to move into top four",
+    "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+    "summary_short": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+    "content": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+    "paragraphs": [
+      "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four."
+    ],
+    "key_points": [
+      "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four."
+    ],
+    "telegram_summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9293bea72823236b",
+    "published": "2026-12-29T22:29:08+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "dd8ebc06e2b7f096",
+    "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+    "summary": "How Everton and Man City players rated following their Premier League match.",
+    "summary_short": "How Everton and Man City players rated following their Premier League match.",
+    "content": "How Everton and Man City players rated following their Premier League match.",
+    "paragraphs": [
+      "How Everton and Man City players rated following their Premier League match."
+    ],
+    "key_points": [
+      "How Everton and Man City players rated following their Premier League match."
+    ],
+    "telegram_summary": "How Everton and Man City players rated following their Premier League match.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd8ebc06e2b7f096",
+    "published": "2026-12-29T22:12:39+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1992/live/e7b82580-03d1-11f2-9789-d34d7df2383c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1992/live/e7b82580-03d1-11f2-9789-d34d7df2383c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "512cbcbe59e52a53",
+    "title": "Premier League – Manchester City concède le nul sur la pelouse d’Everton",
+    "summary": "Arsenal peut continuer à faire des matchs nuls en toute sérénité.",
+    "summary_short": "Arsenal peut continuer à faire des matchs nuls en toute sérénité.",
+    "content": "Arsenal peut continuer à faire des matchs nuls en toute sérénité.",
+    "paragraphs": [
+      "Arsenal peut continuer à faire des matchs nuls en toute sérénité."
+    ],
+    "key_points": [
+      "Arsenal peut continuer à faire des matchs nuls en toute sérénité."
+    ],
+    "telegram_summary": "Arsenal peut continuer à faire des matchs nuls en toute sérénité.",
+    "link": "https://www.sofoot.com/breves/premier-league-manchester-city-concede-le-nul-sur-la-pelouse-deverton",
+    "source_url": "https://www.sofoot.com/breves/premier-league-manchester-city-concede-le-nul-sur-la-pelouse-deverton",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=512cbcbe59e52a53",
+    "published": "2026-12-29T22:09:23+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29230214/15674942.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29230214/15674942.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50911531",
+      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
+      "published": "2026-12-29T22:29:00Z",
+      "score": 0.267,
+      "matched_terms": [
+        "city",
+        "league",
+        "manchester",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [],
       "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-28T09:42:28.074733+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
-      "RFI",
+      "So Foot",
       "ESPN"
     ],
-    "quality_score": 91
+    "quality_score": 86
   },
   {
     "slug": "17abff6a7964bd59",
@@ -1032,7 +1209,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1310,12 +1487,11 @@
       "source": "ESPN News API",
       "article_id": "50911824",
       "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "published": "2026-12-29T21:05:48Z",
-      "score": 0.444,
+      "published": "2026-12-29T22:15:47Z",
+      "score": 0.3,
       "matched_terms": [
         "city",
         "donnarumma",
-        "dropped",
         "everton"
       ],
       "topics": [
@@ -1334,7 +1510,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1465,7 +1641,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1543,74 +1719,6 @@
     "quality_score": 92
   },
   {
-    "slug": "ee7024bd88365de2",
-    "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-    "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-    "summary_short": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-    "content": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-    "paragraphs": [
-      "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
-    ],
-    "key_points": [
-      "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
-    ],
-    "telegram_summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee7024bd88365de2",
-    "published": "2026-12-29T19:21:32+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "17d48e66810c585b",
-    "title": "Oxford to appoint Appleton as interim head coach",
-    "summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "summary_short": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "content": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "paragraphs": [
-      "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report."
-    ],
-    "key_points": [
-      "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report."
-    ],
-    "telegram_summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17d48e66810c585b",
-    "published": "2026-12-29T19:18:47+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e0/live/f7cac1c0-03b9-11f2-94e4-85c06d6c7043.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e0/live/f7cac1c0-03b9-11f2-94e4-85c06d6c7043.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "680d4c6727f22d80",
     "title": "Manchester City : Maresca envoie Donnarumma sur le banc et relance Cherki contre Everton",
     "summary": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
@@ -1644,7 +1752,7 @@
       "source": "ESPN News API",
       "article_id": "50911531",
       "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "published": "2026-12-29T21:58:27Z",
+      "published": "2026-12-29T22:29:00Z",
       "score": 0.294,
       "matched_terms": [
         "city",
@@ -1661,7 +1769,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2000,7 +2108,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2041,66 +2149,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "066479cf04cfcb31",
-    "title": "Aluko likely to lead Ipswich in next two games",
-    "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "summary_short": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "content": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "paragraphs": [
-      "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil."
-    ],
-    "key_points": [
-      "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil."
-    ],
-    "telegram_summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=066479cf04cfcb31",
-    "published": "2026-12-29T17:20:53+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50898740",
-      "url": "https://www.espn.com/espn/story/_/id/50898740/nigeria-sone-aluko-taken-surprise-ipswich-top-job",
-      "published": "2026-12-28T08:04:17Z",
-      "score": 0.2,
-      "matched_terms": [
-        "aluko",
-        "ipswich"
-      ],
-      "topics": [],
-      "teams": [
-        "Ipswich Town",
-        "Nigeria"
-      ],
-      "athletes": [
-        "Sone Aluko"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "a215a35b4675d062",
@@ -2190,7 +2238,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2231,41 +2279,6 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "388fd44e8ba5f6f3",
-    "title": "Mercato - OL : déjà un premier gros coup réalisé au nez et à la barbe du PSG ?",
-    "summary": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
-    "summary_short": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
-    "content": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
-    "paragraphs": [
-      "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur."
-    ],
-    "key_points": [
-      "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts.",
-      "Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur."
-    ],
-    "telegram_summary": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
-    "link": "https://www.onzemondial.com/transferts/mercato-ol-deja-un-premier-gros-coup-realise-au-nez-et-a-la-barbe-du-psg-1017927",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-ol-deja-un-premier-gros-coup-realise-au-nez-et-a-la-barbe-du-psg-1017927",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=388fd44e8ba5f6f3",
-    "published": "2026-12-29T16:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017927/413262/1200-L-mercato-ol-dj-un-premier-gros-coup-ralis-au-nez-et-la-barbe-du-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017927/413262/1200-L-mercato-ol-dj-un-premier-gros-coup-ralis-au-nez-et-la-barbe-du-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "e33cb6518504d429",
@@ -2386,46 +2399,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T22:10:45.697809+00:00"
+      "checked_at": "2026-12-29T22:41:12.472233+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "4b16a4862631b48e",
-    "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-    "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-    "summary_short": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-    "content": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-    "paragraphs": [
-      "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition"
-    ],
-    "key_points": [
-      "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition"
-    ],
-    "telegram_summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b16a4862631b48e",
-    "published": "2026-12-29T14:00:33+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
