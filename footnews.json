@@ -87,8 +87,8 @@
     "published": "2026-12-29T10:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229113045-6049.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229113045-6049.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -228,7 +228,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -290,8 +290,8 @@
     "published": "2026-12-29T10:03:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/liga/2015/une/liga-20150604175514-1427.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2015/une/liga-20150604175514-1427.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -327,7 +327,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -426,7 +426,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -488,8 +488,8 @@
     "published": "2026-12-29T09:15:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229100125-6573.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229100125-6573.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -625,8 +625,8 @@
     "published": "2026-12-29T08:05:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105425-4652.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105425-4652.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -697,7 +697,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -867,7 +867,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -894,8 +894,8 @@
     "published": "2026-12-28T20:56:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -928,8 +928,8 @@
     "published": "2026-12-28T20:25:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -1101,7 +1101,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1197,7 +1197,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1423,6 +1423,227 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "43f577cc2aae911d",
+    "title": "OM : le CV totalement insolite d'un ancien de l'ASSE, actuellement au club",
+    "summary": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
+    "summary_short": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
+    "content": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
+    "paragraphs": [
+      "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué."
+    ],
+    "key_points": [
+      "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV.",
+      "En interne, son investissement est loué."
+    ],
+    "telegram_summary": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
+    "link": "https://www.onzemondial.com/ligue-1/om-le-cv-totalement-insolite-dun-ancien-de-lasse-actuellement-au-club-1017898",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-le-cv-totalement-insolite-dun-ancien-de-lasse-actuellement-au-club-1017898",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43f577cc2aae911d",
+    "published": "2026-12-29T12:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017898/413254/1200-L-om-le-cv-totalement-insolite-d-un-ancien-de-l-asse-actuellement-au-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017898/413254/1200-L-om-le-cv-totalement-insolite-d-un-ancien-de-l-asse-actuellement-au-club.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "81264623257cfbe2",
+    "title": "Paul Pogba recadre les légendes de Manchester United !",
+    "summary": "Alors que Manchester United traverse une crise sans précédent et pointe à la 17e place de Premier League, le club subit les critiques virulentes de ses anciennes gloires dans les médias.",
+    "summary_short": "Alors que Manchester United traverse une crise sans précédent et pointe à la 17e place de Premier League, le club subit les critiques virulentes de ses anciennes gloires dans les médias.",
+    "content": "Alors que Manchester United traverse une crise sans précédent et pointe à la 17e place de Premier League, le club subit les critiques virulentes de ses anciennes gloires dans les médias. Ce mardi, (…)",
+    "paragraphs": [
+      "Alors que Manchester United traverse une crise sans précédent et pointe à la 17e place de Premier League, le club subit les critiques virulentes de ses anciennes gloires dans les médias. Ce mardi, (…)"
+    ],
+    "key_points": [
+      "Alors que Manchester United traverse une crise sans précédent et pointe à la 17e place de Premier League, le club subit les critiques virulentes de ses anciennes gloires dans les médias."
+    ],
+    "telegram_summary": "Alors que Manchester United traverse une crise sans précédent et pointe à la 17e place de Premier League, le club subit les critiques virulentes de ses anciennes gloires dans les médias.",
+    "link": "https://www.footmercato.net/a7751622720613289364-paul-pogba-recadre-les-legendes-de-manchester-united",
+    "source_url": "https://www.footmercato.net/a7751622720613289364-paul-pogba-recadre-les-legendes-de-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=81264623257cfbe2",
+    "published": "2026-12-29T11:51:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pogba-6920834eeb0b2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pogba-6920834eeb0b2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50894003",
+      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
+      "published": "2026-12-27T20:51:44Z",
+      "score": 0.2,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United",
+        "Nottingham Forest"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "3d09511041847278",
+    "title": "Mercato : Lyon va verrouiller un talent ciblé par le PSG",
+    "summary": "Alors qu'il pouvait s'engager où il le souhaitait dès le 1er janvier, puisque son contrat aspirant arrivait à son terme, ...",
+    "summary_short": "Alors qu'il pouvait s'engager où il le souhaitait dès le 1er janvier, puisque son contrat aspirant arrivait à son terme, ...",
+    "content": "Alors qu'il pouvait s'engager où il le souhaitait dès le 1er janvier, puisque son contrat aspirant arrivait à son terme, ...",
+    "paragraphs": [
+      "Alors qu'il pouvait s'engager où il le souhaitait dès le 1er janvier, puisque son contrat aspirant arrivait à son terme, ..."
+    ],
+    "key_points": [
+      "Alors qu'il pouvait s'engager où il le souhaitait dès le 1er janvier, puisque son contrat aspirant arrivait à son terme, ..."
+    ],
+    "telegram_summary": "Alors qu'il pouvait s'engager où il le souhaitait dès le 1er janvier, puisque son contrat aspirant arrivait à son terme, ...",
+    "link": "https://m.maxifoot.fr/football/article-67004.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67004.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d09511041847278",
+    "published": "2026-12-29T11:49:52+00:00",
+    "image": "https://photo.maxifoot.fr/hamdani-lyon-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/hamdani-lyon-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "694e47002733856c",
+    "title": "Mercato : la belle affaire Ricardo Pereira à 0 €",
+    "summary": "Sans club depuis la fin de son aventure à Leicester l’été dernier, Ricardo Pereira espère retrouver les terrains dès ce mercato hivernal. Entretenu physiquement au FC Porto, l’ancien latéral de l’OGC (…)",
+    "summary_short": "Sans club depuis la fin de son aventure à Leicester l’été dernier, Ricardo Pereira espère retrouver les terrains dès ce mercato hivernal. Entretenu physiquement au FC Porto, l’ancien latéral de l’OGC (…)",
+    "content": "Sans club depuis la fin de son aventure à Leicester l’été dernier, Ricardo Pereira espère retrouver les terrains dès ce mercato hivernal. Entretenu physiquement au FC Porto, l’ancien latéral de l’OGC (…)",
+    "paragraphs": [
+      "Sans club depuis la fin de son aventure à Leicester l’été dernier, Ricardo Pereira espère retrouver les terrains dès ce mercato hivernal. Entretenu physiquement au FC Porto, l’ancien latéral de l’OGC (…)"
+    ],
+    "key_points": [
+      "Sans club depuis la fin de son aventure à Leicester l’été dernier, Ricardo Pereira espère retrouver les terrains dès ce mercato hivernal.",
+      "Entretenu physiquement au FC Porto, l’ancien latéral de l’OGC (…)"
+    ],
+    "telegram_summary": "Sans club depuis la fin de son aventure à Leicester l’été dernier, Ricardo Pereira espère retrouver les terrains dès ce mercato hivernal. Entretenu physiquement au FC Porto, l’ancien latéral de l’OGC (…)",
+    "link": "https://www.footmercato.net/a7442405118468610948-mercato-la-belle-affaire-ricardo-pereira-a-0-eur",
+    "source_url": "https://www.footmercato.net/a7442405118468610948-mercato-la-belle-affaire-ricardo-pereira-a-0-eur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=694e47002733856c",
+    "published": "2026-12-29T11:46:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour465828-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour465828-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1c3d749e3343ff50",
+    "title": "Premier League : Wesley Fofana coupable d’avoir été trop franc pour Chelsea et le foot",
+    "summary": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
+    "summary_short": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
+    "content": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
+    "paragraphs": [
+      "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre."
+    ],
+    "key_points": [
+      "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre."
+    ],
+    "telegram_summary": "À Chelsea et dans le foot, on n’aime pas trop les joueurs sans filtre.",
+    "link": "https://www.sofoot.com/articles/premier-league-wesley-fofana-coupable-davoir-ete-trop-franc-pour-chelsea-et-le-foot",
+    "source_url": "https://www.sofoot.com/articles/premier-league-wesley-fofana-coupable-davoir-ete-trop-franc-pour-chelsea-et-le-foot",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c3d749e3343ff50",
+    "published": "2026-12-29T11:45:36+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29121310/15664905.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29121310/15664905.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50895292",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "published": "2026-12-27T23:36:19Z",
+      "score": 0.214,
+      "matched_terms": [
+        "chelsea",
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Chelsea",
+        "Coventry City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "c3a1b9fe36ef19c2",
@@ -1735,7 +1956,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1847,40 +2068,6 @@
     "quality_score": 78
   },
   {
-    "slug": "b6d5ce41bd141a50",
-    "title": "Mercato OM : Un club de Ligue 1 a envoyé une offre de prêt pour Alexi Koum",
-    "summary": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
-    "summary_short": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
-    "content": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
-    "paragraphs": [
-      "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum."
-    ],
-    "key_points": [
-      "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum."
-    ],
-    "telegram_summary": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-club-de-ligue-1-a-envoye-une-offre-de-pret-pour-alexi-koum-550420.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-club-de-ligue-1-a-envoye-une-offre-de-pret-pour-alexi-koum-550420.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6d5ce41bd141a50",
-    "published": "2026-12-29T09:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221102824-8345.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221102824-8345.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "5028ff1920a3b847",
     "title": "Chelsea : c’est moins grave que prévu pour João Pedro",
     "summary": "Gros soulagement du côté de Chelsea. D’après The Sun, João Pedro a échappé à une blessure grave après être sorti en boitant dimanche lors de la victoire face à Coventry (3-1). Pour sa première (…)",
@@ -1932,7 +2119,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T11:46:05.551273+00:00"
+      "checked_at": "2026-12-29T12:10:51.470569+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2010,74 +2197,6 @@
     "quality_score": 80
   },
   {
-    "slug": "df952c7dc389eeee",
-    "title": "OL : Jour de reprise pour les joueurs de l'OL, un retour attendu à l'entraînement",
-    "summary": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
-    "summary_short": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
-    "content": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
-    "paragraphs": [
-      "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public."
-    ],
-    "key_points": [
-      "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public."
-    ],
-    "telegram_summary": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-jour-de-reprise-pour-les-joueurs-de-l-ol-un-retour-attendu-a-l-entrainement-550418.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-jour-de-reprise-pour-les-joueurs-de-l-ol-un-retour-attendu-a-l-entrainement-550418.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df952c7dc389eeee",
-    "published": "2026-12-29T08:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227160015-6133.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227160015-6133.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "56625371a7a7d34b",
-    "title": "Al Qadsiah : Julián Quiñones en deuil à la suite de la mort de son épouse",
-    "summary": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
-    "summary_short": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
-    "content": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
-    "paragraphs": [
-      "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela."
-    ],
-    "key_points": [
-      "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela."
-    ],
-    "telegram_summary": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-al-qadsiah-julian-quinones-en-deuil-a-la-suite-de-la-mort-de-son-epouse-550417.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-al-qadsiah-julian-quinones-en-deuil-a-la-suite-de-la-mort-de-son-epouse-550417.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56625371a7a7d34b",
-    "published": "2026-12-29T08:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260701055612-2040.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260701055612-2040.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "69674677378078c7",
     "title": "Mercato : un gros coup à 35M€ raté par le Barça ?",
     "summary": "Le FC Barcelone a raté un joli coup sur le marché des transferts il y a quatre ans de cela. En effet, il aurait pu acheter un joueur qui vaut 35 fois plus cher aujourd'hui.",
@@ -2111,40 +2230,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "fcdf5bf539e4e21a",
-    "title": "Mercato PSG : Amad Diallo veut venir à Paris, mais...",
-    "summary": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
-    "summary_short": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
-    "content": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
-    "paragraphs": [
-      "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française."
-    ],
-    "key_points": [
-      "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française."
-    ],
-    "telegram_summary": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-amad-diallo-veut-venir-a-paris-mais-550416.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-amad-diallo-veut-venir-a-paris-mais-550416.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fcdf5bf539e4e21a",
-    "published": "2026-12-29T08:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261229091629-4661.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261229091629-4661.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "b0cb11659cffecec",
@@ -2284,40 +2369,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "e7f6d9a9fe84ea9e",
-    "title": "Mercato PSG : Paris va envoyer une offre à 100 millions d'euros à la Juventus pour Kenan Yildiz",
-    "summary": "Selon la presse italienne, une première offre estimée à 100 millions d'euros serait préparée par le Paris Saint-Germain pour Kenan Yildiz.",
-    "summary_short": "Selon la presse italienne, une première offre estimée à 100 millions d'euros serait préparée par le Paris Saint-Germain pour Kenan Yildiz.",
-    "content": "Selon la presse italienne, une première offre estimée à 100 millions d'euros serait préparée par le Paris Saint-Germain pour Kenan Yildiz.",
-    "paragraphs": [
-      "Selon la presse italienne, une première offre estimée à 100 millions d'euros serait préparée par le Paris Saint-Germain pour Kenan Yildiz."
-    ],
-    "key_points": [
-      "Selon la presse italienne, une première offre estimée à 100 millions d'euros serait préparée par le Paris Saint-Germain pour Kenan Yildiz."
-    ],
-    "telegram_summary": "Selon la presse italienne, une première offre estimée à 100 millions d'euros serait préparée par le Paris Saint-Germain pour Kenan Yildiz.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-va-envoyer-une-offre-a-100-millions-d-euros-a-la-juventus-pour-kenan-yildiz-550414.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-va-envoyer-une-offre-a-100-millions-d-euros-a-la-juventus-pour-kenan-yildiz-550414.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e7f6d9a9fe84ea9e",
-    "published": "2026-12-29T07:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261229083559-9228.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261229083559-9228.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "42d845336fdfa71b",
