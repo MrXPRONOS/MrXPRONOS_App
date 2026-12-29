@@ -400,7 +400,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -442,70 +442,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "3b233e98153b644c",
-    "title": "JT Foot Mercato : le Real Madrid officialise un premier départ",
-    "summary": "Au programme de ce JT Foot Mercato : le Real Madrid voit un premier joueur, le Barça veut faire un sale coup au PSG pour Kvaratskhelia, et les autres actualités de la journée.",
-    "summary_short": "Au programme de ce JT Foot Mercato : le Real Madrid voit un premier joueur, le Barça veut faire un sale coup au PSG pour Kvaratskhelia, et les autres actualités de la journée.",
-    "content": "Au programme de ce JT Foot Mercato : le Real Madrid voit un premier joueur, le Barça veut faire un sale coup au PSG pour Kvaratskhelia, et les autres actualités de la journée.",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : le Real Madrid voit un premier joueur, le Barça veut faire un sale coup au PSG pour Kvaratskhelia, et les autres actualités de la journée."
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : le Real Madrid voit un premier joueur, le Barça veut faire un sale coup au PSG pour Kvaratskhelia, et les autres actualités de la journée."
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : le Real Madrid voit un premier joueur, le Barça veut faire un sale coup au PSG pour Kvaratskhelia, et les autres actualités de la journée.",
-    "link": "https://www.footmercato.net/a935161053912626681-jt-foot-mercato-le-real-madrid-officialise-un-premier-depart",
-    "source_url": "https://www.footmercato.net/a935161053912626681-jt-foot-mercato-le-real-madrid-officialise-un-premier-depart",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b233e98153b644c",
-    "published": "2026-12-29T16:26:55+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "1615906a8e32b6bd",
@@ -557,7 +493,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -826,7 +762,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -922,7 +858,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1080,6 +1016,108 @@
     "quality_score": 91
   },
   {
+    "slug": "52d64ed4fd669311",
+    "title": "Mercato OL : L'OL n'a pas abandonné cette piste offensive de Premier League",
+    "summary": "Fabio Carvalho, le milieu de terrain offensif de Brentford, serait toujours surveillé par l'OL.",
+    "summary_short": "Fabio Carvalho, le milieu de terrain offensif de Brentford, serait toujours surveillé par l'OL.",
+    "content": "Fabio Carvalho, le milieu de terrain offensif de Brentford, serait toujours surveillé par l'OL.",
+    "paragraphs": [
+      "Fabio Carvalho, le milieu de terrain offensif de Brentford, serait toujours surveillé par l'OL."
+    ],
+    "key_points": [
+      "Fabio Carvalho, le milieu de terrain offensif de Brentford, serait toujours surveillé par l'OL."
+    ],
+    "telegram_summary": "Fabio Carvalho, le milieu de terrain offensif de Brentford, serait toujours surveillé par l'OL.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-l-ol-n-a-pas-abandonne-cette-piste-offensive-de-premier-league-550474.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-l-ol-n-a-pas-abandonne-cette-piste-offensive-de-premier-league-550474.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52d64ed4fd669311",
+    "published": "2026-12-29T20:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2020/une/ldc-20200227103815-6355.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2020/une/ldc-20200227103815-6355.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "830c275572e45fdb",
+    "title": "Coupe de France : une probable interdiction de déplacement pour les supporters de l’OL face à Endoume",
+    "summary": "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH. À une dizaine de jours (…)",
+    "summary_short": "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH. À une dizaine de jours (…)",
+    "content": "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH. À une dizaine de jours (…)",
+    "paragraphs": [
+      "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH. À une dizaine de jours (…)"
+    ],
+    "key_points": [
+      "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH."
+    ],
+    "telegram_summary": "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH. À une dizaine de jours (…)",
+    "link": "https://www.footmercato.net/a2956883360636275904-coupe-de-france-une-probable-interdiction-de-deplacement-pour-les-supporters-de-lol-face-a-endoume",
+    "source_url": "https://www.footmercato.net/a2956883360636275904-coupe-de-france-une-probable-interdiction-de-deplacement-pour-les-supporters-de-lol-face-a-endoume",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=830c275572e45fdb",
+    "published": "2026-12-29T20:51:53+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tirage-coupe-de-france.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tirage-coupe-de-france.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "6d47138528d28e70",
+    "title": "Mercato Rennes : Le Stade Rennais se lance à son tour dans le dossier Eliesse Ben Seghir !",
+    "summary": "Le Stade Rennais FC serait intéressé par le profil d'Eliesse Ben Seghir, l'ailier du Bayer Leverkusen.",
+    "summary_short": "Le Stade Rennais FC serait intéressé par le profil d'Eliesse Ben Seghir, l'ailier du Bayer Leverkusen.",
+    "content": "Le Stade Rennais FC serait intéressé par le profil d'Eliesse Ben Seghir, l'ailier du Bayer Leverkusen.",
+    "paragraphs": [
+      "Le Stade Rennais FC serait intéressé par le profil d'Eliesse Ben Seghir, l'ailier du Bayer Leverkusen."
+    ],
+    "key_points": [
+      "Le Stade Rennais FC serait intéressé par le profil d'Eliesse Ben Seghir, l'ailier du Bayer Leverkusen."
+    ],
+    "telegram_summary": "Le Stade Rennais FC serait intéressé par le profil d'Eliesse Ben Seghir, l'ailier du Bayer Leverkusen.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-se-lance-a-son-tour-dans-le-dossier-eliesse-ben-seghir-550473.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-se-lance-a-son-tour-dans-le-dossier-eliesse-ben-seghir-550473.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6d47138528d28e70",
+    "published": "2026-12-29T20:43:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "6671de38105bb2c5",
     "title": "Mercato : le PFC se lance sur le gros coup De Bruyne !",
     "summary": "A la recherche d'un renfort dans l'entrejeu, le Paris FC s'est invité dans la course pour recruter le milieu de Naples Kevin De Bru...",
@@ -1146,7 +1184,7 @@
       "source": "ESPN News API",
       "article_id": "50911824",
       "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "published": "2026-12-29T19:33:48Z",
+      "published": "2026-12-29T21:05:48Z",
       "score": 0.444,
       "matched_terms": [
         "city",
@@ -1170,7 +1208,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1386,40 +1424,6 @@
     "quality_score": 85
   },
   {
-    "slug": "17d48e66810c585b",
-    "title": "Oxford to appoint Appleton as interim head coach",
-    "summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "summary_short": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "content": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "paragraphs": [
-      "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report."
-    ],
-    "key_points": [
-      "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report."
-    ],
-    "telegram_summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17d48e66810c585b",
-    "published": "2026-12-29T19:18:47+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e0/live/f7cac1c0-03b9-11f2-94e4-85c06d6c7043.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e0/live/f7cac1c0-03b9-11f2-94e4-85c06d6c7043.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "680d4c6727f22d80",
     "title": "Manchester City : Maresca envoie Donnarumma sur le banc et relance Cherki contre Everton",
     "summary": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
@@ -1453,7 +1457,7 @@
       "source": "ESPN News API",
       "article_id": "50911531",
       "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "published": "2026-12-29T20:39:22Z",
+      "published": "2026-12-29T21:01:00Z",
       "score": 0.294,
       "matched_terms": [
         "city",
@@ -1470,7 +1474,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1809,7 +1813,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1903,7 +1907,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1978,6 +1982,40 @@
     "quality_score": 92
   },
   {
+    "slug": "8700dcf27649b57f",
+    "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+    "summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+    "summary_short": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+    "content": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+    "paragraphs": [
+      "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers."
+    ],
+    "key_points": [
+      "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers."
+    ],
+    "telegram_summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8700dcf27649b57f",
+    "published": "2026-12-29T16:47:20+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "73eaa4856a068e55",
     "title": "Mercato Real Madrid : Le Real Madrid a lancé son offensive pour cet espoir offensif uruguayen",
     "summary": "Gonzalo Petit, l'attaquant uruguayen du Real Betis, actuellement prêté au Cadix CF, serait dans les petits papiers du Real Madrid.",
@@ -2033,7 +2071,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2268,7 +2306,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2361,81 +2399,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T20:41:01.315229+00:00"
+      "checked_at": "2026-12-29T21:10:13.154822+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "ba02ba054b571e1b",
-    "title": "Premier League : Les cotes et pronostics de Aston Villa - Liverpool : notre analyse complète",
-    "summary": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "summary_short": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "content": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "paragraphs": [
-      "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool."
-    ],
-    "key_points": [
-      "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool."
-    ],
-    "telegram_summary": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-les-cotes-et-pronostics-de-aston-villa-liverpool-notre-analyse-complete-550450.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-les-cotes-et-pronostics-de-aston-villa-liverpool-notre-analyse-complete-550450.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ba02ba054b571e1b",
-    "published": "2026-12-29T14:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260416222255-7276.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260416222255-7276.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3fed37c44af8dca3",
-    "title": "Mercato - Le Havre : un joueur de l'OM en approche cet hiver ?",
-    "summary": "Le Havre a totalement repris espoir dans la course au maintien après ses succès face à Lens et au Mans. Pour se maintenir, le HAC entendrait bien se renforcer cet hiver.",
-    "summary_short": "Le Havre a totalement repris espoir dans la course au maintien après ses succès face à Lens et au Mans. Pour se maintenir, le HAC entendrait bien se renforcer cet hiver.",
-    "content": "Le Havre a totalement repris espoir dans la course au maintien après ses succès face à Lens et au Mans. Pour se maintenir, le HAC entendrait bien se renforcer cet hiver.",
-    "paragraphs": [
-      "Le Havre a totalement repris espoir dans la course au maintien après ses succès face à Lens et au Mans. Pour se maintenir, le HAC entendrait bien se renforcer cet hiver."
-    ],
-    "key_points": [
-      "Le Havre a totalement repris espoir dans la course au maintien après ses succès face à Lens et au Mans.",
-      "Pour se maintenir, le HAC entendrait bien se renforcer cet hiver."
-    ],
-    "telegram_summary": "Le Havre a totalement repris espoir dans la course au maintien après ses succès face à Lens et au Mans. Pour se maintenir, le HAC entendrait bien se renforcer cet hiver.",
-    "link": "https://www.onzemondial.com/transferts/mercato-le-havre-un-joueur-de-lom-en-approche-cet-hiver-1017922",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-le-havre-un-joueur-de-lom-en-approche-cet-hiver-1017922",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3fed37c44af8dca3",
-    "published": "2026-12-29T14:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017922/413260/1200-L-mercato-le-havre-un-joueur-de-l-om-en-approche-cet-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017922/413260/1200-L-mercato-le-havre-un-joueur-de-l-om-en-approche-cet-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
