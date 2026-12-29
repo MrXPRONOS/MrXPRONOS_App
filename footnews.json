@@ -1,5 +1,40 @@
 [
   {
+    "slug": "9b0d2de649a51468",
+    "title": "L’Italie redoute réellement le départ de Kenan Yildiz au PSG",
+    "summary": "Prompte à s’enflammer sur des transferts qui aboutissent rarement, la presse italienne s’accorde sur l’intérêt du PSG pour Kenan Yildiz. La question du tarif reste centrale mais de l’autre côté des (…)",
+    "summary_short": "Prompte à s’enflammer sur des transferts qui aboutissent rarement, la presse italienne s’accorde sur l’intérêt du PSG pour Kenan Yildiz. La question du tarif reste centrale mais de l’autre côté des (…)",
+    "content": "Prompte à s’enflammer sur des transferts qui aboutissent rarement, la presse italienne s’accorde sur l’intérêt du PSG pour Kenan Yildiz. La question du tarif reste centrale mais de l’autre côté des (…)",
+    "paragraphs": [
+      "Prompte à s’enflammer sur des transferts qui aboutissent rarement, la presse italienne s’accorde sur l’intérêt du PSG pour Kenan Yildiz. La question du tarif reste centrale mais de l’autre côté des (…)"
+    ],
+    "key_points": [
+      "Prompte à s’enflammer sur des transferts qui aboutissent rarement, la presse italienne s’accorde sur l’intérêt du PSG pour Kenan Yildiz.",
+      "La question du tarif reste centrale mais de l’autre côté des (…)"
+    ],
+    "telegram_summary": "Prompte à s’enflammer sur des transferts qui aboutissent rarement, la presse italienne s’accorde sur l’intérêt du PSG pour Kenan Yildiz. La question du tarif reste centrale mais de l’autre côté des (…)",
+    "link": "https://www.footmercato.net/a4924414109338480082-litalie-redoute-reellement-le-depart-de-kenan-yildiz-au-psg",
+    "source_url": "https://www.footmercato.net/a4924414109338480082-litalie-redoute-reellement-le-depart-de-kenan-yildiz-au-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b0d2de649a51468",
+    "published": "2026-12-29T12:31:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526cl.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526cl.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "b8572667cc5b125a",
     "title": "Barça : les raisons du revirement de situation d’Alejandro Baldé",
     "summary": "Un départ cet hiver est désormais écarté pour Alejandro Baldé. Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)",
@@ -87,8 +122,8 @@
     "published": "2026-12-29T10:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229113045-6049.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229113045-6049.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -228,7 +263,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -290,8 +325,8 @@
     "published": "2026-12-29T10:03:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/liga/2015/une/liga-20150604175514-1427.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2015/une/liga-20150604175514-1427.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -327,7 +362,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -426,7 +461,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -488,8 +523,8 @@
     "published": "2026-12-29T09:15:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229100125-6573.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229100125-6573.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -625,8 +660,8 @@
     "published": "2026-12-29T08:05:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105425-4652.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105425-4652.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -697,7 +732,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -739,41 +774,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "da4e34966c68f4ef",
-    "title": "Le PSG est en danger dans le dossier Amad Diallo !",
-    "summary": "Engagé dans une recherche active d’un nouvel ailier pour ce mercato hivernal, le PSG a coché le nom d’Amad Diallo. Candidat plus que crédible à un départ de Manchester United cet hiver, l’attaquant (…)",
-    "summary_short": "Engagé dans une recherche active d’un nouvel ailier pour ce mercato hivernal, le PSG a coché le nom d’Amad Diallo. Candidat plus que crédible à un départ de Manchester United cet hiver, l’attaquant (…)",
-    "content": "Engagé dans une recherche active d’un nouvel ailier pour ce mercato hivernal, le PSG a coché le nom d’Amad Diallo. Candidat plus que crédible à un départ de Manchester United cet hiver, l’attaquant (…)",
-    "paragraphs": [
-      "Engagé dans une recherche active d’un nouvel ailier pour ce mercato hivernal, le PSG a coché le nom d’Amad Diallo. Candidat plus que crédible à un départ de Manchester United cet hiver, l’attaquant (…)"
-    ],
-    "key_points": [
-      "Engagé dans une recherche active d’un nouvel ailier pour ce mercato hivernal, le PSG a coché le nom d’Amad Diallo.",
-      "Candidat plus que crédible à un départ de Manchester United cet hiver, l’attaquant (…)"
-    ],
-    "telegram_summary": "Engagé dans une recherche active d’un nouvel ailier pour ce mercato hivernal, le PSG a coché le nom d’Amad Diallo. Candidat plus que crédible à un départ de Manchester United cet hiver, l’attaquant (…)",
-    "link": "https://www.footmercato.net/a4590546768333896895-le-psg-est-en-danger-dans-le-dossier-amad-diallo",
-    "source_url": "https://www.footmercato.net/a4590546768333896895-le-psg-est-en-danger-dans-le-dossier-amad-diallo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da4e34966c68f4ef",
-    "published": "2026-12-29T07:46:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "a2ac7eef7910f9a2",
@@ -867,7 +867,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -894,8 +894,8 @@
     "published": "2026-12-28T20:56:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -928,8 +928,8 @@
     "published": "2026-12-28T20:25:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -1101,7 +1101,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1197,7 +1197,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1425,6 +1425,76 @@
     "quality_score": 90
   },
   {
+    "slug": "cbd712ab172e8597",
+    "title": "Equipe de France : \"Un objectif à moyen terme\" ... Un nouveau joueur de Ligue 1 rêve des Bleus",
+    "summary": "Un joueur de Ligue 1 a avoué que l'équipe de France était un objectif \"à moyen terme\". Zinedine Zidane va-t-il être tenté de piocher à nouveau dans le championnat de France pour renforcer les Bleus ?",
+    "summary_short": "Un joueur de Ligue 1 a avoué que l'équipe de France était un objectif \"à moyen terme\". Zinedine Zidane va-t-il être tenté de piocher à nouveau dans le championnat de France pour renforcer les Bleus ?",
+    "content": "Un joueur de Ligue 1 a avoué que l'équipe de France était un objectif \"à moyen terme\". Zinedine Zidane va-t-il être tenté de piocher à nouveau dans le championnat de France pour renforcer les Bleus ?",
+    "paragraphs": [
+      "Un joueur de Ligue 1 a avoué que l'équipe de France était un objectif \"à moyen terme\". Zinedine Zidane va-t-il être tenté de piocher à nouveau dans le championnat de France pour renforcer les Bleus ?"
+    ],
+    "key_points": [
+      "Un joueur de Ligue 1 a avoué que l'équipe de France était un objectif \"à moyen terme\".",
+      "Zinedine Zidane va-t-il être tenté de piocher à nouveau dans le championnat de France pour renforcer les Bleus ?"
+    ],
+    "telegram_summary": "Un joueur de Ligue 1 a avoué que l'équipe de France était un objectif \"à moyen terme\". Zinedine Zidane va-t-il être tenté de piocher à nouveau dans le championnat de France pour renforcer les Bleus ?",
+    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-un-objectif-a-moyen-terme-un-nouveau-joueur-de-ligue-1-reve-des-bleus-1017905",
+    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-un-objectif-a-moyen-terme-un-nouveau-joueur-de-ligue-1-reve-des-bleus-1017905",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cbd712ab172e8597",
+    "published": "2026-12-29T12:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017905/413256/1200-L-equipe-de-france-un-objectif-moyen-terme-un-nouveau-joueur-de-ligue-1-rve-des-bleus.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017905/413256/1200-L-equipe-de-france-un-objectif-moyen-terme-un-nouveau-joueur-de-ligue-1-rve-des-bleus.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3a9a98769d31e26a",
+    "title": "Geray Motta arrive au PSG",
+    "summary": "En attendant de savoir si le Paris Saint-Germain recrutera ou non Kenan Yildiz cet hiver, le club de la capitale va tester un jeune attaquant venu du Pérou. Son nom ? Geray Motta.",
+    "summary_short": "En attendant de savoir si le Paris Saint-Germain recrutera ou non Kenan Yildiz cet hiver, le club de la capitale va tester un jeune attaquant venu du Pérou. Son nom ? Geray Motta.",
+    "content": "En attendant de savoir si le Paris Saint-Germain recrutera ou non Kenan Yildiz cet hiver, le club de la capitale va tester un jeune attaquant venu du Pérou. Son nom ? Geray Motta. Âgé de 17 ans, il (…)",
+    "paragraphs": [
+      "En attendant de savoir si le Paris Saint-Germain recrutera ou non Kenan Yildiz cet hiver, le club de la capitale va tester un jeune attaquant venu du Pérou. Son nom ? Geray Motta.",
+      "Âgé de 17 ans, il (…)"
+    ],
+    "key_points": [
+      "En attendant de savoir si le Paris Saint-Germain recrutera ou non Kenan Yildiz cet hiver, le club de la capitale va tester un jeune attaquant venu du Pérou."
+    ],
+    "telegram_summary": "En attendant de savoir si le Paris Saint-Germain recrutera ou non Kenan Yildiz cet hiver, le club de la capitale va tester un jeune attaquant venu du Pérou. Son nom ? Geray Motta.",
+    "link": "https://www.footmercato.net/a341162739202131289-geray-motta-arrive-au-psg",
+    "source_url": "https://www.footmercato.net/a341162739202131289-geray-motta-arrive-au-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a9a98769d31e26a",
+    "published": "2026-12-29T12:26:44+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-tribune-parc-des-princes.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-tribune-parc-des-princes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "43f577cc2aae911d",
     "title": "OM : le CV totalement insolite d'un ancien de l'ASSE, actuellement au club",
     "summary": "Un ancien joueur de l'ASSE, qui évolue actuellement du côté de l'Olympique de Marseille, présente une particularité assez insolite sur son CV. En interne, son investissement est loué.",
@@ -1509,7 +1579,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1637,7 +1707,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1956,7 +2026,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2068,6 +2138,40 @@
     "quality_score": 78
   },
   {
+    "slug": "b6d5ce41bd141a50",
+    "title": "Mercato OM : Un club de Ligue 1 a envoyé une offre de prêt pour Alexi Koum",
+    "summary": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
+    "summary_short": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
+    "content": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
+    "paragraphs": [
+      "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum."
+    ],
+    "key_points": [
+      "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum."
+    ],
+    "telegram_summary": "Le Havre AC a envoyé une proposition de prêt sec à l'OM pour le latéral gauche de 20 ans, Alexi Koum.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-club-de-ligue-1-a-envoye-une-offre-de-pret-pour-alexi-koum-550420.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-club-de-ligue-1-a-envoye-une-offre-de-pret-pour-alexi-koum-550420.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6d5ce41bd141a50",
+    "published": "2026-12-29T09:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221102824-8345.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221102824-8345.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "5028ff1920a3b847",
     "title": "Chelsea : c’est moins grave que prévu pour João Pedro",
     "summary": "Gros soulagement du côté de Chelsea. D’après The Sun, João Pedro a échappé à une blessure grave après être sorti en boitant dimanche lors de la victoire face à Coventry (3-1). Pour sa première (…)",
@@ -2119,7 +2223,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T12:10:51.470569+00:00"
+      "checked_at": "2026-12-29T12:40:31.258517+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2197,6 +2301,74 @@
     "quality_score": 80
   },
   {
+    "slug": "df952c7dc389eeee",
+    "title": "OL : Jour de reprise pour les joueurs de l'OL, un retour attendu à l'entraînement",
+    "summary": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
+    "summary_short": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
+    "content": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
+    "paragraphs": [
+      "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public."
+    ],
+    "key_points": [
+      "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public."
+    ],
+    "telegram_summary": "Après une coupure d'un peu plus d'une semaine, les joueurs de l'OL reprennent l'entraînement ce mardi 29 décembre (16 heures), avec une séance ouverte au public.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-jour-de-reprise-pour-les-joueurs-de-l-ol-un-retour-attendu-a-l-entrainement-550418.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-jour-de-reprise-pour-les-joueurs-de-l-ol-un-retour-attendu-a-l-entrainement-550418.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df952c7dc389eeee",
+    "published": "2026-12-29T08:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227160015-6133.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227160015-6133.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "56625371a7a7d34b",
+    "title": "Al Qadsiah : Julián Quiñones en deuil à la suite de la mort de son épouse",
+    "summary": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
+    "summary_short": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
+    "content": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
+    "paragraphs": [
+      "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela."
+    ],
+    "key_points": [
+      "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela."
+    ],
+    "telegram_summary": "Dans la soirée de ce lundi 28 décembre, le club saoudien d'Al-Qadsiah et la sélection nationale du Mexique ont affiché leur soutien à Julián Quiñones, endeuillé par la mort de son épouse Ana Gabriela.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-al-qadsiah-julian-quinones-en-deuil-a-la-suite-de-la-mort-de-son-epouse-550417.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-al-qadsiah-julian-quinones-en-deuil-a-la-suite-de-la-mort-de-son-epouse-550417.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56625371a7a7d34b",
+    "published": "2026-12-29T08:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260701055612-2040.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260701055612-2040.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "69674677378078c7",
     "title": "Mercato : un gros coup à 35M€ raté par le Barça ?",
     "summary": "Le FC Barcelone a raté un joli coup sur le marché des transferts il y a quatre ans de cela. En effet, il aurait pu acheter un joueur qui vaut 35 fois plus cher aujourd'hui.",
@@ -2232,212 +2404,37 @@
     "quality_score": 80
   },
   {
-    "slug": "b0cb11659cffecec",
-    "title": "Al-Nassr : l’annonce forte de Cristiano Ronaldo sur sa retraite après les 1000 buts",
-    "summary": "Toujours plus proche de la barre mythique des 1000 buts en carrière, Cristiano Ronaldo a encore fait parler de lui ce lundi soir du côté des Globe Soccer Awards. Interrogé sur la suite de son aventure (…)",
-    "summary_short": "Toujours plus proche de la barre mythique des 1000 buts en carrière, Cristiano Ronaldo a encore fait parler de lui ce lundi soir du côté des Globe Soccer Awards. Interrogé sur la suite de son aventure (…)",
-    "content": "Toujours plus proche de la barre mythique des 1000 buts en carrière, Cristiano Ronaldo a encore fait parler de lui ce lundi soir du côté des Globe Soccer Awards. Interrogé sur la suite de son aventure (…)",
+    "slug": "fcdf5bf539e4e21a",
+    "title": "Mercato PSG : Amad Diallo veut venir à Paris, mais...",
+    "summary": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
+    "summary_short": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
+    "content": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
     "paragraphs": [
-      "Toujours plus proche de la barre mythique des 1000 buts en carrière, Cristiano Ronaldo a encore fait parler de lui ce lundi soir du côté des Globe Soccer Awards. Interrogé sur la suite de son aventure (…)"
+      "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française."
     ],
     "key_points": [
-      "Toujours plus proche de la barre mythique des 1000 buts en carrière, Cristiano Ronaldo a encore fait parler de lui ce lundi soir du côté des Globe Soccer Awards.",
-      "Interrogé sur la suite de son aventure (…)"
+      "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française."
     ],
-    "telegram_summary": "Toujours plus proche de la barre mythique des 1000 buts en carrière, Cristiano Ronaldo a encore fait parler de lui ce lundi soir du côté des Globe Soccer Awards. Interrogé sur la suite de son aventure (…)",
-    "link": "https://www.footmercato.net/a6029574805123448011-al-nassr-lannonce-forte-de-cristiano-ronaldo-sur-sa-retraite-apres-les-1000-buts",
-    "source_url": "https://www.footmercato.net/a6029574805123448011-al-nassr-lannonce-forte-de-cristiano-ronaldo-sur-sa-retraite-apres-les-1000-buts",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b0cb11659cffecec",
-    "published": "2026-12-29T08:22:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-ronaldo-al-nassr.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-ronaldo-al-nassr.jpg",
+    "telegram_summary": "Séduit par la perspective de débarquer au PSG cet hiver, Amad Diallo a ouvert la porte à une signature dans la capitale française.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-amad-diallo-veut-venir-a-paris-mais-550416.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-amad-diallo-veut-venir-a-paris-mais-550416.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fcdf5bf539e4e21a",
+    "published": "2026-12-29T08:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261229091629-4661.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261229091629-4661.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "95b4a7716ea692a6",
-    "title": "The potential striker signings that could save a club's season",
-    "summary": "BBC Sport looks at some of the strikers who could be available this January.",
-    "summary_short": "BBC Sport looks at some of the strikers who could be available this January.",
-    "content": "BBC Sport looks at some of the strikers who could be available this January.",
-    "paragraphs": [
-      "BBC Sport looks at some of the strikers who could be available this January."
-    ],
-    "key_points": [
-      "BBC Sport looks at some of the strikers who could be available this January."
-    ],
-    "telegram_summary": "BBC Sport looks at some of the strikers who could be available this January.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=95b4a7716ea692a6",
-    "published": "2026-12-29T08:21:46+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "d3c78a4a7fa5bebf",
-    "title": "Mercato : le PSG va faire son offre pour Yildiz !",
-    "summary": "Le dossier Kenan Yildiz pourrait connaître une avancée significative dans les prochaines 48 heures. Selon La Gazzetta dello Sport, le PSG...",
-    "summary_short": "Le dossier Kenan Yildiz pourrait connaître une avancée significative dans les prochaines 48 heures. Selon La Gazzetta dello Sport, le PSG...",
-    "content": "Le dossier Kenan Yildiz pourrait connaître une avancée significative dans les prochaines 48 heures. Selon La Gazzetta dello Sport, le PSG...",
-    "paragraphs": [
-      "Le dossier Kenan Yildiz pourrait connaître une avancée significative dans les prochaines 48 heures. Selon La Gazzetta dello Sport, le PSG..."
-    ],
-    "key_points": [
-      "Le dossier Kenan Yildiz pourrait connaître une avancée significative dans les prochaines 48 heures.",
-      "Selon La Gazzetta dello Sport, le PSG..."
-    ],
-    "telegram_summary": "Le dossier Kenan Yildiz pourrait connaître une avancée significative dans les prochaines 48 heures. Selon La Gazzetta dello Sport, le PSG...",
-    "link": "https://m.maxifoot.fr/football/article-67001.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67001.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3c78a4a7fa5bebf",
-    "published": "2026-12-29T08:19:49+00:00",
-    "image": "https://photo.maxifoot.fr/yildiz-juventus-turin-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/yildiz-juventus-turin-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "Maxifoot"
+      "MadeInFoot"
     ],
-    "quality_score": 78
-  },
-  {
-    "slug": "7571b1f62f5c758d",
-    "title": "4 ans après son dernier match, Gerard Deulofeu tout proche d’un retour",
-    "summary": "Près de quatre ans après sa dernière apparition officielle, Gerard Deulofeu entrevoit enfin le bout du tunnel. En effet, l’ancien prodige du FC Barcelone (32 ans) a repris le chemin de l’entraînement (…)",
-    "summary_short": "Près de quatre ans après sa dernière apparition officielle, Gerard Deulofeu entrevoit enfin le bout du tunnel. En effet, l’ancien prodige du FC Barcelone (32 ans) a repris le chemin de l’entraînement (…)",
-    "content": "Près de quatre ans après sa dernière apparition officielle, Gerard Deulofeu entrevoit enfin le bout du tunnel. En effet, l’ancien prodige du FC Barcelone (32 ans) a repris le chemin de l’entraînement (…)",
-    "paragraphs": [
-      "Près de quatre ans après sa dernière apparition officielle, Gerard Deulofeu entrevoit enfin le bout du tunnel. En effet, l’ancien prodige du FC Barcelone (32 ans) a repris le chemin de l’entraînement (…)"
-    ],
-    "key_points": [
-      "Près de quatre ans après sa dernière apparition officielle, Gerard Deulofeu entrevoit enfin le bout du tunnel.",
-      "En effet, l’ancien prodige du FC Barcelone (32 ans) a repris le chemin de l’entraînement (…)"
-    ],
-    "telegram_summary": "Près de quatre ans après sa dernière apparition officielle, Gerard Deulofeu entrevoit enfin le bout du tunnel. En effet, l’ancien prodige du FC Barcelone (32 ans) a repris le chemin de l’entraînement (…)",
-    "link": "https://www.footmercato.net/a7666502004100112297-udinese-4-ans-apres-son-dernier-match-gerard-deulofeu-tout-proche-dun-retour",
-    "source_url": "https://www.footmercato.net/a7666502004100112297-udinese-4-ans-apres-son-dernier-match-gerard-deulofeu-tout-proche-dun-retour",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7571b1f62f5c758d",
-    "published": "2026-12-29T07:51:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/deulofeu-udinese-2021.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/deulofeu-udinese-2021.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "42d845336fdfa71b",
-    "title": "Mercato - PSG : la Juventus doit faire une Zidane avec Yildiz selon un légendaire dirigeant",
-    "summary": "Le PSG serait intéressé par Kenan Yildiz en vue du prochain Mercato hivernal. En Italie, un dirigeant légendaire de la Vieille Dame a incité les Bianconeri à écouter l'offre parisienne pour le Turc.",
-    "summary_short": "Le PSG serait intéressé par Kenan Yildiz en vue du prochain Mercato hivernal. En Italie, un dirigeant légendaire de la Vieille Dame a incité les Bianconeri à écouter l'offre parisienne pour le Turc.",
-    "content": "Le PSG serait intéressé par Kenan Yildiz en vue du prochain Mercato hivernal. En Italie, un dirigeant légendaire de la Vieille Dame a incité les Bianconeri à écouter l'offre parisienne pour le Turc.",
-    "paragraphs": [
-      "Le PSG serait intéressé par Kenan Yildiz en vue du prochain Mercato hivernal. En Italie, un dirigeant légendaire de la Vieille Dame a incité les Bianconeri à écouter l'offre parisienne pour le Turc."
-    ],
-    "key_points": [
-      "Le PSG serait intéressé par Kenan Yildiz en vue du prochain Mercato hivernal.",
-      "En Italie, un dirigeant légendaire de la Vieille Dame a incité les Bianconeri à écouter l'offre parisienne pour le Turc."
-    ],
-    "telegram_summary": "Le PSG serait intéressé par Kenan Yildiz en vue du prochain Mercato hivernal. En Italie, un dirigeant légendaire de la Vieille Dame a incité les Bianconeri à écouter l'offre parisienne pour le Turc.",
-    "link": "https://www.onzemondial.com/transferts/mercato-psg-la-juventus-doit-faire-une-zidane-avec-yildiz-selon-un-legendaire-dirigeant-1017869",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-psg-la-juventus-doit-faire-une-zidane-avec-yildiz-selon-un-legendaire-dirigeant-1017869",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42d845336fdfa71b",
-    "published": "2026-12-29T07:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017869/413246/1200-L-mercato-psg-la-juventus-doit-faire-une-zidane-avec-yildiz-selon-un-lgendaire-dirigeant.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017869/413246/1200-L-mercato-psg-la-juventus-doit-faire-une-zidane-avec-yildiz-selon-un-lgendaire-dirigeant.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "56da83ec132283bf",
-    "title": "The amateur goalkeepers with millions of online fans",
-    "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-    "summary_short": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-    "content": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-    "paragraphs": [
-      "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions."
-    ],
-    "key_points": [
-      "In years gone by, most amateur players would play to a crowd of three men and a dog.",
-      "Now, some have global audiences in the millions."
-    ],
-    "telegram_summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56da83ec132283bf",
-    "published": "2026-12-29T07:32:00+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
+    "quality_score": 88
   }
 ]
