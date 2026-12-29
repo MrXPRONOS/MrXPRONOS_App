@@ -113,6 +113,14 @@
       "message_id": 131,
       "number": 11
     },
+    "4709e60385275c7f655b": {
+      "message_id": 269,
+      "number": 11
+    },
+    "4709e60385275c7f655b3b54": {
+      "message_id": 269,
+      "number": 11
+    },
     "65848fa6a76ec1042b33": {
       "message_id": 131,
       "number": 11
@@ -168,6 +176,14 @@
     "b749ed0af0294525b34931bc": {
       "message_id": 22,
       "number": 9
+    },
+    "b8e7df0563aaea829bb1": {
+      "message_id": 269,
+      "number": 11
+    },
+    "b8e7df0563aaea829bb1ce20": {
+      "message_id": 269,
+      "number": 11
     },
     "be62f0d92e384a57cdef": {
       "message_id": 136,
@@ -450,6 +466,30 @@
         "trading"
       ],
       "url": "https://bitcoinmagazine.com/news/coinbase-us-spot-margin-10x"
+    },
+    {
+      "actors": [
+        "coinbase"
+      ],
+      "category": "ACTUALITÉ CRYPTO",
+      "countries": [],
+      "figures": [],
+      "message_id": 269,
+      "published_at": "2026-12-29T21:36:03+00:00",
+      "sent_at": "2026-12-29T22:24:53.636269+00:00",
+      "source": "Decrypt",
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "tokens": [
+        "analysts",
+        "coinbase",
+        "hacker",
+        "million",
+        "months",
+        "prepped",
+        "say",
+        "stole"
+      ],
+      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
     }
   ],
   "sent": {
@@ -1370,6 +1410,12 @@
       "number": 9,
       "sent_at": "2026-11-19T16:46:07.536222+00:00",
       "source": "Bitcoin Magazine"
+    },
+    "news:09:834c229cba8b13ca3936be64": {
+      "message_id": 269,
+      "number": 9,
+      "sent_at": "2026-12-29T22:24:53.636269+00:00",
+      "source": "Decrypt"
     },
     "news:09:84db441fc203335ef5dfe456": {
       "message_id": 73,
