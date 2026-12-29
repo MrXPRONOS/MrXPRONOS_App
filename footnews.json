@@ -226,7 +226,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -325,7 +325,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -487,7 +487,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -756,7 +756,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -852,7 +852,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1010,6 +1010,109 @@
     "quality_score": 91
   },
   {
+    "slug": "29f03811ba63c1f0",
+    "title": "Ligue 2 : Le programme TV partiel de la 20ème journée de la Ligue 2",
+    "summary": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
+    "summary_short": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
+    "content": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
+    "paragraphs": [
+      "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027."
+    ],
+    "key_points": [
+      "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027."
+    ],
+    "telegram_summary": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-programme-tv-partiel-de-la-20eme-journee-de-la-ligue-2-550470.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-programme-tv-partiel-de-la-20eme-journee-de-la-ligue-2-550470.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29f03811ba63c1f0",
+    "published": "2026-12-29T19:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250104085018-9842.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250104085018-9842.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "222b6fd19199305b",
+    "title": "Quand Benfica est passé à côté d’Eden Hazard et d’Ousmane Dembélé au tout début de leur carrière !",
+    "summary": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
+    "summary_short": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
+    "content": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
+    "paragraphs": [
+      "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)"
+    ],
+    "key_points": [
+      "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs.",
+      "Dans un entretien exclusif accordé à (…)"
+    ],
+    "telegram_summary": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
+    "link": "https://www.footmercato.net/a5073746704070783243-quand-benfica-est-passe-a-cote-deden-hazard-et-dousmane-dembele-au-tout-debut-de-leur-carriere",
+    "source_url": "https://www.footmercato.net/a5073746704070783243-quand-benfica-est-passe-a-cote-deden-hazard-et-dousmane-dembele-au-tout-debut-de-leur-carriere",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=222b6fd19199305b",
+    "published": "2026-12-29T19:21:53+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-68f4d41e6676f.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-68f4d41e6676f.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ee7024bd88365de2",
+    "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+    "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "summary_short": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "content": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "paragraphs": [
+      "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
+    ],
+    "key_points": [
+      "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez."
+    ],
+    "telegram_summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee7024bd88365de2",
+    "published": "2026-12-29T19:21:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "680d4c6727f22d80",
     "title": "Manchester City : Maresca envoie Donnarumma sur le banc et relance Cherki contre Everton",
     "summary": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
@@ -1038,11 +1141,35 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50911531",
+      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
+      "published": "2026-12-29T19:10:48Z",
+      "score": 0.294,
+      "matched_terms": [
+        "city",
+        "donnarumma",
+        "everton",
+        "manchester",
+        "maresca"
+      ],
+      "topics": [],
+      "teams": [],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "b83d4f7568f67c73",
@@ -1375,7 +1502,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1469,7 +1596,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1599,7 +1726,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1836,7 +1963,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1877,41 +2004,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "38c042e4c4f84a72",
-    "title": "João Félix envoie un message très classe à Chelsea",
-    "summary": "Transféré définitivement en Saudi Pro League après un passage mitigé à Chelsea, João Félix semble enfin avoir trouvé son équilibre sous les couleurs d’Al-Nassr. Présent ce lundi soir lors des Globe (…)",
-    "summary_short": "Transféré définitivement en Saudi Pro League après un passage mitigé à Chelsea, João Félix semble enfin avoir trouvé son équilibre sous les couleurs d’Al-Nassr. Présent ce lundi soir lors des Globe (…)",
-    "content": "Transféré définitivement en Saudi Pro League après un passage mitigé à Chelsea, João Félix semble enfin avoir trouvé son équilibre sous les couleurs d’Al-Nassr. Présent ce lundi soir lors des Globe (…)",
-    "paragraphs": [
-      "Transféré définitivement en Saudi Pro League après un passage mitigé à Chelsea, João Félix semble enfin avoir trouvé son équilibre sous les couleurs d’Al-Nassr. Présent ce lundi soir lors des Globe (…)"
-    ],
-    "key_points": [
-      "Transféré définitivement en Saudi Pro League après un passage mitigé à Chelsea, João Félix semble enfin avoir trouvé son équilibre sous les couleurs d’Al-Nassr.",
-      "Présent ce lundi soir lors des Globe (…)"
-    ],
-    "telegram_summary": "Transféré définitivement en Saudi Pro League après un passage mitigé à Chelsea, João Félix semble enfin avoir trouvé son équilibre sous les couleurs d’Al-Nassr. Présent ce lundi soir lors des Globe (…)",
-    "link": "https://www.footmercato.net/a7467440828252329496-joao-felix-envoie-un-message-tres-classe-a-chelsea",
-    "source_url": "https://www.footmercato.net/a7467440828252329496-joao-felix-envoie-un-message-tres-classe-a-chelsea",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38c042e4c4f84a72",
-    "published": "2026-12-29T15:01:48+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/felix2223.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/felix2223.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "9ba9a7b0ff6c7b6c",
@@ -2003,7 +2095,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2096,7 +2188,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2368,81 +2460,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T19:10:16.295227+00:00"
+      "checked_at": "2026-12-29T19:41:24.136627+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "1cfbafcf47bba0f4",
-    "title": "OL : un mercato pénible s'annonce, deux priorités identifiées ?",
-    "summary": "Décimé par les blessures et en manque d'efficacité devant le but, l'OL reprend l'entraînement ce mardi avec un mercato d'hiver compliqué à gérer. Avec des moyens très limités, le club vise un avant-centre en prêt, et peut-être un milieu.",
-    "summary_short": "Décimé par les blessures et en manque d'efficacité devant le but, l'OL reprend l'entraînement ce mardi avec un mercato d'hiver compliqué à gérer. Avec des moyens très limités, le club vise un avant-centre en prêt, et peut-être un milieu.",
-    "content": "Décimé par les blessures et en manque d'efficacité devant le but, l'OL reprend l'entraînement ce mardi avec un mercato d'hiver compliqué à gérer. Avec des moyens très limités, le club vise un avant-centre en prêt, et peut-être un milieu.",
-    "paragraphs": [
-      "Décimé par les blessures et en manque d'efficacité devant le but, l'OL reprend l'entraînement ce mardi avec un mercato d'hiver compliqué à gérer. Avec des moyens très limités, le club vise un avant-centre en prêt, et peut-être un milieu."
-    ],
-    "key_points": [
-      "Décimé par les blessures et en manque d'efficacité devant le but, l'OL reprend l'entraînement ce mardi avec un mercato d'hiver compliqué à gérer.",
-      "Avec des moyens très limités, le club vise un avant-centre en prêt, et peut-être un milieu."
-    ],
-    "telegram_summary": "Décimé par les blessures et en manque d'efficacité devant le but, l'OL reprend l'entraînement ce mardi avec un mercato d'hiver compliqué à gérer. Avec des moyens très limités, le club vise un avant-centre en prêt, et peut-être un milieu.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-un-mercato-penible-sannonce-deux-priorites-identifiees-1017914",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-un-mercato-penible-sannonce-deux-priorites-identifiees-1017914",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cfbafcf47bba0f4",
-    "published": "2026-12-29T13:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017914/413258/1200-L-ol-un-mercato-pnible-s-annonce-deux-priorits-identifies.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017914/413258/1200-L-ol-un-mercato-pnible-s-annonce-deux-priorits-identifies.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e45eef3ee777b900",
-    "title": "Global Soccer Awards : Kylian Mbappé inspiré par les 1 000 buts de Cristiano Ronaldo",
-    "summary": "Kylian Mbappé a profité des Global Soccer Awards pour exprimer tout son respect et son admiration pour Cristiano Ronaldo et son ambition des 1000 buts en carrière.",
-    "summary_short": "Kylian Mbappé a profité des Global Soccer Awards pour exprimer tout son respect et son admiration pour Cristiano Ronaldo et son ambition des 1000 buts en carrière.",
-    "content": "Kylian Mbappé a profité des Global Soccer Awards pour exprimer tout son respect et son admiration pour Cristiano Ronaldo et son ambition des 1000 buts en carrière.",
-    "paragraphs": [
-      "Kylian Mbappé a profité des Global Soccer Awards pour exprimer tout son respect et son admiration pour Cristiano Ronaldo et son ambition des 1000 buts en carrière."
-    ],
-    "key_points": [
-      "Kylian Mbappé a profité des Global Soccer Awards pour exprimer tout son respect et son admiration pour Cristiano Ronaldo et son ambition des 1000 buts en carrière."
-    ],
-    "telegram_summary": "Kylian Mbappé a profité des Global Soccer Awards pour exprimer tout son respect et son admiration pour Cristiano Ronaldo et son ambition des 1000 buts en carrière.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-kylian-mbappe-inspire-par-les-1-000-buts-de-cristiano-ronaldo-550436.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-kylian-mbappe-inspire-par-les-1-000-buts-de-cristiano-ronaldo-550436.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e45eef3ee777b900",
-    "published": "2026-12-29T12:55:00+00:00",
-    "image": "https://s1.dmcdn.net/v/iCH561hCvSgRMgGVG/x1080",
-    "source_image": "https://s1.dmcdn.net/v/iCH561hCvSgRMgGVG/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
