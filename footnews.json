@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -772,7 +772,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -868,7 +868,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -948,6 +948,74 @@
     "quality_score": 90
   },
   {
+    "slug": "5de69f3db1336c83",
+    "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+    "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+    "summary_short": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+    "content": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+    "paragraphs": [
+      "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
+    ],
+    "key_points": [
+      "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
+    ],
+    "telegram_summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5de69f3db1336c83",
+    "published": "2026-12-29T23:23:18+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "e0370cbbcb474a9c",
+    "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+    "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+    "summary_short": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+    "content": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+    "paragraphs": [
+      "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
+    ],
+    "key_points": [
+      "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
+    ],
+    "telegram_summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0370cbbcb474a9c",
+    "published": "2026-12-29T23:12:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "989d44284ffa9095",
     "title": "Everton left to rue missed chances in goalless draw against Man City",
     "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickenson Stadium, as the Premier League match between the two sides finishes goalless.",
@@ -980,7 +1048,7 @@
       "source": "ESPN News API",
       "article_id": "50913830",
       "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
-      "published": "2026-12-29T22:50:01Z",
+      "published": "2026-12-29T23:12:39Z",
       "score": 0.4,
       "matched_terms": [
         "against",
@@ -999,7 +1067,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1072,30 +1140,28 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50910249",
-      "url": "https://www.espn.com/soccer/story/_/id/50910249/mikel-arteta-max-dowman-arsenal",
-      "published": "2026-12-29T22:33:04Z",
-      "score": 0.3,
+      "article_id": "50914201",
+      "url": "https://www.espn.com/video/clip/_/id/50914201/max-dowman-special-talent-worth-using",
+      "published": "2026-12-29T23:34:08Z",
+      "score": 0.5,
       "matched_terms": [
-        "arsenal",
         "arteta",
-        "dowman"
+        "dowman",
+        "special",
+        "talent"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
-        "Arsenal"
+        "Arsenal",
+        "Fulham"
       ],
-      "athletes": [
-        "Max Dowman"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1220,7 +1286,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1313,7 +1379,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1559,71 +1625,6 @@
     "quality_score": 78
   },
   {
-    "slug": "32cfea830e28cf9b",
-    "title": "Man City's Donnarumma dropped for Everton game",
-    "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
-    "summary_short": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
-    "content": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
-    "paragraphs": [
-      "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes."
-    ],
-    "key_points": [
-      "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes."
-    ],
-    "telegram_summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=32cfea830e28cf9b",
-    "published": "2026-12-29T20:00:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58ac/live/b39c3630-03c0-11f2-8023-254009876ebe.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58ac/live/b39c3630-03c0-11f2-8023-254009876ebe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50911824",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "published": "2026-12-29T23:04:47Z",
-      "score": 0.3,
-      "matched_terms": [
-        "city",
-        "donnarumma",
-        "everton"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Everton",
-        "Italy",
-        "Manchester City"
-      ],
-      "athletes": [
-        "Gerónimo Rulli",
-        "Gianluigi Donnarumma"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "4dc80d88670c59c1",
     "title": "Maxwel Cornet voit enfin le bout du tunnel avec West Ham !",
     "summary": "Après 979 jours sans le moindre match disputé avec West Ham, Maxwel Cornet a foulé les pelouses à nouveau sous le maillot des Hammers ce week-end. Après les galères, l’ancien joueur de l’OL se tourne (…)",
@@ -1746,7 +1747,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1874,7 +1875,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2143,7 +2144,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2273,7 +2274,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T23:10:14.330180+00:00"
+      "checked_at": "2026-12-29T23:40:35.293240+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2343,40 +2344,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d5cf9444b82a01ad",
-    "title": "OL : Un seul retour, plusieurs jeunes en renforts... toutes les infos sur la reprise de l'entraînement de l'OL",
-    "summary": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "summary_short": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "content": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "paragraphs": [
-      "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais."
-    ],
-    "key_points": [
-      "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais."
-    ],
-    "telegram_summary": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-un-seul-retour-plusieurs-jeunes-en-renforts-toutes-les-infos-sur-la-reprise-de-l-entrainement-de-l-ol-550457.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-un-seul-retour-plusieurs-jeunes-en-renforts-toutes-les-infos-sur-la-reprise-de-l-entrainement-de-l-ol-550457.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5cf9444b82a01ad",
-    "published": "2026-12-29T15:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
