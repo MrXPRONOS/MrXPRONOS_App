@@ -91,7 +91,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T07:10:25.302707+00:00"
+      "checked_at": "2026-12-29T07:40:23.845927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -549,40 +549,6 @@
     "quality_score": 90
   },
   {
-    "slug": "d65270bbe3ca82d5",
-    "title": "Mercato OM : L'avenir proche d'Emerson Palmieri pourrait finalement s'écrire à Marseille",
-    "summary": "Annoncé de retour à Santos en janvier et en négociations avec l'OM pour une résiliation de contrat dès cet hiver, selon la presse brésilienne, Emerson Palmieri, le latéral gauche marseillais, se…",
-    "summary_short": "Annoncé de retour à Santos en janvier et en négociations avec l'OM pour une résiliation de contrat dès cet hiver, selon la presse brésilienne, Emerson Palmieri, le latéral gauche marseillais, se…",
-    "content": "Annoncé de retour à Santos en janvier et en négociations avec l'OM pour une résiliation de contrat dès cet hiver, selon la presse brésilienne, Emerson Palmieri, le latéral gauche marseillais, se…",
-    "paragraphs": [
-      "Annoncé de retour à Santos en janvier et en négociations avec l'OM pour une résiliation de contrat dès cet hiver, selon la presse brésilienne, Emerson Palmieri, le latéral gauche marseillais, se…"
-    ],
-    "key_points": [
-      "Annoncé de retour à Santos en janvier et en négociations avec l'OM pour une résiliation de contrat dès cet hiver, selon la presse brésilienne, Emerson Palmieri, le latéral gauche marseillais, se…"
-    ],
-    "telegram_summary": "Annoncé de retour à Santos en janvier et en négociations avec l'OM pour une résiliation de contrat dès cet hiver, selon la presse brésilienne, Emerson Palmieri, le latéral gauche marseillais, se…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-avenir-proche-d-emerson-palmieri-pourrait-finalement-s-ecrire-a-marseille-550387.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-avenir-proche-d-emerson-palmieri-pourrait-finalement-s-ecrire-a-marseille-550387.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d65270bbe3ca82d5",
-    "published": "2026-12-28T16:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "b78fd7f40ba4b9a2",
     "title": "Rétrospective 2026: le parcours des Léopards au Mondial, une fierté toujours vive en RDC",
     "summary": "Cinquante-deux ans après sa précédente participation à une Coupe du monde, la République démocratique du Congo a retrouvé la scène mondiale. Des éliminatoires aux seizièmes de finale, le parcours des Léopards a ravivé la passion des supporters.",
@@ -705,7 +671,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T07:10:25.302707+00:00"
+      "checked_at": "2026-12-29T07:40:23.845927+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -801,7 +767,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T07:10:25.302707+00:00"
+      "checked_at": "2026-12-29T07:40:23.845927+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1029,6 +995,143 @@
     "quality_score": 90
   },
   {
+    "slug": "56da83ec132283bf",
+    "title": "The amateur goalkeepers with millions of online fans",
+    "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+    "summary_short": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+    "content": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+    "paragraphs": [
+      "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions."
+    ],
+    "key_points": [
+      "In years gone by, most amateur players would play to a crowd of three men and a dog.",
+      "Now, some have global audiences in the millions."
+    ],
+    "telegram_summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56da83ec132283bf",
+    "published": "2026-12-29T07:32:00+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "cee077a46523e0e5",
+    "title": "PSG : Marquinhos victime d'une tentative de cambriolage",
+    "summary": "Dans la nuit du vendredi 25 au samedi 26 décembre, le domicile de Marquinhos, le capitaine du PSG, situé dans les Yvelines, a bien failli être cambriolé.",
+    "summary_short": "Dans la nuit du vendredi 25 au samedi 26 décembre, le domicile de Marquinhos, le capitaine du PSG, situé dans les Yvelines, a bien failli être cambriolé.",
+    "content": "Dans la nuit du vendredi 25 au samedi 26 décembre, le domicile de Marquinhos, le capitaine du PSG, situé dans les Yvelines, a bien failli être cambriolé.",
+    "paragraphs": [
+      "Dans la nuit du vendredi 25 au samedi 26 décembre, le domicile de Marquinhos, le capitaine du PSG, situé dans les Yvelines, a bien failli être cambriolé."
+    ],
+    "key_points": [
+      "Dans la nuit du vendredi 25 au samedi 26 décembre, le domicile de Marquinhos, le capitaine du PSG, situé dans les Yvelines, a bien failli être cambriolé."
+    ],
+    "telegram_summary": "Dans la nuit du vendredi 25 au samedi 26 décembre, le domicile de Marquinhos, le capitaine du PSG, situé dans les Yvelines, a bien failli être cambriolé.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-victime-d-une-tentative-de-cambriolage-550413.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-victime-d-une-tentative-de-cambriolage-550413.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cee077a46523e0e5",
+    "published": "2026-12-29T07:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260415104251-5998.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260415104251-5998.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e875dd7131ae266f",
+    "title": "PSG : la grosse erreur de Renato Marin avec le Nacional face au FC Porto",
+    "summary": "Alors que le PSG a sans doute eu le nez creux, à l’image de Luis Enrique, en tournant la page Gianluigi Donnarumma après un premier sacre en Ligue des Champions, le gardien italien enchaînant les (…)",
+    "summary_short": "Alors que le PSG a sans doute eu le nez creux, à l’image de Luis Enrique, en tournant la page Gianluigi Donnarumma après un premier sacre en Ligue des Champions, le gardien italien enchaînant les (…)",
+    "content": "Alors que le PSG a sans doute eu le nez creux, à l’image de Luis Enrique, en tournant la page Gianluigi Donnarumma après un premier sacre en Ligue des Champions, le gardien italien enchaînant les (…)",
+    "paragraphs": [
+      "Alors que le PSG a sans doute eu le nez creux, à l’image de Luis Enrique, en tournant la page Gianluigi Donnarumma après un premier sacre en Ligue des Champions, le gardien italien enchaînant les (…)"
+    ],
+    "key_points": [
+      "Alors que le PSG a sans doute eu le nez creux, à l’image de Luis Enrique, en tournant la page Gianluigi Donnarumma après un premier sacre en Ligue des Champions, le gardien italien enchaînant les (…)"
+    ],
+    "telegram_summary": "Alors que le PSG a sans doute eu le nez creux, à l’image de Luis Enrique, en tournant la page Gianluigi Donnarumma après un premier sacre en Ligue des Champions, le gardien italien enchaînant les (…)",
+    "link": "https://www.footmercato.net/a6815762769447161878-psg-la-grosse-erreur-de-renato-marin-avec-le-nacional-face-au-fc-porto",
+    "source_url": "https://www.footmercato.net/a6815762769447161878-psg-la-grosse-erreur-de-renato-marin-avec-le-nacional-face-au-fc-porto",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e875dd7131ae266f",
+    "published": "2026-12-29T07:22:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/renato-67a0d275e3470.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/renato-67a0d275e3470.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c6084a3843f7694d",
+    "title": "Le PSG va dégainer une première offre XXL pour Kenan Yildiz !",
+    "summary": "Cible prioritaire du PSG cet hiver, Kenan Yildiz devrait faire l’objet d’une première offre du club de la capitale dans les prochaines heures comme le rapporte la Gazzetta dello Sport.",
+    "summary_short": "Cible prioritaire du PSG cet hiver, Kenan Yildiz devrait faire l’objet d’une première offre du club de la capitale dans les prochaines heures comme le rapporte la Gazzetta dello Sport.",
+    "content": "Cible prioritaire du PSG cet hiver, Kenan Yildiz devrait faire l’objet d’une première offre du club de la capitale dans les prochaines heures comme le rapporte la Gazzetta dello Sport. À l’approche du (…)",
+    "paragraphs": [
+      "Cible prioritaire du PSG cet hiver, Kenan Yildiz devrait faire l’objet d’une première offre du club de la capitale dans les prochaines heures comme le rapporte la Gazzetta dello Sport. À l’approche du (…)"
+    ],
+    "key_points": [
+      "Cible prioritaire du PSG cet hiver, Kenan Yildiz devrait faire l’objet d’une première offre du club de la capitale dans les prochaines heures comme le rapporte la Gazzetta dello Sport."
+    ],
+    "telegram_summary": "Cible prioritaire du PSG cet hiver, Kenan Yildiz devrait faire l’objet d’une première offre du club de la capitale dans les prochaines heures comme le rapporte la Gazzetta dello Sport.",
+    "link": "https://www.footmercato.net/a4169734564872952090-le-psg-va-degainer-une-premiere-offre-xxl-pour-kenan-yildiz",
+    "source_url": "https://www.footmercato.net/a4169734564872952090-le-psg-va-degainer-une-premiere-offre-xxl-pour-kenan-yildiz",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6084a3843f7694d",
+    "published": "2026-12-29T07:19:37+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2627-g.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2627-g.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "8f5b9da2836148f1",
     "title": "OM : déjà une magnifique nouvelle pour Genesio en vue de la reprise",
     "summary": "L'OM reprend le chemin de l'entraînement ce mardi. En vue du déplacement à Brest ce samedi après-midi (17h), Bruno Genesio reçoit déjà une très bonne nouvelle.",
@@ -1149,7 +1252,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T07:10:25.302707+00:00"
+      "checked_at": "2026-12-29T07:40:23.845927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1400,6 +1503,40 @@
     "quality_score": 80
   },
   {
+    "slug": "ce55fbbcb7c532e7",
+    "title": "The Welshman trying to improve world's second-worst team",
+    "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+    "summary_short": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+    "content": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+    "paragraphs": [
+      "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla."
+    ],
+    "key_points": [
+      "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla."
+    ],
+    "telegram_summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce55fbbcb7c532e7",
+    "published": "2026-12-29T04:45:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "f4606172c20e501e",
     "title": "Coupe de France : les ultras de Concarneau annoncent leur boycott du match face au PSG",
     "summary": "La venue du Paris Saint-Germain devait être une grande fête pour l'US Concarneau. Pourtant, à quelques jours de ce rendez-vous en Coupe de France, la polémique prend de l'ampleur.",
@@ -1525,7 +1662,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-29T07:10:25.302707+00:00"
+      "checked_at": "2026-12-29T07:40:23.845927+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2118,142 +2255,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "c56f5a0545b0501a",
-    "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-    "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-    "summary_short": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-    "content": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-    "paragraphs": [
-      "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty."
-    ],
-    "key_points": [
-      "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty."
-    ],
-    "telegram_summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c56f5a0545b0501a",
-    "published": "2026-12-28T19:25:37+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "14794204177ec5fa",
-    "title": "Manchester United ouvre grand la porte au PSG pour Amad Diallo !",
-    "summary": "Alors que le PSG s’intéresse à Amad Diallo, Manchester United serait ouvert à une vente de l’ailier ivoirien alors que les pistes menant à Kenan Yildiz et Antonio Nusa s’enlisent.Cet hiver, le Paris (…)",
-    "summary_short": "Alors que le PSG s’intéresse à Amad Diallo, Manchester United serait ouvert à une vente de l’ailier ivoirien alors que les pistes menant à Kenan Yildiz et Antonio Nusa s’enlisent.Cet hiver, le Paris (…)",
-    "content": "Alors que le PSG s’intéresse à Amad Diallo, Manchester United serait ouvert à une vente de l’ailier ivoirien alors que les pistes menant à Kenan Yildiz et Antonio Nusa s’enlisent.Cet hiver, le Paris (…)",
-    "paragraphs": [
-      "Alors que le PSG s’intéresse à Amad Diallo, Manchester United serait ouvert à une vente de l’ailier ivoirien alors que les pistes menant à Kenan Yildiz et Antonio Nusa s’enlisent.Cet hiver, le Paris (…)"
-    ],
-    "key_points": [
-      "Alors que le PSG s’intéresse à Amad Diallo, Manchester United serait ouvert à une vente de l’ailier ivoirien alors que les pistes menant à Kenan Yildiz et Antonio Nusa s’enlisent.Cet hiver, le Paris (…)"
-    ],
-    "telegram_summary": "Alors que le PSG s’intéresse à Amad Diallo, Manchester United serait ouvert à une vente de l’ailier ivoirien alors que les pistes menant à Kenan Yildiz et Antonio Nusa s’enlisent.Cet hiver, le Paris (…)",
-    "link": "https://www.footmercato.net/a2193195280818921053-manchester-united-ouvre-grand-la-porte-au-psg-pour-amad-diallo",
-    "source_url": "https://www.footmercato.net/a2193195280818921053-manchester-united-ouvre-grand-la-porte-au-psg-pour-amad-diallo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14794204177ec5fa",
-    "published": "2026-12-28T19:14:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2627-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2627-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "52be8fbee7b87c2f",
-    "title": "CAN 2028 : le pays hôte bientôt dévoilé ?",
-    "summary": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
-    "summary_short": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
-    "content": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
-    "paragraphs": [
-      "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations."
-    ],
-    "key_points": [
-      "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations."
-    ],
-    "telegram_summary": "La CAF a fixé une échéance à fin février 2027 pour annoncer le pays qui accueillera la prochaine édition de la Coupe d’Afrique des nations.",
-    "link": "https://www.onzemondial.com/can/can-2028-le-pays-hote-bientot-devoile-1017817",
-    "source_url": "https://www.onzemondial.com/can/can-2028-le-pays-hote-bientot-devoile-1017817",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52be8fbee7b87c2f",
-    "published": "2026-12-28T19:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017817/413232/1200-L-can-2028-le-pays-hte-bientt-dvoil.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017817/413232/1200-L-can-2028-le-pays-hte-bientt-dvoil.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e5731ad9f0df3733",
-    "title": "Droits TV : Disney+ n’a pas dit son dernier mot pour la Ligue 1",
-    "summary": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
-    "summary_short": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
-    "content": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
-    "paragraphs": [
-      "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)"
-    ],
-    "key_points": [
-      "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict.",
-      "Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)"
-    ],
-    "telegram_summary": "Le feuilleton des droits TV de la Ligue 1 est loin d’avoir livré son verdict. Alors que quatre clubs, l’OM, le RC Lens, le Stade Rennais et le Paris FC, ont demandé le réexamen des offres de beIN (…)",
-    "link": "https://www.footmercato.net/a1545800076174739436-droits-tv-disney-na-pas-dit-son-dernier-mot-pour-la-ligue-1",
-    "source_url": "https://www.footmercato.net/a1545800076174739436-droits-tv-disney-na-pas-dit-son-dernier-mot-pour-la-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5731ad9f0df3733",
-    "published": "2026-12-28T19:00:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
