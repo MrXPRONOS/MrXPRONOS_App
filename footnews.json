@@ -119,7 +119,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -232,41 +232,6 @@
     "quality_score": 92
   },
   {
-    "slug": "b8572667cc5b125a",
-    "title": "Barça : les raisons du revirement de situation d’Alejandro Baldé",
-    "summary": "Un départ cet hiver est désormais écarté pour Alejandro Baldé. Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)",
-    "summary_short": "Un départ cet hiver est désormais écarté pour Alejandro Baldé. Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)",
-    "content": "Un départ cet hiver est désormais écarté pour Alejandro Baldé. Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)",
-    "paragraphs": [
-      "Un départ cet hiver est désormais écarté pour Alejandro Baldé. Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)"
-    ],
-    "key_points": [
-      "Un départ cet hiver est désormais écarté pour Alejandro Baldé.",
-      "Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)"
-    ],
-    "telegram_summary": "Un départ cet hiver est désormais écarté pour Alejandro Baldé. Selon Sport, le latéral gauche, qui n’a cumulé que 309 minutes cette saison, ne quittera pas le FC Barcelone en janvier, une tendance (…)",
-    "link": "https://www.footmercato.net/a8222931586918622046-barca-les-raisons-du-revirement-de-situation-dalejandro-balde",
-    "source_url": "https://www.footmercato.net/a8222931586918622046-barca-les-raisons-du-revirement-de-situation-dalejandro-balde",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8572667cc5b125a",
-    "published": "2026-12-29T11:28:27+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alejandro-balde-2627-3.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alejandro-balde-2627-3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "4e73929d3e17e11c",
     "title": "Mercato OL : Après d'âpres négociations, Adil Hamdani va enfin signer son premier contrat professionnel avec l'OL",
     "summary": "Après d'intenses négociations, un intérêt prononcé du PSG venu perturber les échanges et une fin de contrat aspirant en juin 2027, qui approchait à grands pas, l'OL a enfin touché au but.",
@@ -285,8 +250,8 @@
     "published": "2026-12-29T10:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229113045-6049.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229113045-6049.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -357,7 +322,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -384,8 +349,8 @@
     "published": "2026-12-29T10:03:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/liga/2015/une/liga-20150604175514-1427.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2015/une/liga-20150604175514-1427.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -421,7 +386,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -517,8 +482,8 @@
     "published": "2026-12-29T09:15:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229100125-6573.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261229100125-6573.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -759,7 +724,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -855,7 +820,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1083,6 +1048,75 @@
     "quality_score": 90
   },
   {
+    "slug": "36e673053645a785",
+    "title": "Bayern : l’anecdote hilarante de James Rodríguez sur ses cours d’allemand avec Thomas Müller",
+    "summary": "Prêté par le Real Madrid au Bayern Munich en 2017, James Rodríguez a eu l’occasion de côtoyer un autre monument allemand de très haut niveau, après avoir déjà croisé Toni Kroos sous le maillot (…)",
+    "summary_short": "Prêté par le Real Madrid au Bayern Munich en 2017, James Rodríguez a eu l’occasion de côtoyer un autre monument allemand de très haut niveau, après avoir déjà croisé Toni Kroos sous le maillot (…)",
+    "content": "Prêté par le Real Madrid au Bayern Munich en 2017, James Rodríguez a eu l’occasion de côtoyer un autre monument allemand de très haut niveau, après avoir déjà croisé Toni Kroos sous le maillot (…)",
+    "paragraphs": [
+      "Prêté par le Real Madrid au Bayern Munich en 2017, James Rodríguez a eu l’occasion de côtoyer un autre monument allemand de très haut niveau, après avoir déjà croisé Toni Kroos sous le maillot (…)"
+    ],
+    "key_points": [
+      "Prêté par le Real Madrid au Bayern Munich en 2017, James Rodríguez a eu l’occasion de côtoyer un autre monument allemand de très haut niveau, après avoir déjà croisé Toni Kroos sous le maillot (…)"
+    ],
+    "telegram_summary": "Prêté par le Real Madrid au Bayern Munich en 2017, James Rodríguez a eu l’occasion de côtoyer un autre monument allemand de très haut niveau, après avoir déjà croisé Toni Kroos sous le maillot (…)",
+    "link": "https://www.footmercato.net/a306993631360503701-bayern-lanecdote-hilarante-de-james-rodriguez-sur-ses-cours-dallemand-avec-thomas-muller",
+    "source_url": "https://www.footmercato.net/a306993631360503701-bayern-lanecdote-hilarante-de-james-rodriguez-sur-ses-cours-dallemand-avec-thomas-muller",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36e673053645a785",
+    "published": "2026-12-29T16:03:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight497412.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight497412.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "388fd44e8ba5f6f3",
+    "title": "Mercato - OL : déjà un premier gros coup réalisé au nez et à la barbe du PSG ?",
+    "summary": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
+    "summary_short": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
+    "content": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
+    "paragraphs": [
+      "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur."
+    ],
+    "key_points": [
+      "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts.",
+      "Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur."
+    ],
+    "telegram_summary": "L'Olympique lyonnais serait en passe de frapper un grand coup sur le marché des transferts. Une mauvaise nouvelle cependant par le Paris Saint-Germain, intéressé par le joueur.",
+    "link": "https://www.onzemondial.com/transferts/mercato-ol-deja-un-premier-gros-coup-realise-au-nez-et-a-la-barbe-du-psg-1017927",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-ol-deja-un-premier-gros-coup-realise-au-nez-et-a-la-barbe-du-psg-1017927",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=388fd44e8ba5f6f3",
+    "published": "2026-12-29T16:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017927/413262/1200-L-mercato-ol-dj-un-premier-gros-coup-ralis-au-nez-et-la-barbe-du-psg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017927/413262/1200-L-mercato-ol-dj-un-premier-gros-coup-ralis-au-nez-et-la-barbe-du-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "efbef6acab8f0235",
     "title": "Real Madrid : gros tournant en approche pour l’avenir d’Antonio Rüdiger",
     "summary": "L’avenir d’Antonio Rüdiger au Real Madrid entre dans une phase décisive. À 33 ans, le défenseur central allemand arrive en fin de contrat cet été et se retrouve exactement dans la même situation (…)",
@@ -1139,47 +1173,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "d5cf9444b82a01ad",
-    "title": "OL : Un seul retour, plusieurs jeunes en renforts... toutes les infos sur la reprise de l'entraînement de l'OL",
-    "summary": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "summary_short": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "content": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "paragraphs": [
-      "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais."
-    ],
-    "key_points": [
-      "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais."
-    ],
-    "telegram_summary": "Le point sur la reprise de l'entraînement de l'Olympique Lyonnais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-un-seul-retour-plusieurs-jeunes-en-renforts-toutes-les-infos-sur-la-reprise-de-l-entrainement-de-l-ol-550457.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-un-seul-retour-plusieurs-jeunes-en-renforts-toutes-les-infos-sur-la-reprise-de-l-entrainement-de-l-ol-550457.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5cf9444b82a01ad",
-    "published": "2026-12-29T15:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "38c042e4c4f84a72",
@@ -1249,104 +1249,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "fb4816e66b6d95d3",
-    "title": "Mercato Real Madrid : La grosse annonce de Thibaut Courtois sur son avenir !",
-    "summary": "Thibaut Courtois, le gardien de but du Real Madrid, ne compte pas ranger ses gants au placard de sitôt.",
-    "summary_short": "Thibaut Courtois, le gardien de but du Real Madrid, ne compte pas ranger ses gants au placard de sitôt.",
-    "content": "Thibaut Courtois, le gardien de but du Real Madrid, ne compte pas ranger ses gants au placard de sitôt.",
-    "paragraphs": [
-      "Thibaut Courtois, le gardien de but du Real Madrid, ne compte pas ranger ses gants au placard de sitôt."
-    ],
-    "key_points": [
-      "Thibaut Courtois, le gardien de but du Real Madrid, ne compte pas ranger ses gants au placard de sitôt."
-    ],
-    "telegram_summary": "Thibaut Courtois, le gardien de but du Real Madrid, ne compte pas ranger ses gants au placard de sitôt.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-la-grosse-annonce-de-thibaut-courtois-sur-son-avenir-550455.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-la-grosse-annonce-de-thibaut-courtois-sur-son-avenir-550455.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb4816e66b6d95d3",
-    "published": "2026-12-29T14:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2025/une/liga-20250129155006-2630.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2025/une/liga-20250129155006-2630.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "6f6007d340e6d5fb",
-    "title": "Mercato Auxerre : L'AJ Auxerre a repoussé une première offre pour Sinaly Diomandé",
-    "summary": "Sinaly Diomandé, le défenseur central de l'AJ Auxerre, serait pisté par le Gençlerbirligi SK.",
-    "summary_short": "Sinaly Diomandé, le défenseur central de l'AJ Auxerre, serait pisté par le Gençlerbirligi SK.",
-    "content": "Sinaly Diomandé, le défenseur central de l'AJ Auxerre, serait pisté par le Gençlerbirligi SK.",
-    "paragraphs": [
-      "Sinaly Diomandé, le défenseur central de l'AJ Auxerre, serait pisté par le Gençlerbirligi SK."
-    ],
-    "key_points": [
-      "Sinaly Diomandé, le défenseur central de l'AJ Auxerre, serait pisté par le Gençlerbirligi SK."
-    ],
-    "telegram_summary": "Sinaly Diomandé, le défenseur central de l'AJ Auxerre, serait pisté par le Gençlerbirligi SK.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-auxerre-l-aj-auxerre-a-repousse-une-premiere-offre-pour-sinaly-diomande-550452.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-auxerre-l-aj-auxerre-a-repousse-une-premiere-offre-pour-sinaly-diomande-550452.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f6007d340e6d5fb",
-    "published": "2026-12-29T14:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261211222426-9112.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261211222426-9112.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "9911f9d12dc2c232",
@@ -1437,7 +1339,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1496,7 +1398,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1554,47 +1456,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "ba02ba054b571e1b",
-    "title": "Premier League : Les cotes et pronostics de Aston Villa - Liverpool : notre analyse complète",
-    "summary": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "summary_short": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "content": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "paragraphs": [
-      "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool."
-    ],
-    "key_points": [
-      "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool."
-    ],
-    "telegram_summary": "Découvrez les cotes Unibet pour le match de la 18ème journée de la Premier League entre Aston Villa et Liverpool.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-les-cotes-et-pronostics-de-aston-villa-liverpool-notre-analyse-complete-550450.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-les-cotes-et-pronostics-de-aston-villa-liverpool-notre-analyse-complete-550450.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ba02ba054b571e1b",
-    "published": "2026-12-29T14:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260416222255-7276.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260416222255-7276.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "366ccd089c7e5df4",
@@ -1738,40 +1606,6 @@
     "quality_score": 85
   },
   {
-    "slug": "5839f65235d71ee6",
-    "title": "Mercato Lens : Le tarif astronomique fixé par le RCL pour Ismaëlo Ganiou fait fuir l'AC Milan !",
-    "summary": "En progression constante depuis qu'il est apparu en professionnel, Ismaëlo Ganiou, le défenseur central du RC Lens, se retrouve, cet hiver, sur les tablettes de l'AC Milan.",
-    "summary_short": "En progression constante depuis qu'il est apparu en professionnel, Ismaëlo Ganiou, le défenseur central du RC Lens, se retrouve, cet hiver, sur les tablettes de l'AC Milan.",
-    "content": "En progression constante depuis qu'il est apparu en professionnel, Ismaëlo Ganiou, le défenseur central du RC Lens, se retrouve, cet hiver, sur les tablettes de l'AC Milan.",
-    "paragraphs": [
-      "En progression constante depuis qu'il est apparu en professionnel, Ismaëlo Ganiou, le défenseur central du RC Lens, se retrouve, cet hiver, sur les tablettes de l'AC Milan."
-    ],
-    "key_points": [
-      "En progression constante depuis qu'il est apparu en professionnel, Ismaëlo Ganiou, le défenseur central du RC Lens, se retrouve, cet hiver, sur les tablettes de l'AC Milan."
-    ],
-    "telegram_summary": "En progression constante depuis qu'il est apparu en professionnel, Ismaëlo Ganiou, le défenseur central du RC Lens, se retrouve, cet hiver, sur les tablettes de l'AC Milan.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-le-tarif-astronomique-fixe-par-le-rcl-pour-ismaelo-ganiou-fait-fuir-l-ac-milan-550446.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-le-tarif-astronomique-fixe-par-le-rcl-pour-ismaelo-ganiou-fait-fuir-l-ac-milan-550446.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5839f65235d71ee6",
-    "published": "2026-12-29T13:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105354-4669.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105354-4669.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "70626ff2f1ba1d5d",
     "title": "Mercato - Lens : jackpot à venir cet été ?",
     "summary": "Le RC Lens pourrait bien frapper un joli coup économiquement l'été prochain. Même si cela ne déprendra pas uniquement de lui. Explications.",
@@ -1842,40 +1676,6 @@
     "quality_score": 92
   },
   {
-    "slug": "6dbdf2f66489aed1",
-    "title": "Mercato PSG : Arsenal surveille David Boly, mais Paris reste en pole pour une prolongation de contrat",
-    "summary": "En fin de contrat en juin prochain, le prometteur latéral droit du PSG, David Boly, âgé de 17 ans seulement, a de grandes chances de prolonger dans la capitale.",
-    "summary_short": "En fin de contrat en juin prochain, le prometteur latéral droit du PSG, David Boly, âgé de 17 ans seulement, a de grandes chances de prolonger dans la capitale.",
-    "content": "En fin de contrat en juin prochain, le prometteur latéral droit du PSG, David Boly, âgé de 17 ans seulement, a de grandes chances de prolonger dans la capitale.",
-    "paragraphs": [
-      "En fin de contrat en juin prochain, le prometteur latéral droit du PSG, David Boly, âgé de 17 ans seulement, a de grandes chances de prolonger dans la capitale."
-    ],
-    "key_points": [
-      "En fin de contrat en juin prochain, le prometteur latéral droit du PSG, David Boly, âgé de 17 ans seulement, a de grandes chances de prolonger dans la capitale."
-    ],
-    "telegram_summary": "En fin de contrat en juin prochain, le prometteur latéral droit du PSG, David Boly, âgé de 17 ans seulement, a de grandes chances de prolonger dans la capitale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-arsenal-surveille-david-boly-mais-paris-reste-en-pole-pour-une-prolongation-de-contrat-550445.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-arsenal-surveille-david-boly-mais-paris-reste-en-pole-pour-une-prolongation-de-contrat-550445.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6dbdf2f66489aed1",
-    "published": "2026-12-29T13:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260809225934-1617.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260809225934-1617.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "617fe1175012f0d0",
     "title": "Global Soccer Awards : Cristiano Ronaldo : \"Kylian Mbappé aurait mérité le Ballon d'Or cette année\"",
     "summary": "Lors d'une interview aux Global Soccer Awards, Cristiano Ronaldo a avoué qu'il trouve que Kylian Mbappé aurait mérité le Ballon d'Or cette année.",
@@ -1933,7 +1733,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2033,7 +1833,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2366,7 +2166,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2494,12 +2294,186 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-29T15:40:32.391679+00:00"
+      "checked_at": "2026-12-29T16:10:53.198312+00:00"
     },
     "quality_sources": [
       "So Foot",
       "ESPN"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "c3a1b9fe36ef19c2",
+    "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+    "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+    "summary_short": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+    "content": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+    "paragraphs": [
+      "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
+    ],
+    "key_points": [
+      "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
+    ],
+    "telegram_summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3a1b9fe36ef19c2",
+    "published": "2026-12-29T11:39:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "baaec56738218f58",
+    "title": "Mercato : pourquoi le Barça a changé d'avis sur Baldé",
+    "summary": "Il y a encore quelques jours, Alejandro Baldé semblait tout proche de Liverpool. Finalement, le latéral gauche restera au FC Barcelone cet hiver. Son agent Jorge Mendes l'a confirmé à Dubaï, et c'est Hansi Flick qui a fait basculer le dossier.",
+    "summary_short": "Il y a encore quelques jours, Alejandro Baldé semblait tout proche de Liverpool. Finalement, le latéral gauche restera au FC Barcelone cet hiver. Son agent Jorge Mendes l'a confirmé à Dubaï, et c'est Hansi Flick qui a fait basculer le dossier.",
+    "content": "Il y a encore quelques jours, Alejandro Baldé semblait tout proche de Liverpool. Finalement, le latéral gauche restera au FC Barcelone cet hiver. Son agent Jorge Mendes l'a confirmé à Dubaï, et c'est Hansi Flick qui a fait basculer le dossier.",
+    "paragraphs": [
+      "Il y a encore quelques jours, Alejandro Baldé semblait tout proche de Liverpool. Finalement, le latéral gauche restera au FC Barcelone cet hiver. Son agent Jorge Mendes l'a confirmé à Dubaï, et c'est Hansi Flick qui a fait basculer le dossier."
+    ],
+    "key_points": [
+      "Il y a encore quelques jours, Alejandro Baldé semblait tout proche de Liverpool.",
+      "Finalement, le latéral gauche restera au FC Barcelone cet hiver.",
+      "Son agent Jorge Mendes l'a confirmé à Dubaï, et c'est Hansi Flick qui a fait basculer le dossier."
+    ],
+    "telegram_summary": "Il y a encore quelques jours, Alejandro Baldé semblait tout proche de Liverpool. Finalement, le latéral gauche restera au FC Barcelone cet hiver. Son agent Jorge Mendes l'a confirmé à Dubaï, et c'est Hansi Flick qui a fait basculer le dossier.",
+    "link": "https://www.onzemondial.com/liga/mercato-pourquoi-le-barca-a-change-davis-sur-balde-1017904",
+    "source_url": "https://www.onzemondial.com/liga/mercato-pourquoi-le-barca-a-change-davis-sur-balde-1017904",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=baaec56738218f58",
+    "published": "2026-12-29T11:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017904/413255/1200-L-mercato-pourquoi-le-bara-a-chang-d-avis-sur-bald.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017904/413255/1200-L-mercato-pourquoi-le-bara-a-chang-d-avis-sur-bald.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ef10931552990bd1",
+    "title": "Marquinhos, capitaine du PSG, victime d'un cambriolage à son domicile dans les Yvelines",
+    "summary": "Les faits ont eu lieu dans la nuit du 25 au 26 décembre. Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles.",
+    "summary_short": "Les faits ont eu lieu dans la nuit du 25 au 26 décembre. Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles.",
+    "content": "Les faits ont eu lieu dans la nuit du 25 au 26 décembre. Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles.",
+    "paragraphs": [
+      "Les faits ont eu lieu dans la nuit du 25 au 26 décembre. Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles."
+    ],
+    "key_points": [
+      "Les faits ont eu lieu dans la nuit du 25 au 26 décembre.",
+      "Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles."
+    ],
+    "telegram_summary": "Les faits ont eu lieu dans la nuit du 25 au 26 décembre. Une enquête est en cours pour \"des faits de vol par effraction dans un local d'habitation en réunion\", précise le parquet de Versailles.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/le-domicile-du-capitaine-du-psg-marquinhos-dans-les-yvelines-victime-d-un-cambriolage_8348504.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ef10931552990bd1",
+    "published": "2026-12-29T11:13:55+00:00",
+    "image": "https://www.franceinfo.fr/pictures/Q93nMxFPepJllj1Gkxk-6uc5GLE/0x27:5126x2910/432x243/filters:format(jpg)/2026/12/29/6b3395b9bd8cb894910565.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/Q93nMxFPepJllj1Gkxk-6uc5GLE/0x27:5126x2910/432x243/filters:format(jpg)/2026/12/29/6b3395b9bd8cb894910565.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "80d0d14465707e32",
+    "title": "Mercato : Kenan Yildiz au PSG, pourquoi le deal serait étonnant",
+    "summary": "Kenan Yildiz est annoncé comme une cible du PSG pour le Mercato hivernal. Mais le deal, en l'état actuel des choses, s'annonce très improbable. Explications.",
+    "summary_short": "Kenan Yildiz est annoncé comme une cible du PSG pour le Mercato hivernal. Mais le deal, en l'état actuel des choses, s'annonce très improbable. Explications.",
+    "content": "Kenan Yildiz est annoncé comme une cible du PSG pour le Mercato hivernal. Mais le deal, en l'état actuel des choses, s'annonce très improbable. Explications.",
+    "paragraphs": [
+      "Kenan Yildiz est annoncé comme une cible du PSG pour le Mercato hivernal. Mais le deal, en l'état actuel des choses, s'annonce très improbable. Explications."
+    ],
+    "key_points": [
+      "Kenan Yildiz est annoncé comme une cible du PSG pour le Mercato hivernal.",
+      "Mais le deal, en l'état actuel des choses, s'annonce très improbable."
+    ],
+    "telegram_summary": "Kenan Yildiz est annoncé comme une cible du PSG pour le Mercato hivernal. Mais le deal, en l'état actuel des choses, s'annonce très improbable. Explications.",
+    "link": "https://www.onzemondial.com/transferts/mercato-kenan-yildiz-au-psg-pourquoi-le-deal-sannonce-improbable-1017891",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-kenan-yildiz-au-psg-pourquoi-le-deal-sannonce-improbable-1017891",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80d0d14465707e32",
+    "published": "2026-12-29T11:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017891/413252/1200-L-mercato-kenan-yildiz-au-psg-pourquoi-le-deal-s-annonce-improbable.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017891/413252/1200-L-mercato-kenan-yildiz-au-psg-pourquoi-le-deal-s-annonce-improbable.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3a5ced3d92d8f06b",
+    "title": "Cristiano Ronaldo futur James Bond : pourquoi cela relève quasiment de la mission impossible",
+    "summary": "À l'occasion des Globe Soccer Awards, Cristiano Ronaldo s'est confié sur un potentiel avenir au cinéma et n'a pas caché son intérêt pour le 7ème art.",
+    "summary_short": "À l'occasion des Globe Soccer Awards, Cristiano Ronaldo s'est confié sur un potentiel avenir au cinéma et n'a pas caché son intérêt pour le 7ème art.",
+    "content": "À l'occasion des Globe Soccer Awards, Cristiano Ronaldo s'est confié sur un potentiel avenir au cinéma et n'a pas caché son intérêt pour le 7ème art.",
+    "paragraphs": [
+      "À l'occasion des Globe Soccer Awards, Cristiano Ronaldo s'est confié sur un potentiel avenir au cinéma et n'a pas caché son intérêt pour le 7ème art."
+    ],
+    "key_points": [
+      "À l'occasion des Globe Soccer Awards, Cristiano Ronaldo s'est confié sur un potentiel avenir au cinéma et n'a pas caché son intérêt pour le 7ème art."
+    ],
+    "telegram_summary": "À l'occasion des Globe Soccer Awards, Cristiano Ronaldo s'est confié sur un potentiel avenir au cinéma et n'a pas caché son intérêt pour le 7ème art.",
+    "link": "https://www.onzemondial.com/autres-championnats/cristiano-ronaldo-futur-james-bond-pourquoi-cela-releve-quasiment-de-la-mission-impossible-1017892",
+    "source_url": "https://www.onzemondial.com/autres-championnats/cristiano-ronaldo-futur-james-bond-pourquoi-cela-releve-quasiment-de-la-mission-impossible-1017892",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a5ced3d92d8f06b",
+    "published": "2026-12-29T10:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017892/413253/1200-L-cristiano-ronaldo-futur-james-bond-pourquoi-cela-relve-quasiment-de-la-mission-impossible.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017892/413253/1200-L-cristiano-ronaldo-futur-james-bond-pourquoi-cela-relve-quasiment-de-la-mission-impossible.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
