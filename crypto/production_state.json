@@ -753,6 +753,12 @@
       "sent_at": "2026-12-28T17:43:22.937082+00:00",
       "source": "CoinPaprika"
     },
+    "daily:01:2026-12-29:evening": {
+      "message_id": 259,
+      "number": 1,
+      "sent_at": "2026-12-29T02:02:07.191295+00:00",
+      "source": "CoinPaprika"
+    },
     "daily:02:2026-10-19:default": {
       "message_id": 12,
       "number": 2,
