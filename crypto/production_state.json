@@ -25,24 +25,24 @@
   },
   "alert_levels": {
     "BNB": {
-      "direction": "down",
+      "direction": "up",
       "level": 0
     },
     "BTC": {
-      "direction": "down",
+      "direction": "up",
       "level": 0
     },
     "ETH": {
-      "direction": "down",
+      "direction": "up",
       "level": 0
     },
     "SOL": {
-      "direction": "down",
+      "direction": "up",
       "level": 0
     },
     "XRP": {
       "direction": "down",
-      "level": 5
+      "level": 0
     }
   },
   "alert_rearmed": {
@@ -50,7 +50,7 @@
     "BTC": true,
     "ETH": true,
     "SOL": true,
-    "XRP": false
+    "XRP": true
   },
   "news_fingerprints": {
     "12756b1cf5393d74ae99": {
