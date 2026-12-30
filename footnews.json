@@ -469,7 +469,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -534,40 +534,6 @@
     "published": "2026-12-30T10:10:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261228111004-5282.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261228111004-5282.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "60ff5f35c02ef880",
-    "title": "Mercato LOSC : Lille va récupérer un milieu de terrain dès le 1er janvier",
-    "summary": "Ignacio Miramón va retrouver le LOSC après l'échec des négociations avec Gimnasia La Plata et Monterrey pour son transfert.",
-    "summary_short": "Ignacio Miramón va retrouver le LOSC après l'échec des négociations avec Gimnasia La Plata et Monterrey pour son transfert.",
-    "content": "Ignacio Miramón va retrouver le LOSC après l'échec des négociations avec Gimnasia La Plata et Monterrey pour son transfert.",
-    "paragraphs": [
-      "Ignacio Miramón va retrouver le LOSC après l'échec des négociations avec Gimnasia La Plata et Monterrey pour son transfert."
-    ],
-    "key_points": [
-      "Ignacio Miramón va retrouver le LOSC après l'échec des négociations avec Gimnasia La Plata et Monterrey pour son transfert."
-    ],
-    "telegram_summary": "Ignacio Miramón va retrouver le LOSC après l'échec des négociations avec Gimnasia La Plata et Monterrey pour son transfert.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-losc-lille-va-recuperer-un-milieu-de-terrain-des-le-1er-janvier-550493.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-losc-lille-va-recuperer-un-milieu-de-terrain-des-le-1er-janvier-550493.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60ff5f35c02ef880",
-    "published": "2026-12-30T10:02:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220723-8164.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220723-8164.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -882,7 +848,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -978,7 +944,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1056,6 +1022,75 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "d2d6cc5fbe555170",
+    "title": "CDM 2026 : Mauricio Pochettino revient avec amertume sur la polémique impliquant Folarin Balogun et Donald Trump",
+    "summary": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
+    "summary_short": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
+    "content": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
+    "paragraphs": [
+      "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026."
+    ],
+    "key_points": [
+      "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026."
+    ],
+    "telegram_summary": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-cdm-2026-mauricio-pochettino-revient-avec-amertume-sur-la-polemique-impliquant-folarin-balogun-et-donald-trump-550531.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-cdm-2026-mauricio-pochettino-revient-avec-amertume-sur-la-polemique-impliquant-folarin-balogun-et-donald-trump-550531.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2d6cc5fbe555170",
+    "published": "2026-12-30T16:38:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260619215548-2182.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260619215548-2182.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7b40a1664ce26986",
+    "title": "Barça : Rafa Yuste confirme la tendance pour le mercato hivernal",
+    "summary": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
+    "summary_short": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
+    "content": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
+    "paragraphs": [
+      "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)"
+    ],
+    "key_points": [
+      "Le FC Barcelone ne devrait pas faire de folies cet hiver.",
+      "Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)"
+    ],
+    "telegram_summary": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
+    "link": "https://www.footmercato.net/a5676269924694382971-barca-rafa-yuste-confirme-la-tendance-pour-le-mercato-hivernal",
+    "source_url": "https://www.footmercato.net/a5676269924694382971-barca-rafa-yuste-confirme-la-tendance-pour-le-mercato-hivernal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7b40a1664ce26986",
+    "published": "2026-12-30T16:31:42+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barceloneamical.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barceloneamical.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "b9e5153416acede7",
@@ -1182,7 +1217,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1193,17 +1228,17 @@
   {
     "slug": "4017554aad504ac1",
     "title": "« 54 ans après l’adoption de mon père, mon objectif est de jouer pour le Vietnam » : Aymeric Faurand-Tournaire fait sensation loin de la France",
-    "summary": "Parti de Laval pour rejoindre Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
-    "summary_short": "Parti de Laval pour rejoindre Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
-    "content": "Parti de Laval pour rejoindre Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
+    "summary": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
+    "summary_short": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
+    "content": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
     "paragraphs": [
-      "Parti de Laval pour rejoindre Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)"
+      "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)"
     ],
     "key_points": [
-      "Parti de Laval pour rejoindre Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines.",
+      "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines.",
       "Franco-vietnamien, le milieu de terrain rêve désormais de (…)"
     ],
-    "telegram_summary": "Parti de Laval pour rejoindre Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
+    "telegram_summary": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
     "link": "https://www.footmercato.net/a817480669045310342-54-ans-apres-ladoption-de-mon-pere-mon-objectif-est-de-jouer-pour-le-vietnam-aymeric-faurand-tournaire-fait-sensation-loin-de-la-france",
     "source_url": "https://www.footmercato.net/a817480669045310342-54-ans-apres-ladoption-de-mon-pere-mon-objectif-est-de-jouer-pour-le-vietnam-aymeric-faurand-tournaire-fait-sensation-loin-de-la-france",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4017554aad504ac1",
@@ -1227,7 +1262,7 @@
   },
   {
     "slug": "30ad0eae6abc2bea",
-    "title": "Brésil : Diógenes Vinicius, le décès brutal d’un gardien qui commençait tout juste à vivre son rêve à Santos",
+    "title": "Brésil : Diógenes Vinícius, le décès brutal d’un gardien qui commençait tout juste à vivre son rêve à Santos",
     "summary": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
     "summary_short": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
     "content": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
@@ -1365,17 +1400,17 @@
   {
     "slug": "2c19c1c19db2c24a",
     "title": "Mercato Le Mans : Eyoum, Brahimi… ça bouge en coulisses",
-    "summary": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
-    "summary_short": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
-    "content": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
+    "summary": "Treizième de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas (…)",
+    "summary_short": "Treizième de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas (…)",
+    "content": "Treizième de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas (…)",
     "paragraphs": [
-      "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)"
+      "Treizième de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas (…)"
     ],
     "key_points": [
-      "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer.",
-      "En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)"
+      "Treizième de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer.",
+      "En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas (…)"
     ],
-    "telegram_summary": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
+    "telegram_summary": "Treizième de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas (…)",
     "link": "https://www.footmercato.net/a8151830621698335600-le-mans-fc-eyoum-brahimi-ces-joueurs-qui-devraient-partir-cet-hiver",
     "source_url": "https://www.footmercato.net/a8151830621698335600-le-mans-fc-eyoum-brahimi-ces-joueurs-qui-devraient-partir-cet-hiver",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c19c1c19db2c24a",
@@ -1487,7 +1522,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1670,17 +1705,17 @@
   {
     "slug": "f082dfe4c2d31bdc",
     "title": "Cédric Carrasso rejoint l’OGC Nice",
-    "summary": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français débarque sur la Côte d’Azur pour (…)",
-    "summary_short": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français débarque sur la Côte d’Azur pour (…)",
-    "content": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français débarque sur la Côte d’Azur pour (…)",
+    "summary": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français (1 sélection) débarque sur la Côte (…)",
+    "summary_short": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français (1 sélection) débarque sur la Côte (…)",
+    "content": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français (1 sélection) débarque sur la Côte (…)",
     "paragraphs": [
-      "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français débarque sur la Côte d’Azur pour (…)"
+      "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français (1 sélection) débarque sur la Côte (…)"
     ],
     "key_points": [
       "Cédric Carrasso s’offre un nouveau défi dans le monde du football.",
-      "Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français débarque sur la Côte d’Azur pour (…)"
+      "Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français (1 sélection) débarque sur la Côte (…)"
     ],
-    "telegram_summary": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français débarque sur la Côte d’Azur pour (…)",
+    "telegram_summary": "Cédric Carrasso s’offre un nouveau défi dans le monde du football. Près de dix ans après avoir quitté les pelouses, l’ancien gardien de but international français (1 sélection) débarque sur la Côte (…)",
     "link": "https://www.footmercato.net/a5550503930459107121-cedric-carrasso-rejoint-logc-nice",
     "source_url": "https://www.footmercato.net/a5550503930459107121-cedric-carrasso-rejoint-logc-nice",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f082dfe4c2d31bdc",
@@ -1862,7 +1897,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1928,7 +1963,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2129,7 +2164,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
+      "checked_at": "2026-12-30T16:40:48.601804+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2274,73 +2309,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "c8eb79192332112d",
-    "title": "Face au PSG et au Real Madrid, le Bayern Munich sort le grand jeu pour Michael Olise",
-    "summary": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
-    "summary_short": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
-    "content": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
-    "paragraphs": [
-      "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)"
-    ],
-    "key_points": [
-      "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française.",
-      "Mais malgré un salaire qui pourrait (…)"
-    ],
-    "telegram_summary": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
-    "link": "https://www.footmercato.net/a5879771317503484088-face-au-psg-et-au-real-madrid-le-bayern-munich-sort-le-grand-jeu-pour-michael-olise",
-    "source_url": "https://www.footmercato.net/a5879771317503484088-face-au-psg-et-au-real-madrid-le-bayern-munich-sort-le-grand-jeu-pour-michael-olise",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8eb79192332112d",
-    "published": "2026-12-30T12:32:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-t.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-t.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50469742",
-      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
-      "published": "2026-11-20T15:52:40Z",
-      "score": 0.5,
-      "matched_terms": [
-        "bayern",
-        "madrid",
-        "michael",
-        "munich",
-        "olise",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Michael Olise"
-      ],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-30T16:11:06.110843+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
