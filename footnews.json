@@ -1,5 +1,104 @@
 [
   {
+    "slug": "2d149c356a82284e",
+    "title": "Mercato : Nice devrait récupérer son flop Kevin Carlos beaucoup plus vite que prévu !",
+    "summary": "Prêté par l’OGC Nice à Cagliari l’été dernier, Kevin Carlos vit un nouveau cauchemar de l’autre côté des Alpes. Poussé vers la sortie et déjà annoncé sur le départ par la presse sarde, l’attaquant de (…)",
+    "summary_short": "Prêté par l’OGC Nice à Cagliari l’été dernier, Kevin Carlos vit un nouveau cauchemar de l’autre côté des Alpes. Poussé vers la sortie et déjà annoncé sur le départ par la presse sarde, l’attaquant de (…)",
+    "content": "Prêté par l’OGC Nice à Cagliari l’été dernier, Kevin Carlos vit un nouveau cauchemar de l’autre côté des Alpes. Poussé vers la sortie et déjà annoncé sur le départ par la presse sarde, l’attaquant de (…)",
+    "paragraphs": [
+      "Prêté par l’OGC Nice à Cagliari l’été dernier, Kevin Carlos vit un nouveau cauchemar de l’autre côté des Alpes. Poussé vers la sortie et déjà annoncé sur le départ par la presse sarde, l’attaquant de (…)"
+    ],
+    "key_points": [
+      "Prêté par l’OGC Nice à Cagliari l’été dernier, Kevin Carlos vit un nouveau cauchemar de l’autre côté des Alpes.",
+      "Poussé vers la sortie et déjà annoncé sur le départ par la presse sarde, l’attaquant de (…)"
+    ],
+    "telegram_summary": "Prêté par l’OGC Nice à Cagliari l’été dernier, Kevin Carlos vit un nouveau cauchemar de l’autre côté des Alpes. Poussé vers la sortie et déjà annoncé sur le départ par la presse sarde, l’attaquant de (…)",
+    "link": "https://www.footmercato.net/a2619443013447665028-mercato-nice-devrait-recuperer-son-flop-kevin-carlos-beaucoup-plus-vite-que-prevu",
+    "source_url": "https://www.footmercato.net/a2619443013447665028-mercato-nice-devrait-recuperer-son-flop-kevin-carlos-beaucoup-plus-vite-que-prevu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d149c356a82284e",
+    "published": "2026-12-30T11:03:36+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo609394-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo609394-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2d46eb15617aa4d0",
+    "title": "Mercato Real Madrid : Le Real Madrid va blinder Jude Bellingham !",
+    "summary": "Le Real Madrid a trouvé un accord avec Jude Bellingham pour prolonger son contrat jusqu'en 2032, selon les informations d'AS.",
+    "summary_short": "Le Real Madrid a trouvé un accord avec Jude Bellingham pour prolonger son contrat jusqu'en 2032, selon les informations d'AS.",
+    "content": "Le Real Madrid a trouvé un accord avec Jude Bellingham pour prolonger son contrat jusqu'en 2032, selon les informations d'AS.",
+    "paragraphs": [
+      "Le Real Madrid a trouvé un accord avec Jude Bellingham pour prolonger son contrat jusqu'en 2032, selon les informations d'AS."
+    ],
+    "key_points": [
+      "Le Real Madrid a trouvé un accord avec Jude Bellingham pour prolonger son contrat jusqu'en 2032, selon les informations d'AS."
+    ],
+    "telegram_summary": "Le Real Madrid a trouvé un accord avec Jude Bellingham pour prolonger son contrat jusqu'en 2032, selon les informations d'AS.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-va-blinder-jude-bellingham-550501.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-va-blinder-jude-bellingham-550501.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d46eb15617aa4d0",
+    "published": "2026-12-30T10:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261104205004-7637.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261104205004-7637.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50739936",
+      "url": "https://www.espn.com/soccer/story/_/id/50739936/jude-bellingham-jose-mourinho-real-madrid",
+      "published": "2026-12-10T09:57:56Z",
+      "score": 0.364,
+      "matched_terms": [
+        "bellingham",
+        "jude",
+        "madrid",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Jude Bellingham"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "f23cae29d2c70436",
     "title": "Une première recrue va débarquer à Naples",
     "summary": "Naples tient sa première recrue du mercato hivernal. Selon les informations de Sky Sport Italia, le club napolitain a obtenu le feu vert des Corinthians pour le transfert du jeune milieu de terrain (…)",
@@ -264,7 +363,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -396,7 +495,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -456,7 +555,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -555,7 +654,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -599,74 +698,6 @@
     "quality_score": 92
   },
   {
-    "slug": "9208ec1110e4ae0f",
-    "title": "Ligue Europa : OM - Levski Sofia : le club bulgare saisit à son tour le TAS suite aux sanctions infligées par l'UEFA",
-    "summary": "Dans un communiqué publié ce mardi 29 décembre, le Levski Sofia a annoncé avoir saisi le Tribunal Arbitral du Sport, comme l'OM, pour dénoncer les sanctions que lui a infligées l'UEFA après les…",
-    "summary_short": "Dans un communiqué publié ce mardi 29 décembre, le Levski Sofia a annoncé avoir saisi le Tribunal Arbitral du Sport, comme l'OM, pour dénoncer les sanctions que lui a infligées l'UEFA après les…",
-    "content": "Dans un communiqué publié ce mardi 29 décembre, le Levski Sofia a annoncé avoir saisi le Tribunal Arbitral du Sport, comme l'OM, pour dénoncer les sanctions que lui a infligées l'UEFA après les…",
-    "paragraphs": [
-      "Dans un communiqué publié ce mardi 29 décembre, le Levski Sofia a annoncé avoir saisi le Tribunal Arbitral du Sport, comme l'OM, pour dénoncer les sanctions que lui a infligées l'UEFA après les…"
-    ],
-    "key_points": [
-      "Dans un communiqué publié ce mardi 29 décembre, le Levski Sofia a annoncé avoir saisi le Tribunal Arbitral du Sport, comme l'OM, pour dénoncer les sanctions que lui a infligées l'UEFA après les…"
-    ],
-    "telegram_summary": "Dans un communiqué publié ce mardi 29 décembre, le Levski Sofia a annoncé avoir saisi le Tribunal Arbitral du Sport, comme l'OM, pour dénoncer les sanctions que lui a infligées l'UEFA après les…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-om-levski-sofia-le-club-bulgare-saisit-a-son-tour-le-tas-suite-aux-sanctions-infligees-par-l-uefa-550479.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-om-levski-sofia-le-club-bulgare-saisit-a-son-tour-le-tas-suite-aux-sanctions-infligees-par-l-uefa-550479.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9208ec1110e4ae0f",
-    "published": "2026-12-30T07:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261128093939-4911.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261128093939-4911.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1015eb0ae10808e2",
-    "title": "Mercato Fenerbahçe : Belözoglu enfonce Lukaku",
-    "summary": "Déjà annoncé sur le départ de Fenerbahçe cet hiver, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cett......",
-    "summary_short": "Déjà annoncé sur le départ de Fenerbahçe cet hiver, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cett......",
-    "content": "Déjà annoncé sur le départ de Fenerbahçe cet hiver, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cett......",
-    "paragraphs": [
-      "Déjà annoncé sur le départ de Fenerbahçe cet hiver, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cett......"
-    ],
-    "key_points": [
-      "Déjà annoncé sur le départ de Fenerbahçe cet hiver, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cett......"
-    ],
-    "telegram_summary": "Déjà annoncé sur le départ de Fenerbahçe cet hiver, Romelu Lukaku (33 ans, 22 apparitions et 1 but toutes compétitions cett......",
-    "link": "https://www.maxifoot.fr/fenerbahce/belozoglu-enfonce-lukaku-foot-470436.htm",
-    "source_url": "https://www.maxifoot.fr/fenerbahce/belozoglu-enfonce-lukaku-foot-470436.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1015eb0ae10808e2",
-    "published": "2026-12-30T07:24:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470436.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470436.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "c33264335399ca16",
     "title": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
     "summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
@@ -703,41 +734,6 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "238b49b5db430a4b",
-    "title": "Coupe du Monde 2026 : la curieuse sortie de Pochettino sur Trump",
-    "summary": "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun. L’entraîneur argentin a été questionné ce (…)",
-    "summary_short": "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun. L’entraîneur argentin a été questionné ce (…)",
-    "content": "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun. L’entraîneur argentin a été questionné ce (…)",
-    "paragraphs": [
-      "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun. L’entraîneur argentin a été questionné ce (…)"
-    ],
-    "key_points": [
-      "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun.",
-      "L’entraîneur argentin a été questionné ce (…)"
-    ],
-    "telegram_summary": "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun. L’entraîneur argentin a été questionné ce (…)",
-    "link": "https://www.footmercato.net/a4944022358489742765-coupe-du-monde-2026-la-curieuse-sortie-de-pochettino-sur-trump",
-    "source_url": "https://www.footmercato.net/a4944022358489742765-coupe-du-monde-2026-la-curieuse-sortie-de-pochettino-sur-trump",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=238b49b5db430a4b",
-    "published": "2026-12-29T23:07:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsfrsix010426-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsfrsix010426-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "43c15ba63c95d52c",
@@ -1035,7 +1031,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1131,7 +1127,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1209,6 +1205,248 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "7671c68212b43eda",
+    "title": "La folle proposition d’Alessandro Del Piero pour révolutionner le football",
+    "summary": "Alessandro Del Piero a lancé une proposition pour le moins surprenante. Présent à Dubaï à l’occasion du World Sports Summit, l’ancien attaquant emblématique de la Juventus a dressé un constat (…)",
+    "summary_short": "Alessandro Del Piero a lancé une proposition pour le moins surprenante. Présent à Dubaï à l’occasion du World Sports Summit, l’ancien attaquant emblématique de la Juventus a dressé un constat (…)",
+    "content": "Alessandro Del Piero a lancé une proposition pour le moins surprenante. Présent à Dubaï à l’occasion du World Sports Summit, l’ancien attaquant emblématique de la Juventus a dressé un constat (…)",
+    "paragraphs": [
+      "Alessandro Del Piero a lancé une proposition pour le moins surprenante. Présent à Dubaï à l’occasion du World Sports Summit, l’ancien attaquant emblématique de la Juventus a dressé un constat (…)"
+    ],
+    "key_points": [
+      "Alessandro Del Piero a lancé une proposition pour le moins surprenante.",
+      "Présent à Dubaï à l’occasion du World Sports Summit, l’ancien attaquant emblématique de la Juventus a dressé un constat (…)"
+    ],
+    "telegram_summary": "Alessandro Del Piero a lancé une proposition pour le moins surprenante. Présent à Dubaï à l’occasion du World Sports Summit, l’ancien attaquant emblématique de la Juventus a dressé un constat (…)",
+    "link": "https://www.footmercato.net/a902072248528315427-la-folle-proposition-dalessandro-del-piero-pour-revolutionner-le-football",
+    "source_url": "https://www.footmercato.net/a902072248528315427-la-folle-proposition-dalessandro-del-piero-pour-revolutionner-le-football",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7671c68212b43eda",
+    "published": "2026-12-30T11:05:38+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveseven922487.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveseven922487.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5331bb883d2cb95e",
+    "title": "ENTRETIEN – Ragnhild Ekner, réalisatrice suédoise du documentaire Ultras : « Observer les ultras est une belle façon d’explorer l’humanité et le monde»",
+    "summary": "Interview avec la réalisatrice d'Ultras, documentaire disponible sur Society +.",
+    "summary_short": "Interview avec la réalisatrice d'Ultras, documentaire disponible sur Society +.",
+    "content": "Interview avec la réalisatrice d'Ultras, documentaire disponible sur Society +.",
+    "paragraphs": [
+      "Interview avec la réalisatrice d'Ultras, documentaire disponible sur Society +."
+    ],
+    "key_points": [
+      "Interview avec la réalisatrice d'Ultras, documentaire disponible sur Society +."
+    ],
+    "telegram_summary": "Interview avec la réalisatrice d'Ultras, documentaire disponible sur Society +.",
+    "link": "https://www.sofoot.com/articles/entretien-ragnhild-ekner-realisatrice-suedoise-du-documentaire-ultras-observer-les-ultras-est-une-belle-facon-dexplorer-lhumanite-et-le-monde",
+    "source_url": "https://www.sofoot.com/articles/entretien-ragnhild-ekner-realisatrice-suedoise-du-documentaire-ultras-observer-les-ultras-est-une-belle-facon-dexplorer-lhumanite-et-le-monde",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5331bb883d2cb95e",
+    "published": "2026-12-30T11:00:23+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29163642/Sweden_IFKGothenburg2_photo_Ania_Winiarska-scaled.jpeg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29163642/Sweden_IFKGothenburg2_photo_Ania_Winiarska-scaled.jpeg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "e6272b4fd0f42f7a",
+    "title": "Football: le gardien de Santos, Diogenes porté disparu après un accident de bateau",
+    "summary": "Le gardien du club brésilien Santos, Diogenes est porté disparu après un accident de bateau survenu mardi 29 décembre à Búzios, près de Rio de Janeiro. Trois personnes ont trouvé la mort et les recherches se poursuivent.",
+    "summary_short": "Le gardien du club brésilien Santos, Diogenes est porté disparu après un accident de bateau survenu mardi 29 décembre à Búzios, près de Rio de Janeiro. Trois personnes ont trouvé la mort et les recherches se poursuivent.",
+    "content": "Le gardien du club brésilien Santos, Diogenes est porté disparu après un accident de bateau survenu mardi 29 décembre à Búzios, près de Rio de Janeiro. Trois personnes ont trouvé la mort et les recherches se poursuivent.",
+    "paragraphs": [
+      "Le gardien du club brésilien Santos, Diogenes est porté disparu après un accident de bateau survenu mardi 29 décembre à Búzios, près de Rio de Janeiro. Trois personnes ont trouvé la mort et les recherches se poursuivent."
+    ],
+    "key_points": [
+      "Le gardien du club brésilien Santos, Diogenes est porté disparu après un accident de bateau survenu mardi 29 décembre à Búzios, près de Rio de Janeiro.",
+      "Trois personnes ont trouvé la mort et les recherches se poursuivent."
+    ],
+    "telegram_summary": "Le gardien du club brésilien Santos, Diogenes est porté disparu après un accident de bateau survenu mardi 29 décembre à Búzios, près de Rio de Janeiro. Trois personnes ont trouvé la mort et les recherches se poursuivent.",
+    "link": "https://www.rfi.fr/fr/sports/20261230-football-le-gardien-de-santos-diogenes-port%C3%A9-disparu-apr%C3%A8s-un-accident-de-bateau",
+    "source_url": "https://www.rfi.fr/fr/sports/20261230-football-le-gardien-de-santos-diogenes-port%C3%A9-disparu-apr%C3%A8s-un-accident-de-bateau",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6272b4fd0f42f7a",
+    "published": "2026-12-30T11:00:04+00:00",
+    "image": "https://s.rfi.fr/media/display/0eedd406-0440-11f2-9b4a-b345180e84f4/w:1024/p:16x9/AFP-20261203-AGIF877082-v1-HighRes-BrazilianChampionshipA2026SantosVsBotafogo.jpg",
+    "source_image": "https://s.rfi.fr/media/display/0eedd406-0440-11f2-9b4a-b345180e84f4/w:1024/p:16x9/AFP-20261203-AGIF877082-v1-HighRes-BrazilianChampionshipA2026SantosVsBotafogo.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "fde77d6b9976963d",
+    "title": "Mercato - PSG : énorme révélation sur le salaire proposé à Yildiz",
+    "summary": "Le PSG s'est désormais lancé à fond dans le dossier Kenan Yildiz. Une première grosse révélation a été faite sur le salaire proposé par le double champion d'Europe en titre à l'international turc.",
+    "summary_short": "Le PSG s'est désormais lancé à fond dans le dossier Kenan Yildiz. Une première grosse révélation a été faite sur le salaire proposé par le double champion d'Europe en titre à l'international turc.",
+    "content": "Le PSG s'est désormais lancé à fond dans le dossier Kenan Yildiz. Une première grosse révélation a été faite sur le salaire proposé par le double champion d'Europe en titre à l'international turc.",
+    "paragraphs": [
+      "Le PSG s'est désormais lancé à fond dans le dossier Kenan Yildiz. Une première grosse révélation a été faite sur le salaire proposé par le double champion d'Europe en titre à l'international turc."
+    ],
+    "key_points": [
+      "Le PSG s'est désormais lancé à fond dans le dossier Kenan Yildiz.",
+      "Une première grosse révélation a été faite sur le salaire proposé par le double champion d'Europe en titre à l'international turc."
+    ],
+    "telegram_summary": "Le PSG s'est désormais lancé à fond dans le dossier Kenan Yildiz. Une première grosse révélation a été faite sur le salaire proposé par le double champion d'Europe en titre à l'international turc.",
+    "link": "https://www.onzemondial.com/transferts/mercato-psg-enorme-revelation-sur-le-salaire-propose-a-yildiz-1018060",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-psg-enorme-revelation-sur-le-salaire-propose-a-yildiz-1018060",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fde77d6b9976963d",
+    "published": "2026-12-30T11:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018060/413296/1200-L-mercato-psg-norme-rvlation-sur-le-salaire-propos-yildiz.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018060/413296/1200-L-mercato-psg-norme-rvlation-sur-le-salaire-propos-yildiz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "cdbb07fff1daf9fd",
+    "title": "Coupe de France : US Endoume - OL : billetterie prise d'assaut, match à \"hauts risques\"... ça risque d'être très chaud à Martigues !",
+    "summary": "Classé à \"hauts risques\" par la Division nationale de la lutte contre le hooliganisme, le 16ème de finale de Coupe de France entre l'US Endoume (R1) et l'OL, prévu à Martigues, risque d'être très…",
+    "summary_short": "Classé à \"hauts risques\" par la Division nationale de la lutte contre le hooliganisme, le 16ème de finale de Coupe de France entre l'US Endoume (R1) et l'OL, prévu à Martigues, risque d'être très…",
+    "content": "Classé à \"hauts risques\" par la Division nationale de la lutte contre le hooliganisme, le 16ème de finale de Coupe de France entre l'US Endoume (R1) et l'OL, prévu à Martigues, risque d'être très…",
+    "paragraphs": [
+      "Classé à \"hauts risques\" par la Division nationale de la lutte contre le hooliganisme, le 16ème de finale de Coupe de France entre l'US Endoume (R1) et l'OL, prévu à Martigues, risque d'être très…"
+    ],
+    "key_points": [
+      "Classé à \"hauts risques\" par la Division nationale de la lutte contre le hooliganisme, le 16ème de finale de Coupe de France entre l'US Endoume (R1) et l'OL, prévu à Martigues, risque d'être très…"
+    ],
+    "telegram_summary": "Classé à \"hauts risques\" par la Division nationale de la lutte contre le hooliganisme, le 16ème de finale de Coupe de France entre l'US Endoume (R1) et l'OL, prévu à Martigues, risque d'être très…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-endoume-ol-billetterie-prise-d-assaut-match-a-hauts-risques-ca-risque-d-etre-tres-chaud-a-martigues-550500.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-endoume-ol-billetterie-prise-d-assaut-match-a-hauts-risques-ca-risque-d-etre-tres-chaud-a-martigues-550500.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdbb07fff1daf9fd",
+    "published": "2026-12-30T10:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261222194400-9974.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261222194400-9974.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "85142dc28e4aeaac",
+    "title": "Les dernières révélations terrifiantes sur l’accident de Diogenes",
+    "summary": "Cela fait désormais plusieurs heures que les services de secours recherchent Diogenes en mer. Comme rapporté par Globo Esporte, les pompiers ont indiqué que l’opération « se poursuit sans interruption (…)",
+    "summary_short": "Cela fait désormais plusieurs heures que les services de secours recherchent Diogenes en mer. Comme rapporté par Globo Esporte, les pompiers ont indiqué que l’opération « se poursuit sans interruption (…)",
+    "content": "Cela fait désormais plusieurs heures que les services de secours recherchent Diogenes en mer. Comme rapporté par Globo Esporte, les pompiers ont indiqué que l’opération « se poursuit sans interruption (…)",
+    "paragraphs": [
+      "Cela fait désormais plusieurs heures que les services de secours recherchent Diogenes en mer. Comme rapporté par Globo Esporte, les pompiers ont indiqué que l’opération « se poursuit sans interruption (…)"
+    ],
+    "key_points": [
+      "Cela fait désormais plusieurs heures que les services de secours recherchent Diogenes en mer.",
+      "Comme rapporté par Globo Esporte, les pompiers ont indiqué que l’opération « se poursuit sans interruption (…)"
+    ],
+    "telegram_summary": "Cela fait désormais plusieurs heures que les services de secours recherchent Diogenes en mer. Comme rapporté par Globo Esporte, les pompiers ont indiqué que l’opération « se poursuit sans interruption (…)",
+    "link": "https://www.footmercato.net/a3389916643404998382-les-dernieres-revelations-terrifiantes-sur-laccident-de-diogenes",
+    "source_url": "https://www.footmercato.net/a3389916643404998382-les-dernieres-revelations-terrifiantes-sur-laccident-de-diogenes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=85142dc28e4aeaac",
+    "published": "2026-12-30T10:48:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5780541501307ca8",
+    "title": "PSG : Yildiz, la plus grosse folie de l'ère Luis Campos ?",
+    "summary": "Ciblé par le Paris Saint-Germain cet hiver, Kenan Yildiz pourrait quitter la Juventus contre un chèque de 110 millions d'euros,...",
+    "summary_short": "Ciblé par le Paris Saint-Germain cet hiver, Kenan Yildiz pourrait quitter la Juventus contre un chèque de 110 millions d'euros,...",
+    "content": "Ciblé par le Paris Saint-Germain cet hiver, Kenan Yildiz pourrait quitter la Juventus contre un chèque de 110 millions d'euros,...",
+    "paragraphs": [
+      "Ciblé par le Paris Saint-Germain cet hiver, Kenan Yildiz pourrait quitter la Juventus contre un chèque de 110 millions d'euros,..."
+    ],
+    "key_points": [
+      "Ciblé par le Paris Saint-Germain cet hiver, Kenan Yildiz pourrait quitter la Juventus contre un chèque de 110 millions d'euros,..."
+    ],
+    "telegram_summary": "Ciblé par le Paris Saint-Germain cet hiver, Kenan Yildiz pourrait quitter la Juventus contre un chèque de 110 millions d'euros,...",
+    "link": "https://m.maxifoot.fr/football/article-67012.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67012.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5780541501307ca8",
+    "published": "2026-12-30T10:41:49+00:00",
+    "image": "https://photo.maxifoot.fr/juventus-turin-yildiz-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/juventus-turin-yildiz-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "00474ae69c0c6e8a",
@@ -1575,7 +1813,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1738,7 +1976,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2007,7 +2245,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2132,219 +2370,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T10:41:43.412242+00:00"
+      "checked_at": "2026-12-30T11:12:26.981720+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "ee60be82bde5c596",
-    "title": "OM : le clin d'œil très fort du club suite aux incidents contre le Levski Sofia",
-    "summary": "Un mois après les incidents survenus face au Levski Sofia en Ligue Europa, l'Olympique de Marseille n'a pas manqué de faire gros clin d'œil musical.",
-    "summary_short": "Un mois après les incidents survenus face au Levski Sofia en Ligue Europa, l'Olympique de Marseille n'a pas manqué de faire gros clin d'œil musical.",
-    "content": "Un mois après les incidents survenus face au Levski Sofia en Ligue Europa, l'Olympique de Marseille n'a pas manqué de faire gros clin d'œil musical.",
-    "paragraphs": [
-      "Un mois après les incidents survenus face au Levski Sofia en Ligue Europa, l'Olympique de Marseille n'a pas manqué de faire gros clin d'œil musical."
-    ],
-    "key_points": [
-      "Un mois après les incidents survenus face au Levski Sofia en Ligue Europa, l'Olympique de Marseille n'a pas manqué de faire gros clin d'œil musical."
-    ],
-    "telegram_summary": "Un mois après les incidents survenus face au Levski Sofia en Ligue Europa, l'Olympique de Marseille n'a pas manqué de faire gros clin d'œil musical.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-clin-doeil-tres-fort-du-club-suite-aux-incidents-contre-le-levski-sofia-1018027",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-clin-doeil-tres-fort-du-club-suite-aux-incidents-contre-le-levski-sofia-1018027",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee60be82bde5c596",
-    "published": "2026-12-30T07:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018027/413288/1200-L-om-le-clin-d-oeil-trs-fort-du-club-suite-aux-incidents-contre-le-levski-sofia.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018027/413288/1200-L-om-le-clin-d-oeil-trs-fort-du-club-suite-aux-incidents-contre-le-levski-sofia.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "6d8666652fb64280",
-    "title": "AS Monaco : la grande prédiction de l’ancien directeur sportif de Flamengo pour Filipe Luís",
-    "summary": "Pour sa première expérience sur un banc européen, Filipe Luís réalise des débuts encourageants avec l’AS Monaco. Cinquième de Ligue 1 et premier de la phase de ligue de la Ligue Conférence, le (…)",
-    "summary_short": "Pour sa première expérience sur un banc européen, Filipe Luís réalise des débuts encourageants avec l’AS Monaco. Cinquième de Ligue 1 et premier de la phase de ligue de la Ligue Conférence, le (…)",
-    "content": "Pour sa première expérience sur un banc européen, Filipe Luís réalise des débuts encourageants avec l’AS Monaco. Cinquième de Ligue 1 et premier de la phase de ligue de la Ligue Conférence, le (…)",
-    "paragraphs": [
-      "Pour sa première expérience sur un banc européen, Filipe Luís réalise des débuts encourageants avec l’AS Monaco. Cinquième de Ligue 1 et premier de la phase de ligue de la Ligue Conférence, le (…)"
-    ],
-    "key_points": [
-      "Pour sa première expérience sur un banc européen, Filipe Luís réalise des débuts encourageants avec l’AS Monaco.",
-      "Cinquième de Ligue 1 et premier de la phase de ligue de la Ligue Conférence, le (…)"
-    ],
-    "telegram_summary": "Pour sa première expérience sur un banc européen, Filipe Luís réalise des débuts encourageants avec l’AS Monaco. Cinquième de Ligue 1 et premier de la phase de ligue de la Ligue Conférence, le (…)",
-    "link": "https://www.footmercato.net/a8218781260122507542-as-monaco-la-grande-prediction-de-lancien-directeur-sportif-de-flamengo-pour-filipe-luis",
-    "source_url": "https://www.footmercato.net/a8218781260122507542-as-monaco-la-grande-prediction-de-lancien-directeur-sportif-de-flamengo-pour-filipe-luis",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6d8666652fb64280",
-    "published": "2026-12-30T07:28:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2025-12-16-at-11-31-19.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2025-12-16-at-11-31-19.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4e06af1b84b481f7",
-    "title": "Tragédie au Brésil : le gardien de Santos disparu en mer après un accident de bateau",
-    "summary": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
-    "summary_short": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
-    "content": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
-    "paragraphs": [
-      "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)"
-    ],
-    "key_points": [
-      "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)"
-    ],
-    "telegram_summary": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
-    "link": "https://www.footmercato.net/a5273590972770511142-tragedie-au-bresil-le-gardien-de-santos-disparu-en-mer-apres-un-accident-de-bateau",
-    "source_url": "https://www.footmercato.net/a5273590972770511142-tragedie-au-bresil-le-gardien-de-santos-disparu-en-mer-apres-un-accident-de-bateau",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e06af1b84b481f7",
-    "published": "2026-12-30T07:03:43+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "1e277463cc81a8e4",
-    "title": "« Le football que je connaissais n’existe plus » : le constat brutal de Miroslav Klose",
-    "summary": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
-    "summary_short": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
-    "content": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
-    "paragraphs": [
-      "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)"
-    ],
-    "key_points": [
-      "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)"
-    ],
-    "telegram_summary": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
-    "link": "https://www.footmercato.net/a5699073834356307944-le-football-que-je-connaissais-nexiste-plus-le-constat-brutal-de-miroslav-klose",
-    "source_url": "https://www.footmercato.net/a5699073834356307944-le-football-que-je-connaissais-nexiste-plus-le-constat-brutal-de-miroslav-klose",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1e277463cc81a8e4",
-    "published": "2026-12-30T07:01:39+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/miroslav-klose-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/miroslav-klose-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c57fd4d77027d8b3",
-    "title": "Mercato : après la C1, une nouvelle grosse victoire à venir du PSG sur Arsenal ?",
-    "summary": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
-    "summary_short": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
-    "content": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
-    "paragraphs": [
-      "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur."
-    ],
-    "key_points": [
-      "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners.",
-      "Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur."
-    ],
-    "telegram_summary": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-apres-la-c1-une-nouvelle-grosse-victoire-a-venir-du-psg-sur-arsenal-1017965",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-apres-la-c1-une-nouvelle-grosse-victoire-a-venir-du-psg-sur-arsenal-1017965",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c57fd4d77027d8b3",
-    "published": "2026-12-30T07:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017965/413271/1200-L-mercato-aprs-la-c1-une-nouvelle-grosse-victoire-venir-du-psg-sur-arsenal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017965/413271/1200-L-mercato-aprs-la-c1-une-nouvelle-grosse-victoire-venir-du-psg-sur-arsenal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "12d8f253c6e0bf37",
-    "title": "Circonstances du drame, Neymar mobilisé ... Ce que l'on sait sur la disparition en mer de Diógenes, le gardien de Santos",
-    "summary": "Un terrible drame a eu lieu au Brésil alors que Diógenes Vinicius da Silva, le gardien de Santos, est porté disparu en mer. D'importants moyens sont mis en place pour le retrouver avec l'implication de Neymar.",
-    "summary_short": "Un terrible drame a eu lieu au Brésil alors que Diógenes Vinicius da Silva, le gardien de Santos, est porté disparu en mer. D'importants moyens sont mis en place pour le retrouver avec l'implication de Neymar.",
-    "content": "Un terrible drame a eu lieu au Brésil alors que Diógenes Vinicius da Silva, le gardien de Santos, est porté disparu en mer. D'importants moyens sont mis en place pour le retrouver avec l'implication de Neymar.",
-    "paragraphs": [
-      "Un terrible drame a eu lieu au Brésil alors que Diógenes Vinicius da Silva, le gardien de Santos, est porté disparu en mer. D'importants moyens sont mis en place pour le retrouver avec l'implication de Neymar."
-    ],
-    "key_points": [
-      "Un terrible drame a eu lieu au Brésil alors que Diógenes Vinicius da Silva, le gardien de Santos, est porté disparu en mer.",
-      "D'importants moyens sont mis en place pour le retrouver avec l'implication de Neymar."
-    ],
-    "telegram_summary": "Un terrible drame a eu lieu au Brésil alors que Diógenes Vinicius da Silva, le gardien de Santos, est porté disparu en mer. D'importants moyens sont mis en place pour le retrouver avec l'implication de Neymar.",
-    "link": "https://www.onzemondial.com/autres-championnats/circonstances-du-drame-neymar-mobilise-ce-que-lon-sait-sur-la-disparition-en-mer-de-diogenes-le-gardien-de-santos-1018025",
-    "source_url": "https://www.onzemondial.com/autres-championnats/circonstances-du-drame-neymar-mobilise-ce-que-lon-sait-sur-la-disparition-en-mer-de-diogenes-le-gardien-de-santos-1018025",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12d8f253c6e0bf37",
-    "published": "2026-12-30T06:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018025/413287/1200-L-circonstances-du-drame-neymar-mobilis-ce-que-l-on-sait-sur-la-disparition-en-mer-de-digenes-le-gardien-de-santos.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018025/413287/1200-L-circonstances-du-drame-neymar-mobilis-ce-que-l-on-sait-sur-la-disparition-en-mer-de-digenes-le-gardien-de-santos.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
