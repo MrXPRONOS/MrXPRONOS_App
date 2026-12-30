@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -772,7 +772,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -868,7 +868,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -948,6 +948,40 @@
     "quality_score": 90
   },
   {
+    "slug": "e681231e87972884",
+    "title": "Match ce soir : Le programme TV foot du jour (30/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-30-12-2026-550478.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-30-12-2026-550478.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e681231e87972884",
+    "published": "2026-12-30T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "a53b58b65ac0ddcd",
     "title": "Premier League : cinq pistes pour aider Arsenal, champion d’Angleterre en titre, à être moins boring",
     "summary": "Les Gunners ronronnent, mais ils ont encore de la marge.",
@@ -998,7 +1032,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1264,7 +1298,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1358,7 +1392,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1483,7 +1517,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1576,7 +1610,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1912,7 +1946,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2043,7 +2077,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2171,7 +2205,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T05:40:11.569715+00:00"
+      "checked_at": "2026-12-30T06:10:33.484600+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2313,39 +2347,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "5644a62cbd95c17a",
-    "title": "Global Soccer Awards : Cristiano Ronaldo pense que 2027 sera encore meilleur que 2026 !",
-    "summary": "Cristiano Ronaldo dévoile qu'il est très heureux sur comme en dehors du terrain et pense que 2027 sera une année encore meilleure que 2026.",
-    "summary_short": "Cristiano Ronaldo dévoile qu'il est très heureux sur comme en dehors du terrain et pense que 2027 sera une année encore meilleure que 2026.",
-    "content": "Cristiano Ronaldo dévoile qu'il est très heureux sur comme en dehors du terrain et pense que 2027 sera une année encore meilleure que 2026.",
-    "paragraphs": [
-      "Cristiano Ronaldo dévoile qu'il est très heureux sur comme en dehors du terrain et pense que 2027 sera une année encore meilleure que 2026."
-    ],
-    "key_points": [
-      "Cristiano Ronaldo dévoile qu'il est très heureux sur comme en dehors du terrain et pense que 2027 sera une année encore meilleure que 2026."
-    ],
-    "telegram_summary": "Cristiano Ronaldo dévoile qu'il est très heureux sur comme en dehors du terrain et pense que 2027 sera une année encore meilleure que 2026.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-cristiano-ronaldo-pense-que-2027-sera-encore-meilleur-que-2026-550443.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-cristiano-ronaldo-pense-que-2027-sera-encore-meilleur-que-2026-550443.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5644a62cbd95c17a",
-    "published": "2026-12-29T18:15:00+00:00",
-    "image": "https://s1.dmcdn.net/v/iCRyc1hCwp89U15fF/x1080",
-    "source_image": "https://s1.dmcdn.net/v/iCRyc1hCwp89U15fF/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
