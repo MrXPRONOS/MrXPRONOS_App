@@ -1,5 +1,100 @@
 [
   {
+    "slug": "5c94d201181256c5",
+    "title": "Congo : le successeur de Claude Le Roy est connu",
+    "summary": "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo. Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)",
+    "summary_short": "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo. Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)",
+    "content": "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo. Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)",
+    "paragraphs": [
+      "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo. Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)"
+    ],
+    "key_points": [
+      "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo.",
+      "Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)"
+    ],
+    "telegram_summary": "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo. Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)",
+    "link": "https://www.footmercato.net/a1883560602492405593-congo-le-successeur-de-claude-le-roy-est-connu",
+    "source_url": "https://www.footmercato.net/a1883560602492405593-congo-le-successeur-de-claude-le-roy-est-connu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5c94d201181256c5",
+    "published": "2026-12-30T21:38:18+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo515408-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo515408-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f549f5c9fce53f25",
+    "title": "Nottingham Forest négocie une arrivée à 47 M€",
+    "summary": "14e de Premier League à la moitié du championnat, Nottingham Forest va essayer de se renforcer cet hiver. Oliver Glasner souhaite idéalement trois nouvelles recrues, un attaquant, un milieu de terrain (…)",
+    "summary_short": "14e de Premier League à la moitié du championnat, Nottingham Forest va essayer de se renforcer cet hiver. Oliver Glasner souhaite idéalement trois nouvelles recrues, un attaquant, un milieu de terrain (…)",
+    "content": "14e de Premier League à la moitié du championnat, Nottingham Forest va essayer de se renforcer cet hiver. Oliver Glasner souhaite idéalement trois nouvelles recrues, un attaquant, un milieu de terrain (…)",
+    "paragraphs": [
+      "14e de Premier League à la moitié du championnat, Nottingham Forest va essayer de se renforcer cet hiver. Oliver Glasner souhaite idéalement trois nouvelles recrues, un attaquant, un milieu de terrain (…)"
+    ],
+    "key_points": [
+      "14e de Premier League à la moitié du championnat, Nottingham Forest va essayer de se renforcer cet hiver.",
+      "Oliver Glasner souhaite idéalement trois nouvelles recrues, un attaquant, un milieu de terrain (…)"
+    ],
+    "telegram_summary": "14e de Premier League à la moitié du championnat, Nottingham Forest va essayer de se renforcer cet hiver. Oliver Glasner souhaite idéalement trois nouvelles recrues, un attaquant, un milieu de terrain (…)",
+    "link": "https://www.footmercato.net/a8106881086158459129-nottingham-forest-negocie-une-arrivee-a-47-meur",
+    "source_url": "https://www.footmercato.net/a8106881086158459129-nottingham-forest-negocie-une-arrivee-a-47-meur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f549f5c9fce53f25",
+    "published": "2026-12-30T21:19:16+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxi-araujo-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxi-araujo-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50899140",
+      "url": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
+      "published": "2026-12-28T09:56:11Z",
+      "score": 0.2,
+      "matched_terms": [
+        "forest",
+        "nottingham"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "7b444a801730ee0d",
     "title": "CAN 2027: Omar Daf remplace Claude Le Roy à la tête de la sélection de la République du Congo",
     "summary": "L'ancien défenseur international sénégalais Omar Daf a été nommé à la tête de la sélection de la République du Congo, où il prend la suite du Français Claude Le Roy, dont il a été l'adjoint, a annoncé la Fédération.",
@@ -138,6 +233,44 @@
     "quality_score": 92
   },
   {
+    "slug": "c33264335399ca16",
+    "title": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
+    "summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
+    "summary_short": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
+    "content": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz. L’ailier de la Juventus serait enclin à rejoindre la capitale française, tandis que le PSG pourrait débourser jusqu’à 100 millions d’euros pour s’attacher ses services.",
+    "paragraphs": [
+      "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
+      "L’ailier de la Juventus serait enclin à rejoindre la capitale française, tandis que le PSG pourrait débourser jusqu’à 100 millions d’euros pour s’attacher ses services."
+    ],
+    "key_points": [
+      "Qui dit fin d’année dit début du mercato.",
+      "Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action.",
+      "Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
+      "L’ailier de la Juventus serait enclin à rejoindre la capitale française, tandis que le PSG pourrait débourser jusqu’à 100 millions d’euros pour s’attacher ses services."
+    ],
+    "telegram_summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261230-le-psg-pr%C3%AAt-%C3%A0-passer-%C3%A0-l-action-pour-recruter-le-turc-kenan-yildiz",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261230-le-psg-pr%C3%AAt-%C3%A0-passer-%C3%A0-l-action-pour-recruter-le-turc-kenan-yildiz",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c33264335399ca16",
+    "published": "2026-12-30T07:23:55+00:00",
+    "image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg",
+    "source_image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "c3cda5273f1b785d",
     "title": "Marmoush scores but Tottenham held at home by Brighton",
     "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
@@ -170,6 +303,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "22570f7228bc876c",
+    "title": "CAN 2027 : le patron de la CAF rassure sur la tenue de la compétition",
+    "summary": "Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie et en Ouganda, malgré des doutes persistants sur son organisation.",
+    "summary_short": "Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie et en Ouganda, malgré des doutes persistants sur son organisation.",
+    "content": "Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie et en Ouganda, malgré des doutes persistants sur son organisation.",
+    "paragraphs": [
+      "Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie et en Ouganda, malgré des doutes persistants sur son organisation."
+    ],
+    "key_points": [
+      "Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie et en Ouganda, malgré des doutes persistants sur son organi"
+    ],
+    "telegram_summary": "Le président de la Confédération africaine de football (CAF), Patrice Motsepe, s'est à nouveau montré optimiste, lundi, quant à la tenue en 2027 de la Coupe d'Afrique des nations au Kenya, en Tanzanie et en Ouganda, malgré des doutes persistants sur son organisation.",
+    "link": "https://www.france24.com/fr/sports/20261229-can-2027-motsepe-confiance-competition-ouganda-kenya-tanzanie",
+    "source_url": "https://www.france24.com/fr/sports/20261229-can-2027-motsepe-confiance-competition-ouganda-kenya-tanzanie",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=22570f7228bc876c",
+    "published": "2026-12-29T09:03:35+00:00",
+    "image": "https://s.france24.com/media/display/0ce1588e-0361-11f2-8708-595a5dbdf734/w:1024/p:16x9/AP26337109630193.jpg",
+    "source_image": "https://s.france24.com/media/display/0ce1588e-0361-11f2-8708-595a5dbdf734/w:1024/p:16x9/AP26337109630193.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "eedb4a22be9a2665",
@@ -313,6 +480,66 @@
     "quality_score": 90
   },
   {
+    "slug": "37cf6126b65e68f0",
+    "title": "Arsenal concède un nouveau match nul et voit son avance en Premier League fondre",
+    "summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "summary_short": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "content": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "paragraphs": [
+      "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "key_points": [
+      "Ce n’est pas la fin d’année espérée par les Gunners.",
+      "Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute.",
+      "Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners."
+    ],
+    "telegram_summary": "Ce n’est pas la fin d’année espérée par les Gunners. Arsenal a concédé un nouveau match nul ce dimanche face à Crystal Palace (1-1), malgré une ouverture du score à la 71e minute. Ce résultat permet à Manchester City de revenir à quatre points et de mettre davantage la pression sur les Gunners.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261228-arsenal-conc%C3%A8de-un-nouveau-match-nul-et-voit-son-avance-en-premier-league-fondre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37cf6126b65e68f0",
+    "published": "2026-12-28T06:48:57+00:00",
+    "image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "source_image": "https://s.france24.com/media/display/0157ac66-0258-11f2-8bfa-c96e65c7c051/w:1024/p:16x9/AFP-20261227-2311923479-v1-MidRes-CrystalPalaceFcVArsenalFcPremierLeague202627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50899323",
+      "url": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
+      "published": "2026-12-28T13:35:29Z",
+      "score": 0.214,
+      "matched_terms": [
+        "arsenal",
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
     "slug": "f8c46199cd87838f",
     "title": "Le sélectionneur de la Guinée, Paulo Duarte, démissionne sur fond de salaires impayés",
     "summary": "Paulo Duarte a démissionné de son poste de sélectionneur de la Guinée ce dimanche 27 décembre. Le Portugais explique son choix par des salaires impayés de la part de la Fédération, alors que le Sily National a encore deux matches hautement importants à disputer dans les éliminatoires de la CAN.",
@@ -400,7 +627,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:10:12.578184+00:00"
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -409,39 +636,297 @@
     "quality_score": 94
   },
   {
-    "slug": "be9e51008c6b0beb",
-    "title": "Sone Aluko devient le premier Africain à diriger une équipe de Premier League",
-    "summary": "Le Nigérian Sone Aluko n'a pas seulement obtenu un match nul précieux au terme d'un triste 0-0, sur le banc d'Ipswich Town contre Brentford. Il est aussi devenu, par la même occasion, le premier entraîneur africain à diriger une équipe de Premier League.",
-    "summary_short": "Le Nigérian Sone Aluko n'a pas seulement obtenu un match nul précieux au terme d'un triste 0-0, sur le banc d'Ipswich Town contre Brentford. Il est aussi devenu, par la même occasion, le premier entraîneur africain à diriger une équipe de Premier League.",
-    "content": "Le Nigérian Sone Aluko n'a pas seulement obtenu un match nul précieux au terme d'un triste 0-0, sur le banc d'Ipswich Town contre Brentford. Il est aussi devenu, par la même occasion, le premier entraîneur africain à diriger une équipe de Premier League.",
+    "slug": "656618f08104dc55",
+    "title": "Premier League : Arsenal prend le large, Manchester United enchaîne enfin, Crystal Palace perd encore",
+    "summary": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
+    "summary_short": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
+    "content": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
     "paragraphs": [
-      "Le Nigérian Sone Aluko n'a pas seulement obtenu un match nul précieux au terme d'un triste 0-0, sur le banc d'Ipswich Town contre Brentford. Il est aussi devenu, par la même occasion, le premier entraîneur africain à diriger une équipe de Premier League."
+      "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)"
     ],
     "key_points": [
-      "Le Nigérian Sone Aluko n'a pas seulement obtenu un match nul précieux au terme d'un triste 0-0, sur le banc d'Ipswich Town contre Brentford.",
-      "Il est aussi devenu, par la même occasion, le premier entraîneur africain à diriger une équipe de Premier League."
+      "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0)."
     ],
-    "telegram_summary": "Le Nigérian Sone Aluko n'a pas seulement obtenu un match nul précieux au terme d'un triste 0-0, sur le banc d'Ipswich Town contre Brentford. Il est aussi devenu, par la même occasion, le premier entraîneur africain à diriger une équipe de Premier League.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261227-sone-aluko-devient-le-premier-africain-%C3%A0-diriger-une-%C3%A9quipe-de-premier-league",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261227-sone-aluko-devient-le-premier-africain-%C3%A0-diriger-une-%C3%A9quipe-de-premier-league",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be9e51008c6b0beb",
-    "published": "2026-12-27T21:21:46+00:00",
-    "image": "https://s.rfi.fr/media/display/9d8ffe7c-0239-11f2-aa64-93f4f5b28d02/w:1024/p:16x9/GettyImages-2310817223.jpg",
-    "source_image": "https://s.rfi.fr/media/display/9d8ffe7c-0239-11f2-aa64-93f4f5b28d02/w:1024/p:16x9/GettyImages-2310817223.jpg",
+    "telegram_summary": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
+    "link": "https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore",
+    "source_url": "https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=656618f08104dc55",
+    "published": "2026-12-30T21:33:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844645-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844645-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50726029",
+      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+      "published": "2026-12-08T23:54:31Z",
+      "score": 0.235,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Crystal Palace",
+        "Manchester United",
+        "RB Leipzig"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "e01e25a8ee24589d",
+    "title": "Angers : chahuté par Raymond-Kopa, Sbaï envoie un message aux supporters",
+    "summary": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
+    "summary_short": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
+    "content": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
+    "paragraphs": [
+      "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message."
+    ],
+    "key_points": [
+      "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui.",
+      "Ce qui peut par moment en exaspérer certains et notamment les supporters.",
+      "Il a tenu à leur envoyer un message."
+    ],
+    "telegram_summary": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
+    "link": "https://www.onzemondial.com/ligue-1/angers-chahute-par-raymond-kopa-sbai-envoie-un-message-aux-supporters-1018129",
+    "source_url": "https://www.onzemondial.com/ligue-1/angers-chahute-par-raymond-kopa-sbai-envoie-un-message-aux-supporters-1018129",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e01e25a8ee24589d",
+    "published": "2026-12-30T21:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018129/413311/1200-L-angers-chahut-par-raymond-kopa-sba-envoie-un-message-aux-supporters.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018129/413311/1200-L-angers-chahut-par-raymond-kopa-sba-envoie-un-message-aux-supporters.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "Onze Mondial"
     ],
-    "quality_score": 90
+    "quality_score": 80
+  },
+  {
+    "slug": "9f7ba78ade08abd4",
+    "title": "Mercato OM : Grégory Lorenzi annonce la couleur et dévoile la stratégie du club pour cet hiver",
+    "summary": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "summary_short": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "content": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "paragraphs": [
+      "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM."
+    ],
+    "key_points": [
+      "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM."
+    ],
+    "telegram_summary": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gregory-lorenzi-annonce-la-couleur-et-devoile-la-strategie-du-club-pour-cet-hiver-550546.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gregory-lorenzi-annonce-la-couleur-et-devoile-la-strategie-du-club-pour-cet-hiver-550546.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f7ba78ade08abd4",
+    "published": "2026-12-30T21:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d77ea0142dabc36b",
+    "title": "Premier League : Arsenal creuse l'écart en tête, Manchester United sort de la zone rouge !",
+    "summary": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
+    "summary_short": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
+    "content": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
+    "paragraphs": [
+      "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United."
+    ],
+    "key_points": [
+      "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United."
+    ],
+    "telegram_summary": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
+    "link": "https://www.onzemondial.com/premier-league/premier-league-arsenal-creuse-lecart-en-tete-manchester-united-sort-de-la-zone-rouge-1018181",
+    "source_url": "https://www.onzemondial.com/premier-league/premier-league-arsenal-creuse-lecart-en-tete-manchester-united-sort-de-la-zone-rouge-1018181",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d77ea0142dabc36b",
+    "published": "2026-12-30T21:23:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018181/413324/1200-L-premier-league-arsenal-creuse-l-cart-en-tte-manchester-united-sort-de-la-zone-rouge.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018181/413324/1200-L-premier-league-arsenal-creuse-l-cart-en-tte-manchester-united-sort-de-la-zone-rouge.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50726029",
+      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+      "published": "2026-12-08T23:54:31Z",
+      "score": 0.267,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Crystal Palace",
+        "Manchester United",
+        "RB Leipzig"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d01d8201d690b8a2",
+    "title": "Premier League : Arsenal s’en sort à Fulham et accroît son avance",
+    "summary": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
+    "summary_short": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
+    "content": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
+    "paragraphs": [
+      "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners."
+    ],
+    "key_points": [
+      "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners."
+    ],
+    "telegram_summary": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
+    "link": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance",
+    "source_url": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d01d8201d690b8a2",
+    "published": "2026-12-30T21:22:52+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50922932",
+      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
+      "published": "2026-12-30T21:36:49Z",
+      "score": 0.286,
+      "matched_terms": [
+        "arsenal",
+        "fulham",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "athletes": [
+        "David Raya"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "d975e58b61b66d6b",
+    "title": "Flop à Rennes, Fabian Rieder pourrait rejoindre Arsenal pour un montant record",
+    "summary": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
+    "summary_short": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
+    "content": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
+    "paragraphs": [
+      "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)"
+    ],
+    "key_points": [
+      "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé.",
+      "C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)"
+    ],
+    "telegram_summary": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
+    "link": "https://www.footmercato.net/a7256724196160638296-flop-a-rennes-fabian-rieder-pourrait-rejoindre-arsenal-pour-un-montant-record",
+    "source_url": "https://www.footmercato.net/a7256724196160638296-flop-a-rennes-fabian-rieder-pourrait-rejoindre-arsenal-pour-un-montant-record",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d975e58b61b66d6b",
+    "published": "2026-12-30T21:13:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten304090-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten304090-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "76a4fa60e9e2794c",
@@ -774,7 +1259,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:10:12.578184+00:00"
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1012,7 +1497,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T21:10:12.578184+00:00"
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1627,7 +2112,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T21:10:12.578184+00:00"
+      "checked_at": "2026-12-30T21:39:16.709963+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1808,41 +2293,6 @@
     "quality_score": 85
   },
   {
-    "slug": "93159c61b0cc2171",
-    "title": "Atlético : une offre XXL d’un club se prépare pour Diego Simeone",
-    "summary": "Après quinze années passées sur le banc de l’Atlético de Madrid, Diego Simeone pourrait être confronté à une proposition difficile à refuser. Alors que son contrat avec les Colchoneros expire en juin (…)",
-    "summary_short": "Après quinze années passées sur le banc de l’Atlético de Madrid, Diego Simeone pourrait être confronté à une proposition difficile à refuser. Alors que son contrat avec les Colchoneros expire en juin (…)",
-    "content": "Après quinze années passées sur le banc de l’Atlético de Madrid, Diego Simeone pourrait être confronté à une proposition difficile à refuser. Alors que son contrat avec les Colchoneros expire en juin (…)",
-    "paragraphs": [
-      "Après quinze années passées sur le banc de l’Atlético de Madrid, Diego Simeone pourrait être confronté à une proposition difficile à refuser. Alors que son contrat avec les Colchoneros expire en juin (…)"
-    ],
-    "key_points": [
-      "Après quinze années passées sur le banc de l’Atlético de Madrid, Diego Simeone pourrait être confronté à une proposition difficile à refuser.",
-      "Alors que son contrat avec les Colchoneros expire en juin (…)"
-    ],
-    "telegram_summary": "Après quinze années passées sur le banc de l’Atlético de Madrid, Diego Simeone pourrait être confronté à une proposition difficile à refuser. Alors que son contrat avec les Colchoneros expire en juin (…)",
-    "link": "https://www.footmercato.net/a1662701321100309440-atletico-une-offre-xxl-dun-club-se-prepare-pour-diego-simeone",
-    "source_url": "https://www.footmercato.net/a1662701321100309440-atletico-une-offre-xxl-dun-club-se-prepare-pour-diego-simeone",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=93159c61b0cc2171",
-    "published": "2026-12-30T16:55:25+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diego-simeone-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diego-simeone-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "d2d6cc5fbe555170",
     "title": "CDM 2026 : Mauricio Pochettino revient avec amertume sur la polémique impliquant Folarin Balogun et Donald Trump",
     "summary": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
@@ -1875,345 +2325,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "45077e126893f4ce",
-    "title": "Hausse des tarifs, ultras de l'OM, carton de la billetterie... les explications d'Endoume avant l'OL !",
-    "summary": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "summary_short": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "content": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "paragraphs": [
-      "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou"
-    ],
-    "key_points": [
-      "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou"
-    ],
-    "telegram_summary": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "link": "https://www.onzemondial.com/coupe-de-france/hausse-des-tarifs-ultras-de-lom-carton-de-la-billetterie-les-explications-dendoume-avant-lol-1018145",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/hausse-des-tarifs-ultras-de-lom-carton-de-la-billetterie-les-explications-dendoume-avant-lol-1018145",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=45077e126893f4ce",
-    "published": "2026-12-30T16:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018145/413315/1200-L-hausse-des-tarifs-ultras-de-l-om-carton-de-la-billetterie-les-explications-d-endoume-avant-l-ol.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018145/413315/1200-L-hausse-des-tarifs-ultras-de-l-om-carton-de-la-billetterie-les-explications-d-endoume-avant-l-ol.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7b40a1664ce26986",
-    "title": "Barça : Rafa Yuste confirme la tendance pour le mercato hivernal",
-    "summary": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
-    "summary_short": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
-    "content": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
-    "paragraphs": [
-      "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone ne devrait pas faire de folies cet hiver.",
-      "Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone ne devrait pas faire de folies cet hiver. Alors que Joan Laporta avait déjà laissé entendre ces derniers jours que le club catalan ne comptait pas particulièrement s’activer sur le (…)",
-    "link": "https://www.footmercato.net/a5676269924694382971-barca-rafa-yuste-confirme-la-tendance-pour-le-mercato-hivernal",
-    "source_url": "https://www.footmercato.net/a5676269924694382971-barca-rafa-yuste-confirme-la-tendance-pour-le-mercato-hivernal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7b40a1664ce26986",
-    "published": "2026-12-30T16:31:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barceloneamical.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barceloneamical.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b9e5153416acede7",
-    "title": "Le Mans FC : Plusieurs absences de taille se dessinent avant la réception de l'OL",
-    "summary": "Pour la reprise du championnat, l'OL sera opposé au Mans FC le 3 janvier prochain.",
-    "summary_short": "Pour la reprise du championnat, l'OL sera opposé au Mans FC le 3 janvier prochain.",
-    "content": "Pour la reprise du championnat, l'OL sera opposé au Mans FC le 3 janvier prochain.",
-    "paragraphs": [
-      "Pour la reprise du championnat, l'OL sera opposé au Mans FC le 3 janvier prochain."
-    ],
-    "key_points": [
-      "Pour la reprise du championnat, l'OL sera opposé au Mans FC le 3 janvier prochain."
-    ],
-    "telegram_summary": "Pour la reprise du championnat, l'OL sera opposé au Mans FC le 3 janvier prochain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-plusieurs-absences-de-taille-se-dessinent-avant-la-reception-de-l-ol-550528.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-plusieurs-absences-de-taille-se-dessinent-avant-la-reception-de-l-ol-550528.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9e5153416acede7",
-    "published": "2026-12-30T16:08:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260612145213-8843.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260612145213-8843.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "792f0765fa763935",
-    "title": "En Ligue 1, le déplacement des supporters du PSG à Lens autorisé sous conditions strictes",
-    "summary": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-    "summary_short": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-    "content": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade. Le PSG, leader du championnat, se déplace à Lens dimanche pour la 15e journée de Ligue 1.",
-    "paragraphs": [
-      "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade. Le PSG, leader du championnat, se déplace à Lens dimanche pour la 15e journée de Ligue 1."
-    ],
-    "key_points": [
-      "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-      "Le PSG, leader du championnat, se déplace à Lens dimanche pour la 15e journée de Ligue 1."
-    ],
-    "telegram_summary": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-1-le-deplacement-des-supporters-du-psg-a-lens-autorise-sous-conditions-strictes_8350172.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-1-le-deplacement-des-supporters-du-psg-a-lens-autorise-sous-conditions-strictes_8350172.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=792f0765fa763935",
-    "published": "2026-12-30T16:07:29+00:00",
-    "image": "https://www.franceinfo.fr/pictures/yNmWHpFr6R7ZpJO8f4Lts1xha7Y/0x559:5392x3592/432x243/filters:format(jpg)/2026/12/30/6b3522d39cb39127374524.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/yNmWHpFr6R7ZpJO8f4Lts1xha7Y/0x559:5392x3592/432x243/filters:format(jpg)/2026/12/30/6b3522d39cb39127374524.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "5966699d0b1d3603",
-    "title": "Is Ramsey right for Bristol City & biggest moment of 2026",
-    "summary": "What was the greatest EFL story of the year?",
-    "summary_short": "What was the greatest EFL story of the year?",
-    "content": "What was the greatest EFL story of the year?",
-    "paragraphs": [
-      "What was the greatest EFL story of the year?"
-    ],
-    "key_points": [
-      "What was the greatest EFL story of the year?"
-    ],
-    "telegram_summary": "What was the greatest EFL story of the year?",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5966699d0b1d3603",
-    "published": "2026-12-30T16:07:00+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "35564d09a6459455",
-    "title": "RB Leipzig : Arsenal toujours en contact pour Antonio Nusa",
-    "summary": "Arsenal ne lâche pas Antonio Nusa. Selon Fabrizio Romano, le club londonien maintient des contacts actifs avec l’entourage de l’ailier norvégien du RB Leipzig et reste aujourd’hui en pole position (…)",
-    "summary_short": "Arsenal ne lâche pas Antonio Nusa. Selon Fabrizio Romano, le club londonien maintient des contacts actifs avec l’entourage de l’ailier norvégien du RB Leipzig et reste aujourd’hui en pole position (…)",
-    "content": "Arsenal ne lâche pas Antonio Nusa. Selon Fabrizio Romano, le club londonien maintient des contacts actifs avec l’entourage de l’ailier norvégien du RB Leipzig et reste aujourd’hui en pole position (…)",
-    "paragraphs": [
-      "Arsenal ne lâche pas Antonio Nusa. Selon Fabrizio Romano, le club londonien maintient des contacts actifs avec l’entourage de l’ailier norvégien du RB Leipzig et reste aujourd’hui en pole position (…)"
-    ],
-    "key_points": [
-      "Selon Fabrizio Romano, le club londonien maintient des contacts actifs avec l’entourage de l’ailier norvégien du RB Leipzig et reste aujourd’hui en pole position (…)"
-    ],
-    "telegram_summary": "Arsenal ne lâche pas Antonio Nusa. Selon Fabrizio Romano, le club londonien maintient des contacts actifs avec l’entourage de l’ailier norvégien du RB Leipzig et reste aujourd’hui en pole position (…)",
-    "link": "https://www.footmercato.net/a6781242065035497298-rb-leipzig-arsenal-toujours-en-contact-pour-antonio-nusa",
-    "source_url": "https://www.footmercato.net/a6781242065035497298-rb-leipzig-arsenal-toujours-en-contact-pour-antonio-nusa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35564d09a6459455",
-    "published": "2026-12-30T16:02:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-im-einsatz-fur-rb-leipzig.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-im-einsatz-fur-rb-leipzig.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50846543",
-      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-      "published": "2026-12-21T20:21:06Z",
-      "score": 0.3,
-      "matched_terms": [
-        "antonio",
-        "arsenal",
-        "nusa"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Arsenal",
-        "RB Leipzig"
-      ],
-      "athletes": [
-        "Antonio Nusa"
-      ],
-      "leagues": [
-        "English Premier League",
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-30T21:10:12.578184+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "4017554aad504ac1",
-    "title": "« 54 ans après l’adoption de mon père, mon objectif est de jouer pour le Vietnam » : Aymeric Faurand-Tournaire fait sensation loin de la France",
-    "summary": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
-    "summary_short": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
-    "content": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
-    "paragraphs": [
-      "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)"
-    ],
-    "key_points": [
-      "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines.",
-      "Franco-vietnamien, le milieu de terrain rêve désormais de (…)"
-    ],
-    "telegram_summary": "Parti de Laval pour rejoindre le Hanoi FC, Aymeric Faurand-Tournaire a choisi de poursuivre sa carrière au Vietnam, le pays de ses origines. Franco-vietnamien, le milieu de terrain rêve désormais de (…)",
-    "link": "https://www.footmercato.net/a817480669045310342-54-ans-apres-ladoption-de-mon-pere-mon-objectif-est-de-jouer-pour-le-vietnam-aymeric-faurand-tournaire-fait-sensation-loin-de-la-france",
-    "source_url": "https://www.footmercato.net/a817480669045310342-54-ans-apres-ladoption-de-mon-pere-mon-objectif-est-de-jouer-pour-le-vietnam-aymeric-faurand-tournaire-fait-sensation-loin-de-la-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4017554aad504ac1",
-    "published": "2026-12-30T16:02:32+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cd76be32-355e-4ff7-9533-c98ae39ae533.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cd76be32-355e-4ff7-9533-c98ae39ae533.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "30ad0eae6abc2bea",
-    "title": "Brésil : Diógenes Vinícius, le décès brutal d’un gardien qui commençait tout juste à vivre son rêve à Santos",
-    "summary": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
-    "summary_short": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
-    "content": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
-    "paragraphs": [
-      "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail."
-    ],
-    "key_points": [
-      "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail."
-    ],
-    "telegram_summary": "Un homme qui a longtemps attendu son tour, et qui commençait à récolter les fruits de son travail.",
-    "link": "https://www.sofoot.com/articles/bresil-diogenes-vinicius-le-deces-brutal-dun-gardien-qui-commencait-tout-juste-a-vivre-son-reve-a-santos",
-    "source_url": "https://www.sofoot.com/articles/bresil-diogenes-vinicius-le-deces-brutal-dun-gardien-qui-commencait-tout-juste-a-vivre-son-reve-a-santos",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=30ad0eae6abc2bea",
-    "published": "2026-12-30T16:00:59+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30160138/15678208.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30160138/15678208.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "6b2aebd58ed62810",
-    "title": "Mercato : le PSG en passe de donner des regrets à l'OM pour Greenwood ?",
-    "summary": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "summary_short": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "content": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "paragraphs": [
-      "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets."
-    ],
-    "key_points": [
-      "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir.",
-      "Du côté de Marseille, on pourrait forcément avoir quelques regrets."
-    ],
-    "telegram_summary": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "link": "https://www.onzemondial.com/transferts/mercato-le-psg-en-passe-de-donner-des-regrets-a-lom-pour-greenwood-1018110",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-le-psg-en-passe-de-donner-des-regrets-a-lom-pour-greenwood-1018110",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b2aebd58ed62810",
-    "published": "2026-12-30T16:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018110/413307/1200-L-mercato-le-psg-en-passe-de-donner-des-regrets-l-om-pour-greenwood.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018110/413307/1200-L-mercato-le-psg-en-passe-de-donner-des-regrets-l-om-pour-greenwood.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
