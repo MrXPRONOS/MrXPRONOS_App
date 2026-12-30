@@ -1,8 +1,8 @@
 {
-  "time_utc": "2026-12-25T00:15:15.104236+00:00",
-  "run_id": "51691051457",
+  "time_utc": "2026-12-30T00:13:51.766682+00:00",
+  "run_id": "52642448268",
   "attempt": "1",
-  "trigger_sha": "6f0f974d70691a7e7dd431b820f108b67840d2b7",
+  "trigger_sha": "924478af76b397835c00e776e1ab9f12983ddc7b",
   "steps": {
     "compile": "success",
     "regression": "success",
@@ -10,12 +10,12 @@
     "category": "success",
     "restore": "success",
     "build": "success",
-    "multisource": "failure",
-    "quality": "skipped",
-    "publish": "skipped",
-    "artifacts": "skipped",
-    "browser": "skipped",
-    "cleanup": "skipped",
-    "deploy": "skipped"
+    "multisource": "success",
+    "quality": "success",
+    "publish": "success",
+    "artifacts": "success",
+    "browser": "success",
+    "cleanup": "success",
+    "deploy": "failure"
   }
 }
