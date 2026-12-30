@@ -1,5 +1,75 @@
 [
   {
+    "slug": "e7dd5951a8c1d4bb",
+    "title": "Liverpool : à peine de retour, Bradley Barcola sort sur blessure",
+    "summary": "Absent de la feuille de match contre Hull City, Bradley Barcola faisait son retour dans le onze de départ de Liverpool contre Aston Villa. Alors que les Reds étaient mal en point et étaient menés de (…)",
+    "summary_short": "Absent de la feuille de match contre Hull City, Bradley Barcola faisait son retour dans le onze de départ de Liverpool contre Aston Villa. Alors que les Reds étaient mal en point et étaient menés de (…)",
+    "content": "Absent de la feuille de match contre Hull City, Bradley Barcola faisait son retour dans le onze de départ de Liverpool contre Aston Villa. Alors que les Reds étaient mal en point et étaient menés de (…)",
+    "paragraphs": [
+      "Absent de la feuille de match contre Hull City, Bradley Barcola faisait son retour dans le onze de départ de Liverpool contre Aston Villa. Alors que les Reds étaient mal en point et étaient menés de (…)"
+    ],
+    "key_points": [
+      "Absent de la feuille de match contre Hull City, Bradley Barcola faisait son retour dans le onze de départ de Liverpool contre Aston Villa.",
+      "Alors que les Reds étaient mal en point et étaient menés de (…)"
+    ],
+    "telegram_summary": "Absent de la feuille de match contre Hull City, Bradley Barcola faisait son retour dans le onze de départ de Liverpool contre Aston Villa. Alors que les Reds étaient mal en point et étaient menés de (…)",
+    "link": "https://www.footmercato.net/a4682121726361398822-liverpool-a-peine-de-retour-bradley-barcola-sort-sur-blessure",
+    "source_url": "https://www.footmercato.net/a4682121726361398822-liverpool-a-peine-de-retour-bradley-barcola-sort-sur-blessure",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e7dd5951a8c1d4bb",
+    "published": "2026-12-30T22:01:25+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bradley.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bradley.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "20fa02558cdb9835",
+    "title": "Sans club depuis 6 mois, Faitout Maouassa va rebondir en Ligue 1",
+    "summary": "Libre depuis son départ de Nancy cet été, Faitout Maouassa s’entrainait sans relâche ces derniers mois dans l’espoir de retrouver un projet. Le champion du monde U17 et U19 nous confiait récemment son (…)",
+    "summary_short": "Libre depuis son départ de Nancy cet été, Faitout Maouassa s’entrainait sans relâche ces derniers mois dans l’espoir de retrouver un projet. Le champion du monde U17 et U19 nous confiait récemment son (…)",
+    "content": "Libre depuis son départ de Nancy cet été, Faitout Maouassa s’entrainait sans relâche ces derniers mois dans l’espoir de retrouver un projet. Le champion du monde U17 et U19 nous confiait récemment son (…)",
+    "paragraphs": [
+      "Libre depuis son départ de Nancy cet été, Faitout Maouassa s’entrainait sans relâche ces derniers mois dans l’espoir de retrouver un projet. Le champion du monde U17 et U19 nous confiait récemment son (…)"
+    ],
+    "key_points": [
+      "Libre depuis son départ de Nancy cet été, Faitout Maouassa s’entrainait sans relâche ces derniers mois dans l’espoir de retrouver un projet.",
+      "Le champion du monde U17 et U19 nous confiait récemment son (…)"
+    ],
+    "telegram_summary": "Libre depuis son départ de Nancy cet été, Faitout Maouassa s’entrainait sans relâche ces derniers mois dans l’espoir de retrouver un projet. Le champion du monde U17 et U19 nous confiait récemment son (…)",
+    "link": "https://www.footmercato.net/a4979056368283683401-sans-club-depuis-6-mois-faitout-maouassa-va-rebondir-en-ligue-1",
+    "source_url": "https://www.footmercato.net/a4979056368283683401-sans-club-depuis-6-mois-faitout-maouassa-va-rebondir-en-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=20fa02558cdb9835",
+    "published": "2026-12-30T21:52:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/faitout-maouassa.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/faitout-maouassa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "5c94d201181256c5",
     "title": "Congo : le successeur de Claude Le Roy est connu",
     "summary": "Un mois après la démission de Claude Le Roy, la FECOFOOT a annoncé la nomination d’Omar Daf à la tête de la sélection du Congo. Pour rappel, le \"sorcier blanc\" avait pris la décision de (…)",
@@ -86,7 +156,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -182,41 +252,6 @@
     "published": "2026-12-30T17:39:32+00:00",
     "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
     "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "2567d37daf0ec103",
-    "title": "Reims est prêt à dégainer une offre pour Charles-André Raux-Yao",
-    "summary": "Passé par le Racing 92, Versailles et le Stade Briochin, Charles-André Raux-Yao avait rejoint Eyüpspor l’hiver dernier. Le milieu de 25 ans avait participé à 15 matchs de D1 turque en seconde partie (…)",
-    "summary_short": "Passé par le Racing 92, Versailles et le Stade Briochin, Charles-André Raux-Yao avait rejoint Eyüpspor l’hiver dernier. Le milieu de 25 ans avait participé à 15 matchs de D1 turque en seconde partie (…)",
-    "content": "Passé par le Racing 92, Versailles et le Stade Briochin, Charles-André Raux-Yao avait rejoint Eyüpspor l’hiver dernier. Le milieu de 25 ans avait participé à 15 matchs de D1 turque en seconde partie (…)",
-    "paragraphs": [
-      "Passé par le Racing 92, Versailles et le Stade Briochin, Charles-André Raux-Yao avait rejoint Eyüpspor l’hiver dernier. Le milieu de 25 ans avait participé à 15 matchs de D1 turque en seconde partie (…)"
-    ],
-    "key_points": [
-      "Passé par le Racing 92, Versailles et le Stade Briochin, Charles-André Raux-Yao avait rejoint Eyüpspor l’hiver dernier.",
-      "Le milieu de 25 ans avait participé à 15 matchs de D1 turque en seconde partie (…)"
-    ],
-    "telegram_summary": "Passé par le Racing 92, Versailles et le Stade Briochin, Charles-André Raux-Yao avait rejoint Eyüpspor l’hiver dernier. Le milieu de 25 ans avait participé à 15 matchs de D1 turque en seconde partie (…)",
-    "link": "https://www.footmercato.net/a8896533201165724159-reims-est-pret-a-degainer-une-offre-pour-charles-andre-raux-yao",
-    "source_url": "https://www.footmercato.net/a8896533201165724159-reims-est-pret-a-degainer-une-offre-pour-charles-andre-raux-yao",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2567d37daf0ec103",
-    "published": "2026-12-30T17:02:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-12-30-at-17-58-08-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/whatsapp-image-2026-12-30-at-17-58-08-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
@@ -531,7 +566,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -575,65 +610,168 @@
     "quality_score": 90
   },
   {
-    "slug": "e611ac19766b7074",
-    "title": "Boxing Day: l'immense bol d'air pour Manchester United, Arsenal se fait piéger à Crystal Palace",
-    "summary": "Manchester United s'est offert un petit moment de répit ce dimanche 27 décembre, à l'occasion de sa victoire à domicile contre Nottingham Forest. Une victoire qui permet aux Red Devils, en pleine crise, de s'échapper de la zone de relégation.",
-    "summary_short": "Manchester United s'est offert un petit moment de répit ce dimanche 27 décembre, à l'occasion de sa victoire à domicile contre Nottingham Forest. Une victoire qui permet aux Red Devils, en pleine crise, de s'échapper de la zone de relégation.",
-    "content": "Manchester United s'est offert un petit moment de répit ce dimanche 27 décembre, à l'occasion de sa victoire à domicile contre Nottingham Forest. Une victoire qui permet aux Red Devils, en pleine crise, de s'échapper de la zone de relégation. Arsenal, en revanche, n'est pas à la fête après avoir concédé un match nul sur la pelouse de Crystal Palace pour conclure ce Boxing Day, ce qui n'arrange personne à part Manchester City.",
+    "slug": "7a74ee62ce7dd63d",
+    "title": "Liverpool : Bradley Barcola sort sur blessure face à Aston Villa !",
+    "summary": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "summary_short": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "content": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
     "paragraphs": [
-      "Manchester United s'est offert un petit moment de répit ce dimanche 27 décembre, à l'occasion de sa victoire à domicile contre Nottingham Forest. Une victoire qui permet aux Red Devils, en pleine crise, de s'échapper de la zone de relégation. Arsenal, en revanche, n'est pas à la fête après avoir concédé un match nul sur la pelouse de Crystal Palace pour conclure ce Boxing Day, ce qui n'arrange personne à part Manchester City."
+      "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa."
     ],
     "key_points": [
-      "Manchester United s'est offert un petit moment de répit ce dimanche 27 décembre, à l'occasion de sa victoire à domicile contre Nottingham Forest.",
-      "Une victoire qui permet aux Red Devils, en pleine crise, de s'échapper de la zone de relégation.",
-      "Arsenal, en revanche, n'est pas à la fête après avoir concédé un match nul sur la pelouse de Crystal Palace pour conclure ce Boxing Day, ce qui n'arrange personne à part Manchester City."
+      "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa."
     ],
-    "telegram_summary": "Manchester United s'est offert un petit moment de répit ce dimanche 27 décembre, à l'occasion de sa victoire à domicile contre Nottingham Forest. Une victoire qui permet aux Red Devils, en pleine crise, de s'échapper de la zone de relégation.",
-    "link": "https://www.rfi.fr/fr/sports/20261227-boxing-day-l-immense-bol-d-air-pour-manchester-united-arsenal-se-fait-pi%C3%A9ger-%C3%A0-crystal-palace",
-    "source_url": "https://www.rfi.fr/fr/sports/20261227-boxing-day-l-immense-bol-d-air-pour-manchester-united-arsenal-se-fait-pi%C3%A9ger-%C3%A0-crystal-palace",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e611ac19766b7074",
-    "published": "2026-12-27T21:44:49+00:00",
-    "image": "https://s.rfi.fr/media/display/e559f5ae-022b-11f2-b1dd-c96e65c7c051/w:1024/p:16x9/AP26361638511301.jpg",
-    "source_image": "https://s.rfi.fr/media/display/e559f5ae-022b-11f2-b1dd-c96e65c7c051/w:1024/p:16x9/AP26361638511301.jpg",
+    "telegram_summary": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liverpool-bradley-barcola-sort-sur-blessure-face-a-aston-villa-550550.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liverpool-bradley-barcola-sort-sur-blessure-face-a-aston-villa-550550.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a74ee62ce7dd63d",
+    "published": "2026-12-30T22:07:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227101518-7490.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227101518-7490.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 5,
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a708c6870ae331bd",
+    "title": "Équipe de France : grosse inquiétude pour Barcola, sorti sur blessure avec Liverpool",
+    "summary": "Bradley Barcola a du laisser sa place lors du dernier match de l'année 2026 avec Liverpool face à Aston Villa.",
+    "summary_short": "Bradley Barcola a du laisser sa place lors du dernier match de l'année 2026 avec Liverpool face à Aston Villa.",
+    "content": "Bradley Barcola a du laisser sa place lors du dernier match de l'année 2026 avec Liverpool face à Aston Villa.",
+    "paragraphs": [
+      "Bradley Barcola a du laisser sa place lors du dernier match de l'année 2026 avec Liverpool face à Aston Villa."
+    ],
+    "key_points": [
+      "Bradley Barcola a du laisser sa place lors du dernier match de l'année 2026 avec Liverpool face à Aston Villa."
+    ],
+    "telegram_summary": "Bradley Barcola a du laisser sa place lors du dernier match de l'année 2026 avec Liverpool face à Aston Villa.",
+    "link": "https://www.onzemondial.com/premier-league/equipe-de-france-grosse-inquietude-pour-barcola-sorti-sur-blessure-avec-liverpool-1018185",
+    "source_url": "https://www.onzemondial.com/premier-league/equipe-de-france-grosse-inquietude-pour-barcola-sorti-sur-blessure-avec-liverpool-1018185",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a708c6870ae331bd",
+    "published": "2026-12-30T21:55:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018185/413325/1200-L-quipe-de-france-grosse-inquitude-pour-barcola-sorti-sur-blessure-avec-liverpool.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018185/413325/1200-L-quipe-de-france-grosse-inquitude-pour-barcola-sorti-sur-blessure-avec-liverpool.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5a44e034aeb1cdac",
+    "title": "Mort de Diógenes (Santos), il s'est jeté à l'eau sans savoir nager pour tenter de sauver son bébé",
+    "summary": "Les terribles circonstances de la mort du gardien brésilien Diogenes ont été dévoilées par la presse locale.",
+    "summary_short": "Les terribles circonstances de la mort du gardien brésilien Diogenes ont été dévoilées par la presse locale.",
+    "content": "Les terribles circonstances de la mort du gardien brésilien Diogenes ont été dévoilées par la presse locale.",
+    "paragraphs": [
+      "Les terribles circonstances de la mort du gardien brésilien Diogenes ont été dévoilées par la presse locale."
+    ],
+    "key_points": [
+      "Les terribles circonstances de la mort du gardien brésilien Diogenes ont été dévoilées par la presse locale."
+    ],
+    "telegram_summary": "Les terribles circonstances de la mort du gardien brésilien Diogenes ont été dévoilées par la presse locale.",
+    "link": "https://www.onzemondial.com/autres-championnats/mort-de-diogenes-santos-il-sest-jete-a-leau-sans-savoir-nager-pour-tenter-de-sauver-son-bebe-1018172",
+    "source_url": "https://www.onzemondial.com/autres-championnats/mort-de-diogenes-santos-il-sest-jete-a-leau-sans-savoir-nager-pour-tenter-de-sauver-son-bebe-1018172",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a44e034aeb1cdac",
+    "published": "2026-12-30T21:55:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018172/413322/1200-L-mort-de-digenes-santos-il-s-est-jet-l-eau-sans-savoir-nager-pour-tenter-de-sauver-son-bb.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018172/413322/1200-L-mort-de-digenes-santos-il-s-est-jet-l-eau-sans-savoir-nager-pour-tenter-de-sauver-son-bb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "28b2b15e1f431ca1",
+    "title": "Premier League : Arsenal termine l'année en beauté, Manchester United poursuit son redressement... Le récap des matchs de 20h30",
+    "summary": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "summary_short": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "content": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "paragraphs": [
+      "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45."
+    ],
+    "key_points": [
+      "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45."
+    ],
+    "telegram_summary": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-arsenal-termine-l-annee-en-beaute-manchester-united-poursuit-son-redressement-le-recap-des-matchs-de-20h30-550547.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-arsenal-termine-l-annee-en-beaute-manchester-united-poursuit-son-redressement-le-recap-des-matchs-de-20h30-550547.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28b2b15e1f431ca1",
+    "published": "2026-12-30T21:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261230225328-9515.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261230225328-9515.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50899647",
-      "url": "https://www.espn.com/video/clip/_/id/50899647/arteta-left-frustrated-arsenal-draw-crystal-palace",
-      "published": "2026-12-28T11:59:13Z",
-      "score": 0.231,
+      "article_id": "50726029",
+      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
+      "published": "2026-12-08T23:54:31Z",
+      "score": 0.235,
       "matched_terms": [
-        "arsenal",
-        "crystal",
-        "palace"
+        "league",
+        "manchester",
+        "premier",
+        "united"
       ],
       "topics": [],
       "teams": [
-        "Arsenal",
-        "Crystal Palace"
+        "Crystal Palace",
+        "Manchester United",
+        "RB Leipzig"
       ],
       "athletes": [],
       "leagues": [
         "English Premier League",
-        "Soccer"
+        "Soccer",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
-      "RFI",
+      "MadeInFoot",
       "ESPN"
     ],
-    "quality_score": 94
+    "quality_score": 96
   },
   {
     "slug": "656618f08104dc55",
@@ -689,7 +827,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -821,7 +959,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -885,7 +1023,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1259,7 +1397,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1284,8 +1422,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3565beeb1467c570",
     "published": "2026-12-30T20:08:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1497,7 +1635,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2112,7 +2250,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T21:39:16.709963+00:00"
+      "checked_at": "2026-12-30T22:10:36.604727+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2189,141 +2327,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "8b148ab6f423758e",
-    "title": "Abonné aux équipes B en jeunes, aujourd’hui révélation de L2 : le parcours renversant de Souleymane Keita",
-    "summary": "Jamais habitué à jouer les premiers rôles dans ses clubs en jeunes, Souleymane Keita assume pleinement cette nouvelle responsabilité cette saison à Dunkerque, cinquième de L2. Passé de milieu de (…)",
-    "summary_short": "Jamais habitué à jouer les premiers rôles dans ses clubs en jeunes, Souleymane Keita assume pleinement cette nouvelle responsabilité cette saison à Dunkerque, cinquième de L2. Passé de milieu de (…)",
-    "content": "Jamais habitué à jouer les premiers rôles dans ses clubs en jeunes, Souleymane Keita assume pleinement cette nouvelle responsabilité cette saison à Dunkerque, cinquième de L2. Passé de milieu de (…)",
-    "paragraphs": [
-      "Jamais habitué à jouer les premiers rôles dans ses clubs en jeunes, Souleymane Keita assume pleinement cette nouvelle responsabilité cette saison à Dunkerque, cinquième de L2. Passé de milieu de (…)"
-    ],
-    "key_points": [
-      "Jamais habitué à jouer les premiers rôles dans ses clubs en jeunes, Souleymane Keita assume pleinement cette nouvelle responsabilité cette saison à Dunkerque, cinquième de L2."
-    ],
-    "telegram_summary": "Jamais habitué à jouer les premiers rôles dans ses clubs en jeunes, Souleymane Keita assume pleinement cette nouvelle responsabilité cette saison à Dunkerque, cinquième de L2. Passé de milieu de (…)",
-    "link": "https://www.footmercato.net/a138104921198517060-abonne-aux-equipes-b-en-jeunes-aujourdhui-revelation-de-l2-le-parcours-renversant-de-souleymane-keita",
-    "source_url": "https://www.footmercato.net/a138104921198517060-abonne-aux-equipes-b-en-jeunes-aujourdhui-revelation-de-l2-le-parcours-renversant-de-souleymane-keita",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8b148ab6f423758e",
-    "published": "2026-12-30T17:03:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo831193-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo831193-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9e4b6493bb6bcb9c",
-    "title": "OM : Une bonne nouvelle et une incertitude à trois jours du déplacement sur la pelouse du Stade Brestois",
-    "summary": "D'après les informations de L'Équipe, Ulisses Garcia s'est entraîné à part ce mercredi à la Commanderie.",
-    "summary_short": "D'après les informations de L'Équipe, Ulisses Garcia s'est entraîné à part ce mercredi à la Commanderie.",
-    "content": "D'après les informations de L'Équipe, Ulisses Garcia s'est entraîné à part ce mercredi à la Commanderie.",
-    "paragraphs": [
-      "D'après les informations de L'Équipe, Ulisses Garcia s'est entraîné à part ce mercredi à la Commanderie."
-    ],
-    "key_points": [
-      "D'après les informations de L'Équipe, Ulisses Garcia s'est entraîné à part ce mercredi à la Commanderie."
-    ],
-    "telegram_summary": "D'après les informations de L'Équipe, Ulisses Garcia s'est entraîné à part ce mercredi à la Commanderie.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-une-bonne-nouvelle-et-une-incertitude-a-trois-jours-du-deplacement-sur-la-pelouse-du-stade-brestois-550532.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-une-bonne-nouvelle-et-une-incertitude-a-trois-jours-du-deplacement-sur-la-pelouse-du-stade-brestois-550532.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e4b6493bb6bcb9c",
-    "published": "2026-12-30T17:01:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164227-4830.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164227-4830.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3d426ce858103a5d",
-    "title": "Bristol City appoint Oxford's Ramsey as head coach",
-    "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "summary_short": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "content": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "paragraphs": [
-      "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager."
-    ],
-    "key_points": [
-      "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager."
-    ],
-    "telegram_summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d426ce858103a5d",
-    "published": "2026-12-30T17:00:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "d2d6cc5fbe555170",
-    "title": "CDM 2026 : Mauricio Pochettino revient avec amertume sur la polémique impliquant Folarin Balogun et Donald Trump",
-    "summary": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
-    "summary_short": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
-    "content": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
-    "paragraphs": [
-      "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026."
-    ],
-    "key_points": [
-      "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026."
-    ],
-    "telegram_summary": "Mauricio Pochettino garde un souvenir amer de la polémique autour de Folarin Balogun lors de la Coupe du Monde 2026.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-cdm-2026-mauricio-pochettino-revient-avec-amertume-sur-la-polemique-impliquant-folarin-balogun-et-donald-trump-550531.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-cdm-2026-mauricio-pochettino-revient-avec-amertume-sur-la-polemique-impliquant-folarin-balogun-et-donald-trump-550531.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2d6cc5fbe555170",
-    "published": "2026-12-30T16:38:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260619215548-2182.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260619215548-2182.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
