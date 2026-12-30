@@ -234,40 +234,6 @@
     "quality_score": 78
   },
   {
-    "slug": "9a1e422c707e752e",
-    "title": "JT Foot Mercato : l’OL fonce sur un crack du Barça",
-    "summary": "Au programme de ce JT Foot Mercato : l’OL proche de recruter un crack du FC Barcelone, le Bayern bloque le PSG et le Real Madrid pour Michael Olise, et les autres actualités de la journée.",
-    "summary_short": "Au programme de ce JT Foot Mercato : l’OL proche de recruter un crack du FC Barcelone, le Bayern bloque le PSG et le Real Madrid pour Michael Olise, et les autres actualités de la journée.",
-    "content": "Au programme de ce JT Foot Mercato : l’OL proche de recruter un crack du FC Barcelone, le Bayern bloque le PSG et le Real Madrid pour Michael Olise, et les autres actualités de la journée.",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : l’OL proche de recruter un crack du FC Barcelone, le Bayern bloque le PSG et le Real Madrid pour Michael Olise, et les autres actualités de la journée."
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : l’OL proche de recruter un crack du FC Barcelone, le Bayern bloque le PSG et le Real Madrid pour Michael Olise, et les autres actualités de la journée."
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : l’OL proche de recruter un crack du FC Barcelone, le Bayern bloque le PSG et le Real Madrid pour Michael Olise, et les autres actualités de la journée.",
-    "link": "https://www.footmercato.net/a5882244838656961676-jt-foot-mercato-lol-fonce-sur-un-crack-du-barca",
-    "source_url": "https://www.footmercato.net/a5882244838656961676-jt-foot-mercato-lol-fonce-sur-un-crack-du-barca",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a1e422c707e752e",
-    "published": "2026-12-30T17:39:32+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "c33264335399ca16",
     "title": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
     "summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
@@ -304,40 +270,6 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "c3cda5273f1b785d",
-    "title": "Marmoush scores but Tottenham held at home by Brighton",
-    "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-    "summary_short": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-    "content": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-    "paragraphs": [
-      "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League."
-    ],
-    "key_points": [
-      "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League."
-    ],
-    "telegram_summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3cda5273f1b785d",
-    "published": "2026-12-29T22:29:05+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "22570f7228bc876c",
@@ -566,13 +498,474 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
+  },
+  {
+    "slug": "0e6656f08ce0c3a7",
+    "title": "Match of the Day: Premier League highlights",
+    "summary": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
+    "summary_short": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
+    "content": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
+    "paragraphs": [
+      "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland."
+    ],
+    "key_points": [
+      "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland."
+    ],
+    "telegram_summary": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e6656f08ce0c3a7",
+    "published": "2026-12-31T00:06:04+00:00",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
+    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50919438",
+      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "published": "2026-12-30T17:25:31Z",
+      "score": 0.222,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Chelsea"
+      ],
+      "athletes": [
+        "João Pedro",
+        "Morgan Rogers"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "c6dfdec2b1214cd1",
+    "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+    "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+    "summary_short": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+    "content": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+    "paragraphs": [
+      "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League."
+    ],
+    "key_points": [
+      "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League."
+    ],
+    "telegram_summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6dfdec2b1214cd1",
+    "published": "2026-12-30T23:08:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "831eb11188802371",
+    "title": "« Le conducteur a démarré le bateau et n’est pas revenu » : la femme de Diógenes accable le pilote après le drame",
+    "summary": "Quelques heures seulement après la disparition de Diógenes, gardien de Santos âgé de 25 ans, décédé dans un accident de bateau au Brésil, son épouse est revenue sur les circonstances de l’accident (…)",
+    "summary_short": "Quelques heures seulement après la disparition de Diógenes, gardien de Santos âgé de 25 ans, décédé dans un accident de bateau au Brésil, son épouse est revenue sur les circonstances de l’accident (…)",
+    "content": "Quelques heures seulement après la disparition de Diógenes, gardien de Santos âgé de 25 ans, décédé dans un accident de bateau au Brésil, son épouse est revenue sur les circonstances de l’accident (…)",
+    "paragraphs": [
+      "Quelques heures seulement après la disparition de Diógenes, gardien de Santos âgé de 25 ans, décédé dans un accident de bateau au Brésil, son épouse est revenue sur les circonstances de l’accident (…)"
+    ],
+    "key_points": [
+      "Quelques heures seulement après la disparition de Diógenes, gardien de Santos âgé de 25 ans, décédé dans un accident de bateau au Brésil, son épouse est revenue sur les circonstances de l’accident (…)"
+    ],
+    "telegram_summary": "Quelques heures seulement après la disparition de Diógenes, gardien de Santos âgé de 25 ans, décédé dans un accident de bateau au Brésil, son épouse est revenue sur les circonstances de l’accident (…)",
+    "link": "https://www.footmercato.net/a2824487254711262514-le-conducteur-a-demarre-le-bateau-et-nest-pas-revenu-la-femme-de-diogenes-accable-le-pilote-apres-le-drame",
+    "source_url": "https://www.footmercato.net/a2824487254711262514-le-conducteur-a-demarre-le-bateau-et-nest-pas-revenu-la-femme-de-diogenes-accable-le-pilote-apres-le-drame",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=831eb11188802371",
+    "published": "2026-12-30T23:02:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1db4f5eaeb65db80",
+    "title": "VAR is being ruined by the 'human' element - Lampard",
+    "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+    "summary_short": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+    "content": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+    "paragraphs": [
+      "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League."
+    ],
+    "key_points": [
+      "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at"
+    ],
+    "telegram_summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1db4f5eaeb65db80",
+    "published": "2026-12-30T22:54:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d7e3ce26aac6f08e",
+    "title": "Brésil : l’hommage de Vinícius Júnior à Diógenes",
+    "summary": "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos. Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)",
+    "summary_short": "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos. Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)",
+    "content": "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos. Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)",
+    "paragraphs": [
+      "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos. Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)"
+    ],
+    "key_points": [
+      "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos.",
+      "Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)"
+    ],
+    "telegram_summary": "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos. Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)",
+    "link": "https://www.footmercato.net/a2242103900630832636-bresil-lhommage-de-vinicius-junior-a-diogenes",
+    "source_url": "https://www.footmercato.net/a2242103900630832636-bresil-lhommage-de-vinicius-junior-a-diogenes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7e3ce26aac6f08e",
+    "published": "2026-12-30T22:45:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine469086-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine469086-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50887469",
+      "url": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal",
+      "published": "2026-12-26T23:59:37Z",
+      "score": 0.222,
+      "matched_terms": [
+        "junior",
+        "vinicius"
+      ],
+      "topics": [],
+      "teams": [
+        "Brazil",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "FIFA World Cup",
+        "International Friendly",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "bb0749728ae72be7",
+    "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+    "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+    "summary_short": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+    "content": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+    "paragraphs": [
+      "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park."
+    ],
+    "key_points": [
+      "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park."
+    ],
+    "telegram_summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bb0749728ae72be7",
+    "published": "2026-12-30T22:42:19+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/133d/live/3a4a99c0-04a1-11f2-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/133d/live/3a4a99c0-04a1-11f2-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "ac9301a86943baef",
+    "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+    "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+    "summary_short": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+    "content": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+    "paragraphs": [
+      "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League."
+    ],
+    "key_points": [
+      "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League."
+    ],
+    "telegram_summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac9301a86943baef",
+    "published": "2026-12-30T22:36:52+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a888/live/3d57cf30-04a0-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a888/live/3d57cf30-04a0-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "5ddedf685d7ebb04",
+    "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+    "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+    "summary_short": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+    "content": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+    "paragraphs": [
+      "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions."
+    ],
+    "key_points": [
+      "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions."
+    ],
+    "telegram_summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5ddedf685d7ebb04",
+    "published": "2026-12-30T22:33:08+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33e8/live/f876b620-049e-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33e8/live/f876b620-049e-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "974dd22bfdbc2aa7",
+    "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+    "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+    "summary_short": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+    "content": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+    "paragraphs": [
+      "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat."
+    ],
+    "key_points": [
+      "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat."
+    ],
+    "telegram_summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=974dd22bfdbc2aa7",
+    "published": "2026-12-30T22:28:49+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e128/live/34b96370-04a0-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e128/live/34b96370-04a0-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50922932",
+      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
+      "published": "2026-12-30T22:50:43Z",
+      "score": 0.286,
+      "matched_terms": [
+        "arsenal",
+        "extend",
+        "fulham",
+        "lead"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "athletes": [
+        "David Raya"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "023f4ad0fc39b8ff",
+    "title": "Brentford get back to winning ways after beating Coventry",
+    "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+    "summary_short": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+    "content": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+    "paragraphs": [
+      "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League."
+    ],
+    "key_points": [
+      "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League."
+    ],
+    "telegram_summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=023f4ad0fc39b8ff",
+    "published": "2026-12-30T22:28:43+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2a7/live/accb7190-049c-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2a7/live/accb7190-049c-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "331763bd77bc8bb4",
+    "title": "Man Utd beat Sunderland to earn consecutive wins",
+    "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+    "summary_short": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+    "content": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+    "paragraphs": [
+      "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May."
+    ],
+    "key_points": [
+      "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May."
+    ],
+    "telegram_summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=331763bd77bc8bb4",
+    "published": "2026-12-30T22:28:36+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502b/live/61e646b0-049b-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502b/live/61e646b0-049b-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "4d8d9cc380cb527d",
@@ -697,13 +1090,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "So Foot",
       "ESPN"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "7a74ee62ce7dd63d",
+    "title": "Liverpool : Bradley Barcola sort sur blessure face à Aston Villa !",
+    "summary": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "summary_short": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "content": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "paragraphs": [
+      "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa."
+    ],
+    "key_points": [
+      "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa."
+    ],
+    "telegram_summary": "Bradley Barcola est sorti sur blessure avec Liverpool lors du match contre Aston Villa.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liverpool-bradley-barcola-sort-sur-blessure-face-a-aston-villa-550550.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liverpool-bradley-barcola-sort-sur-blessure-face-a-aston-villa-550550.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a74ee62ce7dd63d",
+    "published": "2026-12-30T22:07:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227101518-7490.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227101518-7490.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a708c6870ae331bd",
@@ -774,6 +1201,68 @@
     "quality_score": 80
   },
   {
+    "slug": "28b2b15e1f431ca1",
+    "title": "Premier League : Arsenal termine l'année en beauté, Manchester United poursuit son redressement... Le récap des matchs de 20h30",
+    "summary": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "summary_short": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "content": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "paragraphs": [
+      "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45."
+    ],
+    "key_points": [
+      "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45."
+    ],
+    "telegram_summary": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-arsenal-termine-l-annee-en-beaute-manchester-united-poursuit-son-redressement-le-recap-des-matchs-de-20h30-550547.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-arsenal-termine-l-annee-en-beaute-manchester-united-poursuit-son-redressement-le-recap-des-matchs-de-20h30-550547.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28b2b15e1f431ca1",
+    "published": "2026-12-30T21:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261230225328-9515.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261230225328-9515.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50902353",
+      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+      "published": "2026-12-30T22:28:29Z",
+      "score": 0.235,
+      "matched_terms": [
+        "league",
+        "premier",
+        "recap",
+        "united"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Liverpool",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "656618f08104dc55",
     "title": "Premier League : Arsenal prend le large, Manchester United enchaîne enfin, Crystal Palace perd encore",
     "summary": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
@@ -827,7 +1316,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -870,6 +1359,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "9f7ba78ade08abd4",
+    "title": "Mercato OM : Grégory Lorenzi annonce la couleur et dévoile la stratégie du club pour cet hiver",
+    "summary": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "summary_short": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "content": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "paragraphs": [
+      "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM."
+    ],
+    "key_points": [
+      "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM."
+    ],
+    "telegram_summary": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gregory-lorenzi-annonce-la-couleur-et-devoile-la-strategie-du-club-pour-cet-hiver-550546.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gregory-lorenzi-annonce-la-couleur-et-devoile-la-strategie-du-club-pour-cet-hiver-550546.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f7ba78ade08abd4",
+    "published": "2026-12-30T21:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "d77ea0142dabc36b",
@@ -925,7 +1448,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -966,7 +1489,7 @@
       "source": "ESPN News API",
       "article_id": "50922932",
       "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "published": "2026-12-30T22:17:50Z",
+      "published": "2026-12-30T22:50:43Z",
       "score": 0.286,
       "matched_terms": [
         "arsenal",
@@ -989,7 +1512,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1031,6 +1554,74 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "76a4fa60e9e2794c",
+    "title": "OM : Grégory Lorenzi évoque avec émotion ses retrouvailles avec Brest et glisse une petite pique",
+    "summary": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
+    "summary_short": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
+    "content": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
+    "paragraphs": [
+      "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme."
+    ],
+    "key_points": [
+      "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme."
+    ],
+    "telegram_summary": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-gregory-lorenzi-evoque-avec-emotion-ses-retrouvailles-avec-brest-et-glisse-une-petite-pique-550545.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-gregory-lorenzi-evoque-avec-emotion-ses-retrouvailles-avec-brest-et-glisse-une-petite-pique-550545.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76a4fa60e9e2794c",
+    "published": "2026-12-30T21:06:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260513091924-3489.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260513091924-3489.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d6e9417cd4da37d4",
+    "title": "Mercato : Les cinq meilleures recrues du mercato estival 2026 en Ligue 1",
+    "summary": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
+    "summary_short": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
+    "content": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
+    "paragraphs": [
+      "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups."
+    ],
+    "key_points": [
+      "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups."
+    ],
+    "telegram_summary": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-les-cinq-meilleures-recrues-du-mercato-estival-2026-en-ligue-1-550544.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-les-cinq-meilleures-recrues-du-mercato-estival-2026-en-ligue-1-550544.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6e9417cd4da37d4",
+    "published": "2026-12-30T21:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261230212555-2374.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261230212555-2374.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "48cd4794ce97fd31",
@@ -1102,6 +1693,40 @@
     "quality_score": 92
   },
   {
+    "slug": "d36fa24985d6b0a1",
+    "title": "Mercato SCO : Faitout Maouassa est sur le point de s'engager, Laurent Boissier explique ce choix",
+    "summary": "Faitout Maouassa va bien s'engager avec Angers SCO.",
+    "summary_short": "Faitout Maouassa va bien s'engager avec Angers SCO.",
+    "content": "Faitout Maouassa va bien s'engager avec Angers SCO.",
+    "paragraphs": [
+      "Faitout Maouassa va bien s'engager avec Angers SCO."
+    ],
+    "key_points": [
+      "Faitout Maouassa va bien s'engager avec Angers SCO."
+    ],
+    "telegram_summary": "Faitout Maouassa va bien s'engager avec Angers SCO.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-sco-faitout-maouassa-est-sur-le-point-de-s-engager-laurent-boissier-explique-ce-choix-550543.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-sco-faitout-maouassa-est-sur-le-point-de-s-engager-laurent-boissier-explique-ce-choix-550543.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d36fa24985d6b0a1",
+    "published": "2026-12-30T20:39:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228155319-9268.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228155319-9268.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "2f05c4a36d073624",
     "title": "Mercato : Lyon a une carte à jouer pour un jeune talent du Barça !",
     "summary": "En quête d'un renfort offensif cet hiver, l'Olympique Lyonnais multiplie les pistes. Parmi elles, celle menant à Hamza Abdelkarim...",
@@ -1171,6 +1796,40 @@
     "quality_score": 80
   },
   {
+    "slug": "eacebd9cbc4afb65",
+    "title": "Mercato Rennes : Les dirigeants rennais ont coché le nom d'un jeune milieu de terrain évoluant en Arabie saoudite",
+    "summary": "D'après les informations de Nicolò Schira, journaliste italien, Amadou Koné, ancien joueur du Stade de Reims, serait dans le viseur du Stade Rennais.",
+    "summary_short": "D'après les informations de Nicolò Schira, journaliste italien, Amadou Koné, ancien joueur du Stade de Reims, serait dans le viseur du Stade Rennais.",
+    "content": "D'après les informations de Nicolò Schira, journaliste italien, Amadou Koné, ancien joueur du Stade de Reims, serait dans le viseur du Stade Rennais.",
+    "paragraphs": [
+      "D'après les informations de Nicolò Schira, journaliste italien, Amadou Koné, ancien joueur du Stade de Reims, serait dans le viseur du Stade Rennais."
+    ],
+    "key_points": [
+      "D'après les informations de Nicolò Schira, journaliste italien, Amadou Koné, ancien joueur du Stade de Reims, serait dans le viseur du Stade Rennais."
+    ],
+    "telegram_summary": "D'après les informations de Nicolò Schira, journaliste italien, Amadou Koné, ancien joueur du Stade de Reims, serait dans le viseur du Stade Rennais.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-ont-coche-le-nom-d-un-jeune-milieu-de-terrain-evoluant-en-arabie-saoudite-550542.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-ont-coche-le-nom-d-un-jeune-milieu-de-terrain-evoluant-en-arabie-saoudite-550542.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eacebd9cbc4afb65",
+    "published": "2026-12-30T20:14:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227161745-5739.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227161745-5739.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "9faf771d78423f00",
     "title": "Juventus : David Trezeguet défend Randal Kolo Muani",
     "summary": "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus. L’international tricolore (32 sélections) a marqué 4 buts (…)",
@@ -1227,7 +1886,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1236,38 +1895,38 @@
     "quality_score": 100
   },
   {
-    "slug": "3565beeb1467c570",
-    "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-    "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
-    "summary_short": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
-    "content": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+    "slug": "34e6e4415dbe46a6",
+    "title": "OL : Des jeunes de l'Académie auraient été la cible de tentatives de racket et d'extorsion",
+    "summary": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "summary_short": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "content": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
     "paragraphs": [
-      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?"
+      "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat."
     ],
     "key_points": [
-      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?"
+      "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat."
     ],
-    "telegram_summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3565beeb1467c570",
-    "published": "2026-12-30T20:08:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
+    "telegram_summary": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-des-jeunes-de-l-academie-auraient-ete-la-cible-de-tentatives-de-racket-et-d-extorsion-550541.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-des-jeunes-de-l-academie-auraient-ete-la-cible-de-tentatives-de-racket-et-d-extorsion-550541.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=34e6e4415dbe46a6",
+    "published": "2026-12-30T19:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220714-1856.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220714-1856.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 1,
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "BBC Sport"
+      "MadeInFoot"
     ],
-    "quality_score": 85
+    "quality_score": 88
   },
   {
     "slug": "88a0a25a67fafd1e",
@@ -1339,6 +1998,40 @@
     "quality_score": 92
   },
   {
+    "slug": "2c28c8422c0ba6f4",
+    "title": "Mercato PSG : Yohan Cabaye lorgne le plus grand espoir du Paris FC, Manchester United est déjà passé à l'action",
+    "summary": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "summary_short": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "content": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "paragraphs": [
+      "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC."
+    ],
+    "key_points": [
+      "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC."
+    ],
+    "telegram_summary": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-yohan-cabaye-lorgne-le-plus-grand-espoir-du-paris-fc-manchester-united-est-deja-passe-a-l-action-550540.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-yohan-cabaye-lorgne-le-plus-grand-espoir-du-paris-fc-manchester-united-est-deja-passe-a-l-action-550540.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c28c8422c0ba6f4",
+    "published": "2026-12-30T19:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230918081453-3663.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230918081453-3663.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "a1f522ec4783a4ea",
     "title": "Mercato : un geste fort du Bayern Munich pour éloigner Olise du Real Madrid ?",
     "summary": "Michael Olise est toujours surveillé de près par le Real Madrid. De son côté, le Bayern Munich aurait prévu de faire une grosse contre-attaque afin de convaincre le Français de rester.",
@@ -1397,11 +2090,45 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
+      "checked_at": "2026-12-30T23:10:24.823114+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3b2456b8d304ceb8",
+    "title": "Mercato ASSE : Les Verts à la lutte avec plusieurs équipes européennes pour un latéral gauche belge",
+    "summary": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
+    "summary_short": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
+    "content": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
+    "paragraphs": [
+      "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver."
+    ],
+    "key_points": [
+      "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver."
+    ],
+    "telegram_summary": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-verts-a-la-lutte-avec-plusieurs-equipes-europeennes-pour-un-lateral-gauche-belge-550539.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-verts-a-la-lutte-avec-plusieurs-equipes-europeennes-pour-un-lateral-gauche-belge-550539.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b2456b8d304ceb8",
+    "published": "2026-12-30T19:24:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164126-2973.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164126-2973.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
     ],
     "quality_score": 88
   },
@@ -1438,6 +2165,40 @@
       "Maxifoot"
     ],
     "quality_score": 78
+  },
+  {
+    "slug": "39f21ad7639d6c2b",
+    "title": "Mercato OM : La situation se complique concernant la prolongation de Jeffrey de Lange",
+    "summary": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
+    "summary_short": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
+    "content": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
+    "paragraphs": [
+      "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas."
+    ],
+    "key_points": [
+      "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas."
+    ],
+    "telegram_summary": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-la-situation-se-complique-concernant-la-prolongation-de-jeffrey-de-lange-550538.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-la-situation-se-complique-concernant-la-prolongation-de-jeffrey-de-lange-550538.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39f21ad7639d6c2b",
+    "published": "2026-12-30T19:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260819145621-7274.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260819145621-7274.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "23a81e63513636a1",
@@ -1578,6 +2339,40 @@
     "quality_score": 92
   },
   {
+    "slug": "4830858c819e910d",
+    "title": "Coupe de France : Les supporters du MHSC privés de déplacement pour le derby face au Nîmes Olympique",
+    "summary": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
+    "summary_short": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
+    "content": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
+    "paragraphs": [
+      "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain."
+    ],
+    "key_points": [
+      "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain."
+    ],
+    "telegram_summary": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-supporters-du-mhsc-prives-de-deplacement-pour-le-derby-face-au-nimes-olympique-550536.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-supporters-du-mhsc-prives-de-deplacement-pour-le-derby-face-au-nimes-olympique-550536.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4830858c819e910d",
+    "published": "2026-12-30T18:52:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241224104809-3110.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241224104809-3110.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "730308a20e064d1d",
     "title": "Le PSG veut chiper un international U17 français au Paris FC",
     "summary": "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional. D’après les informations de L’Équipe, (…)",
@@ -1611,752 +2406,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "9ecc86ec82513af1",
-    "title": "Ex-OM : \"Je ne sais pas si je suis un bon entraîneur mais\" ... La réaction forte de De Zerbi après l'épisode Marmoush",
-    "summary": "Roberto De Zerbi, l'entraîneur de Tottenham, a été interrogé sur la réponse d'Omar Marmoush suite à sa mise à l'écart. L'Italien a été cash sur son état d'esprit.",
-    "summary_short": "Roberto De Zerbi, l'entraîneur de Tottenham, a été interrogé sur la réponse d'Omar Marmoush suite à sa mise à l'écart. L'Italien a été cash sur son état d'esprit.",
-    "content": "Roberto De Zerbi, l'entraîneur de Tottenham, a été interrogé sur la réponse d'Omar Marmoush suite à sa mise à l'écart. L'Italien a été cash sur son état d'esprit.",
-    "paragraphs": [
-      "Roberto De Zerbi, l'entraîneur de Tottenham, a été interrogé sur la réponse d'Omar Marmoush suite à sa mise à l'écart. L'Italien a été cash sur son état d'esprit."
-    ],
-    "key_points": [
-      "Roberto De Zerbi, l'entraîneur de Tottenham, a été interrogé sur la réponse d'Omar Marmoush suite à sa mise à l'écart.",
-      "L'Italien a été cash sur son état d'esprit."
-    ],
-    "telegram_summary": "Roberto De Zerbi, l'entraîneur de Tottenham, a été interrogé sur la réponse d'Omar Marmoush suite à sa mise à l'écart. L'Italien a été cash sur son état d'esprit.",
-    "link": "https://www.onzemondial.com/premier-league/ex-om-je-ne-sais-pas-si-je-suis-un-bon-entraineur-mais-la-reaction-forte-de-de-zerbi-apres-lepisode-marmoush-1018135",
-    "source_url": "https://www.onzemondial.com/premier-league/ex-om-je-ne-sais-pas-si-je-suis-un-bon-entraineur-mais-la-reaction-forte-de-de-zerbi-apres-lepisode-marmoush-1018135",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ecc86ec82513af1",
-    "published": "2026-12-30T18:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018135/413312/1200-L-ex-om-je-ne-sais-pas-si-je-suis-un-bon-entraneur-mais-la-raction-forte-de-de-zerbi-aprs-l-pisode-marmoush.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018135/413312/1200-L-ex-om-je-ne-sais-pas-si-je-suis-un-bon-entraneur-mais-la-raction-forte-de-de-zerbi-aprs-l-pisode-marmoush.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ca91e45da91f3ba9",
-    "title": "Tottenham : De Zerbi s’active pour faire venir une révélation de Serie A à 30 M€",
-    "summary": "Tottenham est passé à l’offensive pour Gustavo Varela. Selon AS, le club londonien a entamé des discussions officielles avec l’attaquant portugais de Monza, auteur d’un début de saison (…)",
-    "summary_short": "Tottenham est passé à l’offensive pour Gustavo Varela. Selon AS, le club londonien a entamé des discussions officielles avec l’attaquant portugais de Monza, auteur d’un début de saison (…)",
-    "content": "Tottenham est passé à l’offensive pour Gustavo Varela. Selon AS, le club londonien a entamé des discussions officielles avec l’attaquant portugais de Monza, auteur d’un début de saison (…)",
-    "paragraphs": [
-      "Tottenham est passé à l’offensive pour Gustavo Varela. Selon AS, le club londonien a entamé des discussions officielles avec l’attaquant portugais de Monza, auteur d’un début de saison (…)"
-    ],
-    "key_points": [
-      "Tottenham est passé à l’offensive pour Gustavo Varela.",
-      "Selon AS, le club londonien a entamé des discussions officielles avec l’attaquant portugais de Monza, auteur d’un début de saison (…)"
-    ],
-    "telegram_summary": "Tottenham est passé à l’offensive pour Gustavo Varela. Selon AS, le club londonien a entamé des discussions officielles avec l’attaquant portugais de Monza, auteur d’un début de saison (…)",
-    "link": "https://www.footmercato.net/a1844042132995011661-tottenham-de-zerbi-sactive-pour-faire-venir-une-revelation-de-serie-a-a-30-meur",
-    "source_url": "https://www.footmercato.net/a1844042132995011661-tottenham-de-zerbi-sactive-pour-faire-venir-une-revelation-de-serie-a-a-30-meur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca91e45da91f3ba9",
-    "published": "2026-12-30T18:07:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour698519-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour698519-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3b9cd6d9a2f1f03d",
-    "title": "Coupe de France : que devient le VHF, le finaliste héros en 2018 contre le PSG ?",
-    "summary": "8 mai 2018. Au Stade de France, un club amateur venu d’une ville d’environ 16 000 habitants défie les stars du PSG. Poussé par une immense vague rouge et noir, le club des Herbiers s’incline avec les (…)",
-    "summary_short": "8 mai 2018. Au Stade de France, un club amateur venu d’une ville d’environ 16 000 habitants défie les stars du PSG. Poussé par une immense vague rouge et noir, le club des Herbiers s’incline avec les (…)",
-    "content": "8 mai 2018. Au Stade de France, un club amateur venu d’une ville d’environ 16 000 habitants défie les stars du PSG. Poussé par une immense vague rouge et noir, le club des Herbiers s’incline avec les (…)",
-    "paragraphs": [
-      "8 mai 2018. Au Stade de France, un club amateur venu d’une ville d’environ 16 000 habitants défie les stars du PSG. Poussé par une immense vague rouge et noir, le club des Herbiers s’incline avec les (…)"
-    ],
-    "key_points": [
-      "Au Stade de France, un club amateur venu d’une ville d’environ 16 000 habitants défie les stars du PSG.",
-      "Poussé par une immense vague rouge et noir, le club des Herbiers s’incline avec les (…)"
-    ],
-    "telegram_summary": "8 mai 2018. Au Stade de France, un club amateur venu d’une ville d’environ 16 000 habitants défie les stars du PSG. Poussé par une immense vague rouge et noir, le club des Herbiers s’incline avec les (…)",
-    "link": "https://www.footmercato.net/a8006123837054510959-que-devient-le-finaliste-heros-de-la-coupe-de-france-2018-contre-le-psg",
-    "source_url": "https://www.footmercato.net/a8006123837054510959-que-devient-le-finaliste-heros-de-la-coupe-de-france-2018-contre-le-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b9cd6d9a2f1f03d",
-    "published": "2026-12-30T18:03:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/herbiers-1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/herbiers-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "855e5d5cde670ca8",
-    "title": "Après la polémique, première surprise pour Lens-PSG !",
-    "summary": "Le premier choc de 2027 en Ligue 1 entre Lens et le PSG va nous offrir une première surprise... chez les arbitres !",
-    "summary_short": "Le premier choc de 2027 en Ligue 1 entre Lens et le PSG va nous offrir une première surprise... chez les arbitres !",
-    "content": "Le premier choc de 2027 en Ligue 1 entre Lens et le PSG va nous offrir une première surprise... chez les arbitres !",
-    "paragraphs": [
-      "Le premier choc de 2027 en Ligue 1 entre Lens et le PSG va nous offrir une première surprise... chez les arbitres !"
-    ],
-    "key_points": [
-      "Le premier choc de 2027 en Ligue 1 entre Lens et le PSG va nous offrir une première surprise... chez les arbitres !"
-    ],
-    "telegram_summary": "Le premier choc de 2027 en Ligue 1 entre Lens et le PSG va nous offrir une première surprise... chez les arbitres !",
-    "link": "https://www.onzemondial.com/ligue-1/apres-la-polemique-premiere-surprise-pour-lens-psg-1018140",
-    "source_url": "https://www.onzemondial.com/ligue-1/apres-la-polemique-premiere-surprise-pour-lens-psg-1018140",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=855e5d5cde670ca8",
-    "published": "2026-12-30T17:58:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018140/413313/1200-L-aprs-la-polmique-premire-surprise-pour-lens-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018140/413313/1200-L-aprs-la-polmique-premire-surprise-pour-lens-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "dc9fbf86b6a3fb7b",
-    "title": "Mercato Manchester City : Rayan Cherki, le profil d'Opta",
-    "summary": "Utilisé par intermittence par Enzo Maresca à Manchester City, Rayan Cherki va-t'il partir cet hiver ? Le Français arrive tout de même à être décisif dès qu'il peut.",
-    "summary_short": "Utilisé par intermittence par Enzo Maresca à Manchester City, Rayan Cherki va-t'il partir cet hiver ? Le Français arrive tout de même à être décisif dès qu'il peut.",
-    "content": "Utilisé par intermittence par Enzo Maresca à Manchester City, Rayan Cherki va-t'il partir cet hiver ? Le Français arrive tout de même à être décisif dès qu'il peut.",
-    "paragraphs": [
-      "Utilisé par intermittence par Enzo Maresca à Manchester City, Rayan Cherki va-t'il partir cet hiver ? Le Français arrive tout de même à être décisif dès qu'il peut."
-    ],
-    "key_points": [
-      "Utilisé par intermittence par Enzo Maresca à Manchester City, Rayan Cherki va-t'il partir cet hiver ?",
-      "Le Français arrive tout de même à être décisif dès qu'il peut."
-    ],
-    "telegram_summary": "Utilisé par intermittence par Enzo Maresca à Manchester City, Rayan Cherki va-t'il partir cet hiver ? Le Français arrive tout de même à être décisif dès qu'il peut.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-rayan-cherki-le-profil-d-opta-550530.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-rayan-cherki-le-profil-d-opta-550530.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc9fbf86b6a3fb7b",
-    "published": "2026-12-30T17:30:00+00:00",
-    "image": "https://s2.dmcdn.net/v/iEbNI1hDJ0E2i8AF1/x1080",
-    "source_image": "https://s2.dmcdn.net/v/iEbNI1hDJ0E2i8AF1/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50908013",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "published": "2026-12-29T22:06:06Z",
-      "score": 0.444,
-      "matched_terms": [
-        "cherki",
-        "city",
-        "manchester",
-        "rayan"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [
-        "Rayan Cherki"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "0f7ff2ae5c2d7205",
-    "title": "Mercato - ASSE : le club s'active en interne pour deux renforts précieux",
-    "summary": "L'ASSE est au four et au moulin en interne pour s'offrir deux renforts précieux. L'un serait en bonne voie tandis que la patience va être de mise pour l'autre.",
-    "summary_short": "L'ASSE est au four et au moulin en interne pour s'offrir deux renforts précieux. L'un serait en bonne voie tandis que la patience va être de mise pour l'autre.",
-    "content": "L'ASSE est au four et au moulin en interne pour s'offrir deux renforts précieux. L'un serait en bonne voie tandis que la patience va être de mise pour l'autre.",
-    "paragraphs": [
-      "L'ASSE est au four et au moulin en interne pour s'offrir deux renforts précieux. L'un serait en bonne voie tandis que la patience va être de mise pour l'autre."
-    ],
-    "key_points": [
-      "L'ASSE est au four et au moulin en interne pour s'offrir deux renforts précieux.",
-      "L'un serait en bonne voie tandis que la patience va être de mise pour l'autre."
-    ],
-    "telegram_summary": "L'ASSE est au four et au moulin en interne pour s'offrir deux renforts précieux. L'un serait en bonne voie tandis que la patience va être de mise pour l'autre.",
-    "link": "https://www.onzemondial.com/transferts/mercato-asse-le-club-sactive-en-interne-pour-deux-renforts-precieux-1018124",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-asse-le-club-sactive-en-interne-pour-deux-renforts-precieux-1018124",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f7ff2ae5c2d7205",
-    "published": "2026-12-30T17:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018124/413310/1200-L-mercato-asse-le-club-s-active-en-interne-pour-deux-renforts-prcieux.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018124/413310/1200-L-mercato-asse-le-club-s-active-en-interne-pour-deux-renforts-prcieux.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "dfefd3e3e6928d4b",
-    "title": "Mercato - OM : un prétendant déjà à oublier pour Gouiri ?",
-    "summary": "Amine Gouiri réalise une première partie de saison très aboutie sous les couleurs de l'Olympique de Marseille. Mais un prétendant ne devrait pas l'accueillir.",
-    "summary_short": "Amine Gouiri réalise une première partie de saison très aboutie sous les couleurs de l'Olympique de Marseille. Mais un prétendant ne devrait pas l'accueillir.",
-    "content": "Amine Gouiri réalise une première partie de saison très aboutie sous les couleurs de l'Olympique de Marseille. Mais un prétendant ne devrait pas l'accueillir.",
-    "paragraphs": [
-      "Amine Gouiri réalise une première partie de saison très aboutie sous les couleurs de l'Olympique de Marseille. Mais un prétendant ne devrait pas l'accueillir."
-    ],
-    "key_points": [
-      "Amine Gouiri réalise une première partie de saison très aboutie sous les couleurs de l'Olympique de Marseille.",
-      "Mais un prétendant ne devrait pas l'accueillir."
-    ],
-    "telegram_summary": "Amine Gouiri réalise une première partie de saison très aboutie sous les couleurs de l'Olympique de Marseille. Mais un prétendant ne devrait pas l'accueillir.",
-    "link": "https://www.onzemondial.com/transferts/mercato-om-un-pretendant-deja-a-oublier-pour-gouiri-1018120",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-om-un-pretendant-deja-a-oublier-pour-gouiri-1018120",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dfefd3e3e6928d4b",
-    "published": "2026-12-30T17:04:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018120/413309/1200-L-mercato-om-un-prtendant-dj-oublier-pour-gouiri.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018120/413309/1200-L-mercato-om-un-prtendant-dj-oublier-pour-gouiri.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3d426ce858103a5d",
-    "title": "Bristol City appoint Oxford's Ramsey as head coach",
-    "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "summary_short": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "content": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "paragraphs": [
-      "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager."
-    ],
-    "key_points": [
-      "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager."
-    ],
-    "telegram_summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d426ce858103a5d",
-    "published": "2026-12-30T17:00:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "45077e126893f4ce",
-    "title": "Hausse des tarifs, ultras de l'OM, carton de la billetterie... les explications d'Endoume avant l'OL !",
-    "summary": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "summary_short": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "content": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "paragraphs": [
-      "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou"
-    ],
-    "key_points": [
-      "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou"
-    ],
-    "telegram_summary": "Le club d'Endoume a pris la parole après l'ouverture de la billetterie pour le choc face à l'OL en Cou",
-    "link": "https://www.onzemondial.com/coupe-de-france/hausse-des-tarifs-ultras-de-lom-carton-de-la-billetterie-les-explications-dendoume-avant-lol-1018145",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/hausse-des-tarifs-ultras-de-lom-carton-de-la-billetterie-les-explications-dendoume-avant-lol-1018145",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=45077e126893f4ce",
-    "published": "2026-12-30T16:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018145/413315/1200-L-hausse-des-tarifs-ultras-de-l-om-carton-de-la-billetterie-les-explications-d-endoume-avant-l-ol.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018145/413315/1200-L-hausse-des-tarifs-ultras-de-l-om-carton-de-la-billetterie-les-explications-d-endoume-avant-l-ol.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "792f0765fa763935",
-    "title": "En Ligue 1, le déplacement des supporters du PSG à Lens autorisé sous conditions strictes",
-    "summary": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-    "summary_short": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-    "content": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade. Le PSG, leader du championnat, se déplace à Lens dimanche pour la 15e journée de Ligue 1.",
-    "paragraphs": [
-      "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade. Le PSG, leader du championnat, se déplace à Lens dimanche pour la 15e journée de Ligue 1."
-    ],
-    "key_points": [
-      "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-      "Le PSG, leader du championnat, se déplace à Lens dimanche pour la 15e journée de Ligue 1."
-    ],
-    "telegram_summary": "Le préfet du Pas-de-Calais précise notamment mercredi que les banderoles et drapeaux \"dont les inscriptions appellent à la provocation, à la violence ou à la haine\" sont interdits aux abords du stade.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-1-le-deplacement-des-supporters-du-psg-a-lens-autorise-sous-conditions-strictes_8350172.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-1-le-deplacement-des-supporters-du-psg-a-lens-autorise-sous-conditions-strictes_8350172.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=792f0765fa763935",
-    "published": "2026-12-30T16:07:29+00:00",
-    "image": "https://www.franceinfo.fr/pictures/yNmWHpFr6R7ZpJO8f4Lts1xha7Y/0x559:5392x3592/432x243/filters:format(jpg)/2026/12/30/6b3522d39cb39127374524.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/yNmWHpFr6R7ZpJO8f4Lts1xha7Y/0x559:5392x3592/432x243/filters:format(jpg)/2026/12/30/6b3522d39cb39127374524.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "5966699d0b1d3603",
-    "title": "Is Ramsey right for Bristol City & biggest moment of 2026",
-    "summary": "What was the greatest EFL story of the year?",
-    "summary_short": "What was the greatest EFL story of the year?",
-    "content": "What was the greatest EFL story of the year?",
-    "paragraphs": [
-      "What was the greatest EFL story of the year?"
-    ],
-    "key_points": [
-      "What was the greatest EFL story of the year?"
-    ],
-    "telegram_summary": "What was the greatest EFL story of the year?",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5966699d0b1d3603",
-    "published": "2026-12-30T16:07:00+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0p3n9ks.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "6b2aebd58ed62810",
-    "title": "Mercato : le PSG en passe de donner des regrets à l'OM pour Greenwood ?",
-    "summary": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "summary_short": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "content": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "paragraphs": [
-      "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets."
-    ],
-    "key_points": [
-      "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir.",
-      "Du côté de Marseille, on pourrait forcément avoir quelques regrets."
-    ],
-    "telegram_summary": "Mason Greenwood pourrait bien voir le PSG changer considérablement son avenir. Du côté de Marseille, on pourrait forcément avoir quelques regrets.",
-    "link": "https://www.onzemondial.com/transferts/mercato-le-psg-en-passe-de-donner-des-regrets-a-lom-pour-greenwood-1018110",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-le-psg-en-passe-de-donner-des-regrets-a-lom-pour-greenwood-1018110",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b2aebd58ed62810",
-    "published": "2026-12-30T16:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018110/413307/1200-L-mercato-le-psg-en-passe-de-donner-des-regrets-l-om-pour-greenwood.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018110/413307/1200-L-mercato-le-psg-en-passe-de-donner-des-regrets-l-om-pour-greenwood.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e4ae03359e0ebbda",
-    "title": "\"Le football brésilien est en deuil\" : les réactions du monde du ballon rond après la mort du gardien de Santos Diogenes",
-    "summary": "Le portier de 25 ans a trouvé la mort, mercredi, dans un accident en mer au large de l'Etat de Rio de Janeiro, au Brésil.",
-    "summary_short": "Le portier de 25 ans a trouvé la mort, mercredi, dans un accident en mer au large de l'Etat de Rio de Janeiro, au Brésil.",
-    "content": "Le portier de 25 ans a trouvé la mort, mercredi, dans un accident en mer au large de l'Etat de Rio de Janeiro, au Brésil.",
-    "paragraphs": [
-      "Le portier de 25 ans a trouvé la mort, mercredi, dans un accident en mer au large de l'Etat de Rio de Janeiro, au Brésil."
-    ],
-    "key_points": [
-      "Le portier de 25 ans a trouvé la mort, mercredi, dans un accident en mer au large de l'Etat de Rio de Janeiro, au Brésil."
-    ],
-    "telegram_summary": "Le portier de 25 ans a trouvé la mort, mercredi, dans un accident en mer au large de l'Etat de Rio de Janeiro, au Brésil.",
-    "link": "https://www.franceinfo.fr/sports/foot/le-football-bresilien-est-en-deuil-les-reactions-du-monde-du-ballon-rond-apres-la-mort-du-gardien-de-santos-diogenes_8350019.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/le-football-bresilien-est-en-deuil-les-reactions-du-monde-du-ballon-rond-apres-la-mort-du-gardien-de-santos-diogenes_8350019.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4ae03359e0ebbda",
-    "published": "2026-12-30T15:49:45+00:00",
-    "image": "https://www.franceinfo.fr/pictures/Qj--4jdeDMr0K6wTeiEGiRrB4jk/0x4:1024x580/432x243/filters:format(jpg)/2026/12/30/6b350fc5a578e277315905.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/Qj--4jdeDMr0K6wTeiEGiRrB4jk/0x4:1024x580/432x243/filters:format(jpg)/2026/12/30/6b350fc5a578e277315905.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "2faf927af33a8ee8",
-    "title": "Le gardien brésilien de Santos Diogenes est mort après un accident en mer",
-    "summary": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "summary_short": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "content": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "paragraphs": [
-      "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi."
-    ],
-    "key_points": [
-      "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi."
-    ],
-    "telegram_summary": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "link": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2faf927af33a8ee8",
-    "published": "2026-12-30T14:51:18+00:00",
-    "image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "2fc0c5754303e0fd",
-    "title": "Quiz: How well do you remember the Championship in 2026?",
-    "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-    "summary_short": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-    "content": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-    "paragraphs": [
-      "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
-    ],
-    "key_points": [
-      "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
-    ],
-    "telegram_summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2fc0c5754303e0fd",
-    "published": "2026-12-30T12:18:13+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d117/live/9ebe6e50-047d-11f2-b462-6bbda1ac84cb.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d117/live/9ebe6e50-047d-11f2-b462-6bbda1ac84cb.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "6ec50ec97da76867",
-    "title": "Freedman leaves role amid Premier League return links",
-    "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-    "summary_short": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-    "content": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-    "paragraphs": [
-      "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League."
-    ],
-    "key_points": [
-      "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League."
-    ],
-    "telegram_summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ec50ec97da76867",
-    "published": "2026-12-30T11:47:56+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c04/live/c00a3b90-0444-11f2-b2f2-99ab563de293.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c04/live/c00a3b90-0444-11f2-b2f2-99ab563de293.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50919207",
-      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
-      "published": "2026-12-30T12:31:15Z",
-      "score": 0.417,
-      "matched_terms": [
-        "amid",
-        "freedman",
-        "leaves",
-        "links",
-        "role"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Al Diriyah",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Saudi Pro League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T22:41:06.426140+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "ef293f3a6ff345b8",
-    "title": "Mackay leaves Hibs amid recruitment restructure",
-    "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-    "summary_short": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-    "content": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-    "paragraphs": [
-      "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration."
-    ],
-    "key_points": [
-      "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration."
-    ],
-    "telegram_summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ef293f3a6ff345b8",
-    "published": "2026-12-30T11:22:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fa/live/41fcb5e0-0442-11f2-b2f2-99ab563de293.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fa/live/41fcb5e0-0442-11f2-b2f2-99ab563de293.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "280b53ac3fed9e2b",
-    "title": "How a South African teenager ended up playing with England's 1966 winners",
-    "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-    "summary_short": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-    "content": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-    "paragraphs": [
-      "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie."
-    ],
-    "key_points": [
-      "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie."
-    ],
-    "telegram_summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=280b53ac3fed9e2b",
-    "published": "2026-12-30T11:16:57+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "cec5269431c0e323",
-    "title": "Cardiff's Moylan living the dream amid transfer talk",
-    "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-    "summary_short": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-    "content": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-    "paragraphs": [
-      "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs."
-    ],
-    "key_points": [
-      "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs."
-    ],
-    "telegram_summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cec5269431c0e323",
-    "published": "2026-12-30T11:15:08+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33cd/live/dfce0fd0-0438-11f2-867a-3f6d23f2a099.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33cd/live/dfce0fd0-0438-11f2-867a-3f6d23f2a099.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "e6272b4fd0f42f7a",
-    "title": "Football: le gardien de Santos, Diogenes, décédé après un accident de bateau",
-    "summary": "Le gardien du club brésilien Santos, Diogenes Vinicius, porté disparu après un accident de bateau survenu mardi 29 décembre près de Rio de Janeiro, est mort avec trois de ses proches, dont son fils de 11 mois.",
-    "summary_short": "Le gardien du club brésilien Santos, Diogenes Vinicius, porté disparu après un accident de bateau survenu mardi 29 décembre près de Rio de Janeiro, est mort avec trois de ses proches, dont son fils de 11 mois.",
-    "content": "Le gardien du club brésilien Santos, Diogenes Vinicius, porté disparu après un accident de bateau survenu mardi 29 décembre près de Rio de Janeiro, est mort avec trois de ses proches, dont son fils de 11 mois. Une enquête a été ouverte.",
-    "paragraphs": [
-      "Le gardien du club brésilien Santos, Diogenes Vinicius, porté disparu après un accident de bateau survenu mardi 29 décembre près de Rio de Janeiro, est mort avec trois de ses proches, dont son fils de 11 mois. Une enquête a été ouverte."
-    ],
-    "key_points": [
-      "Le gardien du club brésilien Santos, Diogenes Vinicius, porté disparu après un accident de bateau survenu mardi 29 décembre près de Rio de Janeiro, est mort avec trois de ses proches, dont son fils de 11 mois."
-    ],
-    "telegram_summary": "Le gardien du club brésilien Santos, Diogenes Vinicius, porté disparu après un accident de bateau survenu mardi 29 décembre près de Rio de Janeiro, est mort avec trois de ses proches, dont son fils de 11 mois.",
-    "link": "https://www.rfi.fr/fr/sports/20261230-football-le-gardien-de-santos-diogenes-port%C3%A9-disparu-apr%C3%A8s-un-accident-de-bateau",
-    "source_url": "https://www.rfi.fr/fr/sports/20261230-football-le-gardien-de-santos-diogenes-port%C3%A9-disparu-apr%C3%A8s-un-accident-de-bateau",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6272b4fd0f42f7a",
-    "published": "2026-12-30T11:00:04+00:00",
-    "image": "https://s.rfi.fr/media/display/0eedd406-0440-11f2-9b4a-b345180e84f4/w:1024/p:16x9/AFP-20261203-AGIF877082-v1-HighRes-BrazilianChampionshipA2026SantosVsBotafogo.jpg",
-    "source_image": "https://s.rfi.fr/media/display/0eedd406-0440-11f2-9b4a-b345180e84f4/w:1024/p:16x9/AFP-20261203-AGIF877082-v1-HighRes-BrazilianChampionshipA2026SantosVsBotafogo.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
   }
 ]
