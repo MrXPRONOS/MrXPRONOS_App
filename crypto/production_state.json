@@ -37,11 +37,11 @@
       "level": 0
     },
     "SOL": {
-      "direction": "down",
+      "direction": "up",
       "level": 0
     },
     "XRP": {
-      "direction": "down",
+      "direction": "up",
       "level": 0
     }
   },
