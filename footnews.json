@@ -538,7 +538,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -707,7 +707,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -770,67 +770,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "0ab8d642aa4670ab",
-    "title": "Mercato - Real Madrid : trois destinations s'offrent déjà à Vinicius cet été",
-    "summary": "L'avenir de Vinicius Jr au Real Madrid est toujours incertain. Malgré une prolongation l'été dernier, trois destinations pourraient s'offrir à lui en cas de départ dans les prochains mois.",
-    "summary_short": "L'avenir de Vinicius Jr au Real Madrid est toujours incertain. Malgré une prolongation l'été dernier, trois destinations pourraient s'offrir à lui en cas de départ dans les prochains mois.",
-    "content": "L'avenir de Vinicius Jr au Real Madrid est toujours incertain. Malgré une prolongation l'été dernier, trois destinations pourraient s'offrir à lui en cas de départ dans les prochains mois.",
-    "paragraphs": [
-      "L'avenir de Vinicius Jr au Real Madrid est toujours incertain. Malgré une prolongation l'été dernier, trois destinations pourraient s'offrir à lui en cas de départ dans les prochains mois."
-    ],
-    "key_points": [
-      "L'avenir de Vinicius Jr au Real Madrid est toujours incertain.",
-      "Malgré une prolongation l'été dernier, trois destinations pourraient s'offrir à lui en cas de départ dans les prochains mois."
-    ],
-    "telegram_summary": "L'avenir de Vinicius Jr au Real Madrid est toujours incertain. Malgré une prolongation l'été dernier, trois destinations pourraient s'offrir à lui en cas de départ dans les prochains mois.",
-    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-trois-destinations-soffrent-deja-a-vinicius-cet-ete-1018035",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-trois-destinations-soffrent-deja-a-vinicius-cet-ete-1018035",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ab8d642aa4670ab",
-    "published": "2026-12-30T08:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018035/413290/1200-L-mercato-real-madrid-trois-destinations-s-offrent-dj-vinicius-cet-t.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018035/413290/1200-L-mercato-real-madrid-trois-destinations-s-offrent-dj-vinicius-cet-t.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773957",
-      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-      "published": "2026-12-13T22:36:32Z",
-      "score": 0.3,
-      "matched_terms": [
-        "madrid",
-        "real",
-        "vinicius"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1137,7 +1077,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1233,7 +1173,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1313,6 +1253,76 @@
     "quality_score": 90
   },
   {
+    "slug": "2c19c1c19db2c24a",
+    "title": "Le Mans FC : Eyoum, Brahimi… ces joueurs qui devraient partir cet hiver",
+    "summary": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
+    "summary_short": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
+    "content": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
+    "paragraphs": [
+      "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)"
+    ],
+    "key_points": [
+      "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer.",
+      "En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)"
+    ],
+    "telegram_summary": "13e de Ligue 1 après 13 journées, Le Mans refuse d’être le tube d’un seul automne et veut désormais confirmer. En Sarthe, on s’attend toutefois à un mercato agité, principalement autour du cas Lucas (…)",
+    "link": "https://www.footmercato.net/a8151830621698335600-le-mans-fc-eyoum-brahimi-ces-joueurs-qui-devraient-partir-cet-hiver",
+    "source_url": "https://www.footmercato.net/a8151830621698335600-le-mans-fc-eyoum-brahimi-ces-joueurs-qui-devraient-partir-cet-hiver",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c19c1c19db2c24a",
+    "published": "2026-12-30T15:35:57+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo497715-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo497715-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "21be269165e91e5c",
+    "title": "Ex - PSG : la réponse cash de Gonçalo Ramos sur le montant fou lâché par l'AC Milan pour le faire venir",
+    "summary": "Gonçalo Ramos a été acheté à prix d'or par l'AC Milan au Paris Saint-Germain cet été. Interrogé sur la pression face à ce transfert XXL, l'international portugais a été cash.",
+    "summary_short": "Gonçalo Ramos a été acheté à prix d'or par l'AC Milan au Paris Saint-Germain cet été. Interrogé sur la pression face à ce transfert XXL, l'international portugais a été cash.",
+    "content": "Gonçalo Ramos a été acheté à prix d'or par l'AC Milan au Paris Saint-Germain cet été. Interrogé sur la pression face à ce transfert XXL, l'international portugais a été cash.",
+    "paragraphs": [
+      "Gonçalo Ramos a été acheté à prix d'or par l'AC Milan au Paris Saint-Germain cet été. Interrogé sur la pression face à ce transfert XXL, l'international portugais a été cash."
+    ],
+    "key_points": [
+      "Gonçalo Ramos a été acheté à prix d'or par l'AC Milan au Paris Saint-Germain cet été.",
+      "Interrogé sur la pression face à ce transfert XXL, l'international portugais a été cash."
+    ],
+    "telegram_summary": "Gonçalo Ramos a été acheté à prix d'or par l'AC Milan au Paris Saint-Germain cet été. Interrogé sur la pression face à ce transfert XXL, l'international portugais a été cash.",
+    "link": "https://www.onzemondial.com/transferts/ex-psg-la-reponse-cash-de-goncalo-ramos-sur-le-montant-fou-lache-par-lac-milan-pour-le-faire-venir-1018101",
+    "source_url": "https://www.onzemondial.com/transferts/ex-psg-la-reponse-cash-de-goncalo-ramos-sur-le-montant-fou-lache-par-lac-milan-pour-le-faire-venir-1018101",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21be269165e91e5c",
+    "published": "2026-12-30T15:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018101/413305/1200-L-ex-psg-la-rponse-cash-de-gonalo-ramos-sur-le-montant-fou-lch-par-l-ac-milan-pour-le-faire-venir.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018101/413305/1200-L-ex-psg-la-rponse-cash-de-gonalo-ramos-sur-le-montant-fou-lch-par-l-ac-milan-pour-le-faire-venir.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "ab7e32c083516c9c",
     "title": "Manchester City veut un transfert définitif de Rayan Aït-Nouri",
     "summary": "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive. C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)",
@@ -1367,7 +1377,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1776,7 +1786,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1842,7 +1852,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2043,7 +2053,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2249,7 +2259,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2346,7 +2356,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T15:32:21.423684+00:00"
+      "checked_at": "2026-12-30T15:41:24.919041+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2387,39 +2397,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "7b8053e9884cc567",
-    "title": "PSG : les interrogations de Yildiz",
-    "summary": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
-    "summary_short": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
-    "content": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
-    "paragraphs": [
-      "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt..."
-    ],
-    "key_points": [
-      "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt..."
-    ],
-    "telegram_summary": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
-    "link": "https://m.maxifoot.fr/football/article-67014.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67014.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7b8053e9884cc567",
-    "published": "2026-12-30T12:17:51+00:00",
-    "image": "https://photo.maxifoot.fr/juventus-turin-yildiz-21.jpg",
-    "source_image": "https://photo.maxifoot.fr/juventus-turin-yildiz-21.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
