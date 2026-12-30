@@ -1,5 +1,103 @@
 [
   {
+    "slug": "da96170c53d8eda1",
+    "title": "Mercato Manchester City : L'avenir de Rayan Cherki prend un autre tournant",
+    "summary": "Alors que des rumeurs de départ étaient évoqués pour Rayan Cherki, le numéro 10 de Manchester City, celui-ci n'aurait en réalité aucune intention de quitter les Skyblues cet hiver.",
+    "summary_short": "Alors que des rumeurs de départ étaient évoqués pour Rayan Cherki, le numéro 10 de Manchester City, celui-ci n'aurait en réalité aucune intention de quitter les Skyblues cet hiver.",
+    "content": "Alors que des rumeurs de départ étaient évoqués pour Rayan Cherki, le numéro 10 de Manchester City, celui-ci n'aurait en réalité aucune intention de quitter les Skyblues cet hiver.",
+    "paragraphs": [
+      "Alors que des rumeurs de départ étaient évoqués pour Rayan Cherki, le numéro 10 de Manchester City, celui-ci n'aurait en réalité aucune intention de quitter les Skyblues cet hiver."
+    ],
+    "key_points": [
+      "Alors que des rumeurs de départ étaient évoqués pour Rayan Cherki, le numéro 10 de Manchester City, celui-ci n'aurait en réalité aucune intention de quitter les Skyblues cet hiver."
+    ],
+    "telegram_summary": "Alors que des rumeurs de départ étaient évoqués pour Rayan Cherki, le numéro 10 de Manchester City, celui-ci n'aurait en réalité aucune intention de quitter les Skyblues cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-l-avenir-de-rayan-cherki-prend-un-autre-tournant-550491.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-l-avenir-de-rayan-cherki-prend-un-autre-tournant-550491.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da96170c53d8eda1",
+    "published": "2026-12-30T09:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193629-4021.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193629-4021.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50908013",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "published": "2026-12-29T22:06:06Z",
+      "score": 0.364,
+      "matched_terms": [
+        "cherki",
+        "city",
+        "manchester",
+        "rayan"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [
+        "Rayan Cherki"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "f978ccab17361baf",
+    "title": "Real Madrid : Trent Alexander-Arnold à l’origine du départ de Thiago Pitarch",
+    "summary": "Longtemps opposé au départ de Thiago Pitarch cet hiver, José Mourinho a finalement revu sa position. Selon les informations du quotidien espagnol AS, le technicien portugais a donné son feu vert au (…)",
+    "summary_short": "Longtemps opposé au départ de Thiago Pitarch cet hiver, José Mourinho a finalement revu sa position. Selon les informations du quotidien espagnol AS, le technicien portugais a donné son feu vert au (…)",
+    "content": "Longtemps opposé au départ de Thiago Pitarch cet hiver, José Mourinho a finalement revu sa position. Selon les informations du quotidien espagnol AS, le technicien portugais a donné son feu vert au (…)",
+    "paragraphs": [
+      "Longtemps opposé au départ de Thiago Pitarch cet hiver, José Mourinho a finalement revu sa position. Selon les informations du quotidien espagnol AS, le technicien portugais a donné son feu vert au (…)"
+    ],
+    "key_points": [
+      "Longtemps opposé au départ de Thiago Pitarch cet hiver, José Mourinho a finalement revu sa position.",
+      "Selon les informations du quotidien espagnol AS, le technicien portugais a donné son feu vert au (…)"
+    ],
+    "telegram_summary": "Longtemps opposé au départ de Thiago Pitarch cet hiver, José Mourinho a finalement revu sa position. Selon les informations du quotidien espagnol AS, le technicien portugais a donné son feu vert au (…)",
+    "link": "https://www.footmercato.net/a4537627344740442688-real-madrid-trent-alexander-arnold-a-lorigine-du-depart-de-thiago-pitarch",
+    "source_url": "https://www.footmercato.net/a4537627344740442688-real-madrid-trent-alexander-arnold-a-lorigine-du-depart-de-thiago-pitarch",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f978ccab17361baf",
+    "published": "2026-12-30T09:14:15+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-pitarch-6b1f9a5037b9b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-pitarch-6b1f9a5037b9b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "97eee44254ffb945",
     "title": "Coupe de France : Le président de l'US Concarneau répond à la polémique sur la délocalisation du 16ème de finale face au PSG",
     "summary": "Alors qu'une partie des supporters de l'US Concarneau avait critiqué la délocalisation du 16ème de finale de Coupe de France face au PSG (09/01, 21 heures), qui se jouera au Roudourou de Guingamp, le…",
@@ -30,6 +128,69 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b591c150f2d9a67e",
+    "title": "Mercato : un départ de Manchester City cet hiver, Cherki a pris sa décision",
+    "summary": "Rayan Cherki a été annoncé comme mécontent à Manchester City avec une possibilité de départ cet hiver. Le couperet est tombé quant à cette possibilité.",
+    "summary_short": "Rayan Cherki a été annoncé comme mécontent à Manchester City avec une possibilité de départ cet hiver. Le couperet est tombé quant à cette possibilité.",
+    "content": "Rayan Cherki a été annoncé comme mécontent à Manchester City avec une possibilité de départ cet hiver. Le couperet est tombé quant à cette possibilité.",
+    "paragraphs": [
+      "Rayan Cherki a été annoncé comme mécontent à Manchester City avec une possibilité de départ cet hiver. Le couperet est tombé quant à cette possibilité."
+    ],
+    "key_points": [
+      "Rayan Cherki a été annoncé comme mécontent à Manchester City avec une possibilité de départ cet hiver.",
+      "Le couperet est tombé quant à cette possibilité."
+    ],
+    "telegram_summary": "Rayan Cherki a été annoncé comme mécontent à Manchester City avec une possibilité de départ cet hiver. Le couperet est tombé quant à cette possibilité.",
+    "link": "https://www.onzemondial.com/transferts/mercato-un-depart-de-manchester-city-cet-hiver-cherki-a-pris-sa-decision-1018039",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-un-depart-de-manchester-city-cet-hiver-cherki-a-pris-sa-decision-1018039",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b591c150f2d9a67e",
+    "published": "2026-12-30T09:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018039/413291/1200-L-mercato-un-dpart-de-manchester-city-cet-hiver-cherki-a-pris-sa-dcision.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018039/413291/1200-L-mercato-un-dpart-de-manchester-city-cet-hiver-cherki-a-pris-sa-dcision.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50908013",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "published": "2026-12-29T22:06:06Z",
+      "score": 0.273,
+      "matched_terms": [
+        "cherki",
+        "city",
+        "manchester"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [
+        "Rayan Cherki"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
     ],
     "quality_score": 88
   },
@@ -85,7 +246,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -184,7 +345,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -558,7 +719,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -600,75 +761,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "3c5e1542be0587eb",
-    "title": "« Luis Campos a réussi à changer les mentalités au PSG » : les grandes révélations de José Boto",
-    "summary": "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne. Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)",
-    "summary_short": "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne. Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)",
-    "content": "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne. Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)",
-    "paragraphs": [
-      "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne. Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)"
-    ],
-    "key_points": [
-      "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne.",
-      "Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)"
-    ],
-    "telegram_summary": "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne. Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)",
-    "link": "https://www.footmercato.net/a8093464635427185081-luis-campos-a-reussi-a-changer-les-mentalites-au-psg-les-grandes-revelations-de-jose-boto",
-    "source_url": "https://www.footmercato.net/a8093464635427185081-luis-campos-a-reussi-a-changer-les-mentalites-au-psg-les-grandes-revelations-de-jose-boto",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c5e1542be0587eb",
-    "published": "2026-12-29T21:30:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/libertadores-trophy-flamengo-2025-jose-boto.jpeg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/libertadores-trophy-flamengo-2025-jose-boto.jpeg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "caa1ee34c2f682b0",
-    "title": "Mercato Paris FC : Le Paris FC s'active pour convaincre Kevin de Bruyne !",
-    "summary": "Sur le départ du Napoli, Kevin de Bruyne serait en négociations avec le Paris FC.",
-    "summary_short": "Sur le départ du Napoli, Kevin de Bruyne serait en négociations avec le Paris FC.",
-    "content": "Sur le départ du Napoli, Kevin de Bruyne serait en négociations avec le Paris FC.",
-    "paragraphs": [
-      "Sur le départ du Napoli, Kevin de Bruyne serait en négociations avec le Paris FC."
-    ],
-    "key_points": [
-      "Sur le départ du Napoli, Kevin de Bruyne serait en négociations avec le Paris FC."
-    ],
-    "telegram_summary": "Sur le départ du Napoli, Kevin de Bruyne serait en négociations avec le Paris FC.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-le-paris-fc-s-active-pour-convaincre-kevin-de-bruyne-550472.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-le-paris-fc-s-active-pour-convaincre-kevin-de-bruyne-550472.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=caa1ee34c2f682b0",
-    "published": "2026-12-29T20:18:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250526155902-8299.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250526155902-8299.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "22570f7228bc876c",
@@ -897,7 +989,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -993,7 +1085,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1071,6 +1163,138 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "352251bb9ac2c268",
+    "title": "Mercato : Pogba dit non à la retraite et l'annonce, il a reçu des offres",
+    "summary": "Paul Pogba, libre de tout contrat depuis la fin de sa brève aventure à l'AS Monaco l'été dernier, a tout bonnement écarté l'idée d'une retraite. Il a même révélé avoir reçu des offres.",
+    "summary_short": "Paul Pogba, libre de tout contrat depuis la fin de sa brève aventure à l'AS Monaco l'été dernier, a tout bonnement écarté l'idée d'une retraite. Il a même révélé avoir reçu des offres.",
+    "content": "Paul Pogba, libre de tout contrat depuis la fin de sa brève aventure à l'AS Monaco l'été dernier, a tout bonnement écarté l'idée d'une retraite. Il a même révélé avoir reçu des offres.",
+    "paragraphs": [
+      "Paul Pogba, libre de tout contrat depuis la fin de sa brève aventure à l'AS Monaco l'été dernier, a tout bonnement écarté l'idée d'une retraite. Il a même révélé avoir reçu des offres."
+    ],
+    "key_points": [
+      "Paul Pogba, libre de tout contrat depuis la fin de sa brève aventure à l'AS Monaco l'été dernier, a tout bonnement écarté l'idée d'une retraite.",
+      "Il a même révélé avoir reçu des offres."
+    ],
+    "telegram_summary": "Paul Pogba, libre de tout contrat depuis la fin de sa brève aventure à l'AS Monaco l'été dernier, a tout bonnement écarté l'idée d'une retraite. Il a même révélé avoir reçu des offres.",
+    "link": "https://www.onzemondial.com/transferts/mercato-pogba-dit-non-a-la-retraite-et-lannonce-il-a-recu-des-offres-1018043",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-pogba-dit-non-a-la-retraite-et-lannonce-il-a-recu-des-offres-1018043",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=352251bb9ac2c268",
+    "published": "2026-12-30T09:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018043/413292/1200-L-mercato-pogba-dit-non-la-retraite-et-l-annonce-il-a-reu-des-offres.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018043/413292/1200-L-mercato-pogba-dit-non-la-retraite-et-l-annonce-il-a-reu-des-offres.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "c9dfab8da3211f05",
+    "title": "Mercato PSG : Nouvelle avancée dans le dossier Kenan Yildiz !",
+    "summary": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
+    "summary_short": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
+    "content": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
+    "paragraphs": [
+      "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-nouvelle-avancee-dans-le-dossier-kenan-yildiz-550490.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-nouvelle-avancee-dans-le-dossier-kenan-yildiz-550490.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9dfab8da3211f05",
+    "published": "2026-12-30T09:22:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224336-3156.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224336-3156.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b421a517d7b88e80",
+    "title": "Manchester City : Rayan Cherki bat un record absolu pour un joueur français, jusque-là détenu par Antoine Griezmann",
+    "summary": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
+    "summary_short": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
+    "content": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
+    "paragraphs": [
+      "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…"
+    ],
+    "key_points": [
+      "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…"
+    ],
+    "telegram_summary": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-rayan-cherki-bat-un-record-absolu-pour-un-joueur-francais-jusque-la-detenu-par-antoine-griezmann-550486.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-rayan-cherki-bat-un-record-absolu-pour-un-joueur-francais-jusque-la-detenu-par-antoine-griezmann-550486.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b421a517d7b88e80",
+    "published": "2026-12-30T09:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261011192542-2062.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261011192542-2062.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50908013",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "published": "2026-12-29T22:06:06Z",
+      "score": 0.267,
+      "matched_terms": [
+        "cherki",
+        "city",
+        "manchester",
+        "rayan"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [
+        "Rayan Cherki"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "90ce4dea1a795773",
@@ -1173,6 +1397,67 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "70916604caa32b47",
+    "title": "Manchester City : où est passé Foden ?",
+    "summary": "Élu meilleur joueur de Premier League en 2023-2024, Phil Foden n'a jamais aussi peu joué en championnat depuis ses 19 ans. Alors que...",
+    "summary_short": "Élu meilleur joueur de Premier League en 2023-2024, Phil Foden n'a jamais aussi peu joué en championnat depuis ses 19 ans. Alors que...",
+    "content": "Élu meilleur joueur de Premier League en 2023-2024, Phil Foden n'a jamais aussi peu joué en championnat depuis ses 19 ans. Alors que...",
+    "paragraphs": [
+      "Élu meilleur joueur de Premier League en 2023-2024, Phil Foden n'a jamais aussi peu joué en championnat depuis ses 19 ans. Alors que..."
+    ],
+    "key_points": [
+      "Élu meilleur joueur de Premier League en 2023-2024, Phil Foden n'a jamais aussi peu joué en championnat depuis ses 19 ans."
+    ],
+    "telegram_summary": "Élu meilleur joueur de Premier League en 2023-2024, Phil Foden n'a jamais aussi peu joué en championnat depuis ses 19 ans. Alors que...",
+    "link": "https://m.maxifoot.fr/football/article-67011.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67011.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70916604caa32b47",
+    "published": "2026-12-30T08:44:02+00:00",
+    "image": "https://photo.maxifoot.fr/manchest-city-foden-21.jpg",
+    "source_image": "https://photo.maxifoot.fr/manchest-city-foden-21.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50908013",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "published": "2026-12-29T22:06:06Z",
+      "score": 0.222,
+      "matched_terms": [
+        "city",
+        "manchester"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [
+        "Rayan Cherki"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "02ec07cede1c9038",
@@ -1435,7 +1720,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1560,7 +1845,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1997,7 +2282,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
+      "checked_at": "2026-12-30T09:40:48.188636+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2102,203 +2387,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Compétitions",
     "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "70a81eb77ce038b3",
-    "title": "'Be careful what you wish for' - Moyes warns fans",
-    "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-    "summary_short": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-    "content": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-    "paragraphs": [
-      "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form."
-    ],
-    "key_points": [
-      "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form."
-    ],
-    "telegram_summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70a81eb77ce038b3",
-    "published": "2026-12-29T23:54:57+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ef/live/c39503e0-03df-11f2-bc25-99effdf91edc.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ef/live/c39503e0-03df-11f2-bc25-99effdf91edc.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "5de69f3db1336c83",
-    "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-    "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-    "summary_short": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-    "content": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-    "paragraphs": [
-      "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
-    ],
-    "key_points": [
-      "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
-    ],
-    "telegram_summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5de69f3db1336c83",
-    "published": "2026-12-29T23:23:18+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "e0370cbbcb474a9c",
-    "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
-    "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-    "summary_short": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-    "content": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-    "paragraphs": [
-      "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
-    ],
-    "key_points": [
-      "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
-    ],
-    "telegram_summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0370cbbcb474a9c",
-    "published": "2026-12-29T23:12:26+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "989d44284ffa9095",
-    "title": "Everton left to rue missed chances in goalless draw against Man City",
-    "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
-    "summary_short": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
-    "content": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
-    "paragraphs": [
-      "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless."
-    ],
-    "key_points": [
-      "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless."
-    ],
-    "telegram_summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=989d44284ffa9095",
-    "published": "2026-12-29T22:58:30+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50913830",
-      "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
-      "published": "2026-12-29T23:12:39Z",
-      "score": 0.4,
-      "matched_terms": [
-        "against",
-        "city",
-        "everton",
-        "missed"
-      ],
-      "topics": [],
-      "teams": [
-        "Everton",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T09:10:59.949579+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "dc8d472ee44f0268",
-    "title": "Mercato - Lens : le prix énorme fixé par les Sang et Or pour Ganiou",
-    "summary": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
-    "summary_short": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
-    "content": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
-    "paragraphs": [
-      "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé."
-    ],
-    "key_points": [
-      "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros.",
-      "Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé."
-    ],
-    "telegram_summary": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-lens-le-prix-enorme-fixe-par-les-sang-et-or-pour-ganiou-1017943",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-lens-le-prix-enorme-fixe-par-les-sang-et-or-pour-ganiou-1017943",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc8d472ee44f0268",
-    "published": "2026-12-29T22:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017943/413266/1200-L-mercato-lens-le-prix-norme-fix-par-les-sang-et-or-pour-ganiou.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017943/413266/1200-L-mercato-lens-le-prix-norme-fix-par-les-sang-et-or-pour-ganiou.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
