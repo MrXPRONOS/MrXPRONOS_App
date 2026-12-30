@@ -52,10 +52,10 @@
     "source_url": "https://www.onzemondial.com/ligue-1/mercato-un-international-sur-le-point-de-quitter-auxerre-1017982",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43c15ba63c95d52c",
     "published": "2026-12-29T22:58:00+00:00",
-    "image": "assets/images/footnews/43c15ba63c95d52c-fallback.webp",
-    "source_image": "",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017982/413276/1200-L-mercato-un-international-sur-le-point-de-quitter-auxerre.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017982/413276/1200-L-mercato-un-international-sur-le-point-de-quitter-auxerre.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "Onze Mondial",
     "source_priority": 80,
     "source_region": "international",
@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -250,10 +250,10 @@
     "source_url": "https://www.onzemondial.com/ligue-1/un-ancien-de-nice-a-0-e-de-retour-en-l1-1017976",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a138463d08adad4",
     "published": "2026-12-29T21:31:00+00:00",
-    "image": "assets/images/footnews/4a138463d08adad4-fallback.webp",
-    "source_image": "",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017976/413275/1200-L-mercato-un-ancien-de-nice-de-retour-en-l1-gratuitement.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017976/413275/1200-L-mercato-un-ancien-de-nice-de-retour-en-l1-gratuitement.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "Onze Mondial",
     "source_priority": 80,
     "source_region": "international",
@@ -425,10 +425,10 @@
     "source_url": "https://www.onzemondial.com/ligue-2/un-fils-zidane-pret-a-lui-aussi-rejoindre-la-france-1017970",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ed732cf3077c6c9",
     "published": "2026-12-29T20:27:00+00:00",
-    "image": "assets/images/footnews/9ed732cf3077c6c9-fallback.webp",
-    "source_image": "",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017970/413273/1200-L-un-fils-zidane-prt-lui-aussi-rejoindre-la-france.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017970/413273/1200-L-un-fils-zidane-prt-lui-aussi-rejoindre-la-france.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "Onze Mondial",
     "source_priority": 80,
     "source_region": "international",
@@ -772,7 +772,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -868,7 +868,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -946,6 +946,109 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "4e06af1b84b481f7",
+    "title": "Tragédie au Brésil : le gardien de Santos disparu en mer après un accident de bateau",
+    "summary": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
+    "summary_short": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
+    "content": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
+    "paragraphs": [
+      "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)"
+    ],
+    "key_points": [
+      "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)"
+    ],
+    "telegram_summary": "La presse brésilienne relate avec effroi un accident de bateau qui a causé la mort de plusieurs personnes ces dernières heures, et qui a causé la disparition en mer de Diogenes, gardien de but de (…)",
+    "link": "https://www.footmercato.net/a5273590972770511142-tragedie-au-bresil-le-gardien-de-santos-disparu-en-mer-apres-un-accident-de-bateau",
+    "source_url": "https://www.footmercato.net/a5273590972770511142-tragedie-au-bresil-le-gardien-de-santos-disparu-en-mer-apres-un-accident-de-bateau",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e06af1b84b481f7",
+    "published": "2026-12-30T07:03:43+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1e277463cc81a8e4",
+    "title": "« Le football que je connaissais n’existe plus » : le constat brutal de Miroslav Klose",
+    "summary": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
+    "summary_short": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
+    "content": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
+    "paragraphs": [
+      "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)"
+    ],
+    "key_points": [
+      "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)"
+    ],
+    "telegram_summary": "Détrôné l’été dernier de son record de meilleur buteur de l’histoire de la Coupe du Monde par Kylian Mbappé, Miroslav Klose continue de faire parler de lui, cette fois pour son regard sans filtre sur (…)",
+    "link": "https://www.footmercato.net/a5699073834356307944-le-football-que-je-connaissais-nexiste-plus-le-constat-brutal-de-miroslav-klose",
+    "source_url": "https://www.footmercato.net/a5699073834356307944-le-football-que-je-connaissais-nexiste-plus-le-constat-brutal-de-miroslav-klose",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1e277463cc81a8e4",
+    "published": "2026-12-30T07:01:39+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/miroslav-klose-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/miroslav-klose-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c57fd4d77027d8b3",
+    "title": "Mercato : après la C1, une nouvelle grosse victoire à venir du PSG sur Arsenal ?",
+    "summary": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
+    "summary_short": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
+    "content": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
+    "paragraphs": [
+      "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur."
+    ],
+    "key_points": [
+      "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners.",
+      "Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur."
+    ],
+    "telegram_summary": "Sept mois après avoir battu Arsenal en finale de la Ligue des champions, le PSG pourrait remporter un autre duel face aux Gunners. Courtisé par le club londonien, le jeune latéral droit David Boly devrait signer son premier contrat professionnel avec son club formateur.",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-apres-la-c1-une-nouvelle-grosse-victoire-a-venir-du-psg-sur-arsenal-1017965",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-apres-la-c1-une-nouvelle-grosse-victoire-a-venir-du-psg-sur-arsenal-1017965",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c57fd4d77027d8b3",
+    "published": "2026-12-30T07:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017965/413271/1200-L-mercato-aprs-la-c1-une-nouvelle-grosse-victoire-venir-du-psg-sur-arsenal.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017965/413271/1200-L-mercato-aprs-la-c1-une-nouvelle-grosse-victoire-venir-du-psg-sur-arsenal.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "3298103776d9ad92",
@@ -1050,6 +1153,41 @@
     "quality_score": 88
   },
   {
+    "slug": "e284981faec92eee",
+    "title": "Barça : rebondissement confirmé, Bisiwu veut frapper fort en 2027",
+    "summary": "Promis à un prêt il y a quelques semaines, Jesse Bisiwu va bien rester au FC Barcelone. Et le jeune ailier belge n'a pas attendu la reprise pour se mettre au travail selon la presse espagnole puisqu'il a profité des vacances de Noël pour s'entraîner avec un préparateur personnel.",
+    "summary_short": "Promis à un prêt il y a quelques semaines, Jesse Bisiwu va bien rester au FC Barcelone. Et le jeune ailier belge n'a pas attendu la reprise pour se mettre au travail selon la presse espagnole puisqu'il a profité des vacances de Noël pour s'entraîner avec un préparateur personnel.",
+    "content": "Promis à un prêt il y a quelques semaines, Jesse Bisiwu va bien rester au FC Barcelone. Et le jeune ailier belge n'a pas attendu la reprise pour se mettre au travail selon la presse espagnole puisqu'il a profité des vacances de Noël pour s'entraîner avec un préparateur personnel.",
+    "paragraphs": [
+      "Promis à un prêt il y a quelques semaines, Jesse Bisiwu va bien rester au FC Barcelone. Et le jeune ailier belge n'a pas attendu la reprise pour se mettre au travail selon la presse espagnole puisqu'il a profité des vacances de Noël pour s'entraîner avec un préparateur personnel."
+    ],
+    "key_points": [
+      "Promis à un prêt il y a quelques semaines, Jesse Bisiwu va bien rester au FC Barcelone.",
+      "Et le jeune ailier belge n'a pas attendu la reprise pour se mettre au travail selon la presse espagnole puisqu'il a profité des vacances de Noël pour s'entraîner avec un préparateur personnel."
+    ],
+    "telegram_summary": "Promis à un prêt il y a quelques semaines, Jesse Bisiwu va bien rester au FC Barcelone. Et le jeune ailier belge n'a pas attendu la reprise pour se mettre au travail selon la presse espagnole puisqu'il a profité des vacances de Noël pour s'entraîner avec un préparateur personnel.",
+    "link": "https://www.onzemondial.com/liga/barca-rebondissement-confirme-bisiwu-veut-frapper-fort-en-2027-1017961",
+    "source_url": "https://www.onzemondial.com/liga/barca-rebondissement-confirme-bisiwu-veut-frapper-fort-en-2027-1017961",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e284981faec92eee",
+    "published": "2026-12-30T05:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017961/413270/1200-L-bara-rebondissement-confirm-bisiwu-veut-frapper-fort-en-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017961/413270/1200-L-bara-rebondissement-confirm-bisiwu-veut-frapper-fort-en-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "a53b58b65ac0ddcd",
     "title": "Premier League : cinq pistes pour aider Arsenal, champion d’Angleterre en titre, à être moins boring",
     "summary": "Les Gunners ronronnent, mais ils ont encore de la marge.",
@@ -1100,7 +1238,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1366,13 +1504,48 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "dc8d472ee44f0268",
+    "title": "Mercato - Lens : le prix énorme fixé par les Sang et Or pour Ganiou",
+    "summary": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
+    "summary_short": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
+    "content": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
+    "paragraphs": [
+      "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé."
+    ],
+    "key_points": [
+      "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros.",
+      "Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé."
+    ],
+    "telegram_summary": "Le RC Lens n'a pas l'intention de brader son joyau puisque pour laisser partir Ismaëlo Ganiou cet hiver, le club nordiste réclamerait 50 millions d'euros. Un montant qui refroidit pour l'instant l'AC Milan, pourtant très intéressé.",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-lens-le-prix-enorme-fixe-par-les-sang-et-or-pour-ganiou-1017943",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-lens-le-prix-enorme-fixe-par-les-sang-et-or-pour-ganiou-1017943",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc8d472ee44f0268",
+    "published": "2026-12-29T22:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017943/413266/1200-L-mercato-lens-le-prix-norme-fix-par-les-sang-et-or-pour-ganiou.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017943/413266/1200-L-mercato-lens-le-prix-norme-fix-par-les-sang-et-or-pour-ganiou.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "ee7024bd88365de2",
@@ -1460,7 +1633,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1551,7 +1724,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1644,7 +1817,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1752,6 +1925,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "84ac9f3d92d65349",
+    "title": "Coupe du monde : coup de tonnerre pour la finale du Mondial 2030, Bernabéu out ?",
+    "summary": "La bataille pour accueillir la finale du Mondial 2030 se poursuit entre le Maroc, l’Espagne et le Portugal.",
+    "summary_short": "La bataille pour accueillir la finale du Mondial 2030 se poursuit entre le Maroc, l’Espagne et le Portugal.",
+    "content": "La bataille pour accueillir la finale du Mondial 2030 se poursuit entre le Maroc, l’Espagne et le Portugal.",
+    "paragraphs": [
+      "La bataille pour accueillir la finale du Mondial 2030 se poursuit entre le Maroc, l’Espagne et le Portugal."
+    ],
+    "key_points": [
+      "La bataille pour accueillir la finale du Mondial 2030 se poursuit entre le Maroc, l’Espagne et le Portugal."
+    ],
+    "telegram_summary": "La bataille pour accueillir la finale du Mondial 2030 se poursuit entre le Maroc, l’Espagne et le Portugal.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-coup-de-tonnerre-pour-la-finale-du-mondial-2030-bernabeu-out-1017975",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-coup-de-tonnerre-pour-la-finale-du-mondial-2030-bernabeu-out-1017975",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84ac9f3d92d65349",
+    "published": "2026-12-29T21:06:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017975/413274/1200-L-coupe-du-monde-coup-de-tonnerre-pour-la-finale-du-mondial-2030-bernabu-out.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017975/413274/1200-L-coupe-du-monde-coup-de-tonnerre-pour-la-finale-du-mondial-2030-bernabu-out.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "52d64ed4fd669311",
@@ -1924,6 +2131,71 @@
     "quality_score": 78
   },
   {
+    "slug": "99df4a1f87adea18",
+    "title": "Real Madrid : Bellingham à Manchester United, une légende des Red Devils y croit !",
+    "summary": "Jude Bellingham est devenu une star mondiale du côté du Real Madrid. Du côté de Manchester United, et plus particulièrement une légende des Red Devils, on rêve de le voir signer.",
+    "summary_short": "Jude Bellingham est devenu une star mondiale du côté du Real Madrid. Du côté de Manchester United, et plus particulièrement une légende des Red Devils, on rêve de le voir signer.",
+    "content": "Jude Bellingham est devenu une star mondiale du côté du Real Madrid. Du côté de Manchester United, et plus particulièrement une légende des Red Devils, on rêve de le voir signer.",
+    "paragraphs": [
+      "Jude Bellingham est devenu une star mondiale du côté du Real Madrid. Du côté de Manchester United, et plus particulièrement une légende des Red Devils, on rêve de le voir signer."
+    ],
+    "key_points": [
+      "Jude Bellingham est devenu une star mondiale du côté du Real Madrid.",
+      "Du côté de Manchester United, et plus particulièrement une légende des Red Devils, on rêve de le voir signer."
+    ],
+    "telegram_summary": "Jude Bellingham est devenu une star mondiale du côté du Real Madrid. Du côté de Manchester United, et plus particulièrement une légende des Red Devils, on rêve de le voir signer.",
+    "link": "https://www.onzemondial.com/transferts/real-madrid-bellingham-a-manchester-united-une-legende-des-red-devils-y-croit-1017954",
+    "source_url": "https://www.onzemondial.com/transferts/real-madrid-bellingham-a-manchester-united-une-legende-des-red-devils-y-croit-1017954",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=99df4a1f87adea18",
+    "published": "2026-12-29T20:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017954/413268/1200-L-real-madrid-bellingham-manchester-united-une-lgende-des-red-devils-y-croit.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017954/413268/1200-L-real-madrid-bellingham-manchester-united-une-lgende-des-red-devils-y-croit.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "32cfea830e28cf9b",
     "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
     "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
@@ -1980,7 +2252,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
+      "checked_at": "2026-12-30T07:09:57.247763+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2056,295 +2328,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "bad3a686331e58e1",
-    "title": "Ce soir, Rayan Cherki va battre un record XXL",
-    "summary": "Ce soir, Manchester City affronte Everton dans le cadre de la 18e journée de Premier League. Une rencontre pour laquelle Enzo Maresca a décidé de titulariser Gerónimo Rulli (à la place du critiqué (…)",
-    "summary_short": "Ce soir, Manchester City affronte Everton dans le cadre de la 18e journée de Premier League. Une rencontre pour laquelle Enzo Maresca a décidé de titulariser Gerónimo Rulli (à la place du critiqué (…)",
-    "content": "Ce soir, Manchester City affronte Everton dans le cadre de la 18e journée de Premier League. Une rencontre pour laquelle Enzo Maresca a décidé de titulariser Gerónimo Rulli (à la place du critiqué (…)",
-    "paragraphs": [
-      "Ce soir, Manchester City affronte Everton dans le cadre de la 18e journée de Premier League. Une rencontre pour laquelle Enzo Maresca a décidé de titulariser Gerónimo Rulli (à la place du critiqué (…)"
-    ],
-    "key_points": [
-      "Ce soir, Manchester City affronte Everton dans le cadre de la 18e journée de Premier League.",
-      "Une rencontre pour laquelle Enzo Maresca a décidé de titulariser Gerónimo Rulli (à la place du critiqué (…)"
-    ],
-    "telegram_summary": "Ce soir, Manchester City affronte Everton dans le cadre de la 18e journée de Premier League. Une rencontre pour laquelle Enzo Maresca a décidé de titulariser Gerónimo Rulli (à la place du critiqué (…)",
-    "link": "https://www.footmercato.net/a2885437188353341207-ce-soir-rayan-cherki-va-battre-un-record-xxl",
-    "source_url": "https://www.footmercato.net/a2885437188353341207-ce-soir-rayan-cherki-va-battre-un-record-xxl",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bad3a686331e58e1",
-    "published": "2026-12-29T19:45:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50908013",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "published": "2026-12-29T22:06:06Z",
-      "score": 0.2,
-      "matched_terms": [
-        "cherki",
-        "rayan"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [
-        "Rayan Cherki"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "29f03811ba63c1f0",
-    "title": "Ligue 2 : Le programme TV partiel de la 20ème journée de la Ligue 2",
-    "summary": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
-    "summary_short": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
-    "content": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
-    "paragraphs": [
-      "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027."
-    ],
-    "key_points": [
-      "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027."
-    ],
-    "telegram_summary": "La programmation TV partielle de la 20ème journée de la Ligue 2 édition 2026-2027.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-programme-tv-partiel-de-la-20eme-journee-de-la-ligue-2-550470.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-programme-tv-partiel-de-la-20eme-journee-de-la-ligue-2-550470.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29f03811ba63c1f0",
-    "published": "2026-12-29T19:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250104085018-9842.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250104085018-9842.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "222b6fd19199305b",
-    "title": "Quand Benfica est passé à côté d’Eden Hazard et d’Ousmane Dembélé au tout début de leur carrière !",
-    "summary": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
-    "summary_short": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
-    "content": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
-    "paragraphs": [
-      "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)"
-    ],
-    "key_points": [
-      "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs.",
-      "Dans un entretien exclusif accordé à (…)"
-    ],
-    "telegram_summary": "Réputé pour sa capacité à dénicher de jeunes pépites aux quatre coins du monde, Benfica aurait pu voir passer deux autres stars du football mondial dans ses rangs. Dans un entretien exclusif accordé à (…)",
-    "link": "https://www.footmercato.net/a5073746704070783243-quand-benfica-est-passe-a-cote-deden-hazard-et-dousmane-dembele-au-tout-debut-de-leur-carriere",
-    "source_url": "https://www.footmercato.net/a5073746704070783243-quand-benfica-est-passe-a-cote-deden-hazard-et-dousmane-dembele-au-tout-debut-de-leur-carriere",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=222b6fd19199305b",
-    "published": "2026-12-29T19:21:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-68f4d41e6676f.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-68f4d41e6676f.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "680d4c6727f22d80",
-    "title": "Manchester City : Maresca envoie Donnarumma sur le banc et relance Cherki contre Everton",
-    "summary": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
-    "summary_short": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
-    "content": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
-    "paragraphs": [
-      "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)"
-    ],
-    "key_points": [
-      "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton.",
-      "L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)"
-    ],
-    "telegram_summary": "Enzo Maresca a tranché dans le vif pour le déplacement du côté du Hill Dickinson Stadium d’Everton. L’entraîneur de Manchester City a décidé d’envoyer Gigio Donnarumma sur le banc pour cette rencontre (…)",
-    "link": "https://www.footmercato.net/a7558911494200511439-manchester-city-maresca-envoie-donnarumma-sur-le-banc-et-relance-cherki-contre-everton",
-    "source_url": "https://www.footmercato.net/a7558911494200511439-manchester-city-maresca-envoie-donnarumma-sur-le-banc-et-relance-cherki-contre-everton",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=680d4c6727f22d80",
-    "published": "2026-12-29T19:09:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine524440-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine524440-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50911531",
-      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "published": "2026-12-29T22:29:00Z",
-      "score": 0.294,
-      "matched_terms": [
-        "city",
-        "donnarumma",
-        "everton",
-        "manchester",
-        "maresca"
-      ],
-      "topics": [],
-      "teams": [],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T06:41:02.841728+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "5aef90c4ca97489d",
-    "title": "Mercato – L’international belge Kevin De Bruyne pourrait rejoindre le Paris FC",
-    "summary": "PSV ou PFC ?",
-    "summary_short": "PSV ou PFC ?",
-    "content": "PSV ou PFC ?",
-    "paragraphs": [
-      "PSV ou PFC ?"
-    ],
-    "key_points": [],
-    "telegram_summary": "PSV ou PFC ?",
-    "link": "https://www.sofoot.com/breves/mercato-linternational-belge-kevin-de-bruyne-pourrait-rejoindre-le-paris-fc",
-    "source_url": "https://www.sofoot.com/breves/mercato-linternational-belge-kevin-de-bruyne-pourrait-rejoindre-le-paris-fc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5aef90c4ca97489d",
-    "published": "2026-12-29T18:55:23+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29194056/15535762.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29194056/15535762.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "ba1493a3811927bf",
-    "title": "FC Barcelone : Reprise de l'entraînement ouvert au public, Lamine Yamal de retour après 1 mois d'absence",
-    "summary": "Le FC Barcelone a fait son retour à l'entraînement et l'avait pour l'occasion ouvert au public, venu en masse.",
-    "summary_short": "Le FC Barcelone a fait son retour à l'entraînement et l'avait pour l'occasion ouvert au public, venu en masse.",
-    "content": "Le FC Barcelone a fait son retour à l'entraînement et l'avait pour l'occasion ouvert au public, venu en masse.",
-    "paragraphs": [
-      "Le FC Barcelone a fait son retour à l'entraînement et l'avait pour l'occasion ouvert au public, venu en masse."
-    ],
-    "key_points": [
-      "Le FC Barcelone a fait son retour à l'entraînement et l'avait pour l'occasion ouvert au public, venu en masse."
-    ],
-    "telegram_summary": "Le FC Barcelone a fait son retour à l'entraînement et l'avait pour l'occasion ouvert au public, venu en masse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-reprise-de-l-entrainement-ouvert-au-public-lamine-yamal-de-retour-apres-1-mois-d-absence-550462.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-reprise-de-l-entrainement-ouvert-au-public-lamine-yamal-de-retour-apres-1-mois-d-absence-550462.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ba1493a3811927bf",
-    "published": "2026-12-29T18:30:00+00:00",
-    "image": "https://s2.dmcdn.net/v/iCqBw1hC-DdjKH4Ir/x1080",
-    "source_image": "https://s2.dmcdn.net/v/iCqBw1hC-DdjKH4Ir/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ff560f663a1e20fd",
-    "title": "Mercato : Lyon vise Ajorque dès cet hiver",
-    "summary": "Plombé par de nombreuses blessures, l'Olympique Lyonnais souhaite recruter un attaquant supplémentaire sur ce mercato d'hiver. A...",
-    "summary_short": "Plombé par de nombreuses blessures, l'Olympique Lyonnais souhaite recruter un attaquant supplémentaire sur ce mercato d'hiver. A...",
-    "content": "Plombé par de nombreuses blessures, l'Olympique Lyonnais souhaite recruter un attaquant supplémentaire sur ce mercato d'hiver. A...",
-    "paragraphs": [
-      "Plombé par de nombreuses blessures, l'Olympique Lyonnais souhaite recruter un attaquant supplémentaire sur ce mercato d'hiver. A..."
-    ],
-    "key_points": [
-      "Plombé par de nombreuses blessures, l'Olympique Lyonnais souhaite recruter un attaquant supplémentaire sur ce mercato d'hiver."
-    ],
-    "telegram_summary": "Plombé par de nombreuses blessures, l'Olympique Lyonnais souhaite recruter un attaquant supplémentaire sur ce mercato d'hiver. A...",
-    "link": "https://m.maxifoot.fr/football/article-67008.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67008.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff560f663a1e20fd",
-    "published": "2026-12-29T18:26:02+00:00",
-    "image": "https://photo.maxifoot.fr/ajorque-brest-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/ajorque-brest-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
