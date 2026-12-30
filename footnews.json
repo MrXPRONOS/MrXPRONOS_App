@@ -296,7 +296,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -569,7 +569,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -701,7 +701,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -761,48 +761,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "33c5526dd22f434c",
-    "title": "PSG : les négociations s’intensifient pour Kenan Yildiz !",
-    "summary": "Le PSG et la Juventus auraient entamé les discussions au sujet du tarif de Kenan Yildiz, désormais cible prioritaire du club francilien. Ce dernier aurait déjà augmenté son offre pour satisfaire les (…)",
-    "summary_short": "Le PSG et la Juventus auraient entamé les discussions au sujet du tarif de Kenan Yildiz, désormais cible prioritaire du club francilien. Ce dernier aurait déjà augmenté son offre pour satisfaire les (…)",
-    "content": "Le PSG et la Juventus auraient entamé les discussions au sujet du tarif de Kenan Yildiz, désormais cible prioritaire du club francilien. Ce dernier aurait déjà augmenté son offre pour satisfaire les (…)",
-    "paragraphs": [
-      "Le PSG et la Juventus auraient entamé les discussions au sujet du tarif de Kenan Yildiz, désormais cible prioritaire du club francilien. Ce dernier aurait déjà augmenté son offre pour satisfaire les (…)"
-    ],
-    "key_points": [
-      "Le PSG et la Juventus auraient entamé les discussions au sujet du tarif de Kenan Yildiz, désormais cible prioritaire du club francilien.",
-      "Ce dernier aurait déjà augmenté son offre pour satisfaire les (…)"
-    ],
-    "telegram_summary": "Le PSG et la Juventus auraient entamé les discussions au sujet du tarif de Kenan Yildiz, désormais cible prioritaire du club francilien. Ce dernier aurait déjà augmenté son offre pour satisfaire les (…)",
-    "link": "https://www.footmercato.net/a9095035690279698616-psg-les-negociations-sintensifient-pour-kenan-yildiz",
-    "source_url": "https://www.footmercato.net/a9095035690279698616-psg-les-negociations-sintensifient-pour-kenan-yildiz",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33c5526dd22f434c",
-    "published": "2026-12-30T08:27:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2627-g-1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2627-g-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "c33264335399ca16",
@@ -1103,7 +1068,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1199,7 +1164,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1279,6 +1244,109 @@
     "quality_score": 90
   },
   {
+    "slug": "2faf927af33a8ee8",
+    "title": "Le gardien brésilien de Santos Diogenes, est mort après un accident en mer",
+    "summary": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
+    "summary_short": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
+    "content": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
+    "paragraphs": [
+      "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi."
+    ],
+    "key_points": [
+      "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi."
+    ],
+    "telegram_summary": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
+    "link": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2faf927af33a8ee8",
+    "published": "2026-12-30T13:08:21+00:00",
+    "image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "554c25e8b2181c5a",
+    "title": "Carnet noir : Diógenes, le gardien de Santos, est décédé",
+    "summary": "Après des heures de recherche, le corps sans vie de Diogenes Vinicius da Silva a malheureusement été retrouvé par les plongeurs. Il n'était âgé que de 25 ans.",
+    "summary_short": "Après des heures de recherche, le corps sans vie de Diogenes Vinicius da Silva a malheureusement été retrouvé par les plongeurs. Il n'était âgé que de 25 ans.",
+    "content": "Après des heures de recherche, le corps sans vie de Diogenes Vinicius da Silva a malheureusement été retrouvé par les plongeurs. Il n'était âgé que de 25 ans.",
+    "paragraphs": [
+      "Après des heures de recherche, le corps sans vie de Diogenes Vinicius da Silva a malheureusement été retrouvé par les plongeurs. Il n'était âgé que de 25 ans."
+    ],
+    "key_points": [
+      "Après des heures de recherche, le corps sans vie de Diogenes Vinicius da Silva a malheureusement été retrouvé par les plongeurs."
+    ],
+    "telegram_summary": "Après des heures de recherche, le corps sans vie de Diogenes Vinicius da Silva a malheureusement été retrouvé par les plongeurs. Il n'était âgé que de 25 ans.",
+    "link": "https://www.onzemondial.com/autres-championnats/carnet-noir-diogenes-le-gardien-de-santos-est-decede-1018106",
+    "source_url": "https://www.onzemondial.com/autres-championnats/carnet-noir-diogenes-le-gardien-de-santos-est-decede-1018106",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=554c25e8b2181c5a",
+    "published": "2026-12-30T12:44:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018106/413306/1200-L-carnet-noir-digenes-le-gardien-de-santos-est-dcd.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018106/413306/1200-L-carnet-noir-digenes-le-gardien-de-santos-est-dcd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9348a3eef1601cee",
+    "title": "Santos : Diógenes est décédé à 25 ans",
+    "summary": "Le football brésilien est frappé par une terrible tragédie. Le gardien de Santos, Diógenes Vinicius da Silva, âgé de 25 ans, a perdu la vie dans un accident de vedette survenu à Armação dos Búzios, (…)",
+    "summary_short": "Le football brésilien est frappé par une terrible tragédie. Le gardien de Santos, Diógenes Vinicius da Silva, âgé de 25 ans, a perdu la vie dans un accident de vedette survenu à Armação dos Búzios, (…)",
+    "content": "Le football brésilien est frappé par une terrible tragédie. Le gardien de Santos, Diógenes Vinicius da Silva, âgé de 25 ans, a perdu la vie dans un accident de vedette survenu à Armação dos Búzios, (…)",
+    "paragraphs": [
+      "Le football brésilien est frappé par une terrible tragédie. Le gardien de Santos, Diógenes Vinicius da Silva, âgé de 25 ans, a perdu la vie dans un accident de vedette survenu à Armação dos Búzios, (…)"
+    ],
+    "key_points": [
+      "Le football brésilien est frappé par une terrible tragédie.",
+      "Le gardien de Santos, Diógenes Vinicius da Silva, âgé de 25 ans, a perdu la vie dans un accident de vedette survenu à Armação dos Búzios, (…)"
+    ],
+    "telegram_summary": "Le football brésilien est frappé par une terrible tragédie. Le gardien de Santos, Diógenes Vinicius da Silva, âgé de 25 ans, a perdu la vie dans un accident de vedette survenu à Armação dos Búzios, (…)",
+    "link": "https://www.footmercato.net/a3514322579482733709-la-police-bresilienne-annonce-la-mort-de-diogenes-a-25-ans",
+    "source_url": "https://www.footmercato.net/a3514322579482733709-la-police-bresilienne-annonce-la-mort-de-diogenes-a-25-ans",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9348a3eef1601cee",
+    "published": "2026-12-30T12:43:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "c8eb79192332112d",
     "title": "Face au PSG et au Real Madrid, le Bayern Munich sort le grand jeu pour Michael Olise",
     "summary": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
@@ -1338,7 +1406,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1435,7 +1503,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1566,7 +1634,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1662,7 +1730,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1718,7 +1786,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+      "checked_at": "2026-12-30T13:10:47.110631+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2174,40 +2242,6 @@
     "quality_score": 92
   },
   {
-    "slug": "2faf927af33a8ee8",
-    "title": "Le gardien brésilien de Santos Diogenes porté disparu en mer dans un accident de bateau ayant fait trois morts",
-    "summary": "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi.",
-    "summary_short": "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi.",
-    "content": "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi.",
-    "paragraphs": [
-      "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi."
-    ],
-    "key_points": [
-      "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi."
-    ],
-    "telegram_summary": "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi.",
-    "link": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2faf927af33a8ee8",
-    "published": "2026-12-30T10:12:25+00:00",
-    "image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
     "slug": "a99aaa94b957bc9d",
     "title": "Mercato - Paris FC : entre le PFC et le PSV, De Bruyne aurait tranché",
     "summary": "Kevin De Bruyne ferait l'objet d'une bataille intense entre le PSV Eindhoven et le Paris FC. Mais entre les deux clubs, l'international belge de 35 ans aurait déjà pris sa décision.",
@@ -2345,39 +2379,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "c9dfab8da3211f05",
-    "title": "Mercato PSG : Nouvelle avancée dans le dossier Kenan Yildiz !",
-    "summary": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
-    "summary_short": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
-    "content": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
-    "paragraphs": [
-      "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain avance sur le dossier Kenan Yildiz, avec une première véritable rencontre organisée entre les deux parties.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-nouvelle-avancee-dans-le-dossier-kenan-yildiz-550490.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-nouvelle-avancee-dans-le-dossier-kenan-yildiz-550490.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9dfab8da3211f05",
-    "published": "2026-12-30T09:22:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224336-3156.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224336-3156.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
