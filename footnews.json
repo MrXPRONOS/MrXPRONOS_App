@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -772,7 +772,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -868,7 +868,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -946,6 +946,74 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "3298103776d9ad92",
+    "title": "PSG : les U13 victimes de commentaires racistes en Espagne",
+    "summary": "L’équipe U13 du Paris Saint-Germain est la cible d’une vague de commentaires racistes sur les réseaux sociaux en marge du tournoi international LaLiga FC Futures, organisé cette semaine en Espagne. (…)",
+    "summary_short": "L’équipe U13 du Paris Saint-Germain est la cible d’une vague de commentaires racistes sur les réseaux sociaux en marge du tournoi international LaLiga FC Futures, organisé cette semaine en Espagne. (…)",
+    "content": "L’équipe U13 du Paris Saint-Germain est la cible d’une vague de commentaires racistes sur les réseaux sociaux en marge du tournoi international LaLiga FC Futures, organisé cette semaine en Espagne. (…)",
+    "paragraphs": [
+      "L’équipe U13 du Paris Saint-Germain est la cible d’une vague de commentaires racistes sur les réseaux sociaux en marge du tournoi international LaLiga FC Futures, organisé cette semaine en Espagne. (…)"
+    ],
+    "key_points": [
+      "L’équipe U13 du Paris Saint-Germain est la cible d’une vague de commentaires racistes sur les réseaux sociaux en marge du tournoi international LaLiga FC Futures, organisé cette semaine en Espagne. (…)"
+    ],
+    "telegram_summary": "L’équipe U13 du Paris Saint-Germain est la cible d’une vague de commentaires racistes sur les réseaux sociaux en marge du tournoi international LaLiga FC Futures, organisé cette semaine en Espagne. (…)",
+    "link": "https://www.footmercato.net/a4024808600496096229-psg-les-u13-victimes-de-commentaires-racistes-en-espagne",
+    "source_url": "https://www.footmercato.net/a4024808600496096229-psg-les-u13-victimes-de-commentaires-racistes-en-espagne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3298103776d9ad92",
+    "published": "2026-12-30T06:25:16+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrtwo748710.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrtwo748710.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "b98cdb5745d1d608",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b98cdb5745d1d608",
+    "published": "2026-12-30T06:15:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "e681231e87972884",
@@ -1032,7 +1100,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1298,7 +1366,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1392,7 +1460,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1427,40 +1495,6 @@
     "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
     "category": "Compétitions",
     "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "dd8ebc06e2b7f096",
-    "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
-    "summary": "How Everton and Man City players rated in their Premier League match.",
-    "summary_short": "How Everton and Man City players rated in their Premier League match.",
-    "content": "How Everton and Man City players rated in their Premier League match.",
-    "paragraphs": [
-      "How Everton and Man City players rated in their Premier League match."
-    ],
-    "key_points": [
-      "How Everton and Man City players rated in their Premier League match."
-    ],
-    "telegram_summary": "How Everton and Man City players rated in their Premier League match.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd8ebc06e2b7f096",
-    "published": "2026-12-29T22:12:39+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1992/live/e7b82580-03d1-11f2-9789-d34d7df2383c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1992/live/e7b82580-03d1-11f2-9789-d34d7df2383c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
@@ -1517,7 +1551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1610,7 +1644,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1946,7 +1980,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2077,7 +2111,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2205,48 +2239,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T06:10:33.484600+00:00"
+      "checked_at": "2026-12-30T06:41:02.841728+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "b83d4f7568f67c73",
-    "title": "Corinthians : Memphis Depay se fait détruire par son président à cause d’un clip de rap…",
-    "summary": "L’été dernier, l’attaquant batave a scandalisé son club à cause d’un clip de rap. Un épisode que le président par intérim du Timão n’a toujours pas oublié.Joueur du Corinthians depuis 2024, Memphis (…)",
-    "summary_short": "L’été dernier, l’attaquant batave a scandalisé son club à cause d’un clip de rap. Un épisode que le président par intérim du Timão n’a toujours pas oublié.Joueur du Corinthians depuis 2024, Memphis (…)",
-    "content": "L’été dernier, l’attaquant batave a scandalisé son club à cause d’un clip de rap. Un épisode que le président par intérim du Timão n’a toujours pas oublié.Joueur du Corinthians depuis 2024, Memphis (…)",
-    "paragraphs": [
-      "L’été dernier, l’attaquant batave a scandalisé son club à cause d’un clip de rap. Un épisode que le président par intérim du Timão n’a toujours pas oublié.Joueur du Corinthians depuis 2024, Memphis (…)"
-    ],
-    "key_points": [
-      "L’été dernier, l’attaquant batave a scandalisé son club à cause d’un clip de rap.",
-      "Un épisode que le président par intérim du Timão n’a toujours pas oublié.Joueur du Corinthians depuis 2024, Memphis (…)"
-    ],
-    "telegram_summary": "L’été dernier, l’attaquant batave a scandalisé son club à cause d’un clip de rap. Un épisode que le président par intérim du Timão n’a toujours pas oublié.Joueur du Corinthians depuis 2024, Memphis (…)",
-    "link": "https://www.footmercato.net/a3367083273163989950-corinthians-memphis-depay-se-fait-detruire-par-son-president-a-cause-dun-clip-de-rap",
-    "source_url": "https://www.footmercato.net/a3367083273163989950-corinthians-memphis-depay-se-fait-detruire-par-son-president-a-cause-dun-clip-de-rap",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b83d4f7568f67c73",
-    "published": "2026-12-29T19:00:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/memphis-depay-2425.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/memphis-depay-2425.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "5aef90c4ca97489d",
