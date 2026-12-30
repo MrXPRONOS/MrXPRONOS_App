@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -772,7 +772,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -868,7 +868,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -946,6 +946,169 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "a53b58b65ac0ddcd",
+    "title": "Premier League : cinq pistes pour aider Arsenal, champion d’Angleterre en titre, à être moins boring",
+    "summary": "Les Gunners ronronnent, mais ils ont encore de la marge.",
+    "summary_short": "Les Gunners ronronnent, mais ils ont encore de la marge.",
+    "content": "Les Gunners ronronnent, mais ils ont encore de la marge.",
+    "paragraphs": [
+      "Les Gunners ronronnent, mais ils ont encore de la marge."
+    ],
+    "key_points": [
+      "Les Gunners ronronnent, mais ils ont encore de la marge."
+    ],
+    "telegram_summary": "Les Gunners ronronnent, mais ils ont encore de la marge.",
+    "link": "https://www.sofoot.com/articles/premier-league-cinq-pistes-pour-aider-arsenal-champion-dangleterre-en-titre-a-etre-moins-boring",
+    "source_url": "https://www.sofoot.com/articles/premier-league-cinq-pistes-pour-aider-arsenal-champion-dangleterre-en-titre-a-etre-moins-boring",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a53b58b65ac0ddcd",
+    "published": "2026-12-30T05:00:57+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29161812/15668743.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29161812/15668743.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50899323",
+      "url": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
+      "published": "2026-12-28T13:35:29Z",
+      "score": 0.25,
+      "matched_terms": [
+        "arsenal",
+        "boring",
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "0538b7f264e3ac83",
+    "title": "Mbappé aux Maldives, Koundé au Bénin, Digne en Laponie, Vinicius au Mexique…. Les footballeurs désertent-ils Dubaï pendant leurs vacances d’hiver ?",
+    "summary": "Rassurons-nous : les footballeurs vont toujours en vacances à Dubaï.",
+    "summary_short": "Rassurons-nous : les footballeurs vont toujours en vacances à Dubaï.",
+    "content": "Rassurons-nous : les footballeurs vont toujours en vacances à Dubaï.",
+    "paragraphs": [
+      "Rassurons-nous : les footballeurs vont toujours en vacances à Dubaï."
+    ],
+    "key_points": [
+      "Rassurons-nous : les footballeurs vont toujours en vacances à Dubaï."
+    ],
+    "telegram_summary": "Rassurons-nous : les footballeurs vont toujours en vacances à Dubaï.",
+    "link": "https://www.sofoot.com/articles/mbappe-aux-maldives-kounde-au-benin-digne-en-laponie-vinicius-au-mexique-les-footballeurs-desertent-ils-dubai-pendant-leurs-vacances-dhiver",
+    "source_url": "https://www.sofoot.com/articles/mbappe-aux-maldives-kounde-au-benin-digne-en-laponie-vinicius-au-mexique-les-footballeurs-desertent-ils-dubai-pendant-leurs-vacances-dhiver",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0538b7f264e3ac83",
+    "published": "2026-12-30T05:00:41+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29191747/ICONSPORTxALAMY_CNGJ2D-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29191747/ICONSPORTxALAMY_CNGJ2D-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "62b01346ea14342d",
+    "title": "Mondial de foot féminin, Coupe du monde masculine de rugby, Tour de France... Les événements sportifs à ne pas louper en 2027",
+    "summary": "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions.",
+    "summary_short": "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions.",
+    "content": "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions.",
+    "paragraphs": [
+      "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions."
+    ],
+    "key_points": [
+      "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions."
+    ],
+    "telegram_summary": "Avec de nombreuses compétitions de grande ampleur, le calendrier sportif 2027 promet d'être riche en émotions.",
+    "link": "https://www.franceinfo.fr/sports/cyclisme/mondial-de-foot-feminin-coupe-du-monde-masculine-de-rugby-tour-de-france-les-evenements-sportifs-a-ne-pas-louper-en-2027_8331786.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/cyclisme/mondial-de-foot-feminin-coupe-du-monde-masculine-de-rugby-tour-de-france-les-evenements-sportifs-a-ne-pas-louper-en-2027_8331786.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=62b01346ea14342d",
+    "published": "2026-12-30T05:00:01+00:00",
+    "image": "https://www.franceinfo.fr/pictures/SSH-2U6O9QyA4HCs6CV-PoJ0ry8/208x69:1831x982/432x243/filters:format(jpg)/2026/12/18/6b2511b23083a520524064.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/SSH-2U6O9QyA4HCs6CV-PoJ0ry8/208x69:1831x982/432x243/filters:format(jpg)/2026/12/18/6b2511b23083a520524064.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "170ae5165d6ccd79",
+    "title": "Aston Villa-Liverpool : chaîne TV, streaming… À quelle heure et où suivre cette séduisante affiche de la 18ème journée de Premier League ?",
+    "summary": "Ce mercredi 30 décembre, Aston Villa accueille Liverpool dans le cadre de la 18ème journée de Premier League. 5èmes, les séduisants Villans, vainqueurs de Leeds lors du Boxing Day, sont invaincus depuis désormais 13 rencontres de championnat.",
+    "summary_short": "Ce mercredi 30 décembre, Aston Villa accueille Liverpool dans le cadre de la 18ème journée de Premier League. 5èmes, les séduisants Villans, vainqueurs de Leeds lors du Boxing Day, sont invaincus depuis désormais 13 rencontres de championnat.",
+    "content": "Ce mercredi 30 décembre, Aston Villa accueille Liverpool dans le cadre de la 18ème journée de Premier League. 5èmes, les séduisants Villans, vainqueurs de Leeds lors du Boxing Day, sont invaincus depuis désormais 13 rencontres de championnat. De leur côté, les Reds, accrochés par Hull City, occupent la 4ème place, mais peinent à afficher une un contenu convaincant ces dernières semaines.",
+    "paragraphs": [
+      "Ce mercredi 30 décembre, Aston Villa accueille Liverpool dans le cadre de la 18ème journée de Premier League. 5èmes, les séduisants Villans, vainqueurs de Leeds lors du Boxing Day, sont invaincus depuis désormais 13 rencontres de championnat. De leur côté, les Reds, accrochés par Hull City, occupent la 4ème place, mais peinent à afficher une un contenu convaincant ces dernières semaines."
+    ],
+    "key_points": [
+      "Ce mercredi 30 décembre, Aston Villa accueille Liverpool dans le cadre de la 18ème journée de Premier League.",
+      "5èmes, les séduisants Villans, vainqueurs de Leeds lors du Boxing Day, sont invaincus depuis désormais 13 rencontres de championnat.",
+      "De leur côté, les Reds, accrochés par Hull City, occupent la 4ème place, mais peinent à afficher une un contenu convaincant ces dernières semaines."
+    ],
+    "telegram_summary": "Ce mercredi 30 décembre, Aston Villa accueille Liverpool dans le cadre de la 18ème journée de Premier League. 5èmes, les séduisants Villans, vainqueurs de Leeds lors du Boxing Day, sont invaincus depuis désormais 13 rencontres de championnat.",
+    "link": "https://www.onzemondial.com/premier-league/aston-villa-liverpool-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-seduisante-affiche-de-la-18eme-journee-de-premier-league-1017646",
+    "source_url": "https://www.onzemondial.com/premier-league/aston-villa-liverpool-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-seduisante-affiche-de-la-18eme-journee-de-premier-league-1017646",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=170ae5165d6ccd79",
+    "published": "2026-12-30T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017646/413189/1200-L-aston-villa-liverpool-chane-tv-streaming-quelle-heure-et-o-suivre-cette-sduisante-affiche-de-la-18me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017646/413189/1200-L-aston-villa-liverpool-chane-tv-streaming-quelle-heure-et-o-suivre-cette-sduisante-affiche-de-la-18me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "70a81eb77ce038b3",
@@ -1101,7 +1264,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1195,7 +1358,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1320,7 +1483,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1413,7 +1576,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1749,7 +1912,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1880,7 +2043,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2008,7 +2171,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
+      "checked_at": "2026-12-30T05:11:25.378147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2184,171 +2347,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "5c216e3d13319230",
-    "title": "Global Soccer Awards : Inspirer les jeunes, son futur, CR7 reçoit le trophée \"The Greatest\"",
-    "summary": "Cristiano Ronaldo a reçu le trophée \"The Greatest\" lors des Global Soccer Awards.",
-    "summary_short": "Cristiano Ronaldo a reçu le trophée \"The Greatest\" lors des Global Soccer Awards.",
-    "content": "Cristiano Ronaldo a reçu le trophée \"The Greatest\" lors des Global Soccer Awards.",
-    "paragraphs": [
-      "Cristiano Ronaldo a reçu le trophée \"The Greatest\" lors des Global Soccer Awards."
-    ],
-    "key_points": [
-      "Cristiano Ronaldo a reçu le trophée \"The Greatest\" lors des Global Soccer Awards."
-    ],
-    "telegram_summary": "Cristiano Ronaldo a reçu le trophée \"The Greatest\" lors des Global Soccer Awards.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-inspirer-les-jeunes-son-futur-cr7-recoit-le-trophee-the-greatest-550444.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-inspirer-les-jeunes-son-futur-cr7-recoit-le-trophee-the-greatest-550444.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5c216e3d13319230",
-    "published": "2026-12-29T18:05:00+00:00",
-    "image": "https://s1.dmcdn.net/v/iCQ-o1hCwi8SD18RV/x1080",
-    "source_image": "https://s1.dmcdn.net/v/iCQ-o1hCwi8SD18RV/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ce4d8bf857d51197",
-    "title": "Global Soccer Awards : Cristiano Ronaldo : \"Les 1 000 buts ? Ce sera encore mieux qu'une LDC ou un Ballon d'Or !\"",
-    "summary": "Cristiano Ronaldo est tout proche des 1 000 buts inscrits en carrière, et a dévoilé qu'il pense que ce sera encore plus beau que sa première Ligue des Champions ou son premier Ballon d'Or.",
-    "summary_short": "Cristiano Ronaldo est tout proche des 1 000 buts inscrits en carrière, et a dévoilé qu'il pense que ce sera encore plus beau que sa première Ligue des Champions ou son premier Ballon d'Or.",
-    "content": "Cristiano Ronaldo est tout proche des 1 000 buts inscrits en carrière, et a dévoilé qu'il pense que ce sera encore plus beau que sa première Ligue des Champions ou son premier Ballon d'Or.",
-    "paragraphs": [
-      "Cristiano Ronaldo est tout proche des 1 000 buts inscrits en carrière, et a dévoilé qu'il pense que ce sera encore plus beau que sa première Ligue des Champions ou son premier Ballon d'Or."
-    ],
-    "key_points": [
-      "Cristiano Ronaldo est tout proche des 1 000 buts inscrits en carrière, et a dévoilé qu'il pense que ce sera encore plus beau que sa première Ligue des Champions ou son premier Ballon d'Or."
-    ],
-    "telegram_summary": "Cristiano Ronaldo est tout proche des 1 000 buts inscrits en carrière, et a dévoilé qu'il pense que ce sera encore plus beau que sa première Ligue des Champions ou son premier Ballon d'Or.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-cristiano-ronaldo-les-1-000-buts-ce-sera-encore-mieux-qu-une-ldc-ou-un-ballon-d-or-550441.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-global-soccer-awards-cristiano-ronaldo-les-1-000-buts-ce-sera-encore-mieux-qu-une-ldc-ou-un-ballon-d-or-550441.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce4d8bf857d51197",
-    "published": "2026-12-29T17:45:00+00:00",
-    "image": "https://s2.dmcdn.net/v/iCO--1hCwSj1cHwQ9/x1080",
-    "source_image": "https://s2.dmcdn.net/v/iCO--1hCwSj1cHwQ9/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50166049",
-      "url": "https://www.espn.com/soccer/story/_/id/50166049/a-global-experiment-espn-predict-ballon-dor",
-      "published": "2026-10-26T13:29:44Z",
-      "score": 0.25,
-      "matched_terms": [
-        "awards",
-        "ballon",
-        "global"
-      ],
-      "topics": [],
-      "teams": [],
-      "athletes": [
-        "Harry Kane",
-        "Kylian Mbappé",
-        "Lamine Yamal",
-        "Lionel Messi"
-      ],
-      "leagues": [
-        "English Premier League",
-        "French Ligue 1",
-        "German Bundesliga",
-        "Italian Serie A",
-        "MLS",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T04:40:47.849526+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "6206ba803708feb3",
-    "title": "Mercato PSG : Le PSG va passer à l'attaque dès l'ouverture du mercato pour Kenan Yildiz !",
-    "summary": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
-    "summary_short": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
-    "content": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
-    "paragraphs": [
-      "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin."
-    ],
-    "key_points": [
-      "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin."
-    ],
-    "telegram_summary": "Le PSG devrait rapidement passer à l'offensive pour Kenan Yildiz, l'ailier de la Juventus Turin.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-va-passer-a-l-attaque-des-l-ouverture-du-mercato-pour-kenan-yildiz-550466.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-va-passer-a-l-attaque-des-l-ouverture-du-mercato-pour-kenan-yildiz-550466.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6206ba803708feb3",
-    "published": "2026-12-29T17:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a215a35b4675d062",
-    "title": "Le PSG compte activer la piste Kenan Yildiz, la Juventus réclame 100 millions d’euros pour le jeune turc",
-    "summary": "100 millions ? OK(enan).",
-    "summary_short": "100 millions ? OK(enan).",
-    "content": "100 millions ? OK(enan).",
-    "paragraphs": [
-      "100 millions ? OK(enan)."
-    ],
-    "key_points": [],
-    "telegram_summary": "100 millions ? OK(enan).",
-    "link": "https://www.sofoot.com/breves/le-psg-compte-activer-la-piste-kenan-yildiz-la-juventus-reclame-100-millions-deuros-pour-le-jeune-turc",
-    "source_url": "https://www.sofoot.com/breves/le-psg-compte-activer-la-piste-kenan-yildiz-la-juventus-reclame-100-millions-deuros-pour-le-jeune-turc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a215a35b4675d062",
-    "published": "2026-12-29T17:01:08+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29181319/ICONSPORT_362537_0009-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/29181319/ICONSPORT_362537_0009-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
