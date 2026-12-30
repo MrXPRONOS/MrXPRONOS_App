@@ -4463,11 +4463,11 @@
       "revalidated_at": "2026-12-26T00:07:10.100219+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-30T12:21:36.149923+00:00",
+      "settlement_checked_at": "2026-12-30T16:22:18.324836+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-30T16:21:36.149923+00:00"
+        "next_retry_after": "2026-12-30T20:22:18.324836+00:00"
       }
     },
     {
@@ -6192,7 +6192,7 @@
       }
     },
     "last_added": 0,
-    "updated_at": "2026-12-30T12:21:36.149923+00:00",
+    "updated_at": "2026-12-30T16:22:18.324836+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -20852,7 +20852,7 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-30T12:21:36.149923+00:00",
+    "updated_at": "2026-12-30T16:22:18.324836+00:00",
     "checked": 1,
     "settled": 0,
     "pending": 1,
