@@ -296,7 +296,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -569,7 +569,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -701,7 +701,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -761,7 +761,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -797,105 +797,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "0683339aaf107848",
-    "title": "Tottenham : Roberto De Zerbi savoure la réaction d’Omar Marmoush",
-    "summary": "Quelques jours après avoir publiquement pointé du doigt Omar Marmoush en conférence de presse, Roberto De Zerbi a apprécié la réponse de son attaquant sur le terrain. Buteur, l’international égyptien (…)",
-    "summary_short": "Quelques jours après avoir publiquement pointé du doigt Omar Marmoush en conférence de presse, Roberto De Zerbi a apprécié la réponse de son attaquant sur le terrain. Buteur, l’international égyptien (…)",
-    "content": "Quelques jours après avoir publiquement pointé du doigt Omar Marmoush en conférence de presse, Roberto De Zerbi a apprécié la réponse de son attaquant sur le terrain. Buteur, l’international égyptien (…)",
-    "paragraphs": [
-      "Quelques jours après avoir publiquement pointé du doigt Omar Marmoush en conférence de presse, Roberto De Zerbi a apprécié la réponse de son attaquant sur le terrain. Buteur, l’international égyptien (…)"
-    ],
-    "key_points": [
-      "Quelques jours après avoir publiquement pointé du doigt Omar Marmoush en conférence de presse, Roberto De Zerbi a apprécié la réponse de son attaquant sur le terrain.",
-      "Buteur, l’international égyptien (…)"
-    ],
-    "telegram_summary": "Quelques jours après avoir publiquement pointé du doigt Omar Marmoush en conférence de presse, Roberto De Zerbi a apprécié la réponse de son attaquant sur le terrain. Buteur, l’international égyptien (…)",
-    "link": "https://www.footmercato.net/a3533422333424623680-tottenham-roberto-de-zerbi-savoure-la-reaction-domar-marmoush",
-    "source_url": "https://www.footmercato.net/a3533422333424623680-tottenham-roberto-de-zerbi-savoure-la-reaction-domar-marmoush",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0683339aaf107848",
-    "published": "2026-12-30T08:20:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/omar-marmoush-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/omar-marmoush-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50913810",
-      "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi",
-      "published": "2026-12-30T00:06:48Z",
-      "score": 0.333,
-      "matched_terms": [
-        "marmoush",
-        "reaction",
-        "roberto",
-        "zerbi"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Tottenham Hotspur"
-      ],
-      "athletes": [
-        "Omar Marmoush"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "a741daa08c57cab7",
-    "title": "OM : Keyliane Abdallah impliqué dans une vidéo polémique",
-    "summary": "Il se passe rarement une saison tranquille du côté de l’OM… Si tout allait bien sur le plan sportif avant la trêve, le club olympien a été sévèrement sanctionné par la DNCG et par l’UEFA pour deux (…)",
-    "summary_short": "Il se passe rarement une saison tranquille du côté de l’OM… Si tout allait bien sur le plan sportif avant la trêve, le club olympien a été sévèrement sanctionné par la DNCG et par l’UEFA pour deux (…)",
-    "content": "Il se passe rarement une saison tranquille du côté de l’OM… Si tout allait bien sur le plan sportif avant la trêve, le club olympien a été sévèrement sanctionné par la DNCG et par l’UEFA pour deux (…)",
-    "paragraphs": [
-      "Il se passe rarement une saison tranquille du côté de l’OM… Si tout allait bien sur le plan sportif avant la trêve, le club olympien a été sévèrement sanctionné par la DNCG et par l’UEFA pour deux (…)"
-    ],
-    "key_points": [
-      "Il se passe rarement une saison tranquille du côté de l’OM…",
-      "Si tout allait bien sur le plan sportif avant la trêve, le club olympien a été sévèrement sanctionné par la DNCG et par l’UEFA pour deux (…)"
-    ],
-    "telegram_summary": "Il se passe rarement une saison tranquille du côté de l’OM… Si tout allait bien sur le plan sportif avant la trêve, le club olympien a été sévèrement sanctionné par la DNCG et par l’UEFA pour deux (…)",
-    "link": "https://www.footmercato.net/a7180887694548618478-om-keyliane-abdallah-implique-dans-une-video-polemique",
-    "source_url": "https://www.footmercato.net/a7180887694548618478-om-keyliane-abdallah-implique-dans-une-video-polemique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a741daa08c57cab7",
-    "published": "2026-12-30T07:50:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abdallahmarseille.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abdallahmarseille.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
     "editorial_score": 5,
     "espn_verification": {},
     "quality_sources": [
@@ -1202,7 +1103,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1298,7 +1199,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1378,6 +1279,239 @@
     "quality_score": 90
   },
   {
+    "slug": "c8eb79192332112d",
+    "title": "Face au PSG et au Real Madrid, le Bayern Munich sort le grand jeu pour Michael Olise",
+    "summary": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
+    "summary_short": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
+    "content": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
+    "paragraphs": [
+      "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)"
+    ],
+    "key_points": [
+      "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française.",
+      "Mais malgré un salaire qui pourrait (…)"
+    ],
+    "telegram_summary": "Face à l’intérêt grandissant du Real Madrid et du PSG pour Michael Olise, le Bayern Munich prépare une offensive financière XXL pour blinder sa star française. Mais malgré un salaire qui pourrait (…)",
+    "link": "https://www.footmercato.net/a5879771317503484088-face-au-psg-et-au-real-madrid-le-bayern-munich-sort-le-grand-jeu-pour-michael-olise",
+    "source_url": "https://www.footmercato.net/a5879771317503484088-face-au-psg-et-au-real-madrid-le-bayern-munich-sort-le-grand-jeu-pour-michael-olise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8eb79192332112d",
+    "published": "2026-12-30T12:32:17+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-t.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-t.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.5,
+      "matched_terms": [
+        "bayern",
+        "madrid",
+        "michael",
+        "munich",
+        "olise",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "ad222ee3a9589c7c",
+    "title": "PSG : Kvaratskhelia donne des nouvelles sur sa rééducation",
+    "summary": "Khvicha Kvaratskhelia a donné de ses nouvelles concernant son état physique. L’ailier géorgien du PSG se veut rassurant et affiche sa détermination à revenir au plus vite. « Mon genou va bien…",
+    "summary_short": "Khvicha Kvaratskhelia a donné de ses nouvelles concernant son état physique. L’ailier géorgien du PSG se veut rassurant et affiche sa détermination à revenir au plus vite. « Mon genou va bien…",
+    "content": "Khvicha Kvaratskhelia a donné de ses nouvelles concernant son état physique. L’ailier géorgien du PSG se veut rassurant et affiche sa détermination à revenir au plus vite. « Mon genou va bien… Je me (…)",
+    "paragraphs": [
+      "Khvicha Kvaratskhelia a donné de ses nouvelles concernant son état physique. L’ailier géorgien du PSG se veut rassurant et affiche sa détermination à revenir au plus vite. « Mon genou va bien…",
+      "Je me (…)"
+    ],
+    "key_points": [
+      "Khvicha Kvaratskhelia a donné de ses nouvelles concernant son état physique.",
+      "L’ailier géorgien du PSG se veut rassurant et affiche sa détermination à revenir au plus vite."
+    ],
+    "telegram_summary": "Khvicha Kvaratskhelia a donné de ses nouvelles concernant son état physique. L’ailier géorgien du PSG se veut rassurant et affiche sa détermination à revenir au plus vite. « Mon genou va bien…",
+    "link": "https://www.footmercato.net/a2340270994368786314-psg-kvaratskhelia-donne-des-nouvelles-sur-sa-reeducation",
+    "source_url": "https://www.footmercato.net/a2340270994368786314-psg-kvaratskhelia-donne-des-nouvelles-sur-sa-reeducation",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ad222ee3a9589c7c",
+    "published": "2026-12-30T12:26:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/khvicha-kvaratskhelia-2627-9.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/khvicha-kvaratskhelia-2627-9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2f78dff46ebd66d7",
+    "title": "Mercato - Real Madrid : un renfort au milieu de terrain trouvé par Mourinho ?",
+    "summary": "Le Real Madrid a finalement accepté de laisser partir Thiago Pitarch à Santander, ce que ne souhaitait initialement pas José Mourinho. Mais le Special One a de la ressource.",
+    "summary_short": "Le Real Madrid a finalement accepté de laisser partir Thiago Pitarch à Santander, ce que ne souhaitait initialement pas José Mourinho. Mais le Special One a de la ressource.",
+    "content": "Le Real Madrid a finalement accepté de laisser partir Thiago Pitarch à Santander, ce que ne souhaitait initialement pas José Mourinho. Mais le Special One a de la ressource.",
+    "paragraphs": [
+      "Le Real Madrid a finalement accepté de laisser partir Thiago Pitarch à Santander, ce que ne souhaitait initialement pas José Mourinho. Mais le Special One a de la ressource."
+    ],
+    "key_points": [
+      "Le Real Madrid a finalement accepté de laisser partir Thiago Pitarch à Santander, ce que ne souhaitait initialement pas José Mourinho.",
+      "Mais le Special One a de la ressource."
+    ],
+    "telegram_summary": "Le Real Madrid a finalement accepté de laisser partir Thiago Pitarch à Santander, ce que ne souhaitait initialement pas José Mourinho. Mais le Special One a de la ressource.",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-un-renfort-au-milieu-de-terrain-trouve-par-mourinho-1018074",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-un-renfort-au-milieu-de-terrain-trouve-par-mourinho-1018074",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f78dff46ebd66d7",
+    "published": "2026-12-30T12:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018074/413299/1200-L-mercato-real-madrid-un-renfort-au-milieu-de-terrain-trouv-par-mourinho.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018074/413299/1200-L-mercato-real-madrid-un-renfort-au-milieu-de-terrain-trouv-par-mourinho.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.273,
+      "matched_terms": [
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2fc0c5754303e0fd",
+    "title": "Quiz: How well do you remember the Championship in 2026?",
+    "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+    "summary_short": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+    "content": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+    "paragraphs": [
+      "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
+    ],
+    "key_points": [
+      "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?"
+    ],
+    "telegram_summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2fc0c5754303e0fd",
+    "published": "2026-12-30T12:18:13+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a1/live/3b5c08a0-f9ff-11f1-8fa1-a54610e984de.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a1/live/3b5c08a0-f9ff-11f1-8fa1-a54610e984de.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "7b8053e9884cc567",
+    "title": "PSG : les interrogations de Yildiz",
+    "summary": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
+    "summary_short": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
+    "content": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
+    "paragraphs": [
+      "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt..."
+    ],
+    "key_points": [
+      "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt..."
+    ],
+    "telegram_summary": "Courtisé avec insistance par le Paris Saint-Germain, Kenan Yildiz ne serait pas encore totalement convaincu à l'idée de quitt...",
+    "link": "https://m.maxifoot.fr/football/article-67014.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67014.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7b8053e9884cc567",
+    "published": "2026-12-30T12:17:51+00:00",
+    "image": "https://photo.maxifoot.fr/juventus-turin-yildiz-21.jpg",
+    "source_image": "https://photo.maxifoot.fr/juventus-turin-yildiz-21.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "dfa79389aad2bfda",
     "title": "L’AC Milan a pris de l’avance sur le PSG pour Amad Diallo",
     "summary": "Alors que Manchester United cherche désespérément à renforcer son effectif pour éviter une relégation en Championship, plusieurs joueurs pourraient également faire leurs valises cet hiver.",
@@ -1432,7 +1566,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1505,7 +1639,7 @@
       "source": "ESPN News API",
       "article_id": "50919207",
       "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
-      "published": "2026-12-30T11:29:07Z",
+      "published": "2026-12-30T12:31:15Z",
       "score": 0.417,
       "matched_terms": [
         "amid",
@@ -1518,6 +1652,7 @@
         "news"
       ],
       "teams": [
+        "Al Diriyah",
         "Manchester United"
       ],
       "athletes": [],
@@ -1527,7 +1662,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1583,7 +1718,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
+      "checked_at": "2026-12-30T12:42:50.783014+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2239,137 +2374,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b421a517d7b88e80",
-    "title": "Manchester City : Rayan Cherki bat un record absolu pour un joueur français, jusque-là détenu par Antoine Griezmann",
-    "summary": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
-    "summary_short": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
-    "content": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
-    "paragraphs": [
-      "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…"
-    ],
-    "key_points": [
-      "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…"
-    ],
-    "telegram_summary": "Avec sa titularisation face à Everton (0-0), ce mardi 29 décembre, sous les couleurs de Manchester City, Rayan Cherki est le joueur ayant joué le plus de matches sur l'année civile avec 74…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-rayan-cherki-bat-un-record-absolu-pour-un-joueur-francais-jusque-la-detenu-par-antoine-griezmann-550486.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-rayan-cherki-bat-un-record-absolu-pour-un-joueur-francais-jusque-la-detenu-par-antoine-griezmann-550486.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b421a517d7b88e80",
-    "published": "2026-12-30T09:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261011192542-2062.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261011192542-2062.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50908013",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "published": "2026-12-29T22:06:06Z",
-      "score": 0.267,
-      "matched_terms": [
-        "cherki",
-        "city",
-        "manchester",
-        "rayan"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [
-        "Rayan Cherki"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-30T12:10:36.814508+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "90ce4dea1a795773",
-    "title": "La presse espagnole annonce une grande nouvelle pour Bellingham, le doute s’installe chez Rayan Cherki",
-    "summary": "Jude Bellingham continue l’aventure, une prestation décevante pour Rayan Cherki, l’AC Milan insiste pour Endrick, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
-    "summary_short": "Jude Bellingham continue l’aventure, une prestation décevante pour Rayan Cherki, l’AC Milan insiste pour Endrick, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
-    "content": "Jude Bellingham continue l’aventure, une prestation décevante pour Rayan Cherki, l’AC Milan insiste pour Endrick, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
-    "paragraphs": [
-      "Jude Bellingham continue l’aventure, une prestation décevante pour Rayan Cherki, l’AC Milan insiste pour Endrick, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)"
-    ],
-    "key_points": [
-      "Jude Bellingham continue l’aventure, une prestation décevante pour Rayan Cherki, l’AC Milan insiste pour Endrick, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)"
-    ],
-    "telegram_summary": "Jude Bellingham continue l’aventure, une prestation décevante pour Rayan Cherki, l’AC Milan insiste pour Endrick, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
-    "link": "https://www.footmercato.net/a4661049602879037840-la-presse-espagnole-annonce-une-grande-nouvelle-pour-bellingham-le-doute-sinstalle-chez-rayan-cherki",
-    "source_url": "https://www.footmercato.net/a4661049602879037840-la-presse-espagnole-annonce-une-grande-nouvelle-pour-bellingham-le-doute-sinstalle-chez-rayan-cherki",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90ce4dea1a795773",
-    "published": "2026-12-30T09:03:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-3012.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-3012.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c53e2008980840b9",
-    "title": "Mercato PSG : Les raisons pour lesquelles la piste Antonio Nusa au PSG s'est refroidie",
-    "summary": "Le Paris Saint-Germain aurait refroidi son intérêt pour Antonio Nusa, tandis que Kenan Yildiz semble désormais prendre une longueur d'avance aux yeux du board parisien pour le prochain mercato…",
-    "summary_short": "Le Paris Saint-Germain aurait refroidi son intérêt pour Antonio Nusa, tandis que Kenan Yildiz semble désormais prendre une longueur d'avance aux yeux du board parisien pour le prochain mercato…",
-    "content": "Le Paris Saint-Germain aurait refroidi son intérêt pour Antonio Nusa, tandis que Kenan Yildiz semble désormais prendre une longueur d'avance aux yeux du board parisien pour le prochain mercato…",
-    "paragraphs": [
-      "Le Paris Saint-Germain aurait refroidi son intérêt pour Antonio Nusa, tandis que Kenan Yildiz semble désormais prendre une longueur d'avance aux yeux du board parisien pour le prochain mercato…"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain aurait refroidi son intérêt pour Antonio Nusa, tandis que Kenan Yildiz semble désormais prendre une longueur d'avance aux yeux du board parisien pour le prochain mercato…"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain aurait refroidi son intérêt pour Antonio Nusa, tandis que Kenan Yildiz semble désormais prendre une longueur d'avance aux yeux du board parisien pour le prochain mercato…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-raisons-pour-lesquelles-la-piste-antonio-nusa-au-psg-s-est-refroidie-550488.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-raisons-pour-lesquelles-la-piste-antonio-nusa-au-psg-s-est-refroidie-550488.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c53e2008980840b9",
-    "published": "2026-12-30T09:01:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261122124842-6443.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261122124842-6443.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
