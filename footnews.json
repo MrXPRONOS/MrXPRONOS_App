@@ -479,16 +479,18 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50899323",
-      "url": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
-      "published": "2026-12-28T13:35:29Z",
-      "score": 0.214,
+      "article_id": "50899944",
+      "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+      "published": "2026-12-29T07:00:43Z",
+      "score": 0.2,
       "matched_terms": [
         "arsenal",
         "league",
         "premier"
       ],
-      "topics": [],
+      "topics": [
+        "news"
+      ],
       "teams": [
         "Arsenal"
       ],
@@ -498,7 +500,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -560,13 +562,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "ac670a85578d4dc8",
+    "title": "Liverpool score five as they fight back to beat 10-man Villa",
+    "summary": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+    "summary_short": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+    "content": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+    "paragraphs": [
+      "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four."
+    ],
+    "key_points": [
+      "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four."
+    ],
+    "telegram_summary": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac670a85578d4dc8",
+    "published": "2026-12-30T23:10:31+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "c6dfdec2b1214cd1",
@@ -725,7 +761,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -891,7 +927,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1090,7 +1126,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1254,7 +1290,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1316,7 +1352,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1448,7 +1484,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1512,7 +1548,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1886,7 +1922,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2090,7 +2126,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T23:10:24.823114+00:00"
+      "checked_at": "2026-12-30T23:40:23.320721+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2371,40 +2407,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "730308a20e064d1d",
-    "title": "Le PSG veut chiper un international U17 français au Paris FC",
-    "summary": "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional. D’après les informations de L’Équipe, (…)",
-    "summary_short": "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional. D’après les informations de L’Équipe, (…)",
-    "content": "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional. D’après les informations de L’Équipe, (…)",
-    "paragraphs": [
-      "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional. D’après les informations de L’Équipe, (…)"
-    ],
-    "key_points": [
-      "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional.",
-      "D’après les informations de L’Équipe, (…)"
-    ],
-    "telegram_summary": "Leader du championnat de France, le Paris Saint-Germain aspire également à asseoir sa domination sur le plan de la formation, notamment dans le contexte régional. D’après les informations de L’Équipe, (…)",
-    "link": "https://www.footmercato.net/a7918978774849428020-le-psg-veut-chiper-un-international-u17-francais-au-paris-fc",
-    "source_url": "https://www.footmercato.net/a7918978774849428020-le-psg-veut-chiper-un-international-u17-francais-au-paris-fc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=730308a20e064d1d",
-    "published": "2026-12-30T18:39:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo125903-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo125903-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
