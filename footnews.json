@@ -436,7 +436,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T19:40:38.301145+00:00"
+      "checked_at": "2026-12-30T20:10:55.107893+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -532,7 +532,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T19:40:38.301145+00:00"
+      "checked_at": "2026-12-30T20:10:55.107893+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -574,6 +574,242 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "9faf771d78423f00",
+    "title": "Juventus : David Trezeguet défend Randal Kolo Muani",
+    "summary": "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus. L’international tricolore (32 sélections) a marqué 4 buts (…)",
+    "summary_short": "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus. L’international tricolore (32 sélections) a marqué 4 buts (…)",
+    "content": "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus. L’international tricolore (32 sélections) a marqué 4 buts (…)",
+    "paragraphs": [
+      "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus. L’international tricolore (32 sélections) a marqué 4 buts (…)"
+    ],
+    "key_points": [
+      "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus.",
+      "L’international tricolore (32 sélections) a marqué 4 buts (…)"
+    ],
+    "telegram_summary": "Après un début de saison placé sous le signe des critiques, Randal Kolo Muani retrouve ses meilleures couleurs sous le maillot de la Juventus. L’international tricolore (32 sélections) a marqué 4 buts (…)",
+    "link": "https://www.footmercato.net/a9012315142946707020-juventus-david-trezeguet-defend-randal-kolo-muani",
+    "source_url": "https://www.footmercato.net/a9012315142946707020-juventus-david-trezeguet-defend-randal-kolo-muani",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9faf771d78423f00",
+    "published": "2026-12-30T20:10:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496942-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496942-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50638068",
+      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+      "published": "2026-11-29T22:42:25Z",
+      "score": 0.333,
+      "matched_terms": [
+        "juventus",
+        "kolo",
+        "muani",
+        "randal"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Como",
+        "Juventus"
+      ],
+      "athletes": [
+        "Randal Kolo Muani"
+      ],
+      "leagues": [
+        "Italian Serie A",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-30T20:10:55.107893+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "3565beeb1467c570",
+    "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+    "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+    "summary_short": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+    "content": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+    "paragraphs": [
+      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?"
+    ],
+    "key_points": [
+      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?"
+    ],
+    "telegram_summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3565beeb1467c570",
+    "published": "2026-12-30T20:08:01+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "34e6e4415dbe46a6",
+    "title": "OL : Des jeunes de l'Académie auraient été la cible de tentatives de racket et d'extorsion",
+    "summary": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "summary_short": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "content": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "paragraphs": [
+      "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat."
+    ],
+    "key_points": [
+      "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat."
+    ],
+    "telegram_summary": "Selon les informations du Progrès, plusieurs jeunes joueurs de l'OL auraient été victimes de tentatives de racket ou d’extorsion après la signature de leur premier contrat.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-des-jeunes-de-l-academie-auraient-ete-la-cible-de-tentatives-de-racket-et-d-extorsion-550541.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-des-jeunes-de-l-academie-auraient-ete-la-cible-de-tentatives-de-racket-et-d-extorsion-550541.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=34e6e4415dbe46a6",
+    "published": "2026-12-30T19:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220714-1856.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220714-1856.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "88a0a25a67fafd1e",
+    "title": "\"Une histoire fictive inventée pour tromper\", le clash inattendu entre Koundé et un journaliste espagnol",
+    "summary": "Jules Koundé n'a pas hésité à pointer du doigt l'article d'un journaliste espagnol à son sujet, débouchant sur une passe d'armes entre les deux hommes.",
+    "summary_short": "Jules Koundé n'a pas hésité à pointer du doigt l'article d'un journaliste espagnol à son sujet, débouchant sur une passe d'armes entre les deux hommes.",
+    "content": "Jules Koundé n'a pas hésité à pointer du doigt l'article d'un journaliste espagnol à son sujet, débouchant sur une passe d'armes entre les deux hommes.",
+    "paragraphs": [
+      "Jules Koundé n'a pas hésité à pointer du doigt l'article d'un journaliste espagnol à son sujet, débouchant sur une passe d'armes entre les deux hommes."
+    ],
+    "key_points": [
+      "Jules Koundé n'a pas hésité à pointer du doigt l'article d'un journaliste espagnol à son sujet, débouchant sur une passe d'armes entre les deux hommes."
+    ],
+    "telegram_summary": "Jules Koundé n'a pas hésité à pointer du doigt l'article d'un journaliste espagnol à son sujet, débouchant sur une passe d'armes entre les deux hommes.",
+    "link": "https://www.onzemondial.com/liga/une-histoire-fictive-inventee-pour-tromper-le-clash-inattendu-entre-kounde-et-un-journaliste-espagnol-1018147",
+    "source_url": "https://www.onzemondial.com/liga/une-histoire-fictive-inventee-pour-tromper-le-clash-inattendu-entre-kounde-et-un-journaliste-espagnol-1018147",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88a0a25a67fafd1e",
+    "published": "2026-12-30T19:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018147/413316/1200-L-une-histoire-fictive-invente-pour-tromper-le-clash-inattendu-entre-kound-et-un-journaliste-espagnol.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018147/413316/1200-L-une-histoire-fictive-invente-pour-tromper-le-clash-inattendu-entre-kound-et-un-journaliste-espagnol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "844df1d8e0995435",
+    "title": "Grégory Lorenzi avant Brest-OM : «ça me fera plaisir de revoir certaines personnes. Pas tout le monde»",
+    "summary": "L’OM reprend la compétition à l’occasion d’un déplacement à Brest ce samedi (17h). Ce match sera un peu particulier pour Grégory Lorenzi, le directeur sportif marseillais, qui a passé 10 ans à ce même (…)",
+    "summary_short": "L’OM reprend la compétition à l’occasion d’un déplacement à Brest ce samedi (17h). Ce match sera un peu particulier pour Grégory Lorenzi, le directeur sportif marseillais, qui a passé 10 ans à ce même (…)",
+    "content": "L’OM reprend la compétition à l’occasion d’un déplacement à Brest ce samedi (17h). Ce match sera un peu particulier pour Grégory Lorenzi, le directeur sportif marseillais, qui a passé 10 ans à ce même (…)",
+    "paragraphs": [
+      "L’OM reprend la compétition à l’occasion d’un déplacement à Brest ce samedi (17h). Ce match sera un peu particulier pour Grégory Lorenzi, le directeur sportif marseillais, qui a passé 10 ans à ce même (…)"
+    ],
+    "key_points": [
+      "L’OM reprend la compétition à l’occasion d’un déplacement à Brest ce samedi (17h).",
+      "Ce match sera un peu particulier pour Grégory Lorenzi, le directeur sportif marseillais, qui a passé 10 ans à ce même (…)"
+    ],
+    "telegram_summary": "L’OM reprend la compétition à l’occasion d’un déplacement à Brest ce samedi (17h). Ce match sera un peu particulier pour Grégory Lorenzi, le directeur sportif marseillais, qui a passé 10 ans à ce même (…)",
+    "link": "https://www.footmercato.net/a1314349900467893348-gregory-lorenzi-avant-brest-om-ca-me-fera-plaisir-de-revoir-certaines-personnes-pas-tout-le-monde",
+    "source_url": "https://www.footmercato.net/a1314349900467893348-gregory-lorenzi-avant-brest-om-ca-me-fera-plaisir-de-revoir-certaines-personnes-pas-tout-le-monde",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=844df1d8e0995435",
+    "published": "2026-12-30T19:42:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo694263-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo694263-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2c28c8422c0ba6f4",
+    "title": "Mercato PSG : Yohan Cabaye lorgne le plus grand espoir du Paris FC, Manchester United est déjà passé à l'action",
+    "summary": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "summary_short": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "content": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "paragraphs": [
+      "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC."
+    ],
+    "key_points": [
+      "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC."
+    ],
+    "telegram_summary": "D'après les informations de L'Équipe, le PSG s'est renseigné sur Mohamed Sylla, le plus grand espoir du centre de formation du Paris FC.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-yohan-cabaye-lorgne-le-plus-grand-espoir-du-paris-fc-manchester-united-est-deja-passe-a-l-action-550540.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-yohan-cabaye-lorgne-le-plus-grand-espoir-du-paris-fc-manchester-united-est-deja-passe-a-l-action-550540.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c28c8422c0ba6f4",
+    "published": "2026-12-30T19:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230918081453-3663.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230918081453-3663.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a1f522ec4783a4ea",
@@ -634,7 +870,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T19:40:38.301145+00:00"
+      "checked_at": "2026-12-30T20:10:55.107893+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1249,7 +1485,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T19:40:38.301145+00:00"
+      "checked_at": "2026-12-30T20:10:55.107893+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1726,7 +1962,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T19:40:38.301145+00:00"
+      "checked_at": "2026-12-30T20:10:55.107893+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2009,240 +2245,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "ab7e32c083516c9c",
-    "title": "Manchester City veut un transfert définitif de Rayan Aït-Nouri",
-    "summary": "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive. C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)",
-    "summary_short": "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive. C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)",
-    "content": "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive. C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)",
-    "paragraphs": [
-      "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive. C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)"
-    ],
-    "key_points": [
-      "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive.",
-      "C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)"
-    ],
-    "telegram_summary": "Rayan Aït-Nouri devrait quitter Manchester City cet hiver, et probablement de manière définitive. C’est ce que souhaite la direction, qui privilégie donc un transfert plutôt qu’un prêt, selon les (…)",
-    "link": "https://www.footmercato.net/a5498338803675718155-manchester-city-veut-un-transfert-definitif-de-rayan-ait-nouri",
-    "source_url": "https://www.footmercato.net/a5498338803675718155-manchester-city-veut-un-transfert-definitif-de-rayan-ait-nouri",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ab7e32c083516c9c",
-    "published": "2026-12-30T15:11:37+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-08-23t135601-614.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-08-23t135601-614.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50908013",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "published": "2026-12-29T22:06:06Z",
-      "score": 0.273,
-      "matched_terms": [
-        "city",
-        "manchester",
-        "rayan"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [
-        "Rayan Cherki"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-30T19:40:38.301145+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "5e21eab5479f8aa0",
-    "title": "Mercato : La Juventus songe à une ancienne star de l'OM pour remplacer Kenan Yildiz, priorité du PSG",
-    "summary": "D'après les informations de Fanatik, confirmées par Sportmediaset et le Corriere dello Sport, la Juventus aimerait s'attacher les services de Mason Greenwood, ancien de l'OM, si Kenan Yıldız quitte…",
-    "summary_short": "D'après les informations de Fanatik, confirmées par Sportmediaset et le Corriere dello Sport, la Juventus aimerait s'attacher les services de Mason Greenwood, ancien de l'OM, si Kenan Yıldız quitte…",
-    "content": "D'après les informations de Fanatik, confirmées par Sportmediaset et le Corriere dello Sport, la Juventus aimerait s'attacher les services de Mason Greenwood, ancien de l'OM, si Kenan Yıldız quitte…",
-    "paragraphs": [
-      "D'après les informations de Fanatik, confirmées par Sportmediaset et le Corriere dello Sport, la Juventus aimerait s'attacher les services de Mason Greenwood, ancien de l'OM, si Kenan Yıldız quitte…"
-    ],
-    "key_points": [
-      "D'après les informations de Fanatik, confirmées par Sportmediaset et le Corriere dello Sport, la Juventus aimerait s'attacher les services de Mason Greenwood, ancien de l'OM, si Kenan Yıldız quitte…"
-    ],
-    "telegram_summary": "D'après les informations de Fanatik, confirmées par Sportmediaset et le Corriere dello Sport, la Juventus aimerait s'attacher les services de Mason Greenwood, ancien de l'OM, si Kenan Yıldız quitte…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-la-juventus-songe-a-une-ancienne-star-de-l-om-pour-remplacer-kenan-yildiz-priorite-du-psg-550522.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-la-juventus-songe-a-une-ancienne-star-de-l-om-pour-remplacer-kenan-yildiz-priorite-du-psg-550522.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e21eab5479f8aa0",
-    "published": "2026-12-30T15:03:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115741-8291.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115741-8291.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d0cd95a5ab4065f7",
-    "title": "Mercato - Paris FC : une alternative trouvée à De Bruyne, Rennes, Strasbourg et Lens également sur le coup",
-    "summary": "Le Paris FC rêve de Kevin De Bruyne mais le PSV est bien placé pour l'emporter. Une alternative pourrait déjà avoir été trouvée mais la concurrence s'annonce rude avec des clubs de Ligue 1.",
-    "summary_short": "Le Paris FC rêve de Kevin De Bruyne mais le PSV est bien placé pour l'emporter. Une alternative pourrait déjà avoir été trouvée mais la concurrence s'annonce rude avec des clubs de Ligue 1.",
-    "content": "Le Paris FC rêve de Kevin De Bruyne mais le PSV est bien placé pour l'emporter. Une alternative pourrait déjà avoir été trouvée mais la concurrence s'annonce rude avec des clubs de Ligue 1.",
-    "paragraphs": [
-      "Le Paris FC rêve de Kevin De Bruyne mais le PSV est bien placé pour l'emporter. Une alternative pourrait déjà avoir été trouvée mais la concurrence s'annonce rude avec des clubs de Ligue 1."
-    ],
-    "key_points": [
-      "Le Paris FC rêve de Kevin De Bruyne mais le PSV est bien placé pour l'emporter.",
-      "Une alternative pourrait déjà avoir été trouvée mais la concurrence s'annonce rude avec des clubs de Ligue 1."
-    ],
-    "telegram_summary": "Le Paris FC rêve de Kevin De Bruyne mais le PSV est bien placé pour l'emporter. Une alternative pourrait déjà avoir été trouvée mais la concurrence s'annonce rude avec des clubs de Ligue 1.",
-    "link": "https://www.onzemondial.com/transferts/mercato-paris-fc-une-alternative-trouvee-a-de-bruyne-rennes-strasbourg-et-lens-egalement-sur-le-coup-1018097",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-paris-fc-une-alternative-trouvee-a-de-bruyne-rennes-strasbourg-et-lens-egalement-sur-le-coup-1018097",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d0cd95a5ab4065f7",
-    "published": "2026-12-30T15:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018097/413304/1200-L-mercato-paris-fc-une-alternative-trouve-de-bruyne-rennes-strasbourg-et-lens-galement-sur-le-coup.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018097/413304/1200-L-mercato-paris-fc-une-alternative-trouve-de-bruyne-rennes-strasbourg-et-lens-galement-sur-le-coup.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "716cb31b1ddb4d9c",
-    "title": "Bonne nouvelle pour l’OL dans le dossier Hamza Abdelkarim",
-    "summary": "Le FC Barcelone cherche la meilleure destination possible pour le prêt d’Hamza Abdelkarim cet hiver. L’OL est une bonne piste, d’autant qu’un solide prétendant vient de fermer ce dossier.Le futur (…)",
-    "summary_short": "Le FC Barcelone cherche la meilleure destination possible pour le prêt d’Hamza Abdelkarim cet hiver. L’OL est une bonne piste, d’autant qu’un solide prétendant vient de fermer ce dossier.Le futur (…)",
-    "content": "Le FC Barcelone cherche la meilleure destination possible pour le prêt d’Hamza Abdelkarim cet hiver. L’OL est une bonne piste, d’autant qu’un solide prétendant vient de fermer ce dossier.Le futur (…)",
-    "paragraphs": [
-      "Le FC Barcelone cherche la meilleure destination possible pour le prêt d’Hamza Abdelkarim cet hiver. L’OL est une bonne piste, d’autant qu’un solide prétendant vient de fermer ce dossier.Le futur (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone cherche la meilleure destination possible pour le prêt d’Hamza Abdelkarim cet hiver.",
-      "L’OL est une bonne piste, d’autant qu’un solide prétendant vient de fermer ce dossier.Le futur (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone cherche la meilleure destination possible pour le prêt d’Hamza Abdelkarim cet hiver. L’OL est une bonne piste, d’autant qu’un solide prétendant vient de fermer ce dossier.Le futur (…)",
-    "link": "https://www.footmercato.net/a3151882124709784315-bonne-nouvelle-pour-lol-dans-le-dossier-hamza-abdelkarim",
-    "source_url": "https://www.footmercato.net/a3151882124709784315-bonne-nouvelle-pour-lol-dans-le-dossier-hamza-abdelkarim",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=716cb31b1ddb4d9c",
-    "published": "2026-12-30T15:02:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour679810-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour679810-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "84b41642a115a8ff",
-    "title": "PSG : Le journaliste Christophe Gleizes toujours détenu en Algérie, son frère lance un appel au PSG et à Nasser Al-Khelaïfi",
-    "summary": "Détenu depuis désormais 550 jours en Algérie, Christophe Gleizes, collaborateur de So Foot, purge une peine de sept ans de prison pour “apologie du terrorisme”.",
-    "summary_short": "Détenu depuis désormais 550 jours en Algérie, Christophe Gleizes, collaborateur de So Foot, purge une peine de sept ans de prison pour “apologie du terrorisme”.",
-    "content": "Détenu depuis désormais 550 jours en Algérie, Christophe Gleizes, collaborateur de So Foot, purge une peine de sept ans de prison pour “apologie du terrorisme”.",
-    "paragraphs": [
-      "Détenu depuis désormais 550 jours en Algérie, Christophe Gleizes, collaborateur de So Foot, purge une peine de sept ans de prison pour “apologie du terrorisme”."
-    ],
-    "key_points": [
-      "Détenu depuis désormais 550 jours en Algérie, Christophe Gleizes, collaborateur de So Foot, purge une peine de sept ans de prison pour “apologie du terrorisme”."
-    ],
-    "telegram_summary": "Détenu depuis désormais 550 jours en Algérie, Christophe Gleizes, collaborateur de So Foot, purge une peine de sept ans de prison pour “apologie du terrorisme”.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-journaliste-christophe-gleizes-toujours-detenu-en-algerie-son-frere-lance-un-appel-au-psg-et-a-nasser-al-khelaifi-550520.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-journaliste-christophe-gleizes-toujours-detenu-en-algerie-son-frere-lance-un-appel-au-psg-et-a-nasser-al-khelaifi-550520.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84b41642a115a8ff",
-    "published": "2026-12-30T14:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250327085446-2544.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250327085446-2544.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2faf927af33a8ee8",
-    "title": "Le gardien brésilien de Santos Diogenes est mort après un accident en mer",
-    "summary": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "summary_short": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "content": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "paragraphs": [
-      "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi."
-    ],
-    "key_points": [
-      "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi."
-    ],
-    "telegram_summary": "Après avoir annoncé qu'il était disparu en mer, son club a confirmé son décès dans un communiqué publié mercredi.",
-    "link": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2faf927af33a8ee8",
-    "published": "2026-12-30T14:51:18+00:00",
-    "image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
