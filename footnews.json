@@ -1,5 +1,40 @@
 [
   {
+    "slug": "c4eac19c3c207fdb",
+    "title": "Arsenal annonce la signature du premier contrat pro de Max Dowman",
+    "summary": "Arsenal sécurise son avenir. Le club londonien vient d’annoncer la signature du premier contrat professionnel de sa pépite Max Dowman. « Nous sommes ravis d’annoncer que Max Dowman a signé un contrat (…)",
+    "summary_short": "Arsenal sécurise son avenir. Le club londonien vient d’annoncer la signature du premier contrat professionnel de sa pépite Max Dowman. « Nous sommes ravis d’annoncer que Max Dowman a signé un contrat (…)",
+    "content": "Arsenal sécurise son avenir. Le club londonien vient d’annoncer la signature du premier contrat professionnel de sa pépite Max Dowman. « Nous sommes ravis d’annoncer que Max Dowman a signé un contrat (…)",
+    "paragraphs": [
+      "Arsenal sécurise son avenir. Le club londonien vient d’annoncer la signature du premier contrat professionnel de sa pépite Max Dowman. « Nous sommes ravis d’annoncer que Max Dowman a signé un contrat (…)"
+    ],
+    "key_points": [
+      "Le club londonien vient d’annoncer la signature du premier contrat professionnel de sa pépite Max Dowman.",
+      "« Nous sommes ravis d’annoncer que Max Dowman a signé un contrat (…)"
+    ],
+    "telegram_summary": "Arsenal sécurise son avenir. Le club londonien vient d’annoncer la signature du premier contrat professionnel de sa pépite Max Dowman. « Nous sommes ravis d’annoncer que Max Dowman a signé un contrat (…)",
+    "link": "https://www.footmercato.net/a3446168140850720810-arsenal-annonce-la-signature-du-premier-contrat-pro-de-max-dowman",
+    "source_url": "https://www.footmercato.net/a3446168140850720810-arsenal-annonce-la-signature-du-premier-contrat-pro-de-max-dowman",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c4eac19c3c207fdb",
+    "published": "2026-12-31T12:17:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/max-dowman-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/max-dowman-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "5c86852b7bf356cb",
     "title": "PSG : comment Luis Campos pourrait économiser 30 millions sur le dossier Yildiz ?",
     "summary": "Et si le Paris Saint-Germain sortait un atout majeur pour négocier à la baisse le transfert de Kenan Yildiz cet hiver ?",
@@ -119,7 +154,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -218,48 +253,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "dbea3c205d5494a5",
-    "title": "Mercato : Kolo Muani, l'atout du PSG sur le dossier Yildiz",
-    "summary": "Sur ce mercato d'hiver, le Paris Saint-Germain cible l'ailier de la Juventus Turin Kenan Yildiz. Pour faciliter les négociations avec l...",
-    "summary_short": "Sur ce mercato d'hiver, le Paris Saint-Germain cible l'ailier de la Juventus Turin Kenan Yildiz. Pour faciliter les négociations avec l...",
-    "content": "Sur ce mercato d'hiver, le Paris Saint-Germain cible l'ailier de la Juventus Turin Kenan Yildiz. Pour faciliter les négociations avec l...",
-    "paragraphs": [
-      "Sur ce mercato d'hiver, le Paris Saint-Germain cible l'ailier de la Juventus Turin Kenan Yildiz. Pour faciliter les négociations avec l..."
-    ],
-    "key_points": [
-      "Sur ce mercato d'hiver, le Paris Saint-Germain cible l'ailier de la Juventus Turin Kenan Yildiz.",
-      "Pour faciliter les négociations avec l..."
-    ],
-    "telegram_summary": "Sur ce mercato d'hiver, le Paris Saint-Germain cible l'ailier de la Juventus Turin Kenan Yildiz. Pour faciliter les négociations avec l...",
-    "link": "https://m.maxifoot.fr/football/article-67020.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67020.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dbea3c205d5494a5",
-    "published": "2026-12-31T09:22:28+00:00",
-    "image": "https://photo.maxifoot.fr/kolo-muani-juventus-turin-51.jpg",
-    "source_image": "https://photo.maxifoot.fr/kolo-muani-juventus-turin-51.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "6f026e18be8e1c14",
@@ -289,41 +289,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "09ef0da5e09536e6",
-    "title": "Le magnifique geste de Lionel Messi pour une ville argentine sinistrée",
-    "summary": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, l’octuple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
-    "summary_short": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, l’octuple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
-    "content": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, l’octuple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
-    "paragraphs": [
-      "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, l’octuple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)"
-    ],
-    "key_points": [
-      "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité.",
-      "À l’occasion des fêtes de Noël, l’octuple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)"
-    ],
-    "telegram_summary": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, l’octuple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
-    "link": "https://www.footmercato.net/a5066668878573291587-le-magnifique-geste-de-lionel-messi-pour-une-ville-argentine-sinistree",
-    "source_url": "https://www.footmercato.net/a5066668878573291587-le-magnifique-geste-de-lionel-messi-pour-une-ville-argentine-sinistree",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09ef0da5e09536e6",
-    "published": "2026-12-31T08:06:10+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/messi-argentine-2023.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/messi-argentine-2023.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -645,6 +610,109 @@
     "quality_score": 90
   },
   {
+    "slug": "324db43682423f8a",
+    "title": "Mercato OM : Le message important d'Himad Abdelli au vestiaire marseillais à l'approche du mercato hivernal",
+    "summary": "Himad Abdelli s'est exprimé sur le mercato hivernal de l'OM.",
+    "summary_short": "Himad Abdelli s'est exprimé sur le mercato hivernal de l'OM.",
+    "content": "Himad Abdelli s'est exprimé sur le mercato hivernal de l'OM.",
+    "paragraphs": [
+      "Himad Abdelli s'est exprimé sur le mercato hivernal de l'OM."
+    ],
+    "key_points": [
+      "Himad Abdelli s'est exprimé sur le mercato hivernal de l'OM."
+    ],
+    "telegram_summary": "Himad Abdelli s'est exprimé sur le mercato hivernal de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-le-message-important-d-himad-abdelli-au-vestiaire-marseillais-a-l-approche-du-mercato-hivernal-550580.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-le-message-important-d-himad-abdelli-au-vestiaire-marseillais-a-l-approche-du-mercato-hivernal-550580.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=324db43682423f8a",
+    "published": "2026-12-31T12:32:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025182955-5886.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025182955-5886.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0ee2e274cbcabedf",
+    "title": "OM : Le bel hommage d'Himad Abdelli à Grégory Lorenzi",
+    "summary": "Himad Abdelli s'est exprimé sur Grégory Lorenzi en conférence de presse.",
+    "summary_short": "Himad Abdelli s'est exprimé sur Grégory Lorenzi en conférence de presse.",
+    "content": "Himad Abdelli s'est exprimé sur Grégory Lorenzi en conférence de presse.",
+    "paragraphs": [
+      "Himad Abdelli s'est exprimé sur Grégory Lorenzi en conférence de presse."
+    ],
+    "key_points": [
+      "Himad Abdelli s'est exprimé sur Grégory Lorenzi en conférence de presse."
+    ],
+    "telegram_summary": "Himad Abdelli s'est exprimé sur Grégory Lorenzi en conférence de presse.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-bel-hommage-d-himad-abdelli-a-gregory-lorenzi-550579.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-bel-hommage-d-himad-abdelli-a-gregory-lorenzi-550579.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ee2e274cbcabedf",
+    "published": "2026-12-31T12:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261007153211-7677.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261007153211-7677.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "69ce6da19af2b933",
+    "title": "Ces sportives et sportifs français les plus attendus en 2027",
+    "summary": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
+    "summary_short": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
+    "content": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
+    "paragraphs": [
+      "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas."
+    ],
+    "key_points": [
+      "L'année 2027 sera riche en événements sportifs.",
+      "Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas."
+    ],
+    "telegram_summary": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
+    "link": "https://www.rfi.fr/fr/sports/20261231-ces-sportives-et-sportifs-fran%C3%A7ais-les-plus-attendus-en-2027",
+    "source_url": "https://www.rfi.fr/fr/sports/20261231-ces-sportives-et-sportifs-fran%C3%A7ais-les-plus-attendus-en-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69ce6da19af2b933",
+    "published": "2026-12-31T12:20:52+00:00",
+    "image": "https://s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg",
+    "source_image": "https://s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "5ede82cce64f3a40",
     "title": "« Qu’il installe une statue de moi à l’entrée de son stade » : la punchline de Mauro Icardi",
     "summary": "Sans club depuis la fin de son contrat à Galatasaray cet été, Mauro Icardi a été lié ces dernières semaines au club turc de Gaziantep, avant dernier de Süper Lig. Dans la presse, le président du club (…)",
@@ -732,7 +800,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -932,7 +1000,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1203,7 +1271,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1300,7 +1368,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1433,7 +1501,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1531,7 +1599,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1595,7 +1663,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1932,7 +2000,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2026,7 +2094,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2125,7 +2193,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2293,7 +2361,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2391,80 +2459,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T12:10:18.337787+00:00"
+      "checked_at": "2026-12-31T12:41:23.526302+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "789204030cc6992f",
-    "title": "Programme TV Foot : Les matchs du jour à la télévision (31/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-31-12-2026-550552.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-31-12-2026-550552.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=789204030cc6992f",
-    "published": "2026-12-31T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "be75036bfa5c9573",
-    "title": "OL : la grosse bonne nouvelle qui relance tout Hamza Abdelkarim, le crack du Barça",
-    "summary": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
-    "summary_short": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
-    "content": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
-    "paragraphs": [
-      "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal."
-    ],
-    "key_points": [
-      "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal."
-    ],
-    "telegram_summary": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-barca-1018155",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-barca-1018155",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be75036bfa5c9573",
-    "published": "2026-12-31T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018155/413318/1200-L-ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-bara.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018155/413318/1200-L-ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-bara.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
