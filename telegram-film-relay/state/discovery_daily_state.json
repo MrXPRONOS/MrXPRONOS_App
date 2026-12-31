@@ -7,17 +7,17 @@
           "format": "photo_texte_puis_video",
           "format_verified": true,
           "joined_by_tool": false,
-          "matching_pairs": 28,
+          "matching_pairs": 12,
           "patterns": [
-            "photo_text_video",
+            "photo_caption_video",
             "standalone_mkv"
           ],
           "redistribution_rights": "non_verifies",
           "rejected_pairs": 0,
           "sample_post_ids": [
-            69638,
-            69652,
-            69669
+            16770,
+            16788,
+            16807
           ],
           "sampled_messages": 55,
           "source_status": "pending_rights",
@@ -26,23 +26,113 @@
             "min_video_megabytes": 30,
             "min_video_minutes": 10
           },
-          "title": "🎄ANIMES VF/VOSTFR🎄",
+          "title": "ANIME SAMA VF🎅🎄🎁",
           "transfer_restricted": false,
-          "url": "https://t.me/ANIMES_VF_VOSFR",
-          "username": "ANIMES_VF_VOSFR",
+          "url": "https://t.me/ANIME_SAMA_VF_HD",
+          "username": "ANIME_SAMA_VF_HD",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "anime",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 7,
+          "patterns": [
+            "photo_caption_video",
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 0,
+          "sample_post_ids": [
+            16396,
+            16424,
+            16373
+          ],
+          "sampled_messages": 55,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 30,
+            "min_video_minutes": 10
+          },
+          "title": "MANGAS TV VF 🇫🇷",
+          "transfer_restricted": false,
+          "url": "https://t.me/MANGAS_ANIME_EN_FRANCAIS",
+          "username": "MANGAS_ANIME_EN_FRANCAIS",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "anime",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 52,
+          "patterns": [
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 0,
+          "sample_post_ids": [
+            91223,
+            91224,
+            91225
+          ],
+          "sampled_messages": 55,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 30,
+            "min_video_minutes": 10
+          },
+          "title": "Anime et Serie Animation VF",
+          "transfer_restricted": false,
+          "url": "https://t.me/Anime_VF",
+          "username": "Anime_VF",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "anime",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 7,
+          "patterns": [
+            "photo_caption_video",
+            "photo_text_video",
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 1,
+          "sample_post_ids": [
+            383,
+            397,
+            403
+          ],
+          "sampled_messages": 55,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 30,
+            "min_video_minutes": 10
+          },
+          "title": "Anime Canal Vf👍✨",
+          "transfer_restricted": false,
+          "url": "https://t.me/anime2_vf",
+          "username": "anime2_vf",
           "verification_method": "public_message_structure"
         }
       ],
       "statistics": {
         "attempted": 4,
         "checked": 4,
-        "found": 13,
-        "next_candidate_offset": 2,
+        "found": 12,
+        "next_candidate_offset": 6,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
         "rate_limited": false,
-        "strict_rejected": 3
+        "strict_rejected": 0
       }
     },
     "comedie": {
@@ -51,7 +141,7 @@
         "attempted": 4,
         "checked": 4,
         "found": 7,
-        "next_candidate_offset": 6,
+        "next_candidate_offset": 3,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
@@ -63,113 +153,147 @@
       "channels": [
         {
           "category": "desir",
-          "format": "photo_texte_puis_video",
-          "format_verified": true,
-          "joined_by_tool": false,
-          "matching_pairs": 12,
-          "patterns": [
-            "photo_caption_video"
-          ],
-          "redistribution_rights": "non_verifies",
-          "rejected_pairs": 0,
-          "sample_post_ids": [
-            9108,
-            9110,
-            9112
-          ],
-          "sampled_messages": 55,
-          "source_status": "pending_rights",
-          "strict_filters": {
-            "min_verified_pairs": 2,
-            "min_video_megabytes": 150,
-            "min_video_minutes": 40
-          },
-          "title": "💞 MOVIE and SÉRIES _ ROMANTIQUES",
-          "transfer_restricted": false,
-          "url": "https://t.me/filmsromantiques",
-          "username": "filmsromantiques",
-          "verification_method": "public_message_structure"
-        },
-        {
-          "category": "desir",
-          "format": "photo_texte_puis_video",
-          "format_verified": true,
-          "joined_by_tool": false,
-          "matching_pairs": 8,
-          "patterns": [
-            "photo_caption_video"
-          ],
-          "redistribution_rights": "non_verifies",
-          "rejected_pairs": 0,
-          "sample_post_ids": [
-            258,
-            260,
-            262
-          ],
-          "sampled_messages": 21,
-          "source_status": "pending_rights",
-          "strict_filters": {
-            "min_verified_pairs": 2,
-            "min_video_megabytes": 150,
-            "min_video_minutes": 40
-          },
-          "title": "💖💖FILMS ROMANTIQUES💖💖",
-          "transfer_restricted": false,
-          "url": "https://t.me/filmsromatique",
-          "username": "filmsromatique",
-          "verification_method": "public_message_structure"
-        }
-      ],
-      "statistics": {
-        "attempted": 4,
-        "checked": 4,
-        "found": 16,
-        "next_candidate_offset": 5,
-        "not_readable": 0,
-        "protected": 0,
-        "queries": 3,
-        "rate_limited": false,
-        "strict_rejected": 2
-      }
-    },
-    "films": {
-      "channels": [
-        {
-          "category": "films",
           "format": "non_verifie",
           "format_verified": false,
           "joined_by_tool": false,
           "matching_pairs": 1,
           "patterns": [
-            "photo_text_video"
+            "photo_caption_video"
           ],
           "redistribution_rights": "non_verifies",
-          "rejected_pairs": 1,
-          "sample_post_ids": [],
-          "sampled_messages": 55,
+          "rejected_pairs": 0,
+          "sample_post_ids": [
+            3
+          ],
+          "sampled_messages": 7,
           "source_status": "pending_review",
           "strict_filters": {
             "min_verified_pairs": 2,
             "min_video_megabytes": 150,
             "min_video_minutes": 40
           },
-          "title": "Film mangas série complet vf",
+          "title": "Films Romantiques",
           "transfer_restricted": false,
-          "url": "https://t.me/FILMMANGASSERIE",
-          "username": "FILMMANGASSERIE",
+          "url": "https://t.me/Films_Romantique_VF",
+          "username": "Films_Romantique_VF",
           "verification_method": "strict_caption_video"
+        },
+        {
+          "category": "desir",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 5,
+          "patterns": [
+            "photo_text_video",
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 1,
+          "sample_post_ids": [
+            3,
+            6,
+            7
+          ],
+          "sampled_messages": 18,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 150,
+            "min_video_minutes": 40
+          },
+          "title": "College romance 1,2(Cinemax Original)",
+          "transfer_restricted": false,
+          "url": "https://t.me/Collegeromanceallseason",
+          "username": "Collegeromanceallseason",
+          "verification_method": "public_message_structure"
         }
       ],
       "statistics": {
         "attempted": 4,
         "checked": 4,
         "found": 17,
-        "next_candidate_offset": 5,
+        "next_candidate_offset": 9,
+        "not_readable": 0,
+        "protected": 0,
+        "queries": 3,
+        "rate_limited": false,
+        "strict_rejected": 3
+      }
+    },
+    "films": {
+      "channels": [
+        {
+          "category": "films",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 3,
+          "patterns": [
+            "photo_caption_video",
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 0,
+          "sample_post_ids": [
+            7,
+            3,
+            6
+          ],
+          "sampled_messages": 17,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 150,
+            "min_video_minutes": 40
+          },
+          "title": "Film complet en français",
+          "transfer_restricted": false,
+          "url": "https://t.me/film_complet_vf",
+          "username": "film_complet_vf",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "films",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 10,
+          "patterns": [
+            "photo_caption_video",
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 2,
+          "sample_post_ids": [
+            612,
+            1227,
+            621
+          ],
+          "sampled_messages": 55,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 150,
+            "min_video_minutes": 40
+          },
+          "title": "𝐂𝐈𝐍𝐄𝐌𝐀 ( Film d'action en Français)",
+          "transfer_restricted": false,
+          "url": "https://t.me/Film_Daction_serie_en_Francais",
+          "username": "Film_Daction_serie_en_Francais",
+          "verification_method": "public_message_structure"
+        }
+      ],
+      "statistics": {
+        "attempted": 4,
+        "checked": 4,
+        "found": 17,
+        "next_candidate_offset": 9,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
         "rate_limited": false,
-        "strict_rejected": 4
+        "strict_rejected": 2
       }
     },
     "series": {
@@ -181,24 +305,24 @@
           "joined_by_tool": false,
           "matching_pairs": 1,
           "patterns": [
-            "standalone_mkv"
+            "photo_caption_video"
           ],
           "redistribution_rights": "non_verifies",
           "rejected_pairs": 0,
           "sample_post_ids": [
-            14
+            6
           ],
-          "sampled_messages": 55,
+          "sampled_messages": 7,
           "source_status": "pending_review",
           "strict_filters": {
             "min_verified_pairs": 2,
             "min_video_megabytes": 70,
             "min_video_minutes": 20
           },
-          "title": "Séries Tv vf",
+          "title": "SÉRIE & FILM VF_🇲🇫",
           "transfer_restricted": false,
-          "url": "https://t.me/Series_tv_vf",
-          "username": "Series_tv_vf",
+          "url": "https://t.me/SERIE_TV_VF",
+          "username": "SERIE_TV_VF",
           "verification_method": "strict_caption_video"
         },
         {
@@ -206,46 +330,18 @@
           "format": "photo_texte_puis_video",
           "format_verified": true,
           "joined_by_tool": false,
-          "matching_pairs": 22,
+          "matching_pairs": 27,
           "patterns": [
-            "photo_caption_video"
-          ],
-          "redistribution_rights": "non_verifies",
-          "rejected_pairs": 18,
-          "sample_post_ids": [
-            303,
-            308,
-            311
-          ],
-          "sampled_messages": 55,
-          "source_status": "pending_rights",
-          "strict_filters": {
-            "min_verified_pairs": 2,
-            "min_video_megabytes": 70,
-            "min_video_minutes": 20
-          },
-          "title": "Séries et Films TV. VF🇫🇷",
-          "transfer_restricted": false,
-          "url": "https://t.me/Film_et_serie_TV",
-          "username": "Film_et_serie_TV",
-          "verification_method": "public_message_structure"
-        },
-        {
-          "category": "series",
-          "format": "photo_texte_puis_video",
-          "format_verified": true,
-          "joined_by_tool": false,
-          "matching_pairs": 11,
-          "patterns": [
+            "photo_caption_video",
             "photo_text_video",
             "standalone_mkv"
           ],
           "redistribution_rights": "non_verifies",
-          "rejected_pairs": 2,
+          "rejected_pairs": 0,
           "sample_post_ids": [
-            2156,
-            2168,
-            2189
+            137,
+            152,
+            163
           ],
           "sampled_messages": 55,
           "source_status": "pending_rights",
@@ -254,23 +350,23 @@
             "min_video_megabytes": 70,
             "min_video_minutes": 20
           },
-          "title": "ANIMÉS MANGAS en français TV📺 2025 VF🇫🇷🇯🇵 • films •• séries •",
+          "title": "MY HERO ACADEMIA HD (VOSTFR/VF)",
           "transfer_restricted": false,
-          "url": "https://t.me/animemangawarvf",
-          "username": "animemangawarvf",
+          "url": "https://t.me/orak_series",
+          "username": "orak_series",
           "verification_method": "public_message_structure"
         }
       ],
       "statistics": {
         "attempted": 4,
         "checked": 4,
-        "found": 15,
-        "next_candidate_offset": 5,
+        "found": 14,
+        "next_candidate_offset": 9,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
         "rate_limited": false,
-        "strict_rejected": 2
+        "strict_rejected": 3
       }
     }
   },
@@ -333,13 +429,13 @@
     "vfnolly",
     "voir_drama_tv"
   ],
-  "last_notification_day": "2026-12-30",
-  "last_scan": "2026-12-30T01:01:04.452762+00:00",
+  "last_notification_day": "2026-12-31",
+  "last_scan": "2026-12-31T00:49:20.832357+00:00",
   "offsets": {
-    "anime": 2,
-    "comedie": 6,
-    "desir": 5,
-    "films": 5,
-    "series": 5
+    "anime": 6,
+    "comedie": 3,
+    "desir": 9,
+    "films": 9,
+    "series": 9
   }
 }
