@@ -1,5 +1,74 @@
 [
   {
+    "slug": "09ef0da5e09536e6",
+    "title": "Le magnifique geste de Lionel Messi pour une ville argentine sinistrée",
+    "summary": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
+    "summary_short": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
+    "content": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
+    "paragraphs": [
+      "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)"
+    ],
+    "key_points": [
+      "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité.",
+      "À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)"
+    ],
+    "telegram_summary": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
+    "link": "https://www.footmercato.net/a5066668878573291587-le-magnifique-geste-de-lionel-messi-pour-une-ville-argentine-sinistree",
+    "source_url": "https://www.footmercato.net/a5066668878573291587-le-magnifique-geste-de-lionel-messi-pour-une-ville-argentine-sinistree",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09ef0da5e09536e6",
+    "published": "2026-12-31T08:06:10+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/messi-argentine-2023.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/messi-argentine-2023.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c4debf3c4c4dcab3",
+    "title": "Mercato PSG : Une très importante dette liée au transfert de Kolo Muani pourrait faciliter l'arrivée de Kenan Yildiz",
+    "summary": "Le PSG veut absolument recruter Kenan Yildiz, le joueur de la Juventus.",
+    "summary_short": "Le PSG veut absolument recruter Kenan Yildiz, le joueur de la Juventus.",
+    "content": "Le PSG veut absolument recruter Kenan Yildiz, le joueur de la Juventus.",
+    "paragraphs": [
+      "Le PSG veut absolument recruter Kenan Yildiz, le joueur de la Juventus."
+    ],
+    "key_points": [
+      "Le PSG veut absolument recruter Kenan Yildiz, le joueur de la Juventus."
+    ],
+    "telegram_summary": "Le PSG veut absolument recruter Kenan Yildiz, le joueur de la Juventus.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-une-tres-importante-dette-liee-au-transfert-de-kolo-muani-pourrait-faciliter-l-arrivee-de-kenan-yildiz-550556.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-une-tres-importante-dette-liee-au-transfert-de-kolo-muani-pourrait-faciliter-l-arrivee-de-kenan-yildiz-550556.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c4debf3c4c4dcab3",
+    "published": "2026-12-31T08:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20260914113917-4069.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20260914113917-4069.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "45f7a8cf77c8e01a",
     "title": "PSG : Fabian Ruiz révèle les secrets de la domination parisienne et espagnole sur le football mondial",
     "summary": "Dans une interview accordée à Marca, Fabián Ruiz s'est exprimé sur le PSG de Luis Enrique, vainqueur une nouvelle fois de la Ligue des champions, et sur l'Espagne, qui a été sacrée à la Coupe du…",
@@ -88,7 +157,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -400,41 +469,6 @@
     "quality_score": 90
   },
   {
-    "slug": "9febf326c48b608a",
-    "title": "Mercato Congo : Omar Daf sur le banc (officiel)",
-    "summary": "Omar Daf est le nouveau sélectionneur du Congo. La Fédération congolaise de football (FECOFOOT) a annoncé la nomination du Sénégalais de 49 ans pour s......",
-    "summary_short": "Omar Daf est le nouveau sélectionneur du Congo. La Fédération congolaise de football (FECOFOOT) a annoncé la nomination du Sénégalais de 49 ans pour s......",
-    "content": "Omar Daf est le nouveau sélectionneur du Congo. La Fédération congolaise de football (FECOFOOT) a annoncé la nomination du Sénégalais de 49 ans pour s......",
-    "paragraphs": [
-      "Omar Daf est le nouveau sélectionneur du Congo. La Fédération congolaise de football (FECOFOOT) a annoncé la nomination du Sénégalais de 49 ans pour s......"
-    ],
-    "key_points": [
-      "Omar Daf est le nouveau sélectionneur du Congo.",
-      "La Fédération congolaise de football (FECOFOOT) a annoncé la nomination du Sénégalais de 49 ans pour s......"
-    ],
-    "telegram_summary": "Omar Daf est le nouveau sélectionneur du Congo. La Fédération congolaise de football (FECOFOOT) a annoncé la nomination du Sénégalais de 49 ans pour s......",
-    "link": "https://www.maxifoot.fr/congo/omar-daf-sur-le-banc-officiel-foot-470472.htm",
-    "source_url": "https://www.maxifoot.fr/congo/omar-daf-sur-le-banc-officiel-foot-470472.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9febf326c48b608a",
-    "published": "2026-12-30T19:01:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470472.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470472.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "c33264335399ca16",
     "title": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
     "summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
@@ -648,6 +682,204 @@
     "quality_score": 90
   },
   {
+    "slug": "37147593405db520",
+    "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+    "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+    "summary_short": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+    "content": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+    "paragraphs": [
+      "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027."
+    ],
+    "key_points": [
+      "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027."
+    ],
+    "telegram_summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37147593405db520",
+    "published": "2026-12-31T08:05:56+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "1fab1885ff19fbdd",
+    "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+    "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+    "summary_short": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+    "content": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+    "paragraphs": [
+      "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months."
+    ],
+    "key_points": [
+      "What a year of football 2026 has been.",
+      "We have asked BBC pundits for their highlights of the past 12 months."
+    ],
+    "telegram_summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fab1885ff19fbdd",
+    "published": "2026-12-31T07:56:20+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.222,
+      "matched_terms": [
+        "highlights",
+        "madrid"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "2db042a0a7f2abdd",
+    "title": "OM : \"Faire des économies\", l'annonce inquiétante de Lorenzi pour le mercato d'hiver",
+    "summary": "Grégory Lorenzi, le directeur sportif de l'Olympique de Marseille, a fait le point sur les ambitions de son club pour le mercato.",
+    "summary_short": "Grégory Lorenzi, le directeur sportif de l'Olympique de Marseille, a fait le point sur les ambitions de son club pour le mercato.",
+    "content": "Grégory Lorenzi, le directeur sportif de l'Olympique de Marseille, a fait le point sur les ambitions de son club pour le mercato.",
+    "paragraphs": [
+      "Grégory Lorenzi, le directeur sportif de l'Olympique de Marseille, a fait le point sur les ambitions de son club pour le mercato."
+    ],
+    "key_points": [
+      "Grégory Lorenzi, le directeur sportif de l'Olympique de Marseille, a fait le point sur les ambitions de son club pour le mercato."
+    ],
+    "telegram_summary": "Grégory Lorenzi, le directeur sportif de l'Olympique de Marseille, a fait le point sur les ambitions de son club pour le mercato.",
+    "link": "https://www.onzemondial.com/ligue-1/om-faire-des-economies-lannonce-inquietante-de-lorenzi-pour-le-mercato-dhiver-1018197",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-faire-des-economies-lannonce-inquietante-de-lorenzi-pour-le-mercato-dhiver-1018197",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2db042a0a7f2abdd",
+    "published": "2026-12-31T07:56:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018197/413328/1200-L-om-faire-des-conomies-l-annonce-inquitante-de-lorenzi-pour-le-mercato-d-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018197/413328/1200-L-om-faire-des-conomies-l-annonce-inquitante-de-lorenzi-pour-le-mercato-d-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f942ef2ba4d52657",
+    "title": "Manchester United : Marcus Rashford est en train de fermer des bouches",
+    "summary": "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United. Le joueur formé à Carrington semble avoir repris confiance sous (…)",
+    "summary_short": "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United. Le joueur formé à Carrington semble avoir repris confiance sous (…)",
+    "content": "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United. Le joueur formé à Carrington semble avoir repris confiance sous (…)",
+    "paragraphs": [
+      "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United. Le joueur formé à Carrington semble avoir repris confiance sous (…)"
+    ],
+    "key_points": [
+      "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United.",
+      "Le joueur formé à Carrington semble avoir repris confiance sous (…)"
+    ],
+    "telegram_summary": "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United. Le joueur formé à Carrington semble avoir repris confiance sous (…)",
+    "link": "https://www.footmercato.net/a2161010333312095793-manchester-united-marcus-rashford-est-en-train-de-fermer-des-bouches",
+    "source_url": "https://www.footmercato.net/a2161010333312095793-manchester-united-marcus-rashford-est-en-train-de-fermer-des-bouches",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f942ef2ba4d52657",
+    "published": "2026-12-31T07:43:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour847441-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour847441-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50890201",
+      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+      "published": "2026-12-27T15:56:01Z",
+      "score": 0.25,
+      "matched_terms": [
+        "marcus",
+        "rashford",
+        "united"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Marcus Rashford"
+      ],
+      "leagues": [
+        "English Premier League",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "1b352c5822f0cc58",
     "title": "Mercato OM : Grégory Lorenzi met les choses au clair concernant la piste Ludovic Ajorque",
     "summary": "Grégory Lorenzi met les choses au clair concernant la piste Ludovic Ajorque.",
@@ -808,7 +1040,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -941,7 +1173,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1173,7 +1405,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1241,7 +1473,7 @@
       "BBC Sport",
       "ESPN"
     ],
-    "quality_score": 93
+    "quality_score": 90
   },
   {
     "slug": "88850ee8ba9abdbe",
@@ -1331,7 +1563,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1367,40 +1599,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "9998b1b268310328",
-    "title": "Man Utd starting to play like a Pochettino team - Hart",
-    "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-    "summary_short": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-    "content": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-    "paragraphs": [
-      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford."
-    ],
-    "key_points": [
-      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford."
-    ],
-    "telegram_summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9998b1b268310328",
-    "published": "2026-12-30T23:56:18+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -1462,7 +1660,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1593,7 +1791,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1759,7 +1957,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1958,7 +2156,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2122,7 +2320,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2184,7 +2382,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2316,178 +2514,11 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
+      "checked_at": "2026-12-31T08:10:30.741790+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d01d8201d690b8a2",
-    "title": "Premier League : Arsenal s’en sort à Fulham et accroît son avance",
-    "summary": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "summary_short": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "content": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "paragraphs": [
-      "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners."
-    ],
-    "key_points": [
-      "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners."
-    ],
-    "telegram_summary": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "link": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance",
-    "source_url": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d01d8201d690b8a2",
-    "published": "2026-12-30T21:22:52+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50922932",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "published": "2026-12-30T22:50:43Z",
-      "score": 0.286,
-      "matched_terms": [
-        "arsenal",
-        "fulham",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "athletes": [
-        "David Raya"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T07:40:52.017199+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "d975e58b61b66d6b",
-    "title": "Flop à Rennes, Fabian Rieder pourrait rejoindre Arsenal pour un montant record",
-    "summary": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
-    "summary_short": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
-    "content": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
-    "paragraphs": [
-      "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)"
-    ],
-    "key_points": [
-      "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé.",
-      "C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)"
-    ],
-    "telegram_summary": "Acheté 15 millions d’euros par Rennes en 2023, Fabian Rieder ne s’y est finalement jamais imposé. C’est en Allemagne que le milieu de 24 ans s’est depuis relancé et ses prestations à Augsbourg, dont (…)",
-    "link": "https://www.footmercato.net/a7256724196160638296-flop-a-rennes-fabian-rieder-pourrait-rejoindre-arsenal-pour-un-montant-record",
-    "source_url": "https://www.footmercato.net/a7256724196160638296-flop-a-rennes-fabian-rieder-pourrait-rejoindre-arsenal-pour-un-montant-record",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d975e58b61b66d6b",
-    "published": "2026-12-30T21:13:32+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten304090-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten304090-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "76a4fa60e9e2794c",
-    "title": "OM : Grégory Lorenzi évoque avec émotion ses retrouvailles avec Brest et glisse une petite pique",
-    "summary": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
-    "summary_short": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
-    "content": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
-    "paragraphs": [
-      "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme."
-    ],
-    "key_points": [
-      "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme."
-    ],
-    "telegram_summary": "Grégory Lorenzi s'est exprimé dans une interview accordée au Télégramme.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-gregory-lorenzi-evoque-avec-emotion-ses-retrouvailles-avec-brest-et-glisse-une-petite-pique-550545.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-gregory-lorenzi-evoque-avec-emotion-ses-retrouvailles-avec-brest-et-glisse-une-petite-pique-550545.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76a4fa60e9e2794c",
-    "published": "2026-12-30T21:06:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260513091924-3489.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260513091924-3489.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d6e9417cd4da37d4",
-    "title": "Mercato : Les cinq meilleures recrues du mercato estival 2026 en Ligue 1",
-    "summary": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
-    "summary_short": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
-    "content": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
-    "paragraphs": [
-      "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups."
-    ],
-    "key_points": [
-      "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups."
-    ],
-    "telegram_summary": "Le mercato estival 2026 a permis à plusieurs clubs de Ligue 1 de réaliser de jolis coups.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-les-cinq-meilleures-recrues-du-mercato-estival-2026-en-ligue-1-550544.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-les-cinq-meilleures-recrues-du-mercato-estival-2026-en-ligue-1-550544.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6e9417cd4da37d4",
-    "published": "2026-12-30T21:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261230212555-2374.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261230212555-2374.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
     ],
     "quality_score": 88
   }
