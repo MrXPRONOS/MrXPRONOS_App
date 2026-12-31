@@ -500,13 +500,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
+  },
+  {
+    "slug": "be75036bfa5c9573",
+    "title": "OL : la grosse bonne nouvelle qui relance tout Hamza Abdelkarim, le crack du Barça",
+    "summary": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
+    "summary_short": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
+    "content": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
+    "paragraphs": [
+      "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal."
+    ],
+    "key_points": [
+      "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal."
+    ],
+    "telegram_summary": "L'OL pourrait finalement avoir une énorme opportunité de boucler l'opération Hamza Abdelkarim dès le début du mercato hivernal.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-barca-1018155",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-barca-1018155",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be75036bfa5c9573",
+    "published": "2026-12-31T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018155/413318/1200-L-ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-bara.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018155/413318/1200-L-ol-la-grosse-bonne-nouvelle-qui-relance-tout-hamza-abdelkarim-le-crack-du-bara.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "28c3a3741ff80814",
@@ -664,7 +698,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -726,7 +760,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -822,7 +856,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1055,7 +1089,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1221,7 +1255,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1420,7 +1454,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1584,7 +1618,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1646,7 +1680,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1778,7 +1812,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1842,7 +1876,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2216,7 +2250,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2420,45 +2454,11 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T05:10:32.745800+00:00"
+      "checked_at": "2026-12-31T05:40:28.581927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3b2456b8d304ceb8",
-    "title": "Mercato ASSE : Les Verts à la lutte avec plusieurs équipes européennes pour un latéral gauche belge",
-    "summary": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
-    "summary_short": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
-    "content": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
-    "paragraphs": [
-      "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver."
-    ],
-    "key_points": [
-      "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver."
-    ],
-    "telegram_summary": "L'AS Saint-Étienne s'intéresse à Renzo Tytens, un jeune latéral gauche belge évoluant au Danemark, pour renforcer son effectif cet hiver.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-verts-a-la-lutte-avec-plusieurs-equipes-europeennes-pour-un-lateral-gauche-belge-550539.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-verts-a-la-lutte-avec-plusieurs-equipes-europeennes-pour-un-lateral-gauche-belge-550539.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b2456b8d304ceb8",
-    "published": "2026-12-30T19:24:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164126-2973.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164126-2973.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
     ],
     "quality_score": 88
   }
