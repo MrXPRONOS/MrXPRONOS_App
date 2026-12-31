@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -150,7 +150,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -214,7 +214,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -279,7 +279,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -344,7 +344,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -891,7 +891,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1052,7 +1052,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1116,7 +1116,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1175,7 +1175,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1308,7 +1308,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1406,7 +1406,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1465,7 +1465,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1661,7 +1661,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1697,11 +1697,38 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50931535",
+      "url": "https://www.espn.com/soccer/story/_/id/50931535/everton-premier-league-ownership-takeover",
+      "published": "2026-12-31T22:07:15Z",
+      "score": 0.4,
+      "matched_terms": [
+        "2027",
+        "everton",
+        "have",
+        "owners"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Everton"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "88f2fda47b4d8481",
@@ -1826,7 +1853,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2158,7 +2185,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2359,7 +2386,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2418,7 +2445,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+      "checked_at": "2026-12-31T22:10:40.117314+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
