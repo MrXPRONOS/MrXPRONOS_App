@@ -4463,11 +4463,11 @@
       "revalidated_at": "2026-12-26T00:07:10.100219+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-30T16:22:18.324836+00:00",
+      "settlement_checked_at": "2026-12-31T00:21:39.680296+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-30T20:22:18.324836+00:00"
+        "next_retry_after": "2026-12-31T04:21:39.680296+00:00"
       }
     },
     {
@@ -5029,12 +5029,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 1,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -5140,7 +5140,12 @@
       "generated_at": "2026-12-28T21:30:52.503882+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-30T18:27:50.229045+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-31T00:21:39.680296+00:00",
+        "pending": false
+      }
     }
   ],
   "model_odds_observations": [
@@ -6391,7 +6396,8 @@
       "bsd:657399:UNDER_35:2026-12-26T16:00:00+00:00",
       "bsd:604676:UNDER_35:2026-12-28T14:00:00+00:00",
       "bsd:604677:1X:2026-12-28T15:00:00+00:00",
-      "bsd:604680:UNDER_35:2026-12-28T15:00:00+00:00"
+      "bsd:604680:UNDER_35:2026-12-28T15:00:00+00:00",
+      "bsd:657389:UNDER_35:2026-12-30T20:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
@@ -6411,12 +6417,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 243,
-        "wins": 199,
-        "sum_pred": 193.93000000000004,
+        "n": 244,
+        "wins": 200,
+        "sum_pred": 194.76200000000003,
         "penalty": 0.0,
-        "hit_rate": 0.81893,
-        "average_predicted": 0.798066
+        "hit_rate": 0.819672,
+        "average_predicted": 0.798205
       },
       "OVER_15": {
         "n": 109,
@@ -6469,16 +6475,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 353,
-        "wins": 285,
-        "sum_pred": 279.48300000000006,
+        "n": 354,
+        "wins": 286,
+        "sum_pred": 280.31500000000005,
         "penalty": 0.0,
-        "hit_rate": 0.807365,
-        "average_predicted": 0.791737
+        "hit_rate": 0.80791,
+        "average_predicted": 0.79185
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-30T18:27:50.229045+00:00",
+    "last_added": 1,
+    "updated_at": "2026-12-31T00:21:39.680296+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -7668,9 +7674,9 @@
         "average_predicted": 0.808
       },
       "The Botola Pro|UNDER_35": {
-        "n": 1,
-        "wins": 1,
-        "sum_pred": 0.8320000000000001,
+        "n": 2,
+        "wins": 2,
+        "sum_pred": 1.6640000000000001,
         "penalty": 0.0,
         "hit_rate": 1.0,
         "average_predicted": 0.832
@@ -26156,5 +26162,16 @@
       "league_names_from_authenticated_bsd_directory": true,
       "unverified_external_matches_never_published": true
     }
+  },
+  "settlement_watchdog": {
+    "updated_at": "2026-12-31T00:21:39.680296+00:00",
+    "checked": 2,
+    "settled": 1,
+    "pending": 1,
+    "h4": 1,
+    "h8": 0,
+    "fallback": 1,
+    "detail_hits": 1,
+    "reconciled_finished": 0
   }
 }
