@@ -2,16 +2,16 @@
   {
     "slug": "b57d791b192e7c94",
     "title": "Real Madrid : blessé au pied, Endrick va être absent 5 mois !",
-    "summary": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied.",
-    "summary_short": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied.",
-    "content": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. Énorme (…)",
+    "summary": "Alors qu’un départ à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. (…)",
+    "summary_short": "Alors qu’un départ à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. (…)",
+    "content": "Alors qu’un départ à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. (…)",
     "paragraphs": [
-      "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. Énorme (…)"
+      "Alors qu’un départ à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. (…)"
     ],
     "key_points": [
-      "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied."
+      "Alors qu’un départ à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. (…)"
     ],
-    "telegram_summary": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied.",
+    "telegram_summary": "Alors qu’un départ à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. (…)",
     "link": "https://www.footmercato.net/a2867442760129375902-real-madrid-blesse-au-pied-endrick-va-etre-absent-5-mois",
     "source_url": "https://www.footmercato.net/a2867442760129375902-real-madrid-blesse-au-pied-endrick-va-etre-absent-5-mois",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b57d791b192e7c94",
@@ -51,13 +51,77 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "322050fed1d93b1d",
+    "title": "OFFICIEL : JJ Gabriel signe au Real Madrid",
+    "summary": "Le club madrilène a officialisé l'arrivée de JJ Gabriel en provenance de Manchester United.",
+    "summary_short": "Le club madrilène a officialisé l'arrivée de JJ Gabriel en provenance de Manchester United.",
+    "content": "Le club madrilène a officialisé l'arrivée de JJ Gabriel en provenance de Manchester United.",
+    "paragraphs": [
+      "Le club madrilène a officialisé l'arrivée de JJ Gabriel en provenance de Manchester United."
+    ],
+    "key_points": [
+      "Le club madrilène a officialisé l'arrivée de JJ Gabriel en provenance de Manchester United."
+    ],
+    "telegram_summary": "Le club madrilène a officialisé l'arrivée de JJ Gabriel en provenance de Manchester United.",
+    "link": "https://www.onzemondial.com/liga/officiel-jj-gabriel-signe-au-real-madrid-1018333",
+    "source_url": "https://www.onzemondial.com/liga/officiel-jj-gabriel-signe-au-real-madrid-1018333",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=322050fed1d93b1d",
+    "published": "2026-12-31T17:41:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018333/413364/1200-L-officiel-jj-gabriel-signe-au-real-madrid.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018333/413364/1200-L-officiel-jj-gabriel-signe-au-real-madrid.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.333,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "9a0fae1b939ea8cd",
@@ -116,7 +180,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -181,7 +245,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -480,71 +544,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "26e4e794669f5518",
-    "title": "Real Madrid : terrible coup dur, Courtois blessé à la cheville !",
-    "summary": "Lors de la dernière séance de l'année 2026, qui plus est ouverte aux supporters, Thibaut Courtois a du écourter son entraînement à cause d'une blessure.",
-    "summary_short": "Lors de la dernière séance de l'année 2026, qui plus est ouverte aux supporters, Thibaut Courtois a du écourter son entraînement à cause d'une blessure.",
-    "content": "Lors de la dernière séance de l'année 2026, qui plus est ouverte aux supporters, Thibaut Courtois a du écourter son entraînement à cause d'une blessure.",
-    "paragraphs": [
-      "Lors de la dernière séance de l'année 2026, qui plus est ouverte aux supporters, Thibaut Courtois a du écourter son entraînement à cause d'une blessure."
-    ],
-    "key_points": [
-      "Lors de la dernière séance de l'année 2026, qui plus est ouverte aux supporters, Thibaut Courtois a du écourter son entraînement à cause d'une blessure."
-    ],
-    "telegram_summary": "Lors de la dernière séance de l'année 2026, qui plus est ouverte aux supporters, Thibaut Courtois a du écourter son entraînement à cause d'une blessure.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-terrible-coup-dur-courtois-blesse-a-la-cheville-1018246",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-terrible-coup-dur-courtois-blesse-a-la-cheville-1018246",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=26e4e794669f5518",
-    "published": "2026-12-31T10:21:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018246/413340/1200-L-real-madrid-terrible-coup-dur-courtois-bless-la-cheville.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018246/413340/1200-L-real-madrid-terrible-coup-dur-courtois-bless-la-cheville.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -727,6 +727,163 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "37659bef9ef2828c",
+    "title": "Ligue 1 : Les meilleurs passeurs de l'année 2026 en L1",
+    "summary": "Voici le classement des meilleurs passeurs de Ligue 1 de l'année 2026.",
+    "summary_short": "Voici le classement des meilleurs passeurs de Ligue 1 de l'année 2026.",
+    "content": "Voici le classement des meilleurs passeurs de Ligue 1 de l'année 2026.",
+    "paragraphs": [
+      "Voici le classement des meilleurs passeurs de Ligue 1 de l'année 2026."
+    ],
+    "key_points": [
+      "Voici le classement des meilleurs passeurs de Ligue 1 de l'année 2026."
+    ],
+    "telegram_summary": "Voici le classement des meilleurs passeurs de Ligue 1 de l'année 2026.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-meilleurs-passeurs-de-l-annee-2026-en-l1-550591.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-meilleurs-passeurs-de-l-annee-2026-en-l1-550591.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37659bef9ef2828c",
+    "published": "2026-12-31T18:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260922162941-5170.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260922162941-5170.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a71cb4bbd71ae818",
+    "title": "Le Real Madrid rêve de tenter un nouveau coup à la Varane au mercato",
+    "summary": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
+    "summary_short": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
+    "content": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
+    "paragraphs": [
+      "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane."
+    ],
+    "key_points": [
+      "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane."
+    ],
+    "telegram_summary": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
+    "link": "https://www.onzemondial.com/liga/le-real-madrid-reve-de-tenter-un-nouveau-coup-a-la-varane-au-mercato-1018285",
+    "source_url": "https://www.onzemondial.com/liga/le-real-madrid-reve-de-tenter-un-nouveau-coup-a-la-varane-au-mercato-1018285",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a71cb4bbd71ae818",
+    "published": "2026-12-31T18:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018285/413351/1200-L-le-real-madrid-rve-de-tenter-un-nouveau-coup-la-varane-au-mercato.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018285/413351/1200-L-le-real-madrid-rve-de-tenter-un-nouveau-coup-la-varane-au-mercato.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ea90411852a33e41",
+    "title": "Real : le sort s'acharne sur Endrick !",
+    "summary": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
+    "summary_short": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
+    "content": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
+    "paragraphs": [
+      "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy..."
+    ],
+    "key_points": [
+      "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy..."
+    ],
+    "telegram_summary": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
+    "link": "https://m.maxifoot.fr/football/article-67027.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67027.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea90411852a33e41",
+    "published": "2026-12-31T17:54:07+00:00",
+    "image": "https://photo.maxifoot.fr/endrick-real-madrid-41.jpg",
+    "source_image": "https://photo.maxifoot.fr/endrick-real-madrid-41.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50852684",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "published": "2026-12-22T00:18:19Z",
+      "score": 0.25,
+      "matched_terms": [
+        "endrick",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish Copa del Rey",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "f9b2aaca989a6f95",
@@ -916,7 +1073,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -993,40 +1150,6 @@
     "quality_score": 92
   },
   {
-    "slug": "0f0dfd161fec9ef4",
-    "title": "Ligue 1 : Les meilleurs buteurs de l'année 2026 en L1",
-    "summary": "Voici le classement des meilleurs buteurs de Ligue 1 de l'année 2026.",
-    "summary_short": "Voici le classement des meilleurs buteurs de Ligue 1 de l'année 2026.",
-    "content": "Voici le classement des meilleurs buteurs de Ligue 1 de l'année 2026.",
-    "paragraphs": [
-      "Voici le classement des meilleurs buteurs de Ligue 1 de l'année 2026."
-    ],
-    "key_points": [
-      "Voici le classement des meilleurs buteurs de Ligue 1 de l'année 2026."
-    ],
-    "telegram_summary": "Voici le classement des meilleurs buteurs de Ligue 1 de l'année 2026.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-meilleurs-buteurs-de-l-annee-2026-en-l1-550582.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-meilleurs-buteurs-de-l-annee-2026-en-l1-550582.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f0dfd161fec9ef4",
-    "published": "2026-12-31T17:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260823231007-1606.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260823231007-1606.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "c8c3e0457ed150d6",
     "title": "Journal des Transferts : les premières pistes de Chevalier, l'OL attaqué pour Niakhaté, l'atout du PSG pour Yildiz...",
     "summary": "Les premières pistes de Chevalier, l'OL attaqué pour Niakhaté, l'atout du PSG pour Yildiz, l'Inter vise Donnarumma d&...",
@@ -1062,7 +1185,7 @@
   },
   {
     "slug": "14656dd39992639c",
-    "title": "Real Madrid agree to sign Gabriel on three-year deal",
+    "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
     "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
     "summary_short": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
     "content": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
@@ -1115,7 +1238,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1262,8 +1385,8 @@
     "quality_score": 92
   },
   {
-    "slug": "a2bd8dedf333a58f",
-    "title": "Football : Les 5 moments foot à ne pas manquer en 2027",
+    "slug": "77f4b12e032afc00",
+    "title": "Football : Les 5 moments foot qu'il ne faudra surtout pas manquer en 2027",
     "summary": "Entre le rêve d'un triplé historique pour le PSG, les ambitions des Bleues et un possible premier trophée pour Zinédine Zidane, l'année 2027 s'annonce particulièrement riche en émotions…",
     "summary_short": "Entre le rêve d'un triplé historique pour le PSG, les ambitions des Bleues et un possible premier trophée pour Zinédine Zidane, l'année 2027 s'annonce particulièrement riche en émotions…",
     "content": "Entre le rêve d'un triplé historique pour le PSG, les ambitions des Bleues et un possible premier trophée pour Zinédine Zidane, l'année 2027 s'annonce particulièrement riche en émotions…",
@@ -1274,9 +1397,9 @@
       "Entre le rêve d'un triplé historique pour le PSG, les ambitions des Bleues et un possible premier trophée pour Zinédine Zidane, l'année 2027 s'annonce particulièrement riche en émotions…"
     ],
     "telegram_summary": "Entre le rêve d'un triplé historique pour le PSG, les ambitions des Bleues et un possible premier trophée pour Zinédine Zidane, l'année 2027 s'annonce particulièrement riche en émotions…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-football-les-5-moments-foot-a-ne-pas-manquer-en-2027-550603.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-football-les-5-moments-foot-a-ne-pas-manquer-en-2027-550603.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2bd8dedf333a58f",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-football-les-5-moments-foot-qu-il-ne-faudra-surtout-pas-manquer-en-2027-550603.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-football-les-5-moments-foot-qu-il-ne-faudra-surtout-pas-manquer-en-2027-550603.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77f4b12e032afc00",
     "published": "2026-12-31T16:00:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261231165309-4401.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261231165309-4401.jpg",
@@ -1447,7 +1570,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1682,7 +1805,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1741,7 +1864,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1837,7 +1960,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1965,7 +2088,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2334,107 +2457,12 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+      "checked_at": "2026-12-31T18:11:36.199364+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "eb105e7394cacb3e",
-    "title": "Man Utd have clicked under Pochettino - Mainoo",
-    "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-    "summary_short": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-    "content": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-    "paragraphs": [
-      "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
-    ],
-    "key_points": [
-      "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
-    ],
-    "telegram_summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb105e7394cacb3e",
-    "published": "2026-12-31T12:00:37+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50929013",
-      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
-      "published": "2026-12-31T14:06:39Z",
-      "score": 0.2,
-      "matched_terms": [
-        "mainoo",
-        "pochettino"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [
-        "Kobbie Mainoo"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T17:50:46.406825+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "b37230d4c29108cf",
-    "title": "Ligue 1 : PSG, OM, OL... Les chiffres impressionnants des ventes de maillots des trois cadors français",
-    "summary": "D'après les informations de RMC Sport, le PSG domine largement le classement des plus grosses ventes de maillots.",
-    "summary_short": "D'après les informations de RMC Sport, le PSG domine largement le classement des plus grosses ventes de maillots.",
-    "content": "D'après les informations de RMC Sport, le PSG domine largement le classement des plus grosses ventes de maillots.",
-    "paragraphs": [
-      "D'après les informations de RMC Sport, le PSG domine largement le classement des plus grosses ventes de maillots."
-    ],
-    "key_points": [
-      "D'après les informations de RMC Sport, le PSG domine largement le classement des plus grosses ventes de maillots."
-    ],
-    "telegram_summary": "D'après les informations de RMC Sport, le PSG domine largement le classement des plus grosses ventes de maillots.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-psg-om-ol-les-chiffres-impressionnants-des-ventes-de-maillots-des-trois-cadors-francais-550576.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-psg-om-ol-les-chiffres-impressionnants-des-ventes-de-maillots-des-trois-cadors-francais-550576.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b37230d4c29108cf",
-    "published": "2026-12-31T11:53:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150522-2784.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150522-2784.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
