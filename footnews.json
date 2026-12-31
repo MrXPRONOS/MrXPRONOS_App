@@ -500,7 +500,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -509,24 +509,86 @@
     "quality_score": 91
   },
   {
-    "slug": "0e6656f08ce0c3a7",
-    "title": "Match of the Day: Premier League highlights",
-    "summary": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
-    "summary_short": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
-    "content": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
+    "slug": "23844f668460fa89",
+    "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+    "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+    "summary_short": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+    "content": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
     "paragraphs": [
-      "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland."
+      "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League."
     ],
     "key_points": [
-      "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland."
+      "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League"
     ],
-    "telegram_summary": "All the highlights from a festive midweek round of Premier League fixtures, with ten games in all, including Arsenal’s visit to Fulham and Manchester United at home to Sunderland.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e6656f08ce0c3a7",
-    "published": "2026-12-31T00:06:04+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtwg3.jpg",
+    "telegram_summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=23844f668460fa89",
+    "published": "2026-12-30T23:59:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50924166",
+      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+      "published": "2026-12-31T00:07:56Z",
+      "score": 0.273,
+      "matched_terms": [
+        "comeback",
+        "liverpool",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Liverpool"
+      ],
+      "athletes": [
+        "Federico Chiesa"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "9d819db221ab83fe",
+    "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+    "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+    "summary_short": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+    "content": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+    "paragraphs": [
+      "The Premier League is done for 2026 - but what would a league table for the calendar year look like?"
+    ],
+    "key_points": [
+      "The Premier League is done for 2026 - but what would a league table for the calendar year look like?"
+    ],
+    "telegram_summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d819db221ab83fe",
+    "published": "2026-12-30T23:56:42+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d43/live/d20458e0-04a2-11f2-86c3-c5a2ba69f4de.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -536,39 +598,79 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50919438",
-      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
-      "published": "2026-12-30T17:25:31Z",
-      "score": 0.222,
-      "matched_terms": [
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Chelsea"
-      ],
-      "athletes": [
-        "João Pedro",
-        "Morgan Rogers"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
-    },
+    "espn_verification": {},
     "quality_sources": [
-      "BBC Sport",
-      "ESPN"
+      "BBC Sport"
     ],
-    "quality_score": 93
+    "quality_score": 85
+  },
+  {
+    "slug": "9998b1b268310328",
+    "title": "Man Utd starting to play like a Pochettino team - Hart",
+    "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+    "summary_short": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+    "content": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+    "paragraphs": [
+      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League."
+    ],
+    "key_points": [
+      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League."
+    ],
+    "telegram_summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9998b1b268310328",
+    "published": "2026-12-30T23:56:18+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "a55244cd3fe39d03",
+    "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+    "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+    "summary_short": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+    "content": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+    "paragraphs": [
+      "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
+    ],
+    "key_points": [
+      "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
+    ],
+    "telegram_summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a55244cd3fe39d03",
+    "published": "2026-12-30T23:45:38+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "ac670a85578d4dc8",
@@ -673,40 +775,6 @@
     "quality_score": 92
   },
   {
-    "slug": "1db4f5eaeb65db80",
-    "title": "VAR is being ruined by the 'human' element - Lampard",
-    "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
-    "summary_short": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
-    "content": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
-    "paragraphs": [
-      "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League."
-    ],
-    "key_points": [
-      "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at"
-    ],
-    "telegram_summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1db4f5eaeb65db80",
-    "published": "2026-12-30T22:54:06+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "d7e3ce26aac6f08e",
     "title": "Brésil : l’hommage de Vinícius Júnior à Diógenes",
     "summary": "Le football brésilien est encore sonné par le décès de Diógenes, gardien titulaire de Santos. Lors d’une sortie en mer organisée à bord de deux embarcations louées par la famille, mardi, l’une des (…)",
@@ -761,7 +829,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -927,7 +995,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1126,7 +1194,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1290,7 +1358,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1352,7 +1420,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1484,7 +1552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1548,7 +1616,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1922,7 +1990,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2126,7 +2194,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-30T23:40:23.320721+00:00"
+      "checked_at": "2026-12-31T00:10:34.953038+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2338,74 +2406,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "f39783f39c7aa7dd",
-    "title": "En quête d’un 9, Tottenham craque pour un Français",
-    "summary": "Désireux de se renforcer cet hiver en attaque, Tottenham a coché le nom de Marcus Thuram. Et les Spurs ont un argument de taille dans ce dossier.11e de Premier League cette saison, Tottenham souffre (…)",
-    "summary_short": "Désireux de se renforcer cet hiver en attaque, Tottenham a coché le nom de Marcus Thuram. Et les Spurs ont un argument de taille dans ce dossier.11e de Premier League cette saison, Tottenham souffre (…)",
-    "content": "Désireux de se renforcer cet hiver en attaque, Tottenham a coché le nom de Marcus Thuram. Et les Spurs ont un argument de taille dans ce dossier.11e de Premier League cette saison, Tottenham souffre (…)",
-    "paragraphs": [
-      "Désireux de se renforcer cet hiver en attaque, Tottenham a coché le nom de Marcus Thuram. Et les Spurs ont un argument de taille dans ce dossier.11e de Premier League cette saison, Tottenham souffre (…)"
-    ],
-    "key_points": [
-      "Désireux de se renforcer cet hiver en attaque, Tottenham a coché le nom de Marcus Thuram.",
-      "Et les Spurs ont un argument de taille dans ce dossier.11e de Premier League cette saison, Tottenham souffre (…)"
-    ],
-    "telegram_summary": "Désireux de se renforcer cet hiver en attaque, Tottenham a coché le nom de Marcus Thuram. Et les Spurs ont un argument de taille dans ce dossier.11e de Premier League cette saison, Tottenham souffre (…)",
-    "link": "https://www.footmercato.net/a6731328955958493611-en-quete-dun-9-tottenham-craque-pour-un-francais",
-    "source_url": "https://www.footmercato.net/a6731328955958493611-en-quete-dun-9-tottenham-craque-pour-un-francais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f39783f39c7aa7dd",
-    "published": "2026-12-30T19:01:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4830858c819e910d",
-    "title": "Coupe de France : Les supporters du MHSC privés de déplacement pour le derby face au Nîmes Olympique",
-    "summary": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
-    "summary_short": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
-    "content": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
-    "paragraphs": [
-      "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain."
-    ],
-    "key_points": [
-      "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain."
-    ],
-    "telegram_summary": "Les supporters du MHSC seront privés du déplacement à Nîmes pour le derby des 16es de finale de la Coupe de France, prévu le 8 janvier prochain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-supporters-du-mhsc-prives-de-deplacement-pour-le-derby-face-au-nimes-olympique-550536.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-supporters-du-mhsc-prives-de-deplacement-pour-le-derby-face-au-nimes-olympique-550536.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4830858c819e910d",
-    "published": "2026-12-30T18:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241224104809-3110.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241224104809-3110.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
