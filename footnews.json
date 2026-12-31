@@ -86,7 +86,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -150,7 +150,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -215,7 +215,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -280,7 +280,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -671,6 +671,108 @@
     "quality_score": 90
   },
   {
+    "slug": "f779e6a560b511fe",
+    "title": "Équipe de France : le verdict médical est tombé pour Barcola",
+    "summary": "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion.",
+    "summary_short": "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion.",
+    "content": "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion.",
+    "paragraphs": [
+      "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion."
+    ],
+    "key_points": [
+      "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion."
+    ],
+    "telegram_summary": "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion.",
+    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-le-verdict-medical-est-tombe-pour-barcola-1018318",
+    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-le-verdict-medical-est-tombe-pour-barcola-1018318",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f779e6a560b511fe",
+    "published": "2026-12-31T21:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018318/413360/1200-L-quipe-de-france-le-verdict-mdical-est-tomb-pour-barcola.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018318/413360/1200-L-quipe-de-france-le-verdict-mdical-est-tomb-pour-barcola.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "74dcb6d032e7f9e1",
+    "title": "Ligue 1 : Le classement de l'année civile 2026 en L1",
+    "summary": "Découvrez le classement de la Ligue 1 pour l'année civile 2026.",
+    "summary_short": "Découvrez le classement de la Ligue 1 pour l'année civile 2026.",
+    "content": "Découvrez le classement de la Ligue 1 pour l'année civile 2026.",
+    "paragraphs": [
+      "Découvrez le classement de la Ligue 1 pour l'année civile 2026."
+    ],
+    "key_points": [
+      "Découvrez le classement de la Ligue 1 pour l'année civile 2026."
+    ],
+    "telegram_summary": "Découvrez le classement de la Ligue 1 pour l'année civile 2026.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-le-classement-de-l-annee-civile-2026-en-l1-550595.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-le-classement-de-l-annee-civile-2026-en-l1-550595.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74dcb6d032e7f9e1",
+    "published": "2026-12-31T21:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128221314-4606.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128221314-4606.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "770dc0e85c49bbb5",
+    "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+    "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+    "summary_short": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+    "content": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+    "paragraphs": [
+      "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more."
+    ],
+    "key_points": [
+      "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more."
+    ],
+    "telegram_summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=770dc0e85c49bbb5",
+    "published": "2026-12-31T20:39:11+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "8538654b54e840ef",
     "title": "Real Madrid : Kylian Mbappé et les Merengue à l'entraînement devant leurs fans",
     "summary": "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026.",
@@ -725,7 +827,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -886,7 +988,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -950,7 +1052,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1009,7 +1111,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1142,7 +1244,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1240,7 +1342,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1299,7 +1401,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1495,7 +1597,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1660,7 +1762,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1992,7 +2094,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2193,7 +2295,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2252,7 +2354,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2415,114 +2517,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T20:40:52.977324+00:00"
+      "checked_at": "2026-12-31T21:10:49.503824+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "215fa7e7f0e925b6",
-    "title": "Mort de Diogenes : le superbe geste de Santos pour la famille du gardien brésilien décédé !",
-    "summary": "Le club de Santos a décidé de venir en aide à la famille de Diogenes Vinicius, le gardien brésilien décédé dans le naufrage d'un bateau.",
-    "summary_short": "Le club de Santos a décidé de venir en aide à la famille de Diogenes Vinicius, le gardien brésilien décédé dans le naufrage d'un bateau.",
-    "content": "Le club de Santos a décidé de venir en aide à la famille de Diogenes Vinicius, le gardien brésilien décédé dans le naufrage d'un bateau.",
-    "paragraphs": [
-      "Le club de Santos a décidé de venir en aide à la famille de Diogenes Vinicius, le gardien brésilien décédé dans le naufrage d'un bateau."
-    ],
-    "key_points": [
-      "Le club de Santos a décidé de venir en aide à la famille de Diogenes Vinicius, le gardien brésilien décédé dans le naufrage d'un bateau."
-    ],
-    "telegram_summary": "Le club de Santos a décidé de venir en aide à la famille de Diogenes Vinicius, le gardien brésilien décédé dans le naufrage d'un bateau.",
-    "link": "https://www.onzemondial.com/autres-championnats/mort-de-diogenes-le-superbe-geste-de-santos-pour-la-famille-du-gardien-bresilien-decede-1018238",
-    "source_url": "https://www.onzemondial.com/autres-championnats/mort-de-diogenes-le-superbe-geste-de-santos-pour-la-famille-du-gardien-bresilien-decede-1018238",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=215fa7e7f0e925b6",
-    "published": "2026-12-31T13:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018238/413338/1200-L-mort-de-diogenes-le-superbe-geste-de-santos-pour-la-famille-du-gardien-brsilien-dcd.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018238/413338/1200-L-mort-de-diogenes-le-superbe-geste-de-santos-pour-la-famille-du-gardien-brsilien-dcd.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e9ae432bef9e491b",
-    "title": "OM : Bruno Genesio réagit à la vidéo polémique de Keyliane Abdallah et lui adresse un message fort",
-    "summary": "Keyliane Abdallah s'est retrouvé sur le devant de la scène pour une raison totalement évitable.",
-    "summary_short": "Keyliane Abdallah s'est retrouvé sur le devant de la scène pour une raison totalement évitable.",
-    "content": "Keyliane Abdallah s'est retrouvé sur le devant de la scène pour une raison totalement évitable.",
-    "paragraphs": [
-      "Keyliane Abdallah s'est retrouvé sur le devant de la scène pour une raison totalement évitable."
-    ],
-    "key_points": [
-      "Keyliane Abdallah s'est retrouvé sur le devant de la scène pour une raison totalement évitable."
-    ],
-    "telegram_summary": "Keyliane Abdallah s'est retrouvé sur le devant de la scène pour une raison totalement évitable.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-reagit-a-la-video-polemique-de-keyliane-abdallah-et-lui-adresse-un-message-fort-550584.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-reagit-a-la-video-polemique-de-keyliane-abdallah-et-lui-adresse-un-message-fort-550584.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9ae432bef9e491b",
-    "published": "2026-12-31T13:17:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20260918093600-2745.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20260918093600-2745.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "12227f6022ebfd15",
-    "title": "Mercato : Arsenal sécurise son joyau",
-    "summary": "Le club londonien a annoncé al signature du premier contrat professionnel d jeune Max Dowman, crack de l'académie lancé en professionnel par Arteta.",
-    "summary_short": "Le club londonien a annoncé al signature du premier contrat professionnel d jeune Max Dowman, crack de l'académie lancé en professionnel par Arteta.",
-    "content": "Le club londonien a annoncé al signature du premier contrat professionnel d jeune Max Dowman, crack de l'académie lancé en professionnel par Arteta.",
-    "paragraphs": [
-      "Le club londonien a annoncé al signature du premier contrat professionnel d jeune Max Dowman, crack de l'académie lancé en professionnel par Arteta."
-    ],
-    "key_points": [
-      "Le club londonien a annoncé al signature du premier contrat professionnel d jeune Max Dowman, crack de l'académie lancé en professionnel par Arteta."
-    ],
-    "telegram_summary": "Le club londonien a annoncé al signature du premier contrat professionnel d jeune Max Dowman, crack de l'académie lancé en professionnel par Arteta.",
-    "link": "https://www.onzemondial.com/premier-league/mercato-arsenal-securise-son-joyau-1018276",
-    "source_url": "https://www.onzemondial.com/premier-league/mercato-arsenal-securise-son-joyau-1018276",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12227f6022ebfd15",
-    "published": "2026-12-31T13:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018276/413348/1200-L-mercato-arsenal-scurise-son-joyau.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018276/413348/1200-L-mercato-arsenal-scurise-son-joyau.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
