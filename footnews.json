@@ -1,5 +1,65 @@
 [
   {
+    "slug": "b57d791b192e7c94",
+    "title": "Real Madrid : blessé au pied, Endrick va être absent 5 mois !",
+    "summary": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied.",
+    "summary_short": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied.",
+    "content": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. Énorme (…)",
+    "paragraphs": [
+      "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied. Énorme (…)"
+    ],
+    "key_points": [
+      "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied."
+    ],
+    "telegram_summary": "Alors qu’un prêt à l’AC Milan était évoqué pour lui permettre de retrouver du temps de jeu, Endrick va finalement devoir poursuivre son aventure au Real Madrid après une grave blessure au pied.",
+    "link": "https://www.footmercato.net/a2867442760129375902-real-madrid-blesse-au-pied-endrick-va-etre-absent-5-mois",
+    "source_url": "https://www.footmercato.net/a2867442760129375902-real-madrid-blesse-au-pied-endrick-va-etre-absent-5-mois",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b57d791b192e7c94",
+    "published": "2026-12-31T17:47:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50852684",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "published": "2026-12-22T00:18:19Z",
+      "score": 0.273,
+      "matched_terms": [
+        "endrick",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish Copa del Rey",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "9a0fae1b939ea8cd",
     "title": "Le Real Madrid annonce l’arrivée de la pépite JJ Gabriel",
     "summary": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
@@ -56,7 +116,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -121,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -420,7 +480,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -484,7 +544,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -856,7 +916,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1055,7 +1115,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1387,7 +1447,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1622,7 +1682,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1681,7 +1741,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1777,7 +1837,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1905,48 +1965,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "4a7596ae879436e6",
-    "title": "Leandro Paredes sacré meilleur joueur d’Amérique du Sud devant Lionel Messi",
-    "summary": "Le retour de Leandro Paredes à Boca Juniors est une franche réussite. Pour sa première saison complète depuis son retour au sein de son club formateur, l’ancien milieu de terrain du PSG a remporté (…)",
-    "summary_short": "Le retour de Leandro Paredes à Boca Juniors est une franche réussite. Pour sa première saison complète depuis son retour au sein de son club formateur, l’ancien milieu de terrain du PSG a remporté (…)",
-    "content": "Le retour de Leandro Paredes à Boca Juniors est une franche réussite. Pour sa première saison complète depuis son retour au sein de son club formateur, l’ancien milieu de terrain du PSG a remporté (…)",
-    "paragraphs": [
-      "Le retour de Leandro Paredes à Boca Juniors est une franche réussite. Pour sa première saison complète depuis son retour au sein de son club formateur, l’ancien milieu de terrain du PSG a remporté (…)"
-    ],
-    "key_points": [
-      "Le retour de Leandro Paredes à Boca Juniors est une franche réussite.",
-      "Pour sa première saison complète depuis son retour au sein de son club formateur, l’ancien milieu de terrain du PSG a remporté (…)"
-    ],
-    "telegram_summary": "Le retour de Leandro Paredes à Boca Juniors est une franche réussite. Pour sa première saison complète depuis son retour au sein de son club formateur, l’ancien milieu de terrain du PSG a remporté (…)",
-    "link": "https://www.footmercato.net/a6873655708661353220-leandro-paredes-sacre-meilleur-joueur-damerique-du-sud-devant-lionel-messi",
-    "source_url": "https://www.footmercato.net/a6873655708661353220-leandro-paredes-sacre-meilleur-joueur-damerique-du-sud-devant-lionel-messi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a7596ae879436e6",
-    "published": "2026-12-31T13:51:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leandro-paredes-26-4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leandro-paredes-26-4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "215fa7e7f0e925b6",
@@ -2309,7 +2334,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2370,7 +2395,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+      "checked_at": "2026-12-31T17:50:46.406825+00:00"
     },
     "quality_sources": [
       "BBC Sport",
