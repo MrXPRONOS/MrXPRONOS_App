@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-4c9c02fa0b9e69e2:UNDER_35",
+    "recorded_at_utc": "2026-12-31T18:56:33+00:00",
+    "kickoff_utc": "2027-01-02T13:00:00+00:00",
+    "fixture": {
+      "home_team": "Olympique Béja",
+      "away_team": "Club Africain",
+      "league": "Tunisian Professional League 1"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "c89edebaedb9779dd6e3664f828fc93bd6569409d051115f935dc7db903db6ca"
+}

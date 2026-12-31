@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-f7563255ac111f94:1X",
+    "recorded_at_utc": "2026-12-31T18:56:33+00:00",
+    "kickoff_utc": "2027-01-02T16:30:00+00:00",
+    "fixture": {
+      "home_team": "SS Monopoli 1966",
+      "away_team": "Altamura S.S.",
+      "league": "Italian Serie C"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "b24fa53d17e46760794134903b5fffb02f01506e03717f74e95e1fcbe75b0434"
+}
