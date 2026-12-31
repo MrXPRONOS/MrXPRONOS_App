@@ -157,7 +157,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -682,6 +682,232 @@
     "quality_score": 90
   },
   {
+    "slug": "4965eba6882a5fa4",
+    "title": "Le RB Leipzig fixe ses exigences pour Antonio Nusa",
+    "summary": "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa. Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)",
+    "summary_short": "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa. Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)",
+    "content": "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa. Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)",
+    "paragraphs": [
+      "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa. Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)"
+    ],
+    "key_points": [
+      "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa.",
+      "Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)"
+    ],
+    "telegram_summary": "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa. Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)",
+    "link": "https://www.footmercato.net/a2118001372891065959-le-rb-leipzig-fixe-ses-exigences-pour-antonio-nusa",
+    "source_url": "https://www.footmercato.net/a2118001372891065959-le-rb-leipzig-fixe-ses-exigences-pour-antonio-nusa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4965eba6882a5fa4",
+    "published": "2026-12-31T08:36:44+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50740699",
+      "url": "https://www.espn.com/soccer/story/_/id/50740699/antonio-nusa-rb-leipzig-arsenal",
+      "published": "2026-12-10T15:01:33Z",
+      "score": 0.25,
+      "matched_terms": [
+        "antonio",
+        "leipzig",
+        "nusa"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "RB Leipzig"
+      ],
+      "athletes": [
+        "Antonio Nusa"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "02d04bf2260b4d31",
+    "title": "PSG : Les confidences de Fabian Ruiz sur ses débuts difficiles au PSG",
+    "summary": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
+    "summary_short": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
+    "content": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
+    "paragraphs": [
+      "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca."
+    ],
+    "key_points": [
+      "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca."
+    ],
+    "telegram_summary": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-confidences-de-fabian-ruiz-sur-ses-debuts-difficiles-au-psg-550557.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-confidences-de-fabian-ruiz-sur-ses-debuts-difficiles-au-psg-550557.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02d04bf2260b4d31",
+    "published": "2026-12-31T08:33:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020225651-1909.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020225651-1909.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5696f7b1a796d73c",
+    "title": "PSG : Fabian Ruiz dévoile la grande différence entre Luis Enrique et Luis de la Fuente",
+    "summary": "Déterminant dans les dispositifs de son entraîneur et son sélectionneur, Fabian Ruiz a fait le point sur la différence entre les deux hommes.",
+    "summary_short": "Déterminant dans les dispositifs de son entraîneur et son sélectionneur, Fabian Ruiz a fait le point sur la différence entre les deux hommes.",
+    "content": "Déterminant dans les dispositifs de son entraîneur et son sélectionneur, Fabian Ruiz a fait le point sur la différence entre les deux hommes.",
+    "paragraphs": [
+      "Déterminant dans les dispositifs de son entraîneur et son sélectionneur, Fabian Ruiz a fait le point sur la différence entre les deux hommes."
+    ],
+    "key_points": [
+      "Déterminant dans les dispositifs de son entraîneur et son sélectionneur, Fabian Ruiz a fait le point sur la différence entre les deux hommes."
+    ],
+    "telegram_summary": "Déterminant dans les dispositifs de son entraîneur et son sélectionneur, Fabian Ruiz a fait le point sur la différence entre les deux hommes.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-fabian-ruiz-devoile-la-grande-difference-entre-luis-enrique-et-luis-de-la-fuenta-1018201",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-fabian-ruiz-devoile-la-grande-difference-entre-luis-enrique-et-luis-de-la-fuenta-1018201",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5696f7b1a796d73c",
+    "published": "2026-12-31T08:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018201/413329/1200-L-psg-fabian-ruiz-dvoile-la-grande-diffrence-entre-luis-enrique-et-luis-de-la-fuente.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018201/413329/1200-L-psg-fabian-ruiz-dvoile-la-grande-diffrence-entre-luis-enrique-et-luis-de-la-fuente.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "a54fbcbaf3cb05fa",
+    "title": "Real Madrid : Vinicius Jr a pris une décision pour son avenir",
+    "summary": "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive. Mais le Brésilien se prépare également à un éventuel (…)",
+    "summary_short": "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive. Mais le Brésilien se prépare également à un éventuel (…)",
+    "content": "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive. Mais le Brésilien se prépare également à un éventuel (…)",
+    "paragraphs": [
+      "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive. Mais le Brésilien se prépare également à un éventuel (…)"
+    ],
+    "key_points": [
+      "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive.",
+      "Mais le Brésilien se prépare également à un éventuel (…)"
+    ],
+    "telegram_summary": "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive. Mais le Brésilien se prépare également à un éventuel (…)",
+    "link": "https://www.footmercato.net/a3867331690433288451-real-madrid-vinicius-jr-a-pris-une-decision-pour-son-avenir",
+    "source_url": "https://www.footmercato.net/a3867331690433288451-real-madrid-vinicius-jr-a-pris-une-decision-pour-son-avenir",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a54fbcbaf3cb05fa",
+    "published": "2026-12-31T08:13:19+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-2-y.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-2-y.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773957",
+      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
+      "published": "2026-12-13T22:36:32Z",
+      "score": 0.333,
+      "matched_terms": [
+        "madrid",
+        "real",
+        "vinicius"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "54aa321558762abc",
+    "title": "OM : la mise en garde de Lorenzi pour le mercato",
+    "summary": "Avant l'ouverture du mercato d'hiver, le directeur sportif de l'Olympique de Marseille Grégory Lorenzi a fait un point sur les poss...",
+    "summary_short": "Avant l'ouverture du mercato d'hiver, le directeur sportif de l'Olympique de Marseille Grégory Lorenzi a fait un point sur les poss...",
+    "content": "Avant l'ouverture du mercato d'hiver, le directeur sportif de l'Olympique de Marseille Grégory Lorenzi a fait un point sur les poss...",
+    "paragraphs": [
+      "Avant l'ouverture du mercato d'hiver, le directeur sportif de l'Olympique de Marseille Grégory Lorenzi a fait un point sur les poss..."
+    ],
+    "key_points": [
+      "Avant l'ouverture du mercato d'hiver, le directeur sportif de l'Olympique de Marseille Grégory Lorenzi a fait un point sur les poss..."
+    ],
+    "telegram_summary": "Avant l'ouverture du mercato d'hiver, le directeur sportif de l'Olympique de Marseille Grégory Lorenzi a fait un point sur les poss...",
+    "link": "https://m.maxifoot.fr/football/article-67019.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67019.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54aa321558762abc",
+    "published": "2026-12-31T08:10:53+00:00",
+    "image": "https://photo.maxifoot.fr/lorenzi-21.jpg",
+    "source_image": "https://photo.maxifoot.fr/lorenzi-21.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "37147593405db520",
     "title": "Transfer sagas and wonder kids - young players to watch in 2027",
     "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
@@ -772,7 +998,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -871,7 +1097,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1040,7 +1266,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1173,7 +1399,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1405,7 +1631,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1563,7 +1789,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1660,7 +1886,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1791,7 +2017,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1957,7 +2183,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2156,7 +2382,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
+      "checked_at": "2026-12-31T08:40:50.529237+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2265,261 +2491,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "28b2b15e1f431ca1",
-    "title": "Premier League : Arsenal termine l'année en beauté, Manchester United poursuit son redressement... Le récap des matchs de 20h30",
-    "summary": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
-    "summary_short": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
-    "content": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
-    "paragraphs": [
-      "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45."
-    ],
-    "key_points": [
-      "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45."
-    ],
-    "telegram_summary": "Le récapitulatif des matchs de Premier League disputés ce mercredi 30 décembre à 20h45.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-arsenal-termine-l-annee-en-beaute-manchester-united-poursuit-son-redressement-le-recap-des-matchs-de-20h30-550547.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-arsenal-termine-l-annee-en-beaute-manchester-united-poursuit-son-redressement-le-recap-des-matchs-de-20h30-550547.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28b2b15e1f431ca1",
-    "published": "2026-12-30T21:53:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261230225328-9515.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261230225328-9515.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50902353",
-      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-      "published": "2026-12-30T22:28:29Z",
-      "score": 0.235,
-      "matched_terms": [
-        "league",
-        "premier",
-        "recap",
-        "united"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Liverpool",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "656618f08104dc55",
-    "title": "Premier League : Arsenal prend le large, Manchester United enchaîne enfin, Crystal Palace perd encore",
-    "summary": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
-    "summary_short": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
-    "content": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
-    "paragraphs": [
-      "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)"
-    ],
-    "key_points": [
-      "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0)."
-    ],
-    "telegram_summary": "Après avoir vécu Noël à la dernière place du championnat, Manchester United a retrouvé des couleurs en enchaînant une deuxième victoire consécutive face à Sunderland (2-0). De son côté, Arsenal a (…)",
-    "link": "https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore",
-    "source_url": "https://www.footmercato.net/a7750250942898610559-premier-league-arsenal-prend-le-large-manchester-united-enchaine-enfin-crystal-palace-perd-encore",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=656618f08104dc55",
-    "published": "2026-12-30T21:33:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844645-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour844645-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.235,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "e01e25a8ee24589d",
-    "title": "Angers : chahuté par Raymond-Kopa, Sbaï envoie un message aux supporters",
-    "summary": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
-    "summary_short": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
-    "content": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
-    "paragraphs": [
-      "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message."
-    ],
-    "key_points": [
-      "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui.",
-      "Ce qui peut par moment en exaspérer certains et notamment les supporters.",
-      "Il a tenu à leur envoyer un message."
-    ],
-    "telegram_summary": "Amine Sbaï ne s'en cache pas, il a un côté nonchalant en lui. Ce qui peut par moment en exaspérer certains et notamment les supporters. Il a tenu à leur envoyer un message.",
-    "link": "https://www.onzemondial.com/ligue-1/angers-chahute-par-raymond-kopa-sbai-envoie-un-message-aux-supporters-1018129",
-    "source_url": "https://www.onzemondial.com/ligue-1/angers-chahute-par-raymond-kopa-sbai-envoie-un-message-aux-supporters-1018129",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e01e25a8ee24589d",
-    "published": "2026-12-30T21:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018129/413311/1200-L-angers-chahut-par-raymond-kopa-sba-envoie-un-message-aux-supporters.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018129/413311/1200-L-angers-chahut-par-raymond-kopa-sba-envoie-un-message-aux-supporters.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "9f7ba78ade08abd4",
-    "title": "Mercato OM : Grégory Lorenzi annonce la couleur et dévoile la stratégie du club pour cet hiver",
-    "summary": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
-    "summary_short": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
-    "content": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
-    "paragraphs": [
-      "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM."
-    ],
-    "key_points": [
-      "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM."
-    ],
-    "telegram_summary": "Grégory Lorenzi a annoncé la couleur concernant le mercato hivernal de l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gregory-lorenzi-annonce-la-couleur-et-devoile-la-strategie-du-club-pour-cet-hiver-550546.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-gregory-lorenzi-annonce-la-couleur-et-devoile-la-strategie-du-club-pour-cet-hiver-550546.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f7ba78ade08abd4",
-    "published": "2026-12-30T21:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d77ea0142dabc36b",
-    "title": "Premier League : Arsenal creuse l'écart en tête, Manchester United sort de la zone rouge !",
-    "summary": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
-    "summary_short": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
-    "content": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
-    "paragraphs": [
-      "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United."
-    ],
-    "key_points": [
-      "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United."
-    ],
-    "telegram_summary": "Le multiplex de la 18e journée de Premier League nous a offert un grand spectacle avec les succès capitaux d'Arsenal et Manchester United.",
-    "link": "https://www.onzemondial.com/premier-league/premier-league-arsenal-creuse-lecart-en-tete-manchester-united-sort-de-la-zone-rouge-1018181",
-    "source_url": "https://www.onzemondial.com/premier-league/premier-league-arsenal-creuse-lecart-en-tete-manchester-united-sort-de-la-zone-rouge-1018181",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d77ea0142dabc36b",
-    "published": "2026-12-30T21:23:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018181/413324/1200-L-premier-league-arsenal-creuse-l-cart-en-tte-manchester-united-sort-de-la-zone-rouge.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018181/413324/1200-L-premier-league-arsenal-creuse-l-cart-en-tte-manchester-united-sort-de-la-zone-rouge.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.267,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T08:10:30.741790+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
