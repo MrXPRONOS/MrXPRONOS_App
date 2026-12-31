@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -150,7 +150,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -214,7 +214,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -279,7 +279,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -344,7 +344,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -735,6 +735,41 @@
     "quality_score": 90
   },
   {
+    "slug": "173f87a0eedbe359",
+    "title": "Cette légende du football néerlandais aurait donné le Ballon d'Or à Mbappé !",
+    "summary": "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026. Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut.",
+    "summary_short": "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026. Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut.",
+    "content": "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026. Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut.",
+    "paragraphs": [
+      "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026. Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut."
+    ],
+    "key_points": [
+      "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026.",
+      "Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut."
+    ],
+    "telegram_summary": "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026. Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut.",
+    "link": "https://www.onzemondial.com/liga/cette-legende-du-football-neerlandais-aurait-donne-le-ballon-dor-a-mbappe-1018325",
+    "source_url": "https://www.onzemondial.com/liga/cette-legende-du-football-neerlandais-aurait-donne-le-ballon-dor-a-mbappe-1018325",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=173f87a0eedbe359",
+    "published": "2026-12-31T22:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018325/413362/1200-L-cette-lgende-du-football-nerlandais-aurait-donn-le-ballon-d-or-mbapp.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018325/413362/1200-L-cette-lgende-du-football-nerlandais-aurait-donn-le-ballon-d-or-mbapp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "f779e6a560b511fe",
     "title": "Équipe de France : le verdict médical est tombé pour Barcola",
     "summary": "Sorti sur blessure lors du match face à Aston Villa, l'ancien lyonnais s'est fait plus peur que mal et ne souffrirait d'aucune lésion.",
@@ -891,7 +926,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1052,7 +1087,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1116,7 +1151,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1175,7 +1210,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1308,7 +1343,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1406,7 +1441,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1465,7 +1500,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1661,7 +1696,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1722,7 +1757,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1853,7 +1888,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2185,7 +2220,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2386,7 +2421,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2445,7 +2480,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:10:40.117314+00:00"
+      "checked_at": "2026-12-31T22:40:18.460665+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2521,39 +2556,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "aaf6e122fb8c2f2e",
-    "title": "OL : un duel avec Toulouse pour une piste sud-coréenne ?",
-    "summary": "L'OL veut renforcer un secteur offensif marqué par de trop nombreuses absences et pourrait réactiver une piste déjà tentée cet été.",
-    "summary_short": "L'OL veut renforcer un secteur offensif marqué par de trop nombreuses absences et pourrait réactiver une piste déjà tentée cet été.",
-    "content": "L'OL veut renforcer un secteur offensif marqué par de trop nombreuses absences et pourrait réactiver une piste déjà tentée cet été.",
-    "paragraphs": [
-      "L'OL veut renforcer un secteur offensif marqué par de trop nombreuses absences et pourrait réactiver une piste déjà tentée cet été."
-    ],
-    "key_points": [
-      "L'OL veut renforcer un secteur offensif marqué par de trop nombreuses absences et pourrait réactiver une piste déjà tentée cet été."
-    ],
-    "telegram_summary": "L'OL veut renforcer un secteur offensif marqué par de trop nombreuses absences et pourrait réactiver une piste déjà tentée cet été.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-un-duel-avec-toulouse-pour-une-piste-sud-coreenne-1018240",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-un-duel-avec-toulouse-pour-une-piste-sud-coreenne-1018240",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aaf6e122fb8c2f2e",
-    "published": "2026-12-31T14:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018240/413339/1200-L-ol-un-duel-avec-toulouse-pour-une-piste-sud-corenne.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018240/413339/1200-L-ol-un-duel-avec-toulouse-pour-une-piste-sud-corenne.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
