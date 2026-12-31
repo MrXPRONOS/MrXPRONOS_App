@@ -86,7 +86,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -150,7 +150,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -215,7 +215,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -280,7 +280,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -705,6 +705,40 @@
     "quality_score": 90
   },
   {
+    "slug": "b52ffc63dc0d0c8b",
+    "title": "Ligue 1 : Les joueurs les plus décisifs de l'année 2026 en L1",
+    "summary": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
+    "summary_short": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
+    "content": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
+    "paragraphs": [
+      "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026."
+    ],
+    "key_points": [
+      "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026."
+    ],
+    "telegram_summary": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-joueurs-les-plus-decisifs-de-l-annee-2026-en-l1-550588.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-joueurs-les-plus-decisifs-de-l-annee-2026-en-l1-550588.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b52ffc63dc0d0c8b",
+    "published": "2026-12-31T19:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "f71746d7535ed075",
     "title": "Ex-PSG : relégué sur le banc contre Everton, Donnarumma prêt à quitter Manchester City pour l'Italie ?",
     "summary": "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?",
@@ -761,7 +795,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -859,7 +893,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -918,7 +952,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1114,7 +1148,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1279,7 +1313,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1611,7 +1645,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1846,7 +1880,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1905,7 +1939,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2068,7 +2102,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
+      "checked_at": "2026-12-31T19:10:48.056443+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2383,66 +2417,5 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "368d3a0778a547ec",
-    "title": "Arsenal's Dowman signs first professional contract",
-    "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-    "summary_short": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-    "content": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-    "paragraphs": [
-      "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
-    ],
-    "key_points": [
-      "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
-    ],
-    "telegram_summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=368d3a0778a547ec",
-    "published": "2026-12-31T12:01:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50928361",
-      "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
-      "published": "2026-12-31T12:02:59Z",
-      "score": 0.3,
-      "matched_terms": [
-        "arsenal",
-        "dowman",
-        "first"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal"
-      ],
-      "athletes": [
-        "Max Dowman"
-      ],
-      "leagues": [
-        "English Premier League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T18:40:48.529828+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
