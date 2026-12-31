@@ -500,7 +500,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -596,7 +596,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -658,7 +658,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -754,7 +754,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -987,7 +987,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1153,7 +1153,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1352,7 +1352,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1516,7 +1516,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1578,7 +1578,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1710,77 +1710,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d01d8201d690b8a2",
-    "title": "Premier League : Arsenal s’en sort à Fulham et accroît son avance",
-    "summary": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "summary_short": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "content": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "paragraphs": [
-      "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners."
-    ],
-    "key_points": [
-      "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners."
-    ],
-    "telegram_summary": "Première victoire à l'extérieur depuis le 1er novembre pour les Gunners.",
-    "link": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance",
-    "source_url": "https://www.sofoot.com/breves/premier-league-arsenal-sen-sort-a-fulham-et-accroit-son-avance",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d01d8201d690b8a2",
-    "published": "2026-12-30T21:22:52+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30215409/15679324.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50922932",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "published": "2026-12-30T22:50:43Z",
-      "score": 0.286,
-      "matched_terms": [
-        "arsenal",
-        "fulham",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "athletes": [
-        "David Raya"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   },
   {
     "slug": "d975e58b61b66d6b",
@@ -2148,7 +2084,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2352,7 +2288,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T01:40:49.671968+00:00"
+      "checked_at": "2026-12-31T02:10:53.107682+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2461,5 +2397,39 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "23a81e63513636a1",
+    "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+    "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "summary_short": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "content": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "paragraphs": [
+      "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool."
+    ],
+    "key_points": [
+      "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool."
+    ],
+    "telegram_summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=23a81e63513636a1",
+    "published": "2026-12-30T19:11:08+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b5/live/363de060-047b-11f2-83aa-1be806eb3ef7.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b5/live/363de060-047b-11f2-83aa-1be806eb3ef7.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   }
 ]
