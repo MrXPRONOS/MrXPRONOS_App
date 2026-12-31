@@ -1,5 +1,69 @@
 [
   {
+    "slug": "d51419c8d69a510a",
+    "title": "Mercato Manchester United : Mauricio Pochettino ferme la porte à un départ de Marcus Rashford cet hiver",
+    "summary": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
+    "summary_short": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
+    "content": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
+    "paragraphs": [
+      "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club."
+    ],
+    "key_points": [
+      "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club."
+    ],
+    "telegram_summary": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-mauricio-pochettino-ferme-la-porte-a-un-depart-de-marcus-rashford-cet-hiver-550585.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-mauricio-pochettino-ferme-la-porte-a-un-depart-de-marcus-rashford-cet-hiver-550585.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d51419c8d69a510a",
+    "published": "2026-12-31T21:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/iGET-1hDbPBKNUOor/x1080",
+    "source_image": "https://s1.dmcdn.net/v/iGET-1hDbPBKNUOor/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50890201",
+      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+      "published": "2026-12-27T15:56:01Z",
+      "score": 0.2,
+      "matched_terms": [
+        "marcus",
+        "rashford",
+        "united"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Marcus Rashford"
+      ],
+      "leagues": [
+        "English Premier League",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "092018c58b260ebf",
     "title": "FC Nantes : le surprenant revirement de situation qui bloque le départ d’Ignatius Ganago",
     "summary": "Selon nos informations, Ignatius Ganago ne devrait pas poursuivre l’aventure au FC Nantes au-delà de son contrat, qui expire en juin prochain. L’attaquant de 27 ans n’a reçu aucune proposition de (…)",
@@ -86,7 +150,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -150,7 +214,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -215,7 +279,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -280,7 +344,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -827,7 +891,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -988,7 +1052,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1052,7 +1116,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1111,7 +1175,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1244,7 +1308,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1342,7 +1406,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1401,7 +1465,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1597,7 +1661,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1762,7 +1826,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2094,7 +2158,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2295,7 +2359,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2354,7 +2418,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
+      "checked_at": "2026-12-31T21:40:27.231336+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2464,65 +2528,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "345b6c15cd2d2fc1",
-    "title": "Farke signs new Leeds deal until 2029",
-    "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-    "summary_short": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-    "content": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-    "paragraphs": [
-      "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029."
-    ],
-    "key_points": [
-      "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029."
-    ],
-    "telegram_summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=345b6c15cd2d2fc1",
-    "published": "2026-12-31T13:59:50+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50929049",
-      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
-      "published": "2026-12-31T14:11:10Z",
-      "score": 0.3,
-      "matched_terms": [
-        "farke",
-        "leeds",
-        "signs"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Leeds United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T21:10:49.503824+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
