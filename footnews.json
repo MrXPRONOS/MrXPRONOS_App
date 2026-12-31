@@ -500,13 +500,81 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
+  },
+  {
+    "slug": "28c3a3741ff80814",
+    "title": "Mbappé, France, Cherki… Tu sais que tu as aimé le foot français en 2026 quand…",
+    "summary": "... quand t'as pleuré le 14 juillet.",
+    "summary_short": "... quand t'as pleuré le 14 juillet.",
+    "content": "... quand t'as pleuré le 14 juillet.",
+    "paragraphs": [
+      "... quand t'as pleuré le 14 juillet."
+    ],
+    "key_points": [
+      "... quand t'as pleuré le 14 juillet."
+    ],
+    "telegram_summary": "... quand t'as pleuré le 14 juillet.",
+    "link": "https://www.sofoot.com/articles/mbappe-france-cherki-tu-sais-que-tu-as-aime-le-foot-francais-en-2026-quand",
+    "source_url": "https://www.sofoot.com/articles/mbappe-france-cherki-tu-sais-que-tu-as-aime-le-foot-francais-en-2026-quand",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28c3a3741ff80814",
+    "published": "2026-12-31T05:00:34+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30190839/ICONSPORT_374250_0316-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30190839/ICONSPORT_374250_0316-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "5e481ddb47253b30",
+    "title": "Avec la reprise des compétitions dès le 2 janvier, comment les footballeurs vont passer le réveillon de la Saint-Sylvestre ?",
+    "summary": "L'important, c'est d'être remis pour Brest-Marseille.",
+    "summary_short": "L'important, c'est d'être remis pour Brest-Marseille.",
+    "content": "L'important, c'est d'être remis pour Brest-Marseille.",
+    "paragraphs": [
+      "L'important, c'est d'être remis pour Brest-Marseille."
+    ],
+    "key_points": [
+      "L'important, c'est d'être remis pour Brest-Marseille."
+    ],
+    "telegram_summary": "L'important, c'est d'être remis pour Brest-Marseille.",
+    "link": "https://www.sofoot.com/articles/avec-la-reprise-des-competitions-des-le-2-janvier-comment-les-footballeurs-vont-passer-le-reveillon-de-la-saint-sylvestre",
+    "source_url": "https://www.sofoot.com/articles/avec-la-reprise-des-competitions-des-le-2-janvier-comment-les-footballeurs-vont-passer-le-reveillon-de-la-saint-sylvestre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e481ddb47253b30",
+    "published": "2026-12-31T05:00:23+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30174625/ICONSPORT_367145_0038-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/30174625/ICONSPORT_367145_0038-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "6556777fa2c28118",
@@ -596,7 +664,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -658,7 +726,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -754,7 +822,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -987,7 +1055,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1153,7 +1221,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1352,7 +1420,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1516,7 +1584,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1578,7 +1646,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1710,7 +1778,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1774,7 +1842,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2148,7 +2216,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2352,7 +2420,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T04:40:49.096322+00:00"
+      "checked_at": "2026-12-31T05:10:32.745800+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2388,74 +2456,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2c7471e8eb3051e6",
-    "title": "Mercato : Tottenham prêt à miser gros sur un attaquant français ?",
-    "summary": "Désireux de renforcer son attaque cet hiver, Tottenham pourrait tenter sa chance pour Marcus Thuram. L'Inter Milan ne cèdera pas son...",
-    "summary_short": "Désireux de renforcer son attaque cet hiver, Tottenham pourrait tenter sa chance pour Marcus Thuram. L'Inter Milan ne cèdera pas son...",
-    "content": "Désireux de renforcer son attaque cet hiver, Tottenham pourrait tenter sa chance pour Marcus Thuram. L'Inter Milan ne cèdera pas son...",
-    "paragraphs": [
-      "Désireux de renforcer son attaque cet hiver, Tottenham pourrait tenter sa chance pour Marcus Thuram. L'Inter Milan ne cèdera pas son..."
-    ],
-    "key_points": [
-      "Désireux de renforcer son attaque cet hiver, Tottenham pourrait tenter sa chance pour Marcus Thuram."
-    ],
-    "telegram_summary": "Désireux de renforcer son attaque cet hiver, Tottenham pourrait tenter sa chance pour Marcus Thuram. L'Inter Milan ne cèdera pas son...",
-    "link": "https://m.maxifoot.fr/football/article-67017.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67017.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c7471e8eb3051e6",
-    "published": "2026-12-30T19:21:37+00:00",
-    "image": "https://photo.maxifoot.fr/tottenham-de-zerbi-21.jpg",
-    "source_image": "https://photo.maxifoot.fr/tottenham-de-zerbi-21.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "39f21ad7639d6c2b",
-    "title": "Mercato OM : La situation se complique concernant la prolongation de Jeffrey de Lange",
-    "summary": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
-    "summary_short": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
-    "content": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
-    "paragraphs": [
-      "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas."
-    ],
-    "key_points": [
-      "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas."
-    ],
-    "telegram_summary": "Selon les informations de Joost Blaauwhof, journaliste à Voetbal International, la prolongation de Jeffrey de Lange n'avance pas.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-la-situation-se-complique-concernant-la-prolongation-de-jeffrey-de-lange-550538.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-la-situation-se-complique-concernant-la-prolongation-de-jeffrey-de-lange-550538.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39f21ad7639d6c2b",
-    "published": "2026-12-30T19:18:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260819145621-7274.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260819145621-7274.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
