@@ -1,21 +1,21 @@
 {
-  "time_utc": "2026-12-30T00:13:51.766682+00:00",
-  "run_id": "52642448268",
+  "time_utc": "2026-12-31T00:08:50.634112+00:00",
+  "run_id": "52867342791",
   "attempt": "1",
-  "trigger_sha": "924478af76b397835c00e776e1ab9f12983ddc7b",
+  "trigger_sha": "22c5fd6a516c20ab4b46e4d6d85255dc4ec7eb45",
   "steps": {
     "compile": "success",
     "regression": "success",
     "javascript": "success",
     "category": "success",
     "restore": "success",
-    "build": "success",
-    "multisource": "success",
-    "quality": "success",
-    "publish": "success",
-    "artifacts": "success",
-    "browser": "success",
-    "cleanup": "success",
-    "deploy": "failure"
+    "build": "failure",
+    "multisource": "skipped",
+    "quality": "skipped",
+    "publish": "skipped",
+    "artifacts": "skipped",
+    "browser": "skipped",
+    "cleanup": "skipped",
+    "deploy": "skipped"
   }
 }
