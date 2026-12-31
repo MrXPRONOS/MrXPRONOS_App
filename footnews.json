@@ -500,13 +500,171 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
+  },
+  {
+    "slug": "b7ebad51ea9cdf7b",
+    "title": "Who has made Troy's Premier League team of the week?",
+    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "summary_short": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "content": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "paragraphs": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
+    ],
+    "key_points": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week."
+    ],
+    "telegram_summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b7ebad51ea9cdf7b",
+    "published": "2026-12-31T00:09:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50919438",
+      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "published": "2026-12-30T17:25:31Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Chelsea"
+      ],
+      "athletes": [
+        "João Pedro",
+        "Morgan Rogers"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "02c4ed02925b974f",
+    "title": "Why Man Utd's January agenda hangs on Rashford's future",
+    "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+    "summary_short": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+    "content": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+    "paragraphs": [
+      "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
+    ],
+    "key_points": [
+      "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
+    ],
+    "telegram_summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02c4ed02925b974f",
+    "published": "2026-12-31T00:08:49+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50904294",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "published": "2026-12-28T23:08:12Z",
+      "score": 0.222,
+      "matched_terms": [
+        "january",
+        "rashford"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "England",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Marcus Rashford"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "88850ee8ba9abdbe",
+    "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+    "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+    "summary_short": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+    "content": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+    "paragraphs": [
+      "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?"
+    ],
+    "key_points": [
+      "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?"
+    ],
+    "telegram_summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88850ee8ba9abdbe",
+    "published": "2026-12-31T00:06:24+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "23844f668460fa89",
@@ -541,7 +699,7 @@
       "source": "ESPN News API",
       "article_id": "50924166",
       "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "published": "2026-12-31T00:07:56Z",
+      "published": "2026-12-31T00:40:26Z",
       "score": 0.273,
       "matched_terms": [
         "comeback",
@@ -562,7 +720,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -605,40 +763,6 @@
     "quality_score": 85
   },
   {
-    "slug": "9998b1b268310328",
-    "title": "Man Utd starting to play like a Pochettino team - Hart",
-    "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
-    "summary_short": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
-    "content": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
-    "paragraphs": [
-      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League."
-    ],
-    "key_points": [
-      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League."
-    ],
-    "telegram_summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9998b1b268310328",
-    "published": "2026-12-30T23:56:18+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "a55244cd3fe39d03",
     "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
     "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
@@ -673,6 +797,40 @@
     "quality_score": 85
   },
   {
+    "slug": "3565beeb1467c570",
+    "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+    "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+    "summary_short": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+    "content": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+    "paragraphs": [
+      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?"
+    ],
+    "key_points": [
+      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?"
+    ],
+    "telegram_summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3565beeb1467c570",
+    "published": "2026-12-30T23:21:24+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "ac670a85578d4dc8",
     "title": "Liverpool score five as they fight back to beat 10-man Villa",
     "summary": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
@@ -700,40 +858,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "c6dfdec2b1214cd1",
-    "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-    "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
-    "summary_short": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
-    "content": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
-    "paragraphs": [
-      "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League."
-    ],
-    "key_points": [
-      "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League."
-    ],
-    "telegram_summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6dfdec2b1214cd1",
-    "published": "2026-12-30T23:08:07+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -829,7 +953,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -995,7 +1119,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1194,7 +1318,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1358,7 +1482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1420,7 +1544,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1552,7 +1676,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1616,7 +1740,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1990,7 +2114,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2194,7 +2318,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T00:10:34.953038+00:00"
+      "checked_at": "2026-12-31T00:42:09.661409+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2305,40 +2429,6 @@
     "quality_score": 88
   },
   {
-    "slug": "23a81e63513636a1",
-    "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
-    "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
-    "summary_short": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
-    "content": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
-    "paragraphs": [
-      "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool."
-    ],
-    "key_points": [
-      "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool."
-    ],
-    "telegram_summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=23a81e63513636a1",
-    "published": "2026-12-30T19:11:08+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b5/live/363de060-047b-11f2-83aa-1be806eb3ef7.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b5/live/363de060-047b-11f2-83aa-1be806eb3ef7.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "f1fc8be516ff353e",
     "title": "Argentine : un hooligan condamné à dix ans de prison pour des menaces envers la famille de Di Maria",
     "summary": "La justice argentine a rendu son verdict dans une affaire concernant la famille d’Angel Di Maria. Ce lundi 28 décembre, Alejandro Ficcadenti, l’un des meneurs du groupe de supporters ultras des (…)",
@@ -2372,39 +2462,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "9716d4d4e8daf92c",
-    "title": "PSG : la belle annonce de Kvaratskhelia pour son retour sur les pelouses !",
-    "summary": "Absent des terrains puis déjà plusieurs semaines à cause d'une rupture du ligament croisé, Khvicha Kvaratskhelia a donné de ses nouvelles !",
-    "summary_short": "Absent des terrains puis déjà plusieurs semaines à cause d'une rupture du ligament croisé, Khvicha Kvaratskhelia a donné de ses nouvelles !",
-    "content": "Absent des terrains puis déjà plusieurs semaines à cause d'une rupture du ligament croisé, Khvicha Kvaratskhelia a donné de ses nouvelles !",
-    "paragraphs": [
-      "Absent des terrains puis déjà plusieurs semaines à cause d'une rupture du ligament croisé, Khvicha Kvaratskhelia a donné de ses nouvelles !"
-    ],
-    "key_points": [
-      "Absent des terrains puis déjà plusieurs semaines à cause d'une rupture du ligament croisé, Khvicha Kvaratskhelia a donné de ses nouvelles !"
-    ],
-    "telegram_summary": "Absent des terrains puis déjà plusieurs semaines à cause d'une rupture du ligament croisé, Khvicha Kvaratskhelia a donné de ses nouvelles !",
-    "link": "https://www.onzemondial.com/ligue-1/psg-la-belle-annonce-de-kvaratskhelia-pour-son-retour-sur-les-pelouses-1018142",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-belle-annonce-de-kvaratskhelia-pour-son-retour-sur-les-pelouses-1018142",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9716d4d4e8daf92c",
-    "published": "2026-12-30T19:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018142/413314/1200-L-psg-la-belle-annonce-de-kvaratskhelia-pour-son-retour-sur-les-pelouses.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018142/413314/1200-L-psg-la-belle-annonce-de-kvaratskhelia-pour-son-retour-sur-les-pelouses.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
