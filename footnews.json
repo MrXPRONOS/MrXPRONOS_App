@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -150,7 +150,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -214,7 +214,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -279,7 +279,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -344,7 +344,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -735,6 +735,40 @@
     "quality_score": 90
   },
   {
+    "slug": "3e0cd7bab35beaab",
+    "title": "Mercato : direction l'Espagne pour Lukaku !",
+    "summary": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "summary_short": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "content": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "paragraphs": [
+      "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison."
+    ],
+    "key_points": [
+      "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison."
+    ],
+    "telegram_summary": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "link": "https://www.onzemondial.com/liga/mercato-direction-lespagne-pour-lukaku-1018330",
+    "source_url": "https://www.onzemondial.com/liga/mercato-direction-lespagne-pour-lukaku-1018330",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e0cd7bab35beaab",
+    "published": "2026-12-31T22:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018330/413363/1200-L-mercato-direction-l-espagne-pour-lukaku.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018330/413363/1200-L-mercato-direction-l-espagne-pour-lukaku.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "173f87a0eedbe359",
     "title": "Cette légende du football néerlandais aurait donné le Ballon d'Or à Mbappé !",
     "summary": "L'attaquant de l'Équipe de France Kylian Mbappé a terminé deuxième au classement du Ballon d'Or 2026. Une anomalie pour Wesley Sneijder qui l'aurait placé plus haut.",
@@ -926,7 +960,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1087,7 +1121,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1151,7 +1185,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1210,7 +1244,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1343,7 +1377,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1441,7 +1475,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1500,7 +1534,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1696,7 +1730,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1757,7 +1791,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1888,7 +1922,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2220,7 +2254,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2421,7 +2455,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2480,7 +2514,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T22:40:18.460665+00:00"
+      "checked_at": "2026-12-31T23:11:57.332642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2522,39 +2556,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "c15be95676dd0251",
-    "title": "Liverpool : Bradley Barcola fixé sur la nature de sa blessure après sa sortie prématurée face à Aston Villa",
-    "summary": "D'après les informations de L'Équipe, Bradley Barcola souffre d'une légère blessure.",
-    "summary_short": "D'après les informations de L'Équipe, Bradley Barcola souffre d'une légère blessure.",
-    "content": "D'après les informations de L'Équipe, Bradley Barcola souffre d'une légère blessure.",
-    "paragraphs": [
-      "D'après les informations de L'Équipe, Bradley Barcola souffre d'une légère blessure."
-    ],
-    "key_points": [
-      "D'après les informations de L'Équipe, Bradley Barcola souffre d'une légère blessure."
-    ],
-    "telegram_summary": "D'après les informations de L'Équipe, Bradley Barcola souffre d'une légère blessure.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-liverpool-bradley-barcola-fixe-sur-la-nature-de-sa-blessure-apres-sa-sortie-prematuree-face-a-aston-villa-550592.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liverpool-bradley-barcola-fixe-sur-la-nature-de-sa-blessure-apres-sa-sortie-prematuree-face-a-aston-villa-550592.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c15be95676dd0251",
-    "published": "2026-12-31T14:08:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227101518-7490.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261227101518-7490.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
