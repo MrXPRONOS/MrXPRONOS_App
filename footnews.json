@@ -1,5 +1,70 @@
 [
   {
+    "slug": "9a0fae1b939ea8cd",
+    "title": "Le Real Madrid annonce l’arrivée de la pépite JJ Gabriel",
+    "summary": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
+    "summary_short": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
+    "content": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
+    "paragraphs": [
+      "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)"
+    ],
+    "key_points": [
+      "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause.",
+      "Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)"
+    ],
+    "telegram_summary": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
+    "link": "https://www.footmercato.net/a6414913679390816623-le-real-madrid-annonce-larrivee-de-la-pepite-jj-gabriel",
+    "source_url": "https://www.footmercato.net/a6414913679390816623-le-real-madrid-annonce-larrivee-de-la-pepite-jj-gabriel",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a0fae1b939ea8cd",
+    "published": "2026-12-31T17:12:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "b1e98ee883d214b5",
     "title": "Le Bayern contacte Liverpool pour Rio Ngumoha !",
     "summary": "Il est la priorité de recrutement du Bayern Munich, que ce soit pour le mois de janvier ou pour le futur mercato estival. Rio Ngumoha entre parfaitement dans la catégorie des joueurs qui plaisent au (…)",
@@ -56,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -237,40 +302,6 @@
     "quality_score": 92
   },
   {
-    "slug": "fd729f51dd847ad0",
-    "title": "Mercato Naples : c'est fait pour André (officiel)",
-    "summary": "Comme prévu, Naples se renforce cet hiver avec l'arrivée du milieu de terrain André (20 ans) en provenance des Corinthians. Ce jeudi, le club napolita......",
-    "summary_short": "Comme prévu, Naples se renforce cet hiver avec l'arrivée du milieu de terrain André (20 ans) en provenance des Corinthians. Ce jeudi, le club napolita......",
-    "content": "Comme prévu, Naples se renforce cet hiver avec l'arrivée du milieu de terrain André (20 ans) en provenance des Corinthians. Ce jeudi, le club napolita......",
-    "paragraphs": [
-      "Comme prévu, Naples se renforce cet hiver avec l'arrivée du milieu de terrain André (20 ans) en provenance des Corinthians. Ce jeudi, le club napolita......"
-    ],
-    "key_points": [
-      "Comme prévu, Naples se renforce cet hiver avec l'arrivée du milieu de terrain André (20 ans) en provenance des Corinthians."
-    ],
-    "telegram_summary": "Comme prévu, Naples se renforce cet hiver avec l'arrivée du milieu de terrain André (20 ans) en provenance des Corinthians. Ce jeudi, le club napolita......",
-    "link": "https://www.maxifoot.fr/naples/c-est-fait-pour-andre-officiel-foot-470520.htm",
-    "source_url": "https://www.maxifoot.fr/naples/c-est-fait-pour-andre-officiel-foot-470520.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd729f51dd847ad0",
-    "published": "2026-12-31T14:05:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470520.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470520.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "76db140ec0b83649",
     "title": "Mercato PSG : Le départ de Lucas Chevalier se précise, les dirigeants parisiens ont identifié deux pistes pour le remplacer",
     "summary": "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité.",
@@ -303,41 +334,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "04336e66c93f5759",
-    "title": "OM : Bruno Genesio jette un énorme froid sur le mercato d’hiver !",
-    "summary": "Présent en conférence de presse, à deux jours du déplacement de l’OM à Brest, Bruno Genesio a évoqué le mercato olympien. L’entraîneur marseillais a rappelé les contraintes financières du club, malgré (…)",
-    "summary_short": "Présent en conférence de presse, à deux jours du déplacement de l’OM à Brest, Bruno Genesio a évoqué le mercato olympien. L’entraîneur marseillais a rappelé les contraintes financières du club, malgré (…)",
-    "content": "Présent en conférence de presse, à deux jours du déplacement de l’OM à Brest, Bruno Genesio a évoqué le mercato olympien. L’entraîneur marseillais a rappelé les contraintes financières du club, malgré (…)",
-    "paragraphs": [
-      "Présent en conférence de presse, à deux jours du déplacement de l’OM à Brest, Bruno Genesio a évoqué le mercato olympien. L’entraîneur marseillais a rappelé les contraintes financières du club, malgré (…)"
-    ],
-    "key_points": [
-      "Présent en conférence de presse, à deux jours du déplacement de l’OM à Brest, Bruno Genesio a évoqué le mercato olympien.",
-      "L’entraîneur marseillais a rappelé les contraintes financières du club, malgré (…)"
-    ],
-    "telegram_summary": "Présent en conférence de presse, à deux jours du déplacement de l’OM à Brest, Bruno Genesio a évoqué le mercato olympien. L’entraîneur marseillais a rappelé les contraintes financières du club, malgré (…)",
-    "link": "https://www.footmercato.net/a1947554745437858356-om-bruno-genesio-jette-un-enorme-froid-sur-le-mercato-dhiver",
-    "source_url": "https://www.footmercato.net/a1947554745437858356-om-bruno-genesio-jette-un-enorme-froid-sur-le-mercato-dhiver",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=04336e66c93f5759",
-    "published": "2026-12-31T13:34:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/genesio-om1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/genesio-om1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "5c86852b7bf356cb",
@@ -424,7 +420,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -488,7 +484,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -673,6 +669,75 @@
     "quality_score": 90
   },
   {
+    "slug": "f9b2aaca989a6f95",
+    "title": "Ronaldo et Roberto Carlos rachètent un club ensemble",
+    "summary": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
+    "summary_short": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
+    "content": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
+    "paragraphs": [
+      "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)"
+    ],
+    "key_points": [
+      "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien.",
+      "Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)"
+    ],
+    "telegram_summary": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
+    "link": "https://www.footmercato.net/a1991345710415468309-ronaldo-et-roberto-carlos-rachetent-un-club-ensemble",
+    "source_url": "https://www.footmercato.net/a1991345710415468309-ronaldo-et-roberto-carlos-rachetent-un-club-ensemble",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9b2aaca989a6f95",
+    "published": "2026-12-31T17:32:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ronaldo-bra.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ronaldo-bra.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "07614ff741a6491f",
+    "title": "OM : un titre ou l'Europe en fin de saison, Genesio a déjà tranché",
+    "summary": "À l'aube de l'année 2027, Bruno Genesio a fait part de son souhait prioritaire pour la suite de la saison.",
+    "summary_short": "À l'aube de l'année 2027, Bruno Genesio a fait part de son souhait prioritaire pour la suite de la saison.",
+    "content": "À l'aube de l'année 2027, Bruno Genesio a fait part de son souhait prioritaire pour la suite de la saison.",
+    "paragraphs": [
+      "À l'aube de l'année 2027, Bruno Genesio a fait part de son souhait prioritaire pour la suite de la saison."
+    ],
+    "key_points": [
+      "À l'aube de l'année 2027, Bruno Genesio a fait part de son souhait prioritaire pour la suite de la saison."
+    ],
+    "telegram_summary": "À l'aube de l'année 2027, Bruno Genesio a fait part de son souhait prioritaire pour la suite de la saison.",
+    "link": "https://www.onzemondial.com/ligue-1/om-un-titre-ou-leurope-en-fin-de-saison-genesio-a-deja-tranche-1018290",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-un-titre-ou-leurope-en-fin-de-saison-genesio-a-deja-tranche-1018290",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=07614ff741a6491f",
+    "published": "2026-12-31T17:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018290/413353/1200-L-om-un-titre-ou-l-europe-en-fin-de-saison-genesio-a-dj-tranch.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018290/413353/1200-L-om-un-titre-ou-l-europe-en-fin-de-saison-genesio-a-dj-tranch.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "57aaf3388f16a8e5",
     "title": "Le Havre cible l’explosif Landry Dimata",
     "summary": "À la recherche de renforts à moindre coût pour muscler son attaque, Le Havre a repéré une piste de choix. Selon nos informations, le club doyen a jeté son dévolu sur Landry Dimata, l’attaquant (…)",
@@ -741,6 +806,63 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "6c222fc915069ac5",
+    "title": "PSG : grosse bonne nouvelle pour Luis Enrique pour terminer 2026 !",
+    "summary": "Luis Enrique pouvait avoir le sourire pour la première séance d'entraînement après la trêve d'hiver avant d'affronter le RC Lens ce week-end.",
+    "summary_short": "Luis Enrique pouvait avoir le sourire pour la première séance d'entraînement après la trêve d'hiver avant d'affronter le RC Lens ce week-end.",
+    "content": "Luis Enrique pouvait avoir le sourire pour la première séance d'entraînement après la trêve d'hiver avant d'affronter le RC Lens ce week-end.",
+    "paragraphs": [
+      "Luis Enrique pouvait avoir le sourire pour la première séance d'entraînement après la trêve d'hiver avant d'affronter le RC Lens ce week-end."
+    ],
+    "key_points": [
+      "Luis Enrique pouvait avoir le sourire pour la première séance d'entraînement après la trêve d'hiver avant d'affronter le RC Lens ce week-end."
+    ],
+    "telegram_summary": "Luis Enrique pouvait avoir le sourire pour la première séance d'entraînement après la trêve d'hiver avant d'affronter le RC Lens ce week-end.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-grosse-bonne-nouvelle-pour-luis-enrique-pour-terminer-2026-1018232",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-grosse-bonne-nouvelle-pour-luis-enrique-pour-terminer-2026-1018232",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c222fc915069ac5",
+    "published": "2026-12-31T17:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018232/413336/1200-L-psg-grosse-bonne-nouvelle-pour-luis-enrique-pour-terminer-2026.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018232/413336/1200-L-psg-grosse-bonne-nouvelle-pour-luis-enrique-pour-terminer-2026.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "83bf6101de283166",
@@ -933,7 +1055,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1265,7 +1387,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1500,7 +1622,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1559,7 +1681,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1655,7 +1777,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1783,7 +1905,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1859,41 +1981,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "b077243c91431697",
-    "title": "Bayern Munich : Lennart Karl perd déjà son permis de conduire",
-    "summary": "Lennart Karl fait parler de lui en dehors des terrains. Selon les informations de Bild, la jeune pépite du Bayern Munich s’est vu retirer temporairement son permis de conduire à la suite d’un excès de (…)",
-    "summary_short": "Lennart Karl fait parler de lui en dehors des terrains. Selon les informations de Bild, la jeune pépite du Bayern Munich s’est vu retirer temporairement son permis de conduire à la suite d’un excès de (…)",
-    "content": "Lennart Karl fait parler de lui en dehors des terrains. Selon les informations de Bild, la jeune pépite du Bayern Munich s’est vu retirer temporairement son permis de conduire à la suite d’un excès de (…)",
-    "paragraphs": [
-      "Lennart Karl fait parler de lui en dehors des terrains. Selon les informations de Bild, la jeune pépite du Bayern Munich s’est vu retirer temporairement son permis de conduire à la suite d’un excès de (…)"
-    ],
-    "key_points": [
-      "Lennart Karl fait parler de lui en dehors des terrains.",
-      "Selon les informations de Bild, la jeune pépite du Bayern Munich s’est vu retirer temporairement son permis de conduire à la suite d’un excès de (…)"
-    ],
-    "telegram_summary": "Lennart Karl fait parler de lui en dehors des terrains. Selon les informations de Bild, la jeune pépite du Bayern Munich s’est vu retirer temporairement son permis de conduire à la suite d’un excès de (…)",
-    "link": "https://www.footmercato.net/a33832143192270086-bayern-munich-lennart-karl-perd-deja-son-permis-de-conduire",
-    "source_url": "https://www.footmercato.net/a33832143192270086-bayern-munich-lennart-karl-perd-deja-son-permis-de-conduire",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b077243c91431697",
-    "published": "2026-12-31T13:31:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lennart-karl-2627-v.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lennart-karl-2627-v.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "e9ae432bef9e491b",
@@ -2222,7 +2309,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2283,7 +2370,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
+      "checked_at": "2026-12-31T17:40:48.580695+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2322,70 +2409,6 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "6ac4446bb78bb53d",
-    "title": "Real Madrid : le premier verdict tombe pour Courtois !",
-    "summary": "Le gardien belge du Real Madrid s'est blessé à 'entraînement avec le Real Madrid et manquera plusieurs semaines de compétition.",
-    "summary_short": "Le gardien belge du Real Madrid s'est blessé à 'entraînement avec le Real Madrid et manquera plusieurs semaines de compétition.",
-    "content": "Le gardien belge du Real Madrid s'est blessé à 'entraînement avec le Real Madrid et manquera plusieurs semaines de compétition.",
-    "paragraphs": [
-      "Le gardien belge du Real Madrid s'est blessé à 'entraînement avec le Real Madrid et manquera plusieurs semaines de compétition."
-    ],
-    "key_points": [
-      "Le gardien belge du Real Madrid s'est blessé à 'entraînement avec le Real Madrid et manquera plusieurs semaines de compétition."
-    ],
-    "telegram_summary": "Le gardien belge du Real Madrid s'est blessé à 'entraînement avec le Real Madrid et manquera plusieurs semaines de compétition.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-le-premier-verdict-tombe-pour-courtois-1018265",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-le-premier-verdict-tombe-pour-courtois-1018265",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ac4446bb78bb53d",
-    "published": "2026-12-31T11:49:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018265/413346/1200-L-real-madrid-le-premier-verdict-tombe-pour-courtois.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018265/413346/1200-L-real-madrid-le-premier-verdict-tombe-pour-courtois.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-31T17:10:33.660541+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
     ],
     "quality_score": 88
   }
