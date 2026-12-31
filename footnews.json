@@ -500,7 +500,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -596,7 +596,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -658,7 +658,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -754,7 +754,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -797,6 +797,40 @@
     "quality_score": 85
   },
   {
+    "slug": "9998b1b268310328",
+    "title": "Man Utd starting to play like a Pochettino team - Hart",
+    "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+    "summary_short": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+    "content": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+    "paragraphs": [
+      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford."
+    ],
+    "key_points": [
+      "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford."
+    ],
+    "telegram_summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9998b1b268310328",
+    "published": "2026-12-30T23:56:18+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d889/live/05792930-04a8-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "a55244cd3fe39d03",
     "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
     "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
@@ -824,40 +858,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "3565beeb1467c570",
-    "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-    "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
-    "summary_short": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
-    "content": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
-    "paragraphs": [
-      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?"
-    ],
-    "key_points": [
-      "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?"
-    ],
-    "telegram_summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3565beeb1467c570",
-    "published": "2026-12-30T23:21:24+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c30/live/66bf7f00-0499-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -987,7 +987,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1153,7 +1153,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1352,7 +1352,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1516,7 +1516,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1578,7 +1578,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1710,7 +1710,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1774,7 +1774,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2148,7 +2148,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2352,7 +2352,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T01:10:46.398918+00:00"
+      "checked_at": "2026-12-31T01:40:49.671968+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
