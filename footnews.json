@@ -362,48 +362,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "66d4deaec52d526a",
-    "title": "L’ex-Marseillais Vitinha change de club !",
-    "summary": "C’est dans les tuyaux depuis plusieurs jours et selon Fabrizio Romano, c’est une affaire désormais bouclée. L’attaquant portugais Vitinha va quitter le Genoa, où il évoluait depuis son départ de (…)",
-    "summary_short": "C’est dans les tuyaux depuis plusieurs jours et selon Fabrizio Romano, c’est une affaire désormais bouclée. L’attaquant portugais Vitinha va quitter le Genoa, où il évoluait depuis son départ de (…)",
-    "content": "C’est dans les tuyaux depuis plusieurs jours et selon Fabrizio Romano, c’est une affaire désormais bouclée. L’attaquant portugais Vitinha va quitter le Genoa, où il évoluait depuis son départ de (…)",
-    "paragraphs": [
-      "C’est dans les tuyaux depuis plusieurs jours et selon Fabrizio Romano, c’est une affaire désormais bouclée. L’attaquant portugais Vitinha va quitter le Genoa, où il évoluait depuis son départ de (…)"
-    ],
-    "key_points": [
-      "C’est dans les tuyaux depuis plusieurs jours et selon Fabrizio Romano, c’est une affaire désormais bouclée.",
-      "L’attaquant portugais Vitinha va quitter le Genoa, où il évoluait depuis son départ de (…)"
-    ],
-    "telegram_summary": "C’est dans les tuyaux depuis plusieurs jours et selon Fabrizio Romano, c’est une affaire désormais bouclée. L’attaquant portugais Vitinha va quitter le Genoa, où il évoluait depuis son départ de (…)",
-    "link": "https://www.footmercato.net/a6590721015042253835-lex-marseillais-vitinha-change-de-club",
-    "source_url": "https://www.footmercato.net/a6590721015042253835-lex-marseillais-vitinha-change-de-club",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=66d4deaec52d526a",
-    "published": "2026-12-31T10:25:04+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vitinha-63dbd3cea2f57.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vitinha-63dbd3cea2f57.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "26e4e794669f5518",
@@ -461,7 +426,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -681,6 +646,138 @@
     "quality_score": 90
   },
   {
+    "slug": "36d41549f2939977",
+    "title": "Rennes : grosse galère pour les Bretons à cause de la tempête Eric",
+    "summary": "À cause des intempéries en Bretagne, Rennes ne décollera que samedi matin pour se rendre à Troyes où les Bretons sont censés affronter l'ESTAC.",
+    "summary_short": "À cause des intempéries en Bretagne, Rennes ne décollera que samedi matin pour se rendre à Troyes où les Bretons sont censés affronter l'ESTAC.",
+    "content": "À cause des intempéries en Bretagne, Rennes ne décollera que samedi matin pour se rendre à Troyes où les Bretons sont censés affronter l'ESTAC.",
+    "paragraphs": [
+      "À cause des intempéries en Bretagne, Rennes ne décollera que samedi matin pour se rendre à Troyes où les Bretons sont censés affronter l'ESTAC."
+    ],
+    "key_points": [
+      "À cause des intempéries en Bretagne, Rennes ne décollera que samedi matin pour se rendre à Troyes où les Bretons sont censés affronter l'ESTAC."
+    ],
+    "telegram_summary": "À cause des intempéries en Bretagne, Rennes ne décollera que samedi matin pour se rendre à Troyes où les Bretons sont censés affronter l'ESTAC.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-grosse-galere-pour-les-bretons-a-cause-de-la-tempete-eric-1018286",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-grosse-galere-pour-les-bretons-a-cause-de-la-tempete-eric-1018286",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36d41549f2939977",
+    "published": "2026-12-31T15:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018286/413352/1200-L-rennes-grosse-galre-pour-les-bretons-cause-de-la-tempte-eric.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018286/413352/1200-L-rennes-grosse-galre-pour-les-bretons-cause-de-la-tempte-eric.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "35fe0afc1f831b3a",
+    "title": "Real Madrid : La mauvaise nouvelle se confirme pour Thibaut Courtois après sa blessure à l'entraînement",
+    "summary": "Le Real Madrid a donné des nouvelles de Thibaut Courtois via un communiqué.",
+    "summary_short": "Le Real Madrid a donné des nouvelles de Thibaut Courtois via un communiqué.",
+    "content": "Le Real Madrid a donné des nouvelles de Thibaut Courtois via un communiqué.",
+    "paragraphs": [
+      "Le Real Madrid a donné des nouvelles de Thibaut Courtois via un communiqué."
+    ],
+    "key_points": [
+      "Le Real Madrid a donné des nouvelles de Thibaut Courtois via un communiqué."
+    ],
+    "telegram_summary": "Le Real Madrid a donné des nouvelles de Thibaut Courtois via un communiqué.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-la-mauvaise-nouvelle-se-confirme-pour-thibaut-courtois-apres-sa-blessure-a-l-entrainement-550596.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-la-mauvaise-nouvelle-se-confirme-pour-thibaut-courtois-apres-sa-blessure-a-l-entrainement-550596.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35fe0afc1f831b3a",
+    "published": "2026-12-31T14:52:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260710231048-2884.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260710231048-2884.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "520e7b66224d863a",
+    "title": "JT Foot Mercato : coup dur pour le Real Madrid !",
+    "summary": "Au programme de ce JT Foot Mercato : coup dur pour Thibaut Courtois, Max Dowman signe son premier contrat professionnel avec Arsenal et Lucas Chevalier vers un club de Ligue 1.",
+    "summary_short": "Au programme de ce JT Foot Mercato : coup dur pour Thibaut Courtois, Max Dowman signe son premier contrat professionnel avec Arsenal et Lucas Chevalier vers un club de Ligue 1.",
+    "content": "Au programme de ce JT Foot Mercato : coup dur pour Thibaut Courtois, Max Dowman signe son premier contrat professionnel avec Arsenal et Lucas Chevalier vers un club de Ligue 1.",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : coup dur pour Thibaut Courtois, Max Dowman signe son premier contrat professionnel avec Arsenal et Lucas Chevalier vers un club de Ligue 1."
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : coup dur pour Thibaut Courtois, Max Dowman signe son premier contrat professionnel avec Arsenal et Lucas Chevalier vers un club de Ligue 1."
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : coup dur pour Thibaut Courtois, Max Dowman signe son premier contrat professionnel avec Arsenal et Lucas Chevalier vers un club de Ligue 1.",
+    "link": "https://www.footmercato.net/a6923839296950325462-jt-foot-mercato-coup-dur-pour-le-real-madrid",
+    "source_url": "https://www.footmercato.net/a6923839296950325462-jt-foot-mercato-coup-dur-pour-le-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=520e7b66224d863a",
+    "published": "2026-12-31T14:47:49+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thibaut-courtois-2324.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thibaut-courtois-2324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.333,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "5f98305d78d9533c",
     "title": "Manchester United : Pochettino met fin à une série noire !",
     "summary": "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans.",
@@ -731,7 +828,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -827,7 +924,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -955,7 +1052,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1270,7 +1367,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1404,7 +1501,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1603,7 +1700,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1698,7 +1795,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1830,7 +1927,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2168,7 +2265,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2232,7 +2329,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-31T14:40:34.335073+00:00"
+      "checked_at": "2026-12-31T15:10:14.765711+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2341,73 +2438,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "e305a102099fa7be",
-    "title": "Mercato Paris FC : Coup de froid pour la venue de Kevin de Bruyne au PFC",
-    "summary": "Le PSV Eindhoven reste le grand favori pour accueillir Kevin de Bruyne, malgré l'intérêt persistant du Paris FC pour le milieu belge.",
-    "summary_short": "Le PSV Eindhoven reste le grand favori pour accueillir Kevin de Bruyne, malgré l'intérêt persistant du Paris FC pour le milieu belge.",
-    "content": "Le PSV Eindhoven reste le grand favori pour accueillir Kevin de Bruyne, malgré l'intérêt persistant du Paris FC pour le milieu belge.",
-    "paragraphs": [
-      "Le PSV Eindhoven reste le grand favori pour accueillir Kevin de Bruyne, malgré l'intérêt persistant du Paris FC pour le milieu belge."
-    ],
-    "key_points": [
-      "Le PSV Eindhoven reste le grand favori pour accueillir Kevin de Bruyne, malgré l'intérêt persistant du Paris FC pour le milieu belge."
-    ],
-    "telegram_summary": "Le PSV Eindhoven reste le grand favori pour accueillir Kevin de Bruyne, malgré l'intérêt persistant du Paris FC pour le milieu belge.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-coup-de-froid-pour-la-venue-de-kevin-de-bruyne-au-pfc-550558.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-coup-de-froid-pour-la-venue-de-kevin-de-bruyne-au-pfc-550558.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e305a102099fa7be",
-    "published": "2026-12-31T08:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261230093233-9781.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261230093233-9781.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "02d04bf2260b4d31",
-    "title": "PSG : Les confidences de Fabian Ruiz sur ses débuts difficiles au PSG",
-    "summary": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
-    "summary_short": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
-    "content": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
-    "paragraphs": [
-      "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca."
-    ],
-    "key_points": [
-      "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca."
-    ],
-    "telegram_summary": "Fabian Ruiz est revenu sur ses débuts compliqués au Paris Saint-Germain dans une interview accordée à Marca.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-confidences-de-fabian-ruiz-sur-ses-debuts-difficiles-au-psg-550557.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-confidences-de-fabian-ruiz-sur-ses-debuts-difficiles-au-psg-550557.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02d04bf2260b4d31",
-    "published": "2026-12-31T08:33:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020225651-1909.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020225651-1909.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
