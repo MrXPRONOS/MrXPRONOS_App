@@ -65,30 +65,26 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50817219",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "published": "2026-12-18T11:07:23Z",
-      "score": 0.2,
+      "article_id": "50941311",
+      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+      "published": "2027-01-01T23:28:02Z",
+      "score": 0.222,
       "matched_terms": [
         "city",
         "maresca"
       ],
-      "topics": [
-        "soccer transfers"
-      ],
+      "topics": [],
       "teams": [
-        "Manchester City"
+        "Manchester City",
+        "Tottenham Hotspur"
       ],
       "athletes": [],
       "leagues": [
-        "English Carabao Cup",
-        "English FA Cup",
         "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
+        "Soccer"
       ],
-      "is_transfer": true,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "is_transfer": false,
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -639,7 +635,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -824,6 +820,69 @@
     "quality_score": 83
   },
   {
+    "slug": "c79faa76d3872154",
+    "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+    "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+    "summary_short": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+    "content": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+    "paragraphs": [
+      "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team."
+    ],
+    "key_points": [
+      "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team."
+    ],
+    "telegram_summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c79faa76d3872154",
+    "published": "2027-01-01T23:17:56+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50941252",
+      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+      "published": "2027-01-01T23:31:33Z",
+      "score": 0.444,
+      "matched_terms": [
+        "arsenal",
+        "arteta",
+        "rice",
+        "thermostat"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal"
+      ],
+      "athletes": [
+        "Declan Rice"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
     "slug": "cdd8c31d52d0211e",
     "title": "Mercato - Nice : le message très fort envoyé par Pantaloni à ses dirigeants",
     "summary": "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe. Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants.",
@@ -950,7 +1009,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1183,7 +1242,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1488,7 +1547,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1793,7 +1852,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2199,7 +2258,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+      "checked_at": "2027-01-01T23:40:18.485060+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2240,39 +2299,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "86da1d6be816aaf3",
-    "title": "TFC : Un retour et trois absents dans le groupe toulousain pour affronter Angers SCO",
-    "summary": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "summary_short": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "content": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "paragraphs": [
-      "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier."
-    ],
-    "key_points": [
-      "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier."
-    ],
-    "telegram_summary": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-tfc-un-retour-et-trois-absents-dans-le-groupe-toulousain-pour-affronter-angers-sco-550701.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-tfc-un-retour-et-trois-absents-dans-le-groupe-toulousain-pour-affronter-angers-sco-550701.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=86da1d6be816aaf3",
-    "published": "2027-01-01T15:47:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816113422-8196.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816113422-8196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
