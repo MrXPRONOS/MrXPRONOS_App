@@ -7,10 +7,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Modifier le message test existant ou envoyer un nouveau test"
+        description: "Modifier le test initial, le renvoyer ou tester les forfaits publicitaires (ads)"
         type: choice
         default: edit
-        options: [edit, send]
+        options: [edit, send, ads]
         required: true
 
 permissions:
@@ -25,7 +25,7 @@ jobs:
     if: >-
       github.ref == 'refs/heads/main' &&
       (github.event_name == 'workflow_dispatch' ||
-      (github.run_attempt == 1 && github.event.head_commit.message == 'Update Telegram channel sale test contact'))
+      (github.run_attempt == 1 && github.event.head_commit.message == 'Test Telegram : canaux et forfaits publicitaires (2027-01-01)'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -44,9 +44,9 @@ jobs:
       - name: Vérifier l'affiche et le message
         env:
           PYTHONPATH: ${{ github.workspace }}
-        run: python campaigns/telegram-channel-sale/publish_test.py --dry-run ${{ (github.event_name == 'push' || inputs.mode == 'edit') && '--edit-existing' || '' }}
+        run: python campaigns/telegram-channel-sale/publish_test.py --dry-run ${{ (github.event_name == 'push' || inputs.mode == 'ads') && '--with-ads' || inputs.mode == 'edit' && '--edit-existing' || '' }}
       - name: Publier uniquement sur le canal de test
         env:
           PYTHONPATH: ${{ github.workspace }}
           FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
-        run: python campaigns/telegram-channel-sale/publish_test.py ${{ (github.event_name == 'push' || inputs.mode == 'edit') && '--edit-existing' || '' }}
+        run: python campaigns/telegram-channel-sale/publish_test.py ${{ (github.event_name == 'push' || inputs.mode == 'ads') && '--with-ads' || inputs.mode == 'edit' && '--edit-existing' || '' }}

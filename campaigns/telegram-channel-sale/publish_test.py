@@ -30,16 +30,37 @@ KEYBOARD = {"inline_keyboard": [[{
 }]]}
 
 
+def offer_with_ads():
+    draft = "Coucou, je voudrais connaître les prix des canaux Telegram disponibles et les tarifs des forfaits publicitaires."
+    url = "https://t.me/mr_xpronos?text=" + quote(draft, safe="")
+    caption = (
+        "📣 <b>Vente de canaux Telegram &amp; publicité</b>\n\n"
+        "<blockquote>Tu veux <b>acheter un canal</b> ou <b>faire connaître ton activité</b> sur nos canaux ?</blockquote>\n\n"
+        f'👇 <i>Demande les tarifs à</i> <a href="{url}">@mr_xpronos</a>'
+    )
+    keyboard = {"inline_keyboard": [[{
+        "text": "💬 Demander les tarifs", "url": url, "style": "primary",
+    }]]}
+    return (POSTER.with_name("poster-ads.png"),
+            "266ebc067660d24d9a004a771a65ceaafaee17e5d6d68f989111470c67a8331a",
+            caption, keyboard)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--edit-existing", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--edit-existing", action="store_true")
+    mode.add_argument("--with-ads", action="store_true")
     args = parser.parse_args()
-    if hashlib.sha256(POSTER.read_bytes()).hexdigest() != POSTER_SHA256:
+    poster, digest, caption, keyboard = (
+        offer_with_ads() if args.with_ads else (POSTER, POSTER_SHA256, CAPTION, KEYBOARD)
+    )
+    if hashlib.sha256(poster.read_bytes()).hexdigest() != digest:
         raise SystemExit("Affiche manquante ou différente de la version validée.")
     if args.dry_run:
-        print(json.dumps({"destination": DESTINATION, "caption": CAPTION,
-                          "reply_markup": KEYBOARD,
+        print(json.dumps({"destination": DESTINATION, "caption": caption,
+                          "reply_markup": keyboard,
                           "edit_message_id": TEST_MESSAGE_ID if args.edit_existing else None}, ensure_ascii=False))
         return
     token = os.environ.get("FOOTBALL_NEWS_BOT_TOKEN", "").strip()
@@ -51,9 +72,9 @@ def main():
     # occur after Telegram has already accepted the photo.
     data = {
         "chat_id": route["chat_id"],
-        "caption": CAPTION,
+        "caption": caption,
         "parse_mode": "HTML",
-        "reply_markup": json.dumps(KEYBOARD, ensure_ascii=False),
+        "reply_markup": json.dumps(keyboard, ensure_ascii=False),
     }
     try:
         if args.edit_existing:
@@ -63,7 +84,7 @@ def main():
                 data=data, timeout=(10, 60),
             )
         else:
-            with POSTER.open("rb") as photo:
+            with poster.open("rb") as photo:
                 response = requests.post(
                     f"https://api.telegram.org/bot{token}/sendPhoto",
                     data=data,
@@ -85,6 +106,15 @@ def main():
         raise SystemExit("Identifiant du message modifié non conforme.")
     link = f"https://t.me/predict_mrxp/{result['message_id']}"
     print(("Modification de test réussie : " if args.edit_existing else "Publication de test réussie : ") + link)
+    if args.with_ads:
+        expected = keyboard["inline_keyboard"][0][0]
+        buttons = result.get("reply_markup", {}).get("inline_keyboard")
+        links = {e.get("url") for e in result.get("caption_entities", []) if e.get("type") == "text_link"}
+        if (not result.get("photo") or not buttons or len(buttons) != 1 or len(buttons[0]) != 1
+                or any(buttons[0][0].get(k) != expected[k] for k in ("text", "url"))
+                or expected["url"] not in links):
+            raise SystemExit("Message envoyé, rendu à vérifier sur place. Ne pas renvoyer.")
+        print("Photo, lien de contact et bouton prérempli confirmés par Telegram.")
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as output:
