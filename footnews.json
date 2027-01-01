@@ -1,5 +1,74 @@
 [
   {
+    "slug": "05363ef76692c567",
+    "title": "Mercato : Tout juste retraité, Yunis Abdelhamid se lance déjà dans une carrière d'entraîneur (officiel)",
+    "summary": "Yunis Abdelhamid a été nommé entraîneur intérimaire de l'AS FAR Rabat.",
+    "summary_short": "Yunis Abdelhamid a été nommé entraîneur intérimaire de l'AS FAR Rabat.",
+    "content": "Yunis Abdelhamid a été nommé entraîneur intérimaire de l'AS FAR Rabat.",
+    "paragraphs": [
+      "Yunis Abdelhamid a été nommé entraîneur intérimaire de l'AS FAR Rabat."
+    ],
+    "key_points": [
+      "Yunis Abdelhamid a été nommé entraîneur intérimaire de l'AS FAR Rabat."
+    ],
+    "telegram_summary": "Yunis Abdelhamid a été nommé entraîneur intérimaire de l'AS FAR Rabat.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tout-juste-retraite-yunis-abdelhamid-se-lance-deja-dans-une-carriere-d-entraineur-officiel-550686.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tout-juste-retraite-yunis-abdelhamid-se-lance-deja-dans-une-carriere-d-entraineur-officiel-550686.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=05363ef76692c567",
+    "published": "2027-01-01T10:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240824224326-9411.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240824224326-9411.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c4707934ee5335e3",
+    "title": "Rennes : plusieurs gros noms sur le départ",
+    "summary": "6e de Ligue 1, le Stade Rennais veut surfer sur sa bonne fin d’année 2026 dès ce samedi avec un déplacement à Troyes. On peut toutefois s’attendre à quelques mouvements dans l’effectif breton lors des (…)",
+    "summary_short": "6e de Ligue 1, le Stade Rennais veut surfer sur sa bonne fin d’année 2026 dès ce samedi avec un déplacement à Troyes. On peut toutefois s’attendre à quelques mouvements dans l’effectif breton lors des (…)",
+    "content": "6e de Ligue 1, le Stade Rennais veut surfer sur sa bonne fin d’année 2026 dès ce samedi avec un déplacement à Troyes. On peut toutefois s’attendre à quelques mouvements dans l’effectif breton lors des (…)",
+    "paragraphs": [
+      "6e de Ligue 1, le Stade Rennais veut surfer sur sa bonne fin d’année 2026 dès ce samedi avec un déplacement à Troyes. On peut toutefois s’attendre à quelques mouvements dans l’effectif breton lors des (…)"
+    ],
+    "key_points": [
+      "6e de Ligue 1, le Stade Rennais veut surfer sur sa bonne fin d’année 2026 dès ce samedi avec un déplacement à Troyes.",
+      "On peut toutefois s’attendre à quelques mouvements dans l’effectif breton lors des (…)"
+    ],
+    "telegram_summary": "6e de Ligue 1, le Stade Rennais veut surfer sur sa bonne fin d’année 2026 dès ce samedi avec un déplacement à Troyes. On peut toutefois s’attendre à quelques mouvements dans l’effectif breton lors des (…)",
+    "link": "https://www.footmercato.net/a1864553578862267935-rennes-plusieurs-gros-noms-sur-le-depart",
+    "source_url": "https://www.footmercato.net/a1864553578862267935-rennes-plusieurs-gros-noms-sur-le-depart",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c4707934ee5335e3",
+    "published": "2027-01-01T10:55:35+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/walid-regragui.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/walid-regragui.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "5638711dda847c20",
     "title": "Mercato OM : Un départ d'Emerson Palmieri ne serait pas une priorité, trois joueurs seraient poussés vers la sortie",
     "summary": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
@@ -158,7 +227,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -291,7 +360,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -389,7 +458,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -484,7 +553,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -548,78 +617,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "9a0fae1b939ea8cd",
-    "title": "Le Real Madrid annonce l’arrivée de la pépite JJ Gabriel",
-    "summary": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
-    "summary_short": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
-    "content": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
-    "paragraphs": [
-      "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)"
-    ],
-    "key_points": [
-      "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause.",
-      "Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)"
-    ],
-    "telegram_summary": "Après plusieurs semaines de négociations, le Real Madrid a finalement obtenu gain de cause. Le club madrilène vient d’officialiser l’arrivée de JJ Gabriel, jeune talent de 16 ans formé à Manchester (…)",
-    "link": "https://www.footmercato.net/a6414913679390816623-le-real-madrid-annonce-larrivee-de-la-pepite-jj-gabriel",
-    "source_url": "https://www.footmercato.net/a6414913679390816623-le-real-madrid-annonce-larrivee-de-la-pepite-jj-gabriel",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a0fae1b939ea8cd",
-    "published": "2026-12-31T17:12:59+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "49970964",
-      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "published": "2027-01-01T10:26:11Z",
-      "score": 0.3,
-      "matched_terms": [
-        "gabriel",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester United",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "JJ Gabriel"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "cb3695d40708371e",
@@ -729,6 +733,202 @@
     "quality_score": 83
   },
   {
+    "slug": "c93c01fca679b5c0",
+    "title": "Ces 10 joueurs libres qui pourraient renforcer des clubs de Ligue 1",
+    "summary": "À l’heure où le mercato hivernal va ouvrir ses portes, petit tour d’horizon sur les joueurs sans contrat sur lesquels les équipes françaises pourraient se pencher. Les clubs de Ligue 1 ont réussi à (…)",
+    "summary_short": "À l’heure où le mercato hivernal va ouvrir ses portes, petit tour d’horizon sur les joueurs sans contrat sur lesquels les équipes françaises pourraient se pencher. Les clubs de Ligue 1 ont réussi à (…)",
+    "content": "À l’heure où le mercato hivernal va ouvrir ses portes, petit tour d’horizon sur les joueurs sans contrat sur lesquels les équipes françaises pourraient se pencher. Les clubs de Ligue 1 ont réussi à (…)",
+    "paragraphs": [
+      "À l’heure où le mercato hivernal va ouvrir ses portes, petit tour d’horizon sur les joueurs sans contrat sur lesquels les équipes françaises pourraient se pencher. Les clubs de Ligue 1 ont réussi à (…)"
+    ],
+    "key_points": [
+      "À l’heure où le mercato hivernal va ouvrir ses portes, petit tour d’horizon sur les joueurs sans contrat sur lesquels les équipes françaises pourraient se pencher.",
+      "Les clubs de Ligue 1 ont réussi à (…)"
+    ],
+    "telegram_summary": "À l’heure où le mercato hivernal va ouvrir ses portes, petit tour d’horizon sur les joueurs sans contrat sur lesquels les équipes françaises pourraient se pencher. Les clubs de Ligue 1 ont réussi à (…)",
+    "link": "https://www.footmercato.net/a5662992895204087612-ces-10-joueurs-libres-qui-pourraient-renforcer-des-clubs-de-ligue-1",
+    "source_url": "https://www.footmercato.net/a5662992895204087612-ces-10-joueurs-libres-qui-pourraient-renforcer-des-clubs-de-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c93c01fca679b5c0",
+    "published": "2027-01-01T11:02:53+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/visu3-6b362fb5de502.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/visu3-6b362fb5de502.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "a244db808ea4b5a2",
+    "title": "Onze d'Or, LDC, Ligue 1... les prédictions de la rédaction pour 2027",
+    "summary": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "summary_short": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "content": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "paragraphs": [
+      "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen."
+    ],
+    "key_points": [
+      "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen."
+    ],
+    "telegram_summary": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/onze-dor-ldc-ligue-1-les-predictions-de-la-redaction-pour-2027-1014396",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/onze-dor-ldc-ligue-1-les-predictions-de-la-redaction-pour-2027-1014396",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a244db808ea4b5a2",
+    "published": "2027-01-01T11:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1014396/412383/1200-L-onze-d-or-ldc-ligue-1-les-prdictions-de-la-rdaction-pour-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1014396/412383/1200-L-onze-d-or-ldc-ligue-1-les-prdictions-de-la-rdaction-pour-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9b24ffcdebc437a9",
+    "title": "Hull : l'incorrigible Vaz",
+    "summary": "Absent des entraînements de Hull City depuis près de deux semaines, Robinio Vaz va déjà quitter le club anglais. Depuis son...",
+    "summary_short": "Absent des entraînements de Hull City depuis près de deux semaines, Robinio Vaz va déjà quitter le club anglais. Depuis son...",
+    "content": "Absent des entraînements de Hull City depuis près de deux semaines, Robinio Vaz va déjà quitter le club anglais. Depuis son...",
+    "paragraphs": [
+      "Absent des entraînements de Hull City depuis près de deux semaines, Robinio Vaz va déjà quitter le club anglais. Depuis son..."
+    ],
+    "key_points": [
+      "Absent des entraînements de Hull City depuis près de deux semaines, Robinio Vaz va déjà quitter le club anglais."
+    ],
+    "telegram_summary": "Absent des entraînements de Hull City depuis près de deux semaines, Robinio Vaz va déjà quitter le club anglais. Depuis son...",
+    "link": "https://m.maxifoot.fr/football/article-67030.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67030.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b24ffcdebc437a9",
+    "published": "2027-01-01T10:53:09+00:00",
+    "image": "https://photo.maxifoot.fr/hull-city-vaz-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/hull-city-vaz-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "571cab7d6d94104b",
+    "title": "Mercato OL : Le Sporting CP insiste pour Moussa Niakhaté mais...",
+    "summary": "D'après les informations de CNN Portugal, le Sporting CP est très intéressé par Moussa Niakhaté.",
+    "summary_short": "D'après les informations de CNN Portugal, le Sporting CP est très intéressé par Moussa Niakhaté.",
+    "content": "D'après les informations de CNN Portugal, le Sporting CP est très intéressé par Moussa Niakhaté.",
+    "paragraphs": [
+      "D'après les informations de CNN Portugal, le Sporting CP est très intéressé par Moussa Niakhaté."
+    ],
+    "key_points": [
+      "D'après les informations de CNN Portugal, le Sporting CP est très intéressé par Moussa Niakhaté."
+    ],
+    "telegram_summary": "D'après les informations de CNN Portugal, le Sporting CP est très intéressé par Moussa Niakhaté.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-le-sporting-cp-insiste-pour-moussa-niakhate-mais-550685.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-le-sporting-cp-insiste-pour-moussa-niakhate-mais-550685.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=571cab7d6d94104b",
+    "published": "2027-01-01T10:44:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250424154929-7479.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250424154929-7479.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0175a9f2596b97bf",
+    "title": "Mercato : le Real s'active pour remplacer Endrick",
+    "summary": "Même si Endrick jouait peu, le Real Madrid cherche un nouvel attaquant cet hiver, afin de pallier l'absence du Brésilien jusqu'&a...",
+    "summary_short": "Même si Endrick jouait peu, le Real Madrid cherche un nouvel attaquant cet hiver, afin de pallier l'absence du Brésilien jusqu'&a...",
+    "content": "Même si Endrick jouait peu, le Real Madrid cherche un nouvel attaquant cet hiver, afin de pallier l'absence du Brésilien jusqu'&a...",
+    "paragraphs": [
+      "Même si Endrick jouait peu, le Real Madrid cherche un nouvel attaquant cet hiver, afin de pallier l'absence du Brésilien jusqu'&a..."
+    ],
+    "key_points": [
+      "Même si Endrick jouait peu, le Real Madrid cherche un nouvel attaquant cet hiver, afin de pallier l'absence du Brésilien jusqu'&a..."
+    ],
+    "telegram_summary": "Même si Endrick jouait peu, le Real Madrid cherche un nouvel attaquant cet hiver, afin de pallier l'absence du Brésilien jusqu'&a...",
+    "link": "https://m.maxifoot.fr/football/article-67029.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67029.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0175a9f2596b97bf",
+    "published": "2027-01-01T10:16:20+00:00",
+    "image": "https://photo.maxifoot.fr/endrick-real-madrid-51.jpg",
+    "source_image": "https://photo.maxifoot.fr/endrick-real-madrid-51.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50852684",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "published": "2026-12-22T00:18:19Z",
+      "score": 0.25,
+      "matched_terms": [
+        "endrick",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish Copa del Rey",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "e21f146959e57c1f",
     "title": "Premier League : les vraies raisons du blackout TV du samedi en Angleterre",
     "summary": "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)",
@@ -782,7 +982,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -948,7 +1148,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1254,7 +1454,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1353,7 +1553,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1551,7 +1751,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1611,7 +1811,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2027,69 +2227,6 @@
     "quality_score": 88
   },
   {
-    "slug": "8538654b54e840ef",
-    "title": "Real Madrid : Kylian Mbappé et les Merengue à l'entraînement devant leurs fans",
-    "summary": "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026.",
-    "summary_short": "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026.",
-    "content": "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026.",
-    "paragraphs": [
-      "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026."
-    ],
-    "key_points": [
-      "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026."
-    ],
-    "telegram_summary": "Pour bien préparer son prochain match contre Getafe (dimanche, 16h15), le Real Madrid s'est entraîné en ce dernier jour de l'année 2026.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-et-les-merengue-a-l-entrainement-devant-leurs-fans-550604.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-et-les-merengue-a-l-entrainement-devant-leurs-fans-550604.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8538654b54e840ef",
-    "published": "2026-12-31T20:30:00+00:00",
-    "image": "https://s1.dmcdn.net/v/iGR7s1hDdNiykFMmJ/x1080",
-    "source_image": "https://s1.dmcdn.net/v/iGR7s1hDdNiykFMmJ/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.333,
-      "matched_terms": [
-        "kylian",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "5cf2bdcf5a74f338",
     "title": "Everton to open talks with Espanyol striker Fernandez",
     "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
@@ -2192,65 +2329,6 @@
     "quality_score": 85
   },
   {
-    "slug": "8bf1ead904fc8e90",
-    "title": "Mercato Manchester United : Mauricio Pochettino espère renforcer son effectif lors du mercato",
-    "summary": "Malgré une deuxième victoire consécutive, une première depuis mai dernier, Mauricio Pochettino garde les pieds sur terre.",
-    "summary_short": "Malgré une deuxième victoire consécutive, une première depuis mai dernier, Mauricio Pochettino garde les pieds sur terre.",
-    "content": "Malgré une deuxième victoire consécutive, une première depuis mai dernier, Mauricio Pochettino garde les pieds sur terre.",
-    "paragraphs": [
-      "Malgré une deuxième victoire consécutive, une première depuis mai dernier, Mauricio Pochettino garde les pieds sur terre."
-    ],
-    "key_points": [
-      "Malgré une deuxième victoire consécutive, une première depuis mai dernier, Mauricio Pochettino garde les pieds sur terre."
-    ],
-    "telegram_summary": "Malgré une deuxième victoire consécutive, une première depuis mai dernier, Mauricio Pochettino garde les pieds sur terre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-mauricio-pochettino-espere-renforcer-son-effectif-lors-du-mercato-550586.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-mauricio-pochettino-espere-renforcer-son-effectif-lors-du-mercato-550586.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8bf1ead904fc8e90",
-    "published": "2026-12-31T19:30:00+00:00",
-    "image": "https://s2.dmcdn.net/v/iGCmQ1hDbB4oKcgsO/x1080",
-    "source_image": "https://s2.dmcdn.net/v/iGCmQ1hDbB4oKcgsO/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50731019",
-      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
-      "published": "2026-12-09T12:24:55Z",
-      "score": 0.231,
-      "matched_terms": [
-        "manchester",
-        "pochettino",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "c8bc7f9ab89acc6b",
     "title": "VIDÉO-Real Madrid : l'image inquiétante de la blessure de Courtois à l'entraînement",
     "summary": "La vidéo de la blessure de Thibaut Courtois lors de l'entraînement du jour avec le Real Madrid a été dévoilée !",
@@ -2306,7 +2384,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2365,234 +2443,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+      "checked_at": "2027-01-01T11:10:14.899098+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "505da4243ba225c4",
-    "title": "Lewandowski fait son retour au Barça... en attendant le Bayern Munich ?",
-    "summary": "Alors que la saison est terminée aux États-Unis, Robert Lewandowski a fait son retour sur les pelouses du centre d'entraînement du Barça... en attendant un signe du Bayern Munich ?",
-    "summary_short": "Alors que la saison est terminée aux États-Unis, Robert Lewandowski a fait son retour sur les pelouses du centre d'entraînement du Barça... en attendant un signe du Bayern Munich ?",
-    "content": "Alors que la saison est terminée aux États-Unis, Robert Lewandowski a fait son retour sur les pelouses du centre d'entraînement du Barça... en attendant un signe du Bayern Munich ?",
-    "paragraphs": [
-      "Alors que la saison est terminée aux États-Unis, Robert Lewandowski a fait son retour sur les pelouses du centre d'entraînement du Barça... en attendant un signe du Bayern Munich ?"
-    ],
-    "key_points": [
-      "Alors que la saison est terminée aux États-Unis, Robert Lewandowski a fait son retour sur les pelouses du centre d'entraînement du Barça... en attendant un signe du Bayern Munich ?"
-    ],
-    "telegram_summary": "Alors que la saison est terminée aux États-Unis, Robert Lewandowski a fait son retour sur les pelouses du centre d'entraînement du Barça... en attendant un signe du Bayern Munich ?",
-    "link": "https://www.onzemondial.com/liga/lewandowski-fait-son-retour-au-barca-en-attendant-le-bayern-munich-1018295",
-    "source_url": "https://www.onzemondial.com/liga/lewandowski-fait-son-retour-au-barca-en-attendant-le-bayern-munich-1018295",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=505da4243ba225c4",
-    "published": "2026-12-31T19:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018295/413354/1200-L-lewandowski-fait-son-retour-au-bara-en-attendant-le-bayern-munich.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018295/413354/1200-L-lewandowski-fait-son-retour-au-bara-en-attendant-le-bayern-munich.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "f71746d7535ed075",
-    "title": "Ex-PSG : relégué sur le banc contre Everton, Donnarumma prêt à quitter Manchester City pour l'Italie ?",
-    "summary": "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?",
-    "summary_short": "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?",
-    "content": "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?",
-    "paragraphs": [
-      "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?"
-    ],
-    "key_points": [
-      "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?"
-    ],
-    "telegram_summary": "Et si Gigio Donnarumma décidait de quitter Manchester City alors que son statut a pour la première fois été remis en question face à Everton ?",
-    "link": "https://www.onzemondial.com/premier-league/ex-psg-relegue-sur-le-banc-contre-everton-donnarumma-pret-a-quitter-manchester-city-pour-litalie-1018252",
-    "source_url": "https://www.onzemondial.com/premier-league/ex-psg-relegue-sur-le-banc-contre-everton-donnarumma-pret-a-quitter-manchester-city-pour-litalie-1018252",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f71746d7535ed075",
-    "published": "2026-12-31T18:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018252/413342/1200-L-ex-psg-relgu-sur-le-banc-contre-everton-donnarumma-prt-quitter-manchester-city-pour-l-italie.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018252/413342/1200-L-ex-psg-relgu-sur-le-banc-contre-everton-donnarumma-prt-quitter-manchester-city-pour-l-italie.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50911824",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "published": "2026-12-29T23:17:40Z",
-      "score": 0.2,
-      "matched_terms": [
-        "city",
-        "donnarumma",
-        "everton"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Everton",
-        "Italy",
-        "Manchester City"
-      ],
-      "athletes": [
-        "Gerónimo Rulli",
-        "Gianluigi Donnarumma"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-01T08:40:40.496587+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "a71cb4bbd71ae818",
-    "title": "Le Real Madrid rêve de tenter un nouveau coup à la Varane au mercato",
-    "summary": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
-    "summary_short": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
-    "content": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
-    "paragraphs": [
-      "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane."
-    ],
-    "key_points": [
-      "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane."
-    ],
-    "telegram_summary": "Pour renforcer sa défense pour les années à venir, le Real Madrid pourrait bien se laisser tenter par un nouveau coup à la Varane.",
-    "link": "https://www.onzemondial.com/liga/le-real-madrid-reve-de-tenter-un-nouveau-coup-a-la-varane-au-mercato-1018285",
-    "source_url": "https://www.onzemondial.com/liga/le-real-madrid-reve-de-tenter-un-nouveau-coup-a-la-varane-au-mercato-1018285",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a71cb4bbd71ae818",
-    "published": "2026-12-31T18:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018285/413351/1200-L-le-real-madrid-rve-de-tenter-un-nouveau-coup-la-varane-au-mercato.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018285/413351/1200-L-le-real-madrid-rve-de-tenter-un-nouveau-coup-la-varane-au-mercato.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ea90411852a33e41",
-    "title": "Real : le sort s'acharne sur Endrick !",
-    "summary": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
-    "summary_short": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
-    "content": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
-    "paragraphs": [
-      "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy..."
-    ],
-    "key_points": [
-      "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy..."
-    ],
-    "telegram_summary": "Victime d'une fracture du premier métatarse du pied gauche, l'attaquant du Real Madrid Endrick va devoir subir une opération, sy...",
-    "link": "https://m.maxifoot.fr/football/article-67027.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67027.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea90411852a33e41",
-    "published": "2026-12-31T17:54:07+00:00",
-    "image": "https://photo.maxifoot.fr/endrick-real-madrid-41.jpg",
-    "source_image": "https://photo.maxifoot.fr/endrick-real-madrid-41.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50852684",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "published": "2026-12-22T00:18:19Z",
-      "score": 0.25,
-      "matched_terms": [
-        "endrick",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish Copa del Rey",
-        "Spanish LALIGA",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-01T10:40:45.162542+00:00"
-    },
-    "quality_sources": [
-      "Maxifoot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
