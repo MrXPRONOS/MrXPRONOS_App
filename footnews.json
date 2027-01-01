@@ -1,5 +1,107 @@
 [
   {
+    "slug": "580711bbc5e65168",
+    "title": "Mercato - Lorient : Dujeux répond à l'intérêt de Toulouse pour Talbi",
+    "summary": "Montassar Talbi, le capitaine du FC Lorient, est courtisé par Toulouse en vue du Mercato hivernal. Alexandre Dujeux, l'entraîneur des Merlus, a fait le point sur l'avenir de l'international tunisien.",
+    "summary_short": "Montassar Talbi, le capitaine du FC Lorient, est courtisé par Toulouse en vue du Mercato hivernal. Alexandre Dujeux, l'entraîneur des Merlus, a fait le point sur l'avenir de l'international tunisien.",
+    "content": "Montassar Talbi, le capitaine du FC Lorient, est courtisé par Toulouse en vue du Mercato hivernal. Alexandre Dujeux, l'entraîneur des Merlus, a fait le point sur l'avenir de l'international tunisien.",
+    "paragraphs": [
+      "Montassar Talbi, le capitaine du FC Lorient, est courtisé par Toulouse en vue du Mercato hivernal. Alexandre Dujeux, l'entraîneur des Merlus, a fait le point sur l'avenir de l'international tunisien."
+    ],
+    "key_points": [
+      "Montassar Talbi, le capitaine du FC Lorient, est courtisé par Toulouse en vue du Mercato hivernal.",
+      "Alexandre Dujeux, l'entraîneur des Merlus, a fait le point sur l'avenir de l'international tunisien."
+    ],
+    "telegram_summary": "Montassar Talbi, le capitaine du FC Lorient, est courtisé par Toulouse en vue du Mercato hivernal. Alexandre Dujeux, l'entraîneur des Merlus, a fait le point sur l'avenir de l'international tunisien.",
+    "link": "https://www.onzemondial.com/transferts/mercato-lorient-dujeux-repond-a-linteret-de-toulouse-pour-talbi-1018358",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-lorient-dujeux-repond-a-linteret-de-toulouse-pour-talbi-1018358",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=580711bbc5e65168",
+    "published": "2027-01-01T14:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018358/413370/1200-L-mercato-lorient-dujeux-rpond-l-intrt-de-toulouse-pour-talbi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018358/413370/1200-L-mercato-lorient-dujeux-rpond-l-intrt-de-toulouse-pour-talbi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "63ac61d376160399",
+    "title": "Arsenal : Mikel Arteta ferme la porte à un départ de Myles Lewis-Skelly",
+    "summary": "La situation de Myles Lewis-Skelly commence à susciter de nombreuses interrogations du côté d’Arsenal. Absent des trois derniers groupes convoqués par Mikel Arteta, notamment lors de la victoire des (…)",
+    "summary_short": "La situation de Myles Lewis-Skelly commence à susciter de nombreuses interrogations du côté d’Arsenal. Absent des trois derniers groupes convoqués par Mikel Arteta, notamment lors de la victoire des (…)",
+    "content": "La situation de Myles Lewis-Skelly commence à susciter de nombreuses interrogations du côté d’Arsenal. Absent des trois derniers groupes convoqués par Mikel Arteta, notamment lors de la victoire des (…)",
+    "paragraphs": [
+      "La situation de Myles Lewis-Skelly commence à susciter de nombreuses interrogations du côté d’Arsenal. Absent des trois derniers groupes convoqués par Mikel Arteta, notamment lors de la victoire des (…)"
+    ],
+    "key_points": [
+      "La situation de Myles Lewis-Skelly commence à susciter de nombreuses interrogations du côté d’Arsenal.",
+      "Absent des trois derniers groupes convoqués par Mikel Arteta, notamment lors de la victoire des (…)"
+    ],
+    "telegram_summary": "La situation de Myles Lewis-Skelly commence à susciter de nombreuses interrogations du côté d’Arsenal. Absent des trois derniers groupes convoqués par Mikel Arteta, notamment lors de la victoire des (…)",
+    "link": "https://www.footmercato.net/a752444884924926795-arsenal-mikel-arteta-ferme-la-porte-a-un-depart-de-myles-lewis-skelly",
+    "source_url": "https://www.footmercato.net/a752444884924926795-arsenal-mikel-arteta-ferme-la-porte-a-un-depart-de-myles-lewis-skelly",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63ac61d376160399",
+    "published": "2027-01-01T14:16:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/myles-lewis-skelly-2425.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/myles-lewis-skelly-2425.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50924034",
+      "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
+      "published": "2026-12-31T07:17:52Z",
+      "score": 0.462,
+      "matched_terms": [
+        "arsenal",
+        "arteta",
+        "lewis",
+        "mikel",
+        "myles",
+        "skelly"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "athletes": [
+        "Myles Lewis-Skelly"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "aeb21674c97e3615",
     "title": "Nice : INEOS prêt à sacrifier Hicham Boudaoui cet hiver",
     "summary": "Déjà fortement courtisé l’été dernier, Hicham Boudaoui est entré dans sa dernière année de contrat avec l’OGC Nice, cette saison. Un départ dès janvier du milieu international algérien n’est (…)",
@@ -205,40 +307,6 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "045082a33a96961f",
-    "title": "CAN 2027 : pourquoi le mois de janvier s'annonce décisif pour la CAF et Patrice Motsepe",
-    "summary": "Inaugurations attendues, nouvelle inspection de la CAF et carte des stades toujours floue : à moins de six mois la CAN 2027, janvier doit lever les doutes sur la tenue de la 36e édition de la compétition au Kenya, en Tanzanie et en Ouganda, toujours prévue du 19 juin au 17 juillet.",
-    "summary_short": "Inaugurations attendues, nouvelle inspection de la CAF et carte des stades toujours floue : à moins de six mois la CAN 2027, janvier doit lever les doutes sur la tenue de la 36e édition de la compétition au Kenya, en Tanzanie et en Ouganda, toujours prévue du 19 juin au 17 juillet.",
-    "content": "Inaugurations attendues, nouvelle inspection de la CAF et carte des stades toujours floue : à moins de six mois la CAN 2027, janvier doit lever les doutes sur la tenue de la 36e édition de la compétition au Kenya, en Tanzanie et en Ouganda, toujours prévue du 19 juin au 17 juillet.",
-    "paragraphs": [
-      "Inaugurations attendues, nouvelle inspection de la CAF et carte des stades toujours floue : à moins de six mois la CAN 2027, janvier doit lever les doutes sur la tenue de la 36e édition de la compétition au Kenya, en Tanzanie et en Ouganda, toujours prévue du 19 juin au 17 juillet."
-    ],
-    "key_points": [
-      "Inaugurations attendues, nouvelle inspection de la CAF et carte des stades toujours floue : à moins de six mois la CAN 2027, janvier doit lever les doutes sur la tenue de la 36e édition de la compétition au Kenya, en Tanzanie et en Ouganda, toujours prévue du"
-    ],
-    "telegram_summary": "Inaugurations attendues, nouvelle inspection de la CAF et carte des stades toujours floue : à moins de six mois la CAN 2027, janvier doit lever les doutes sur la tenue de la 36e édition de la compétition au Kenya, en Tanzanie et en Ouganda, toujours prévue du 19 juin au 17 juillet.",
-    "link": "https://www.france24.com/fr/sports/20270101-can-2027-pourquoi-janvier-decisif-caf-motsepe",
-    "source_url": "https://www.france24.com/fr/sports/20270101-can-2027-pourquoi-janvier-decisif-caf-motsepe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=045082a33a96961f",
-    "published": "2027-01-01T12:40:10+00:00",
-    "image": "https://s.france24.com/media/display/83856c1c-052a-11f2-8d66-59ec80bf33d0/w:1024/p:16x9/AP26337109666072.jpg",
-    "source_image": "https://s.france24.com/media/display/83856c1c-052a-11f2-8d66-59ec80bf33d0/w:1024/p:16x9/AP26337109666072.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "a02827d193f2686a",
@@ -691,42 +759,72 @@
     "quality_score": 90
   },
   {
-    "slug": "c33264335399ca16",
-    "title": "Le PSG prêt à passer à l’action pour recruter le Turc Kenan Yildiz",
-    "summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
-    "summary_short": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
-    "content": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz. L’ailier de la Juventus serait enclin à rejoindre la capitale française, tandis que le PSG pourrait débourser jusqu’à 100 millions d’euros pour s’attacher ses services.",
+    "slug": "944b9977a80d7834",
+    "title": "Mercato PSG : Luis Enrique révèle avoir recalé des joueurs pour une raison bien précise",
+    "summary": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
+    "summary_short": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
+    "content": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
     "paragraphs": [
-      "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
-      "L’ailier de la Juventus serait enclin à rejoindre la capitale française, tandis que le PSG pourrait débourser jusqu’à 100 millions d’euros pour s’attacher ses services."
+      "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée."
     ],
     "key_points": [
-      "Qui dit fin d’année dit début du mercato.",
-      "Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action.",
-      "Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
-      "L’ailier de la Juventus serait enclin à rejoindre la capitale française, tandis que le PSG pourrait débourser jusqu’à 100 millions d’euros pour s’attacher ses services."
+      "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée."
     ],
-    "telegram_summary": "Qui dit fin d’année dit début du mercato. Alors que le mercato hivernal ouvre ses portes vendredi, le PSG est prêt à passer à l’action. Pour pallier les blessures de Khvicha Kvaratskhelia et de Désiré Doué, le club parisien a ciblé plusieurs joueurs, dont le Turc Kenan Yildiz.",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261230-le-psg-pr%C3%AAt-%C3%A0-passer-%C3%A0-l-action-pour-recruter-le-turc-kenan-yildiz",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261230-le-psg-pr%C3%AAt-%C3%A0-passer-%C3%A0-l-action-pour-recruter-le-turc-kenan-yildiz",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c33264335399ca16",
-    "published": "2026-12-30T07:23:55+00:00",
-    "image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg",
-    "source_image": "https://s.france24.com/media/display/f836d17e-03ed-11f2-acb6-c96e65c7c051/w:1024/p:16x9/AFP-20251129-86KM8GL-v1-MidRes-FblItaSerieAJuventusCagliari.jpg",
+    "telegram_summary": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-revele-avoir-recale-des-joueurs-pour-une-raison-bien-precise-550696.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-revele-avoir-recale-des-joueurs-pour-une-raison-bien-precise-550696.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=944b9977a80d7834",
+    "published": "2027-01-01T14:34:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 5,
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "France 24"
+      "MadeInFoot"
     ],
-    "quality_score": 83
+    "quality_score": 88
+  },
+  {
+    "slug": "505492dc8e8cff9a",
+    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+    "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "summary_short": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "content": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "paragraphs": [
+      "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
+    ],
+    "key_points": [
+      "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
+    ],
+    "telegram_summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=505492dc8e8cff9a",
+    "published": "2027-01-01T14:09:28+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "821d2403d129be50",
@@ -761,6 +859,41 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "e913a54ed58a7773",
+    "title": "Nantes : \"Inacceptable\" ... Poirier dézingue l'un de ses joueurs et défend Dupé après sa bourde folle contre Versailles",
+    "summary": "Grégory Poirier, l'entraîneur du FC Nantes, a été invité à revenir sur la lourde élimination de son club en Coupe de France contre Versailles (3-0). Et il n'a pas été tendre avec l'un de ses joueurs.",
+    "summary_short": "Grégory Poirier, l'entraîneur du FC Nantes, a été invité à revenir sur la lourde élimination de son club en Coupe de France contre Versailles (3-0). Et il n'a pas été tendre avec l'un de ses joueurs.",
+    "content": "Grégory Poirier, l'entraîneur du FC Nantes, a été invité à revenir sur la lourde élimination de son club en Coupe de France contre Versailles (3-0). Et il n'a pas été tendre avec l'un de ses joueurs.",
+    "paragraphs": [
+      "Grégory Poirier, l'entraîneur du FC Nantes, a été invité à revenir sur la lourde élimination de son club en Coupe de France contre Versailles (3-0). Et il n'a pas été tendre avec l'un de ses joueurs."
+    ],
+    "key_points": [
+      "Grégory Poirier, l'entraîneur du FC Nantes, a été invité à revenir sur la lourde élimination de son club en Coupe de France contre Versailles (3-0).",
+      "Et il n'a pas été tendre avec l'un de ses joueurs."
+    ],
+    "telegram_summary": "Grégory Poirier, l'entraîneur du FC Nantes, a été invité à revenir sur la lourde élimination de son club en Coupe de France contre Versailles (3-0). Et il n'a pas été tendre avec l'un de ses joueurs.",
+    "link": "https://www.onzemondial.com/ligue-2/nantes-inacceptable-poirier-dezingue-lun-de-ses-joueurs-et-defend-dupe-apres-sa-bourde-folle-contre-versailles-1018354",
+    "source_url": "https://www.onzemondial.com/ligue-2/nantes-inacceptable-poirier-dezingue-lun-de-ses-joueurs-et-defend-dupe-apres-sa-bourde-folle-contre-versailles-1018354",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e913a54ed58a7773",
+    "published": "2027-01-01T14:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018354/413369/1200-L-nantes-inacceptable-poirier-dzingue-l-un-de-ses-joueurs-et-dfend-dup-aprs-sa-bourde-folle-contre-versailles.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018354/413369/1200-L-nantes-inacceptable-poirier-dzingue-l-un-de-ses-joueurs-et-dfend-dup-aprs-sa-bourde-folle-contre-versailles.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "dc99798c9c289ae0",
@@ -972,7 +1105,7 @@
   },
   {
     "slug": "f3a76cf3bb12d645",
-    "title": "L’AC Milan a trouvé son plan B après la blessure d’Endrick",
+    "title": "L’AC Milan fonce sur Amad Diallo",
     "summary": "Freiné par la blessure d’Endrick qui pourrait manquer la seconde partie de saison, l’AC Milan étudie depuis plusieurs jours d’autres alternatives. Selon les informations de Sky Sports Italia, une (…)",
     "summary_short": "Freiné par la blessure d’Endrick qui pourrait manquer la seconde partie de saison, l’AC Milan étudie depuis plusieurs jours d’autres alternatives. Selon les informations de Sky Sports Italia, une (…)",
     "content": "Freiné par la blessure d’Endrick qui pourrait manquer la seconde partie de saison, l’AC Milan étudie depuis plusieurs jours d’autres alternatives. Selon les informations de Sky Sports Italia, une (…)",
@@ -1131,7 +1264,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T14:10:16.895423+00:00"
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1465,7 +1598,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T14:10:16.895423+00:00"
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1527,47 +1660,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T14:10:16.895423+00:00"
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "e4b14b535211c8b0",
-    "title": "À peine retraité, Yunis Abdelhamid devient déjà entraîneur",
-    "summary": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
-    "summary_short": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
-    "content": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
-    "paragraphs": [
-      "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)"
-    ],
-    "key_points": [
-      "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière."
-    ],
-    "telegram_summary": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
-    "link": "https://www.footmercato.net/a5163164682329146839-a-peine-retraite-yunis-abdelhamid-devient-deja-entraineur",
-    "source_url": "https://www.footmercato.net/a5163164682329146839-a-peine-retraite-yunis-abdelhamid-devient-deja-entraineur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4b14b535211c8b0",
-    "published": "2027-01-01T10:02:58+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-sans-2022-04-28t183855-182.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-sans-2022-04-28t183855-182.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "9436c6f14358fea6",
@@ -1693,7 +1792,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T14:10:16.895423+00:00"
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1959,7 +2058,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T14:10:16.895423+00:00"
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2019,47 +2118,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T14:10:16.895423+00:00"
+      "checked_at": "2027-01-01T14:40:19.764463+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "2dfbfa68029f257e",
-    "title": "Mercato PSG : Le club parisien serait sur le point de boucler un dossier majeur concernant Ousmane Dembélé",
-    "summary": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
-    "summary_short": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
-    "content": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
-    "paragraphs": [
-      "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030."
-    ],
-    "key_points": [
-      "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030."
-    ],
-    "telegram_summary": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-club-parisien-serait-sur-le-point-de-boucler-un-dossier-majeur-concernant-ousmane-dembele-550609.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-club-parisien-serait-sur-le-point-de-boucler-un-dossier-majeur-concernant-ousmane-dembele-550609.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2dfbfa68029f257e",
-    "published": "2027-01-01T07:17:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021103506-5293.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021103506-5293.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "0fe7adbdd4d31847",
@@ -2180,40 +2245,6 @@
     "published": "2027-01-01T05:00:31+00:00",
     "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2027/01/31162140/ICONSPORT_377021_0088-scaled.jpg",
     "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2027/01/31162140/ICONSPORT_377021_0088-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "ee369b82bc237943",
-    "title": "Juventus : Pourquoi Kenan Yıldız, pisté par le PSG, suscite-t-il autant de folies ?",
-    "summary": "Voilà un môme qui fait tourner les têtes.",
-    "summary_short": "Voilà un môme qui fait tourner les têtes.",
-    "content": "Voilà un môme qui fait tourner les têtes.",
-    "paragraphs": [
-      "Voilà un môme qui fait tourner les têtes."
-    ],
-    "key_points": [
-      "Voilà un môme qui fait tourner les têtes."
-    ],
-    "telegram_summary": "Voilà un môme qui fait tourner les têtes.",
-    "link": "https://www.sofoot.com/articles/juventus-pourquoi-kenan-yildiz-piste-par-le-psg-suscite-t-il-autant-de-folies",
-    "source_url": "https://www.sofoot.com/articles/juventus-pourquoi-kenan-yildiz-piste-par-le-psg-suscite-t-il-autant-de-folies",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee369b82bc237943",
-    "published": "2027-01-01T05:00:10+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/31150203/15678123.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/31150203/15678123.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "So Foot",
