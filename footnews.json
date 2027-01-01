@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -150,7 +150,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -214,7 +214,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -279,7 +279,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -344,7 +344,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -735,6 +735,72 @@
     "quality_score": 90
   },
   {
+    "slug": "bb6e238158919cd5",
+    "title": "Godts, Ben Arfa, Lewandowski, Cisse… Les dix promesses du football à suivre en 2027",
+    "summary": "Et meilleurs vœux !",
+    "summary_short": "Et meilleurs vœux !",
+    "content": "Et meilleurs vœux !",
+    "paragraphs": [
+      "Et meilleurs vœux !"
+    ],
+    "key_points": [],
+    "telegram_summary": "Et meilleurs vœux !",
+    "link": "https://www.sofoot.com/articles/godts-ben-arfa-lewandowski-cisse-les-dix-promesses-du-football-a-suivre-en-2027",
+    "source_url": "https://www.sofoot.com/articles/godts-ben-arfa-lewandowski-cisse-les-dix-promesses-du-football-a-suivre-en-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bb6e238158919cd5",
+    "published": "2027-01-01T05:00:31+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2027/01/31162140/ICONSPORT_377021_0088-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2027/01/31162140/ICONSPORT_377021_0088-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "ee369b82bc237943",
+    "title": "Juventus : Pourquoi Kenan Yıldız, pisté par le PSG, suscite-t-il autant de folies ?",
+    "summary": "Voilà un môme qui fait tourner les têtes.",
+    "summary_short": "Voilà un môme qui fait tourner les têtes.",
+    "content": "Voilà un môme qui fait tourner les têtes.",
+    "paragraphs": [
+      "Voilà un môme qui fait tourner les têtes."
+    ],
+    "key_points": [
+      "Voilà un môme qui fait tourner les têtes."
+    ],
+    "telegram_summary": "Voilà un môme qui fait tourner les têtes.",
+    "link": "https://www.sofoot.com/articles/juventus-pourquoi-kenan-yildiz-piste-par-le-psg-suscite-t-il-autant-de-folies",
+    "source_url": "https://www.sofoot.com/articles/juventus-pourquoi-kenan-yildiz-piste-par-le-psg-suscite-t-il-autant-de-folies",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee369b82bc237943",
+    "published": "2027-01-01T05:00:10+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/31150203/15678123.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/31150203/15678123.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "3e0cd7bab35beaab",
     "title": "Mercato : direction l'Espagne pour Lukaku !",
     "summary": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
@@ -960,7 +1026,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1121,7 +1187,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1185,7 +1251,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1244,7 +1310,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1377,7 +1443,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1475,7 +1541,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1534,7 +1600,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1730,7 +1796,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1791,7 +1857,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1922,7 +1988,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2254,7 +2320,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2455,106 +2521,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
+      "checked_at": "2027-01-01T05:10:55.451948+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "5f98305d78d9533c",
-    "title": "Manchester United : Pochettino met fin à une série noire !",
-    "summary": "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans.",
-    "summary_short": "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans.",
-    "content": "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans.",
-    "paragraphs": [
-      "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans."
-    ],
-    "key_points": [
-      "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans."
-    ],
-    "telegram_summary": "Manchester United s'est imposé face à Sunderland (2-0) et a mis fin à une série longue de deux ans.",
-    "link": "https://www.onzemondial.com/premier-league/manchester-united-pochettino-met-fin-a-une-serie-noire-1018250",
-    "source_url": "https://www.onzemondial.com/premier-league/manchester-united-pochettino-met-fin-a-une-serie-noire-1018250",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f98305d78d9533c",
-    "published": "2026-12-31T14:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018250/413341/1200-L-manchester-united-pochettino-met-fin-une-srie-noire.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018250/413341/1200-L-manchester-united-pochettino-met-fin-une-srie-noire.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50731019",
-      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
-      "published": "2026-12-09T12:24:55Z",
-      "score": 0.3,
-      "matched_terms": [
-        "manchester",
-        "pochettino",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-01T04:40:49.485871+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b4ddd37e40216cd3",
-    "title": "De la Ligue 3 à la Ligue Europa en 6 mois, le destin inspirant de Nohim Chibani",
-    "summary": "Alors qu’il évoluait encore à Aubagne en National il y a 6 mois, Nohim Chibani est désormais un titulaire régulier avec l’Union Saint-Gilloise. Recalé par tous les clubs de France et mis de côté (…)",
-    "summary_short": "Alors qu’il évoluait encore à Aubagne en National il y a 6 mois, Nohim Chibani est désormais un titulaire régulier avec l’Union Saint-Gilloise. Recalé par tous les clubs de France et mis de côté (…)",
-    "content": "Alors qu’il évoluait encore à Aubagne en National il y a 6 mois, Nohim Chibani est désormais un titulaire régulier avec l’Union Saint-Gilloise. Recalé par tous les clubs de France et mis de côté (…)",
-    "paragraphs": [
-      "Alors qu’il évoluait encore à Aubagne en National il y a 6 mois, Nohim Chibani est désormais un titulaire régulier avec l’Union Saint-Gilloise. Recalé par tous les clubs de France et mis de côté (…)"
-    ],
-    "key_points": [
-      "Alors qu’il évoluait encore à Aubagne en National il y a 6 mois, Nohim Chibani est désormais un titulaire régulier avec l’Union Saint-Gilloise.",
-      "Recalé par tous les clubs de France et mis de côté (…)"
-    ],
-    "telegram_summary": "Alors qu’il évoluait encore à Aubagne en National il y a 6 mois, Nohim Chibani est désormais un titulaire régulier avec l’Union Saint-Gilloise. Recalé par tous les clubs de France et mis de côté (…)",
-    "link": "https://www.footmercato.net/a2864397445608950643-de-la-ligue-3-a-la-ligue-europa-en-6-mois-le-destin-inspirant-de-nohim-chibani",
-    "source_url": "https://www.footmercato.net/a2864397445608950643-de-la-ligue-3-a-la-ligue-europa-en-6-mois-le-destin-inspirant-de-nohim-chibani",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4ddd37e40216cd3",
-    "published": "2026-12-31T14:16:16+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine412190-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine412190-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
