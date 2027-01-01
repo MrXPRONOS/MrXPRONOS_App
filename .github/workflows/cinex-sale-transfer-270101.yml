@@ -1,0 +1,194 @@
+name: CineX campaign transfer 270101
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cinex-sale-transfer-270101.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cinex-sale-transfer-270101
+  cancel-in-progress: false
+jobs:
+  operation:
+    if: github.event.before == 'a127d13d782108a6dbaef7bb87029ee5a27dbf77' && github.run_attempt == 1 && github.event.head_commit.message == 'cinex-sale-transfer-270101 Release' && github.repository == 'MrXPRONOS/MrXPRONOS_App'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            campaigns/telegram-channel-sale
+          persist-credentials: false
+      - name: Release
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
+        run: |
+          python3 -u - <<'PY'
+          import datetime,hashlib,json,os,sys,re,time,secrets,uuid,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import quote
+          def need(ok,why):
+              if not ok: raise SystemExit("STOP "+why)
+          def request(url,body,headers,operation):
+              # Do not expose request URLs, Telegram responses or database details.
+              try:
+                  req=urllib.request.Request(url,data=body,headers=headers)
+                  with urllib.request.urlopen(req,timeout=40) as response:
+                      return response.read()
+              except Exception as exc:
+                  raise SystemExit('STOP '+operation+' HTTP '+str(getattr(exc,'code','unknown'))) from None
+          def execute(block):
+              # Only execute atomic DO blocks, never return table data to Actions.
+              need(block.startswith('do $operation$') and block.endswith('$operation$;'),'block')
+              request('https://api.supabase.com/v1/projects/nhwafcpndlufzzxexikh/database/query',
+                      json.dumps({'query':block}).encode(),{'Authorization':'Bearer '+os.environ['SUPABASE_ACCESS_TOKEN'],'User-Agent':'CineX-production','Content-Type':'application/json'},'transaction')
+          def tg(method,data,photo=None):
+              boundary=secrets.token_hex(20)
+              buf=bytearray()
+              for name,value in data.items():
+                  buf.extend((f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n').encode())
+              if photo:
+                  buf.extend((f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="poster.png"\r\nContent-Type: image/png\r\n\r\n').encode())
+                  buf.extend(photo+b'\r\n')
+              buf.extend(f'--{boundary}--\r\n'.encode())
+              out=json.loads(request('https://api.telegram.org/bot'+token+'/'+method,bytes(buf),{'Content-Type':'multipart/form-data; boundary='+boundary},method))
+              need(out.get('ok') is True,method)
+              return out['result']
+          def select_bot():
+              global token
+              for name in ('MRXPRONOS_CANAL_BOT_TOKEN','TELEGRAM_BOT_TOKEN','FOOTBALL_NEWS_BOT_TOKEN'):
+                  token=os.getenv(name,'').strip()
+                  if token:
+                      try: me=tg('getMe',{})
+                      except SystemExit: continue
+                      if me.get('username','').lower()=='mrxpronos_canal_bot' and me['id']==8586885516: return me
+              sys.exit('STOP bot')
+          bot=select_bot()
+          dest=tg('getChat',{'chat_id':'@mrxpronosfr'})
+          need(dest['type']=='channel' and dest['username'].lower()=='mrxpronosfr','main')
+          member=tg('getChatMember',{'chat_id':dest['id'],'user_id':bot['id']})
+          need(member.get('can_post_messages') or member['status']=='creator','rights')
+          poster=Path('campaigns/telegram-channel-sale/poster.png').read_bytes()
+          need(hashlib.sha256(poster).hexdigest()=='4d6611cd39d1c7e140398c83a21414f7114afdc27d4433f11b6554d248b4c92e','asset')
+          DRAFT = "Coucou, je veux voir les canaux Telegram disponibles et leurs prix."
+          CONTACT_URL = "https://t.me/mr_xpronos?text=" + quote(DRAFT, safe="")
+          CAPTION = (
+              "<b>VENTE DE CANAUX TELEGRAM</b> 🔥\n\n"
+              "<blockquote>🚀 <i>Lance ton projet avec une communauté déjà constituée, sans partir de zéro !</i></blockquote>\n\n"
+              "👇 <b>Découvre les canaux disponibles et leurs prix.</b>\n\n"
+              f'📩 <b>Contact :</b> <a href="{CONTACT_URL}">@mr_xpronos</a>'
+          )
+          KEYBOARD = {"inline_keyboard": [[{
+              "text": "Voir les canaux et les prix",
+              "url": CONTACT_URL,
+              "style": "primary",
+          }]]}
+          def sqlstr(v):
+              return "'"+v.replace("'","''")+"'"
+          def js(v):
+              return sqlstr(json.dumps(v,ensure_ascii=False,separators=(',',':')))+'::jsonb'
+          def iso():
+              return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='milliseconds').replace('+00:00','Z')
+          marker="deployment:sale:1838:v1"
+          
+          # Keep all channel identifiers, targets and campaign data in PostgreSQL.
+          # Reserve the launch and retire the exact source. A rerun cannot send a duplicate.
+          def reserve():
+              execute(f"""do $operation$
+          declare
+            oldmeta jsonb; previous jsonb; cfg jsonb; targets jsonb; original text;
+            stamp text:='{iso()}'; new_id text:=gen_random_uuid()::text;
+          begin
+            perform 1 from public.cinex_publish_settings where key='manager_lease' for update;
+            if exists(select 1 from public.cinex_publish_settings where key='manager_lease' and (value::jsonb->>'until')::numeric > extract(epoch from clock_timestamp())*1000) then raise exception 'busy'; end if;
+            select m.value::jsonb,p.value::jsonb into strict oldmeta,previous
+              from public.cinex_publish_settings m join public.cinex_publish_settings p
+              on p.key='campaign_payload:'||split_part(m.key,':',2)
+              where m.key like 'campaign_meta:%' and (m.value::jsonb->>'status') in ('active','review','paused')
+              and (p.value ilike '%mrxpronosfr/7198%' or (p.value::jsonb#>>'{{items,0,relay_source,message_id}}'='7198' and lower(p.value::jsonb#>>'{{items,0,relay_source,username}}')='mrxpronosfr'))
+              for update of m,p;
+            original:=oldmeta->>'id';
+            cfg:=previous->'config';
+            if (original=previous->>'id' and previous->>'owner_id'=oldmeta->>'owner_id'
+                and cfg->>'mode'='simple' and oldmeta->>'rights_ack'='true'
+                and oldmeta#>>'{{schedule,frequency}}'='weekly'
+                and oldmeta#>>'{{schedule,rotation}}'='fixed'
+                and oldmeta#>'{{schedule,days}}'='[1,3,5]'::jsonb
+                and oldmeta#>'{{schedule,times}}'='["19:30"]'::jsonb
+                and coalesce(oldmeta#>>'{{schedule,dynamicTargets}}','false')='false'
+                and coalesce(oldmeta#>>'{{schedule,visibilityHours}}','0')='0'
+                and jsonb_array_length(previous->'items')=1) is not true then raise exception 'scope'; end if;
+            if exists(select 1 from public.cinex_publish_jobs where state in ('running','queued') and (stats->>'campaign_id'=original or items::text ilike '%mrxpronosfr/7198%')) then raise exception 'pending'; end if;
+            if exists(select 1 from public.cinex_publish_settings m join public.cinex_publish_settings p on p.key='campaign_payload:'||split_part(m.key,':',2) where m.key like 'campaign_meta:%' and m.value::jsonb->>'status'='active' and m.value::jsonb->>'id'<>original and p.value ~* 'mrxpronosfr/7198|AAXASCHR|Yas App|VENTE DE CANAUX TELEGRAM') then raise exception 'duplicate'; end if;
+            select jsonb_agg(x.v order by x.n) into targets from jsonb_array_elements(cfg->'targets') with ordinality as x(v,n)
+              join public.cinex_publish_channels ch on ch.chat_id::text=x.v#>>'{{}}'
+              join public.cinex_publish_lists l on l.id::text=cfg->>'id' and l.active and l.mode='simple' and l.owner_id::text=oldmeta->>'owner_id' and ch.chat_id=any(l.targets)
+              where ch.role='distribution' and ch.chat_id<>{int(dest['id'])}
+              and regexp_replace(lower(normalize(coalesce(ch.title,'')||' '||coalesce(ch.username,''),NFKD)),'[^a-z0-9]','','g') !~ '(master|fast)deal|mrxpronosfr';
+            if coalesce(jsonb_array_length(targets),0)=0 or jsonb_array_length(targets)<jsonb_array_length(cfg->'targets')-3 then raise exception 'destinations'; end if;
+            cfg:=(cfg-'relay_card_id'-'relay_source'-'channel_profiles')||jsonb_build_object('name','Vente de canaux Telegram','targets',targets,'clean',false,'style',false,'footer','','channel_profiles',jsonb_build_object());
+            insert into public.cinex_publish_settings(key,value) values ('{marker}',jsonb_build_object('state','reserved','original',original,'id',new_id,'config',cfg,'at',stamp)::text);
+            update public.cinex_publish_settings set value=(oldmeta||jsonb_build_object('status','stopped','next_at',null,'updated_at',stamp,'audit',coalesce(oldmeta->'audit','[]'::jsonb)||jsonb_build_array(jsonb_build_object('at',stamp,'changes',jsonb_build_array('status')))))::text
+              where key='campaign_meta:'||original;
+            if not found then raise exception 'state'; end if;
+          end $operation$;""")
+          
+          def publish_once():
+              message=tg("sendPhoto",{"chat_id":dest["id"],"parse_mode":"HTML","caption":CAPTION,
+                  "reply_markup":json.dumps(KEYBOARD,ensure_ascii=False)},poster)
+              need(message.get("chat",{}).get("id")==dest["id"] and message.get('photo') and isinstance(message.get("message_id"),int),"photo")
+              print("REPORT https://t.me/mrxpronosfr/"+str(message["message_id"]))
+              entities=message.get("caption_entities",[])
+              need(message["caption"].split()==re.sub(r"<[^>]+>","",CAPTION).split() and any(e.get("type")=="text_link" and e.get("url")==CONTACT_URL for e in entities),"caption")
+              need({"bold","italic","blockquote"}.issubset({e["type"] for e in entities}),"format")
+              need(message.get("reply_markup")==KEYBOARD,"button")
+              photo=message["photo"][-1]
+              return message["message_id"],dict(id=1,kind="poster",file=photo["file_id"],unique=photo["file_unique_id"],raw=message["caption"],entities=entities,markup=None,custom_buttons=KEYBOARD["inline_keyboard"][0])
+          
+          def save_delivery(mid,item):
+              execute(f"""do $operation$
+          begin
+            update public.cinex_publish_settings set value=(value::jsonb||jsonb_build_object('state','posted','message',{int(mid)},'item',{js(item)}))::text
+            where key='{marker}' and value::jsonb->>'state'='reserved';
+            if not found then raise exception 'not reserved'; end if;
+          end $operation$;""")
+          
+          def activate():
+              execute(f"""do $operation$
+          declare
+              receipt jsonb; oldmeta jsonb; cfg jsonb; meta jsonb; payload jsonb; timing jsonb;
+              stamp text:='{iso()}'; nid text; next_slot timestamp; orig text;
+          begin
+            select value::jsonb into strict receipt from public.cinex_publish_settings where key='{marker}' and value::jsonb->>'state'='posted' for update;
+            nid:=receipt->>'id'; orig:=receipt->>'original'; cfg:=receipt->'config';
+            select value::jsonb into strict oldmeta from public.cinex_publish_settings where key='campaign_meta:'||orig and value::jsonb->>'status'='stopped' and value::jsonb->>'next_at' is null for update;
+            timing:=oldmeta->'schedule';
+            select min(day_value::date + clock_time::time) into next_slot
+              from generate_series((now() at time zone 'UTC')::date::timestamp,(now() at time zone 'UTC')::date::timestamp + interval '8 days',interval '1 day') as dd(day_value)
+              cross join jsonb_array_elements_text(timing->'times') as tt(clock_time)
+              where (timing->'days') @> jsonb_build_array(extract(dow from day_value)::int)
+              and day_value::date+clock_time::time > (now() at time zone 'UTC')+interval '1 minute'
+              and day_value::date>=(timing->>'start')::date and (timing->>'end' is null or day_value::date<=(timing->>'end')::date);
+            if next_slot is null then raise exception 'slot'; end if;
+            meta:=jsonb_build_object('id',nid,'owner_id',oldmeta->'owner_id','name',cfg->>'name','schedule',timing,
+              'target_ids',(select jsonb_agg(t) from jsonb_array_elements_text(cfg->'targets') a(t)),
+              'content_revision',gen_random_uuid()::text,'status','active','next_at',to_char(next_slot,'YYYY-MM-DD"T"HH24:MI:SS.MS"Z"'),'rights_ack',true,
+              'activated_at',stamp,'created_at',stamp,'updated_at',stamp,'runs',0,'skipped',0,'last_job',null,'review_ack_job',null,
+              'audit',jsonb_build_array(jsonb_build_object('at',stamp,'changes',jsonb_build_array('creation'))));
+            payload:=jsonb_build_object('id',nid,'owner_id',oldmeta->'owner_id','config',cfg,'items',jsonb_build_array(receipt->'item'));
+            insert into public.cinex_publish_settings(key,value) values ('campaign_meta:'||nid,meta::text),('campaign_payload:'||nid,payload::text);
+            if not exists(select 1 from public.cinex_publish_settings where key='campaign_meta:'||nid and value::jsonb=meta and value::jsonb->>'status'='active' and (value::jsonb->>'next_at')::timestamptz>now())
+              or not exists(select 1 from public.cinex_publish_settings where key='campaign_payload:'||nid and value::jsonb=payload and value::jsonb#>>'{{items,0,custom_buttons,0,url}}'={sqlstr(CONTACT_URL)})
+              or not exists(select 1 from cron.job where active and jobname='cinex-publication-due-v1')
+              then raise exception 'activation'; end if;
+            update public.cinex_publish_settings set value=((receipt-'item'-'config')||jsonb_build_object('state','finished'))::text where key='{marker}';
+          end $operation$;""")
+          reserve()
+          mid,item=publish_once()
+          save_delivery(mid,item)
+          activate()
+          print("REPORT OK")
+          PY
