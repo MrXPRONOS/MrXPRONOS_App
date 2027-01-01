@@ -973,6 +973,12 @@
       "sent_at": "2026-12-30T19:42:48.338918+00:00",
       "source": "CoinPaprika"
     },
+    "daily:02:2027-01-01:default": {
+      "message_id": 298,
+      "number": 2,
+      "sent_at": "2027-01-01T20:01:00.212906+00:00",
+      "source": "CoinPaprika"
+    },
     "daily:03:2026-10-22:default": {
       "message_id": 27,
       "number": 3,
@@ -1103,6 +1109,12 @@
       "message_id": 288,
       "number": 3,
       "sent_at": "2026-12-31T20:00:16.977698+00:00",
+      "source": "CoinPaprika"
+    },
+    "daily:03:2027-01-01:default": {
+      "message_id": 299,
+      "number": 3,
+      "sent_at": "2027-01-01T20:01:07.143268+00:00",
       "source": "CoinPaprika"
     },
     "daily:05:2026-10-19:default": {
