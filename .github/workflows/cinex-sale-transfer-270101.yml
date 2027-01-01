@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   operation:
-    if: github.event.before == 'a127d13d782108a6dbaef7bb87029ee5a27dbf77' && github.run_attempt == 1 && github.event.head_commit.message == 'cinex-sale-transfer-270101 Release' && github.repository == 'MrXPRONOS/MrXPRONOS_App'
+    if: github.event.before == '7c0584b7aa52afbfb1d64708e93ce6a0803ea8e2' && github.run_attempt == 1 && github.event.head_commit.message == 'cinex-sale-transfer-270101 Transfer' && github.repository == 'MrXPRONOS/MrXPRONOS_App'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -19,7 +19,7 @@ jobs:
           sparse-checkout: |
             campaigns/telegram-channel-sale
           persist-credentials: false
-      - name: Release
+      - name: Transfer
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
@@ -46,6 +46,10 @@ jobs:
               request('https://api.supabase.com/v1/projects/nhwafcpndlufzzxexikh/database/query',
                       json.dumps({'query':block}).encode(),{'Authorization':'Bearer '+os.environ['SUPABASE_ACCESS_TOKEN'],'User-Agent':'CineX-production','Content-Type':'application/json'},'transaction')
           def tg(method,data,photo=None):
+              if photo is None:
+                  out=json.loads(request('https://api.telegram.org/bot'+token+'/'+method,json.dumps(data).encode(),{'Content-Type':'application/json'},method))
+                  need(out.get('ok') is True,method)
+                  return out['result']
               boundary=secrets.token_hex(20)
               buf=bytearray()
               for name,value in data.items():
@@ -59,11 +63,12 @@ jobs:
               return out['result']
           def select_bot():
               global token
-              for name in ('MRXPRONOS_CANAL_BOT_TOKEN','TELEGRAM_BOT_TOKEN','FOOTBALL_NEWS_BOT_TOKEN'):
+              for name in ('TELEGRAM_BOT_TOKEN','FOOTBALL_NEWS_BOT_TOKEN','MRXPRONOS_CANAL_BOT_TOKEN'):
                   token=os.getenv(name,'').strip()
                   if token:
                       try: me=tg('getMe',{})
-                      except SystemExit: continue
+                      except SystemExit as error:
+                          print(str(error)); continue
                       if me.get('username','').lower()=='mrxpronos_canal_bot' and me['id']==8586885516: return me
               sys.exit('STOP bot')
           bot=select_bot()
