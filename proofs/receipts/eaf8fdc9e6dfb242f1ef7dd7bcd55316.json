@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-156fb53ebb1488f5:1X",
+    "recorded_at_utc": "2027-01-01T19:02:14+00:00",
+    "kickoff_utc": "2027-01-03T16:00:00+00:00",
+    "fixture": {
+      "home_team": "RS Berkane",
+      "away_team": "Wydad Casablanca",
+      "league": "The Botola Pro"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 82.4,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "f6c517362630b5f6f44966621ab5da64f71001c326d52d6e664fae2ce4d344ee"
+}

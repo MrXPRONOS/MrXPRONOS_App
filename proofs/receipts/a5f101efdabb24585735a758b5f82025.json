@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-156fb53ebb1488f5:UNDER_35",
+    "recorded_at_utc": "2027-01-01T19:02:14+00:00",
+    "kickoff_utc": "2027-01-03T16:00:00+00:00",
+    "fixture": {
+      "home_team": "RS Berkane",
+      "away_team": "Wydad Casablanca",
+      "league": "The Botola Pro"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "056d3c43bfb311764a2f56bf9e53fb2eaf52b215b1e89ef2c09214f8475b51de"
+}

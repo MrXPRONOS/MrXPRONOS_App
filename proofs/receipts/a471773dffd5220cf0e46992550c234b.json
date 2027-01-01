@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-cc46ec5c22f7ceb4:UNDER_35",
+    "recorded_at_utc": "2027-01-01T19:02:14+00:00",
+    "kickoff_utc": "2027-01-03T13:00:00+00:00",
+    "fixture": {
+      "home_team": "CS Sfaxien",
+      "away_team": "US Monastir",
+      "league": "Tunisian Professional League 1"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "15e10476054c0d709a7aa616e0ebb4ed4fd1af25b2eb565c6ebf6f116ac14f39"
+}

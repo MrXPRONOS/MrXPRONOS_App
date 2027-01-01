@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-e37d4e0dc95ce969:UNDER_35",
+    "recorded_at_utc": "2027-01-01T19:02:14+00:00",
+    "kickoff_utc": "2027-01-03T18:00:00+00:00",
+    "fixture": {
+      "home_team": "Raja Club Athletic",
+      "away_team": "Kawkab Athletic Club Marrakech",
+      "league": "The Botola Pro"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "a3f8a2574b1fc4ee4ab5b45df43ce422b3a451e07cdb652778218ca0e4408192"
+}
