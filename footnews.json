@@ -334,7 +334,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -434,7 +434,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -790,40 +790,6 @@
     "quality_score": 88
   },
   {
-    "slug": "5638711dda847c20",
-    "title": "Mercato OM : Un départ d'Emerson Palmieri ne serait pas une priorité, trois joueurs seraient poussés vers la sortie",
-    "summary": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
-    "summary_short": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
-    "content": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
-    "paragraphs": [
-      "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment."
-    ],
-    "key_points": [
-      "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment."
-    ],
-    "telegram_summary": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-depart-d-emerson-palmieri-ne-serait-pas-une-priorite-trois-joueurs-seraient-pousses-vers-la-sortie-550683.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-depart-d-emerson-palmieri-ne-serait-pas-une-priorite-trois-joueurs-seraient-pousses-vers-la-sortie-550683.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5638711dda847c20",
-    "published": "2027-01-01T10:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "cb3695d40708371e",
     "title": "Rétrospective 2026: les Lions de l’Atlas du Maroc, une année au goût d’inachevé",
     "summary": "Quart de finaliste du Mondial, finaliste malheureux de la CAN et septième au classement FIFA : le Maroc a confirmé sa place parmi les grandes nations du football. Mais les Lions de l’Atlas terminent 2026 sans trophée.",
@@ -931,6 +897,75 @@
     "quality_score": 83
   },
   {
+    "slug": "8be33acf30b5c9ca",
+    "title": "Samir Nasri prend la défense de Rayan Cherki et pointe du doigt la gestion d’Enzo Maresca !",
+    "summary": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "summary_short": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "content": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "paragraphs": [
+      "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)"
+    ],
+    "key_points": [
+      "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki.",
+      "Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)"
+    ],
+    "telegram_summary": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "link": "https://www.footmercato.net/a6228352929781241145-samir-nasri-prend-la-defense-de-rayan-cherki-et-pointe-du-doigt-la-gestion-denzo-maresca",
+    "source_url": "https://www.footmercato.net/a6228352929781241145-samir-nasri-prend-la-defense-de-rayan-cherki-et-pointe-du-doigt-la-gestion-denzo-maresca",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8be33acf30b5c9ca",
+    "published": "2027-01-01T18:34:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ff4cce031545b0a2",
+    "title": "Mercato SCO : Angers SCO s'offre (déjà) sa deuxième recrue de l'hiver ! (officiel)",
+    "summary": "Faitout Maouassa a signé avec Angers SCO.",
+    "summary_short": "Faitout Maouassa a signé avec Angers SCO.",
+    "content": "Faitout Maouassa a signé avec Angers SCO.",
+    "paragraphs": [
+      "Faitout Maouassa a signé avec Angers SCO."
+    ],
+    "key_points": [
+      "Faitout Maouassa a signé avec Angers SCO."
+    ],
+    "telegram_summary": "Faitout Maouassa a signé avec Angers SCO.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-sco-angers-sco-s-offre-deja-sa-deuxieme-recrue-de-l-hiver-officiel-550709.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-sco-angers-sco-s-offre-deja-sa-deuxieme-recrue-de-l-hiver-officiel-550709.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff4cce031545b0a2",
+    "published": "2027-01-01T18:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162832-9183.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162832-9183.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "7c95f854041865f6",
     "title": "PSG : le message cash de Luis Enrique à ses cadres parisiens",
     "summary": "Luis Enrique n’a pas l’intention de faire de cadeaux à ses meilleurs joueurs. Dans une interview accordée à «On Air - Ozone», l’entraîneur du Paris Saint-Germain a expliqué pourquoi il se montrait (…)",
@@ -980,7 +1015,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1075,7 +1110,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1243,7 +1278,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1477,7 +1512,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1658,40 +1693,6 @@
     "quality_score": 85
   },
   {
-    "slug": "e7f2f803fabb5658",
-    "title": "PSG, Luis Enrique : « mon Dieu, les agents… On pourrait faire un podcast entier »",
-    "summary": "Luis Enrique a livré quelques confidences sur les critères de recrutement du Paris Saint-Germain lors d’un échange diffusé sur YouTube avec un centre de psychologie basé à Gijón, sa ville natale. (…)",
-    "summary_short": "Luis Enrique a livré quelques confidences sur les critères de recrutement du Paris Saint-Germain lors d’un échange diffusé sur YouTube avec un centre de psychologie basé à Gijón, sa ville natale. (…)",
-    "content": "Luis Enrique a livré quelques confidences sur les critères de recrutement du Paris Saint-Germain lors d’un échange diffusé sur YouTube avec un centre de psychologie basé à Gijón, sa ville natale. (…)",
-    "paragraphs": [
-      "Luis Enrique a livré quelques confidences sur les critères de recrutement du Paris Saint-Germain lors d’un échange diffusé sur YouTube avec un centre de psychologie basé à Gijón, sa ville natale. (…)"
-    ],
-    "key_points": [
-      "Luis Enrique a livré quelques confidences sur les critères de recrutement du Paris Saint-Germain lors d’un échange diffusé sur YouTube avec un centre de psychologie basé à Gijón, sa ville natale. (…)"
-    ],
-    "telegram_summary": "Luis Enrique a livré quelques confidences sur les critères de recrutement du Paris Saint-Germain lors d’un échange diffusé sur YouTube avec un centre de psychologie basé à Gijón, sa ville natale. (…)",
-    "link": "https://www.footmercato.net/a8973293434022054725-psg-luis-enrique-mon-dieu-les-agents-on-pourrait-faire-un-podcast-entier",
-    "source_url": "https://www.footmercato.net/a8973293434022054725-psg-luis-enrique-mon-dieu-les-agents-on-pourrait-faire-un-podcast-entier",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e7f2f803fabb5658",
-    "published": "2027-01-01T15:40:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "4c230f0042e2748b",
     "title": "Mercato Nice : La sortie claire d'Olivier Pantaolini sur l'avenir d'Hicham Boudaoui",
     "summary": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
@@ -1862,40 +1863,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "261ad8183a79cebf",
-    "title": "Le TOP 10 des équipes les plus performantes d'Europe",
-    "summary": "Avec 23 victoires en 25 matchs, le FC Barcelone a réalisé une première partie de saison exceptionnelle. Largement en tête d...",
-    "summary_short": "Avec 23 victoires en 25 matchs, le FC Barcelone a réalisé une première partie de saison exceptionnelle. Largement en tête d...",
-    "content": "Avec 23 victoires en 25 matchs, le FC Barcelone a réalisé une première partie de saison exceptionnelle. Largement en tête d...",
-    "paragraphs": [
-      "Avec 23 victoires en 25 matchs, le FC Barcelone a réalisé une première partie de saison exceptionnelle. Largement en tête d..."
-    ],
-    "key_points": [
-      "Avec 23 victoires en 25 matchs, le FC Barcelone a réalisé une première partie de saison exceptionnelle."
-    ],
-    "telegram_summary": "Avec 23 victoires en 25 matchs, le FC Barcelone a réalisé une première partie de saison exceptionnelle. Largement en tête d...",
-    "link": "https://m.maxifoot.fr/football/article-67032.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67032.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=261ad8183a79cebf",
-    "published": "2027-01-01T14:29:41+00:00",
-    "image": "https://photo.maxifoot.fr/mbappe-real-madrid-yamal-fc-barcelone-rovella-lazio-rome-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/mbappe-real-madrid-yamal-fc-barcelone-rovella-lazio-rome-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "821d2403d129be50",
@@ -2195,7 +2162,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:10:49.615755+00:00"
+      "checked_at": "2027-01-01T18:40:15.441010+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2270,5 +2237,39 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "a244db808ea4b5a2",
+    "title": "Onze d'Or, LDC, Ligue 1... les prédictions de la rédaction pour 2027",
+    "summary": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "summary_short": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "content": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "paragraphs": [
+      "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen."
+    ],
+    "key_points": [
+      "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen."
+    ],
+    "telegram_summary": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/onze-dor-ldc-ligue-1-les-predictions-de-la-redaction-pour-2027-1014396",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/onze-dor-ldc-ligue-1-les-predictions-de-la-redaction-pour-2027-1014396",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a244db808ea4b5a2",
+    "published": "2027-01-01T11:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1014396/412383/1200-L-onze-d-or-ldc-ligue-1-les-prdictions-de-la-rdaction-pour-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1014396/412383/1200-L-onze-d-or-ldc-ligue-1-les-prdictions-de-la-rdaction-pour-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
