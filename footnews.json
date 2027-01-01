@@ -1,5 +1,73 @@
 [
   {
+    "slug": "405a82d735165fdb",
+    "title": "Mercato TFC : Le Toulouse FC officialise un départ attendu (officiel)",
+    "summary": "Le TFC a annoncé, ce vendredi 1er janvier, le départ de Mark McKenzie.",
+    "summary_short": "Le TFC a annoncé, ce vendredi 1er janvier, le départ de Mark McKenzie.",
+    "content": "Le TFC a annoncé, ce vendredi 1er janvier, le départ de Mark McKenzie.",
+    "paragraphs": [
+      "Le TFC a annoncé, ce vendredi 1er janvier, le départ de Mark McKenzie."
+    ],
+    "key_points": [
+      "Le TFC a annoncé, ce vendredi 1er janvier, le départ de Mark McKenzie."
+    ],
+    "telegram_summary": "Le TFC a annoncé, ce vendredi 1er janvier, le départ de Mark McKenzie.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-officialise-un-depart-attendu-officiel-550693.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-officialise-un-depart-attendu-officiel-550693.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=405a82d735165fdb",
+    "published": "2027-01-01T13:33:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2027/une/l1-20270101143247-7765.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2027/une/l1-20270101143247-7765.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0becd85e7a6e0fff",
+    "title": "LOSC : Hamza Igamane inscrit dans la liste de Ligue des champions",
+    "summary": "Absent des terrains depuis sa grave blessure contractée lors de la finale de la Coupe d’Afrique des Nations avec le Maroc en janvier dernier, Hamza Igamane voit enfin le bout du tunnel.",
+    "summary_short": "Absent des terrains depuis sa grave blessure contractée lors de la finale de la Coupe d’Afrique des Nations avec le Maroc en janvier dernier, Hamza Igamane voit enfin le bout du tunnel.",
+    "content": "Absent des terrains depuis sa grave blessure contractée lors de la finale de la Coupe d’Afrique des Nations avec le Maroc en janvier dernier, Hamza Igamane voit enfin le bout du tunnel. Alors que son (…)",
+    "paragraphs": [
+      "Absent des terrains depuis sa grave blessure contractée lors de la finale de la Coupe d’Afrique des Nations avec le Maroc en janvier dernier, Hamza Igamane voit enfin le bout du tunnel. Alors que son (…)"
+    ],
+    "key_points": [
+      "Absent des terrains depuis sa grave blessure contractée lors de la finale de la Coupe d’Afrique des Nations avec le Maroc en janvier dernier, Hamza Igamane voit enfin le bout du tunnel."
+    ],
+    "telegram_summary": "Absent des terrains depuis sa grave blessure contractée lors de la finale de la Coupe d’Afrique des Nations avec le Maroc en janvier dernier, Hamza Igamane voit enfin le bout du tunnel.",
+    "link": "https://www.footmercato.net/a867545141570320939-losc-hamza-igamane-inscrit-dans-la-liste-de-ligue-des-champions",
+    "source_url": "https://www.footmercato.net/a867545141570320939-losc-hamza-igamane-inscrit-dans-la-liste-de-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0becd85e7a6e0fff",
+    "published": "2027-01-01T13:28:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/sans-titre-1-6946fb5b94bd4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/sans-titre-1-6946fb5b94bd4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "9a120033c3503f3b",
     "title": "Mercato Rennes : la priorité est aux départs",
     "summary": "Le Stade Rennais ne devrait pas animer le mercato hivernal dans le sens des arrivées. D'après Ouest-France, le club breton souhaite avant tout s......",
@@ -541,7 +609,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -582,70 +650,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "d51419c8d69a510a",
-    "title": "Mercato Manchester United : Mauricio Pochettino ferme la porte à un départ de Marcus Rashford cet hiver",
-    "summary": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
-    "summary_short": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
-    "content": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
-    "paragraphs": [
-      "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club."
-    ],
-    "key_points": [
-      "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club."
-    ],
-    "telegram_summary": "Interrogé en conférence de presse sur l'avenir de Marcus Rashford mercredi, après le succès contre Sunderland (2-0), Mauricio Pochettino a été plutôt clair sur sa position et celle du club.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-mauricio-pochettino-ferme-la-porte-a-un-depart-de-marcus-rashford-cet-hiver-550585.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-united-mauricio-pochettino-ferme-la-porte-a-un-depart-de-marcus-rashford-cet-hiver-550585.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d51419c8d69a510a",
-    "published": "2026-12-31T21:30:00+00:00",
-    "image": "https://s1.dmcdn.net/v/iGET-1hDbPBKNUOor/x1080",
-    "source_image": "https://s1.dmcdn.net/v/iGET-1hDbPBKNUOor/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50890201",
-      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "published": "2026-12-27T15:56:01Z",
-      "score": 0.2,
-      "matched_terms": [
-        "marcus",
-        "rashford",
-        "united"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Manchester United"
-      ],
-      "athletes": [
-        "Marcus Rashford"
-      ],
-      "leagues": [
-        "English Premier League",
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "cb3695d40708371e",
@@ -753,6 +757,109 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "882007f9ecdbc838",
+    "title": "Mercato OM : L'Olympique de Marseille se mêle à la lutte avec le Paris FC pour Abdoul Koné, mais...",
+    "summary": "L’Olympique de Marseille s’intéresse à Abdoul Koné, déjà pisté par le Paris FC.",
+    "summary_short": "L’Olympique de Marseille s’intéresse à Abdoul Koné, déjà pisté par le Paris FC.",
+    "content": "L’Olympique de Marseille s’intéresse à Abdoul Koné, déjà pisté par le Paris FC.",
+    "paragraphs": [
+      "L’Olympique de Marseille s’intéresse à Abdoul Koné, déjà pisté par le Paris FC."
+    ],
+    "key_points": [
+      "L’Olympique de Marseille s’intéresse à Abdoul Koné, déjà pisté par le Paris FC."
+    ],
+    "telegram_summary": "L’Olympique de Marseille s’intéresse à Abdoul Koné, déjà pisté par le Paris FC.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-olympique-de-marseille-se-mele-a-la-lutte-avec-le-paris-fc-pour-abdoul-kone-mais-550691.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-olympique-de-marseille-se-mele-a-la-lutte-avec-le-paris-fc-pour-abdoul-kone-mais-550691.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=882007f9ecdbc838",
+    "published": "2027-01-01T13:23:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2027/une/bu-20270101142127-5057.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2027/une/bu-20270101142127-5057.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d007ec3a412725da",
+    "title": "Charlton sign former Brighton winger March",
+    "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+    "summary_short": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+    "content": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+    "paragraphs": [
+      "Charlton Athletic sign former Brighton winger Solly March on a short-term deal."
+    ],
+    "key_points": [
+      "Charlton Athletic sign former Brighton winger Solly March on a short-term deal."
+    ],
+    "telegram_summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d007ec3a412725da",
+    "published": "2027-01-01T13:16:30+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "aa5945db15232c6f",
+    "title": "« Beaucoup d’agents font du bruit » : la sortie forte de Pantaloni sur le mercato",
+    "summary": "Le mercato a officiellement ouvert ses portes ce vendredi en France. Mais pour Olivier Pantaloni, entraîneur de l’OGC Nice, il s’agit surtout d’une occasion pour « certains agents de faire du bruit ». (…)",
+    "summary_short": "Le mercato a officiellement ouvert ses portes ce vendredi en France. Mais pour Olivier Pantaloni, entraîneur de l’OGC Nice, il s’agit surtout d’une occasion pour « certains agents de faire du bruit ». (…)",
+    "content": "Le mercato a officiellement ouvert ses portes ce vendredi en France. Mais pour Olivier Pantaloni, entraîneur de l’OGC Nice, il s’agit surtout d’une occasion pour « certains agents de faire du bruit ». (…)",
+    "paragraphs": [
+      "Le mercato a officiellement ouvert ses portes ce vendredi en France. Mais pour Olivier Pantaloni, entraîneur de l’OGC Nice, il s’agit surtout d’une occasion pour « certains agents de faire du bruit ». (…)"
+    ],
+    "key_points": [
+      "Le mercato a officiellement ouvert ses portes ce vendredi en France.",
+      "Mais pour Olivier Pantaloni, entraîneur de l’OGC Nice, il s’agit surtout d’une occasion pour « certains agents de faire du bruit ». (…)"
+    ],
+    "telegram_summary": "Le mercato a officiellement ouvert ses portes ce vendredi en France. Mais pour Olivier Pantaloni, entraîneur de l’OGC Nice, il s’agit surtout d’une occasion pour « certains agents de faire du bruit ». (…)",
+    "link": "https://www.footmercato.net/a6324807392084451235-beaucoup-dagents-font-du-bruit-la-sortie-forte-de-pantaloni-sur-le-mercato",
+    "source_url": "https://www.footmercato.net/a6324807392084451235-beaucoup-dagents-font-du-bruit-la-sortie-forte-de-pantaloni-sur-le-mercato",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa5945db15232c6f",
+    "published": "2027-01-01T13:16:21+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree521800-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree521800-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "639cfc89025ed898",
@@ -950,7 +1057,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1284,7 +1391,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1346,7 +1453,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1512,7 +1619,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1555,40 +1662,6 @@
     "quality_score": 88
   },
   {
-    "slug": "a1ff36e7e8a7accd",
-    "title": "Mercato : ce que le PSG propose à Yildiz",
-    "summary": "Pour convaincre Kenan Yildiz de quitter la Juventus cet hiver, le Paris Saint-Germain serait prêt à consentir un important effort salaria...",
-    "summary_short": "Pour convaincre Kenan Yildiz de quitter la Juventus cet hiver, le Paris Saint-Germain serait prêt à consentir un important effort salaria...",
-    "content": "Pour convaincre Kenan Yildiz de quitter la Juventus cet hiver, le Paris Saint-Germain serait prêt à consentir un important effort salaria...",
-    "paragraphs": [
-      "Pour convaincre Kenan Yildiz de quitter la Juventus cet hiver, le Paris Saint-Germain serait prêt à consentir un important effort salaria..."
-    ],
-    "key_points": [
-      "Pour convaincre Kenan Yildiz de quitter la Juventus cet hiver, le Paris Saint-Germain serait prêt à consentir un important effort salaria..."
-    ],
-    "telegram_summary": "Pour convaincre Kenan Yildiz de quitter la Juventus cet hiver, le Paris Saint-Germain serait prêt à consentir un important effort salaria...",
-    "link": "https://m.maxifoot.fr/football/article-67028.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67028.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a1ff36e7e8a7accd",
-    "published": "2027-01-01T09:26:11+00:00",
-    "image": "https://photo.maxifoot.fr/juventus-turin-yildiz-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/juventus-turin-yildiz-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "15365570aa30487d",
     "title": "«Je ne l’ai pas vu depuis le 19 décembre», l’ancien Marseillais Robinio Vaz est porté disparu",
     "summary": "Prêté par l’AS Roma à Hull City, Robinio Vaz est au cœur d’une incroyable affaire en Angleterre. Introuvable depuis le 19 décembre selon son entraîneur, l’ancien Marseillais a été vivement critiqué (…)",
@@ -1616,41 +1689,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "73a32a5614a34bfd",
-    "title": "Abderrazak Hamdallah devient le meilleur buteur de l’histoire de la Saudi Pro League",
-    "summary": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
-    "summary_short": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
-    "content": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
-    "paragraphs": [
-      "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)"
-    ],
-    "key_points": [
-      "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien.",
-      "En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)"
-    ],
-    "telegram_summary": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
-    "link": "https://www.footmercato.net/a5931565352156425169-abderrazak-hamdallah-devient-le-meilleur-buteur-de-lhistoire-de-la-saudi-pro-league",
-    "source_url": "https://www.footmercato.net/a5931565352156425169-abderrazak-hamdallah-devient-le-meilleur-buteur-de-lhistoire-de-la-saudi-pro-league",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=73a32a5614a34bfd",
-    "published": "2027-01-01T09:02:13+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/2712232.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/2712232.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
@@ -1762,71 +1800,6 @@
     "quality_score": 85
   },
   {
-    "slug": "2cd705cf8d05bf1a",
-    "title": "Real Madrid : les premiers mots de la pépite JJ Gabriel",
-    "summary": "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)",
-    "summary_short": "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)",
-    "content": "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)",
-    "paragraphs": [
-      "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)"
-    ],
-    "key_points": [
-      "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid.",
-      "À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)"
-    ],
-    "telegram_summary": "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)",
-    "link": "https://www.footmercato.net/a3353154986824493540-real-madrid-les-premiers-mots-de-la-pepite-jj-gabriel",
-    "source_url": "https://www.footmercato.net/a3353154986824493540-real-madrid-les-premiers-mots-de-la-pepite-jj-gabriel",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2cd705cf8d05bf1a",
-    "published": "2027-01-01T08:48:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "49970964",
-      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "published": "2027-01-01T10:26:11Z",
-      "score": 0.3,
-      "matched_terms": [
-        "gabriel",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester United",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "JJ Gabriel"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "9fcc11cb16c6a582",
     "title": "Mercato OM : Bruno Genesio met les choses au clair concernant l'avenir d'Emerson Palmieri",
     "summary": "Bruno Genesio s'est exprimé en conférence de presse concernant l'avenir d'Emerson Palmieri.",
@@ -1859,40 +1832,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "f70cf681fa6f1ab3",
-    "title": "The key player who never gets Wrexham headlines",
-    "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-    "summary_short": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-    "content": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-    "paragraphs": [
-      "Ben Whiteman loving life as one of Wrexham's most-selected players this season."
-    ],
-    "key_points": [
-      "Ben Whiteman loving life as one of Wrexham's most-selected players this season."
-    ],
-    "telegram_summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f70cf681fa6f1ab3",
-    "published": "2027-01-01T08:25:39+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13a5/live/9f3d9d40-0529-11f2-99bc-6bc8f8b395ce.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13a5/live/9f3d9d40-0529-11f2-99bc-6bc8f8b395ce.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "ec2f23dfd77e72c6",
@@ -1981,7 +1920,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2041,7 +1980,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T13:10:54.156692+00:00"
+      "checked_at": "2027-01-01T13:40:32.767303+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2220,40 +2159,6 @@
     "quality_score": 82
   },
   {
-    "slug": "5acc6a8d83dc76f3",
-    "title": "Match ce soir : Le programme TV foot du jour (01/01/2027)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-01-01-2027-550607.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-01-01-2027-550607.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5acc6a8d83dc76f3",
-    "published": "2027-01-01T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "bb6e238158919cd5",
     "title": "Godts, Ben Arfa, Lewandowski, Cisse… Les dix promesses du football à suivre en 2027",
     "summary": "Et meilleurs vœux !",
@@ -2318,5 +2223,39 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "3e0cd7bab35beaab",
+    "title": "Mercato : direction l'Espagne pour Lukaku !",
+    "summary": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "summary_short": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "content": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "paragraphs": [
+      "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison."
+    ],
+    "key_points": [
+      "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison."
+    ],
+    "telegram_summary": "L'ancien international belge devrait, sauf retournement de situation, rejoindre les rangs du Celta Vigo pour la fin de la saison.",
+    "link": "https://www.onzemondial.com/liga/mercato-direction-lespagne-pour-lukaku-1018330",
+    "source_url": "https://www.onzemondial.com/liga/mercato-direction-lespagne-pour-lukaku-1018330",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e0cd7bab35beaab",
+    "published": "2026-12-31T22:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018330/413363/1200-L-mercato-direction-l-espagne-pour-lukaku.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018330/413363/1200-L-mercato-direction-l-espagne-pour-lukaku.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
