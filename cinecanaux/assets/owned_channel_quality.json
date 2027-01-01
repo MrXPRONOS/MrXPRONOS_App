@@ -2,247 +2,247 @@
   "version": 1,
   "source": "Telegram authorized account (metadata-only)",
   "sample_limit": 200,
-  "observed_at": "2026-12-31T14:45:05.904781+00:00",
+  "observed_at": "2027-01-01T15:10:53.299214+00:00",
   "channels": [
     {
       "channel_id": 5441,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 181,
-      "sampled_posts": 178,
+      "total_posts": 184,
+      "sampled_posts": 181,
       "posts_7d": 24,
-      "posts_30d": 92,
-      "media_30d": 92,
-      "last_post_at": "2026-12-31T00:49:29+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "posts_30d": 93,
+      "media_30d": 93,
+      "last_post_at": "2027-01-01T00:59:48+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5442,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 272,
+      "total_posts": 275,
       "sampled_posts": 199,
       "posts_7d": 24,
-      "posts_30d": 92,
-      "media_30d": 92,
-      "last_post_at": "2026-12-31T00:49:48+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "posts_30d": 93,
+      "media_30d": 93,
+      "last_post_at": "2027-01-01T01:00:08+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5443,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 166,
-      "sampled_posts": 164,
+      "total_posts": 169,
+      "sampled_posts": 167,
       "posts_7d": 24,
-      "posts_30d": 92,
-      "media_30d": 92,
-      "last_post_at": "2026-12-31T00:49:51+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "posts_30d": 93,
+      "media_30d": 93,
+      "last_post_at": "2027-01-01T01:00:10+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5444,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 142,
-      "sampled_posts": 140,
+      "total_posts": 145,
+      "sampled_posts": 143,
       "posts_7d": 26,
       "posts_30d": 101,
       "media_30d": 101,
-      "last_post_at": "2026-12-31T00:49:34+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2027-01-01T00:59:54+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5445,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 280,
+      "total_posts": 283,
       "sampled_posts": 199,
       "posts_7d": 26,
       "posts_30d": 101,
       "media_30d": 101,
-      "last_post_at": "2026-12-31T00:49:37+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2027-01-01T00:59:56+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5446,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 602,
+      "total_posts": 607,
       "sampled_posts": 198,
-      "posts_7d": 100,
+      "posts_7d": 97,
       "posts_30d": 198,
       "media_30d": 198,
-      "last_post_at": "2026-12-31T14:42:21+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2027-01-01T09:01:44+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5447,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 623,
+      "total_posts": 626,
       "sampled_posts": 200,
       "posts_7d": 24,
       "posts_30d": 99,
       "media_30d": 99,
-      "last_post_at": "2026-12-31T00:49:45+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2027-01-01T01:00:05+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5448,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 425,
+      "total_posts": 428,
       "sampled_posts": 200,
       "posts_7d": 26,
       "posts_30d": 103,
       "media_30d": 103,
-      "last_post_at": "2026-12-31T00:49:32+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2027-01-01T00:59:51+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5449,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 353,
+      "total_posts": 355,
       "sampled_posts": 200,
       "posts_7d": 14,
       "posts_30d": 56,
       "media_30d": 56,
-      "last_post_at": "2026-12-30T20:14:55+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:32:58+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5450,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 648,
+      "total_posts": 650,
       "sampled_posts": 200,
       "posts_7d": 74,
       "posts_30d": 200,
       "media_30d": 200,
-      "last_post_at": "2026-12-30T20:15:18+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:33:23+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5451,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 191,
-      "sampled_posts": 188,
+      "total_posts": 193,
+      "sampled_posts": 190,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:17:21+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:35:25+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5452,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 90,
-      "sampled_posts": 88,
+      "total_posts": 92,
+      "sampled_posts": 90,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:17:16+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:35:20+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5453,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 90,
-      "sampled_posts": 88,
+      "total_posts": 92,
+      "sampled_posts": 90,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:17:06+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:35:08+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5454,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 226,
+      "total_posts": 228,
       "sampled_posts": 199,
       "posts_7d": 14,
       "posts_30d": 56,
       "media_30d": 56,
-      "last_post_at": "2026-12-30T20:17:01+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:35:02+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5455,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 91,
-      "sampled_posts": 89,
+      "total_posts": 93,
+      "sampled_posts": 91,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:16:05+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:34:12+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5456,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 90,
-      "sampled_posts": 88,
+      "total_posts": 92,
+      "sampled_posts": 90,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:15:35+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:33:41+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5457,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 91,
-      "sampled_posts": 89,
+      "total_posts": 93,
+      "sampled_posts": 91,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:15:30+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:33:36+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5458,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 90,
-      "sampled_posts": 88,
+      "total_posts": 92,
+      "sampled_posts": 90,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:15:06+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:33:11+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5459,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 391,
+      "total_posts": 393,
       "sampled_posts": 199,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:14:48+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:32:52+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     },
     {
       "channel_id": 5460,
       "avatar_status": "real",
       "audit_status": "verified",
-      "total_posts": 91,
-      "sampled_posts": 89,
+      "total_posts": 93,
+      "sampled_posts": 91,
       "posts_7d": 17,
       "posts_30d": 66,
       "media_30d": 66,
-      "last_post_at": "2026-12-30T20:14:42+00:00",
-      "observed_at": "2026-12-31T14:45:05.904781+00:00"
+      "last_post_at": "2026-12-31T20:32:46+00:00",
+      "observed_at": "2027-01-01T15:10:53.299214+00:00"
     }
   ]
 }
