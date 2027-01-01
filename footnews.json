@@ -1,5 +1,69 @@
 [
   {
+    "slug": "db61dc92ae227383",
+    "title": "Mercato Real Madrid : Le Real s'offre la pépite JJ Gabriel ! (officiel)",
+    "summary": "Le Real Madrid a annoncé l'arrivée de JJ Gabriel, jeune joueur formé à Manchester United.",
+    "summary_short": "Le Real Madrid a annoncé l'arrivée de JJ Gabriel, jeune joueur formé à Manchester United.",
+    "content": "Le Real Madrid a annoncé l'arrivée de JJ Gabriel, jeune joueur formé à Manchester United.",
+    "paragraphs": [
+      "Le Real Madrid a annoncé l'arrivée de JJ Gabriel, jeune joueur formé à Manchester United."
+    ],
+    "key_points": [
+      "Le Real Madrid a annoncé l'arrivée de JJ Gabriel, jeune joueur formé à Manchester United."
+    ],
+    "telegram_summary": "Le Real Madrid a annoncé l'arrivée de JJ Gabriel, jeune joueur formé à Manchester United.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-s-offre-la-pepite-jj-gabriel-officiel-550608.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-s-offre-la-pepite-jj-gabriel-officiel-550608.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db61dc92ae227383",
+    "published": "2027-01-01T07:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250425222924-9019.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250425222924-9019.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.286,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "dd34faa02653fccb",
     "title": "Mercato - OM : Naples bloque le retour d’un ancien olympien",
     "summary": "Le club marseillais aimerait bien voir revenir son ancien milieu de terrain André-Frank Zambo Anguissa mais doit faire face à de rudes négociations avec Naples.",
@@ -89,7 +153,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -184,7 +248,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -248,7 +312,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -313,7 +377,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -378,7 +442,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -559,40 +623,6 @@
     "quality_score": 92
   },
   {
-    "slug": "76db140ec0b83649",
-    "title": "Mercato PSG : Le départ de Lucas Chevalier se précise, les dirigeants parisiens ont identifié deux pistes pour le remplacer",
-    "summary": "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité.",
-    "summary_short": "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité.",
-    "content": "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité.",
-    "paragraphs": [
-      "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité."
-    ],
-    "key_points": [
-      "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité."
-    ],
-    "telegram_summary": "D'après les informations de La Voix du Nord, le départ de Lucas Chevalier est plus que jamais d'actualité.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-depart-de-lucas-chevalier-se-precise-les-dirigeants-parisiens-ont-identifie-deux-pistes-pour-le-remplacer-550589.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-depart-de-lucas-chevalier-se-precise-les-dirigeants-parisiens-ont-identifie-deux-pistes-pour-le-remplacer-550589.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76db140ec0b83649",
-    "published": "2026-12-31T13:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250918074510-5229.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250918074510-5229.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "cb3695d40708371e",
     "title": "Rétrospectives: les Lions de l’Atlas du Maroc, une année au goût d’inachevé",
     "summary": "Quart de finaliste du Mondial, finaliste malheureux de la CAN et septième au classement FIFA : le Maroc a confirmé sa place parmi les grandes nations du football. Mais les Lions de l’Atlas terminent 2026 sans trophée.",
@@ -767,6 +797,74 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "0fe7adbdd4d31847",
+    "title": "Quinze événements sportifs à ne pas manquer en 2027",
+    "summary": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
+    "summary_short": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
+    "content": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
+    "paragraphs": [
+      "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif."
+    ],
+    "key_points": [
+      "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer."
+    ],
+    "telegram_summary": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
+    "link": "https://www.rfi.fr/fr/sports/20270101-quinze-%C3%A9v%C3%A9nements-sportifs-%C3%A0-ne-pas-manquer-en-2027",
+    "source_url": "https://www.rfi.fr/fr/sports/20270101-quinze-%C3%A9v%C3%A9nements-sportifs-%C3%A0-ne-pas-manquer-en-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0fe7adbdd4d31847",
+    "published": "2027-01-01T07:10:10+00:00",
+    "image": "https://s.rfi.fr/media/display/81a70f54-f18e-11f1-a0ab-39135063a4e7/w:1024/p:16x9/AP23279678835518.jpg",
+    "source_image": "https://s.rfi.fr/media/display/81a70f54-f18e-11f1-a0ab-39135063a4e7/w:1024/p:16x9/AP23279678835518.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "1b144752a72e1149",
+    "title": "Maza, Mayulu, Kroupi... ces joueurs qui vont tout casser en 2027",
+    "summary": "Les joueurs faisant partie de cette liste ont déjà montré de grandes choses et devraient compter sur l'année civile qui débute pour confirmer leur statut de crack du football mondial.",
+    "summary_short": "Les joueurs faisant partie de cette liste ont déjà montré de grandes choses et devraient compter sur l'année civile qui débute pour confirmer leur statut de crack du football mondial.",
+    "content": "Les joueurs faisant partie de cette liste ont déjà montré de grandes choses et devraient compter sur l'année civile qui débute pour confirmer leur statut de crack du football mondial.",
+    "paragraphs": [
+      "Les joueurs faisant partie de cette liste ont déjà montré de grandes choses et devraient compter sur l'année civile qui débute pour confirmer leur statut de crack du football mondial."
+    ],
+    "key_points": [
+      "Les joueurs faisant partie de cette liste ont déjà montré de grandes choses et devraient compter sur l'année civile qui débute pour confirmer leur statut de crack du football mondial."
+    ],
+    "telegram_summary": "Les joueurs faisant partie de cette liste ont déjà montré de grandes choses et devraient compter sur l'année civile qui débute pour confirmer leur statut de crack du football mondial.",
+    "link": "https://www.onzemondial.com/equipe-de-france/maza-mayulu-kroupi-ces-joueurs-qui-vont-confirmer-en-2027-1016972",
+    "source_url": "https://www.onzemondial.com/equipe-de-france/maza-mayulu-kroupi-ces-joueurs-qui-vont-confirmer-en-2027-1016972",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b144752a72e1149",
+    "published": "2027-01-01T07:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016972/413022/1200-L-maza-mayulu-kroupi-ces-joueurs-qui-vont-tout-casser-en-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016972/413022/1200-L-maza-mayulu-kroupi-ces-joueurs-qui-vont-tout-casser-en-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1933b647ed56772b",
@@ -1162,7 +1260,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1323,7 +1421,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1387,7 +1485,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1446,7 +1544,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1579,7 +1677,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1677,7 +1775,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1736,7 +1834,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1932,7 +2030,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1993,7 +2091,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2124,7 +2222,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
+      "checked_at": "2027-01-01T07:10:43.774250+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2405,97 +2503,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "112d6cfa1a2fe77e",
-    "title": "Liverpool : bonne nouvelle pour Bradley Barcola",
-    "summary": "Plus de peur que de mal pour Bradley Barcola. De retour contre Aston Villa mercredi soir, après avoir loupé le déplacement à Hull City, l’ailier de Liverpool a quitté la pelouse de Villa Park à la 69e (…)",
-    "summary_short": "Plus de peur que de mal pour Bradley Barcola. De retour contre Aston Villa mercredi soir, après avoir loupé le déplacement à Hull City, l’ailier de Liverpool a quitté la pelouse de Villa Park à la 69e (…)",
-    "content": "Plus de peur que de mal pour Bradley Barcola. De retour contre Aston Villa mercredi soir, après avoir loupé le déplacement à Hull City, l’ailier de Liverpool a quitté la pelouse de Villa Park à la 69e (…)",
-    "paragraphs": [
-      "Plus de peur que de mal pour Bradley Barcola. De retour contre Aston Villa mercredi soir, après avoir loupé le déplacement à Hull City, l’ailier de Liverpool a quitté la pelouse de Villa Park à la 69e (…)"
-    ],
-    "key_points": [
-      "Plus de peur que de mal pour Bradley Barcola.",
-      "De retour contre Aston Villa mercredi soir, après avoir loupé le déplacement à Hull City, l’ailier de Liverpool a quitté la pelouse de Villa Park à la 69e (…)"
-    ],
-    "telegram_summary": "Plus de peur que de mal pour Bradley Barcola. De retour contre Aston Villa mercredi soir, après avoir loupé le déplacement à Hull City, l’ailier de Liverpool a quitté la pelouse de Villa Park à la 69e (…)",
-    "link": "https://www.footmercato.net/a5589953186423357529-liverpool-bonne-nouvelle-pour-bradley-barcola",
-    "source_url": "https://www.footmercato.net/a5589953186423357529-liverpool-bonne-nouvelle-pour-bradley-barcola",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=112d6cfa1a2fe77e",
-    "published": "2026-12-31T15:15:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine394680-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine394680-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50923644",
-      "url": "https://www.espn.com/video/clip/_/id/50923644/liverpool-young-stars-bailed-isak-barcola",
-      "published": "2026-12-30T22:43:09Z",
-      "score": 0.2,
-      "matched_terms": [
-        "barcola",
-        "liverpool"
-      ],
-      "topics": [],
-      "teams": [
-        "Liverpool"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-01T06:40:49.465689+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "a65845637ca3f2bc",
-    "title": "PSG : Le magnifique message de Nasser Al-Khelaïfi aux supporters parisiens pour clôturer une année historique",
-    "summary": "Nasser Al-Khelaïfi a adressé un magnifique message aux supporters du PSG.",
-    "summary_short": "Nasser Al-Khelaïfi a adressé un magnifique message aux supporters du PSG.",
-    "content": "Nasser Al-Khelaïfi a adressé un magnifique message aux supporters du PSG.",
-    "paragraphs": [
-      "Nasser Al-Khelaïfi a adressé un magnifique message aux supporters du PSG."
-    ],
-    "key_points": [
-      "Nasser Al-Khelaïfi a adressé un magnifique message aux supporters du PSG."
-    ],
-    "telegram_summary": "Nasser Al-Khelaïfi a adressé un magnifique message aux supporters du PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-magnifique-message-de-nasser-al-khelaifi-aux-supporters-parisiens-pour-cloturer-une-annee-historique-550599.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-magnifique-message-de-nasser-al-khelaifi-aux-supporters-parisiens-pour-cloturer-une-annee-historique-550599.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a65845637ca3f2bc",
-    "published": "2026-12-31T15:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260507034046-5309.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260507034046-5309.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
