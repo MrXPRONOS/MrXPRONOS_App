@@ -55,7 +55,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -153,7 +153,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -248,7 +248,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -312,7 +312,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -377,7 +377,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -442,7 +442,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -799,6 +799,40 @@
     "quality_score": 90
   },
   {
+    "slug": "2dfbfa68029f257e",
+    "title": "Mercato PSG : Le club parisien serait sur le point de boucler un dossier majeur concernant Ousmane Dembélé",
+    "summary": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
+    "summary_short": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
+    "content": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
+    "paragraphs": [
+      "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030."
+    ],
+    "key_points": [
+      "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030."
+    ],
+    "telegram_summary": "D'après les informations de Nicolò Schira, journaliste italien, Ousmane Dembélé devrait prolonger son contrat avec le PSG jusqu'en 2030.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-club-parisien-serait-sur-le-point-de-boucler-un-dossier-majeur-concernant-ousmane-dembele-550609.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-club-parisien-serait-sur-le-point-de-boucler-un-dossier-majeur-concernant-ousmane-dembele-550609.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2dfbfa68029f257e",
+    "published": "2027-01-01T07:17:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021103506-5293.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021103506-5293.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "0fe7adbdd4d31847",
     "title": "Quinze événements sportifs à ne pas manquer en 2027",
     "summary": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
@@ -849,8 +883,8 @@
     "source_url": "https://www.onzemondial.com/equipe-de-france/maza-mayulu-kroupi-ces-joueurs-qui-vont-confirmer-en-2027-1016972",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b144752a72e1149",
     "published": "2027-01-01T07:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016972/413022/1200-L-maza-mayulu-kroupi-ces-joueurs-qui-vont-tout-casser-en-2027.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016972/413022/1200-L-maza-mayulu-kroupi-ces-joueurs-qui-vont-tout-casser-en-2027.jpg",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1016972/413022/1200-L-maza-mayulu-kroupi-ces-joueurs-qui-vont-tout-casser-en-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1016972/413022/1200-L-maza-mayulu-kroupi-ces-joueurs-qui-vont-tout-casser-en-2027.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -1260,7 +1294,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1421,7 +1455,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1485,7 +1519,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1544,7 +1578,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1677,7 +1711,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1775,7 +1809,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1834,7 +1868,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2030,7 +2064,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2091,7 +2125,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2222,7 +2256,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T07:10:43.774250+00:00"
+      "checked_at": "2027-01-01T07:40:55.080482+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2469,39 +2503,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "44463d6943b095b3",
-    "title": "Barça : Deco s'active pour boucler les deux priorités de Flick en 2027",
-    "summary": "Le Barça pourrait rester calme sur le mercato hivernal mais Deco ne compte pas rester les bras croisés et compte bien s'attaquer aux dossiers des prolongations.",
-    "summary_short": "Le Barça pourrait rester calme sur le mercato hivernal mais Deco ne compte pas rester les bras croisés et compte bien s'attaquer aux dossiers des prolongations.",
-    "content": "Le Barça pourrait rester calme sur le mercato hivernal mais Deco ne compte pas rester les bras croisés et compte bien s'attaquer aux dossiers des prolongations.",
-    "paragraphs": [
-      "Le Barça pourrait rester calme sur le mercato hivernal mais Deco ne compte pas rester les bras croisés et compte bien s'attaquer aux dossiers des prolongations."
-    ],
-    "key_points": [
-      "Le Barça pourrait rester calme sur le mercato hivernal mais Deco ne compte pas rester les bras croisés et compte bien s'attaquer aux dossiers des prolongations."
-    ],
-    "telegram_summary": "Le Barça pourrait rester calme sur le mercato hivernal mais Deco ne compte pas rester les bras croisés et compte bien s'attaquer aux dossiers des prolongations.",
-    "link": "https://www.onzemondial.com/liga/barca-deco-sactive-pour-boucler-les-deux-priorites-de-flick-en-2027-1018234",
-    "source_url": "https://www.onzemondial.com/liga/barca-deco-sactive-pour-boucler-les-deux-priorites-de-flick-en-2027-1018234",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44463d6943b095b3",
-    "published": "2026-12-31T15:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1018234/413337/1200-L-bara-deco-s-active-pour-boucler-les-deux-priorits-de-flick-en-2027.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1018234/413337/1200-L-bara-deco-s-active-pour-boucler-les-deux-priorits-de-flick-en-2027.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
