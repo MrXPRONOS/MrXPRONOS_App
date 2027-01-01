@@ -88,7 +88,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T22:41:47.343279+00:00"
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -445,41 +445,6 @@
     "quality_score": 80
   },
   {
-    "slug": "3b850e1388691def",
-    "title": "Kenan Yildiz recale Arsenal et ne veut que le PSG !",
-    "summary": "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier. Selon nos informations, l’international turc privilégie actuellement une arrivée (…)",
-    "summary_short": "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier. Selon nos informations, l’international turc privilégie actuellement une arrivée (…)",
-    "content": "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier. Selon nos informations, l’international turc privilégie actuellement une arrivée (…)",
-    "paragraphs": [
-      "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier. Selon nos informations, l’international turc privilégie actuellement une arrivée (…)"
-    ],
-    "key_points": [
-      "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier.",
-      "Selon nos informations, l’international turc privilégie actuellement une arrivée (…)"
-    ],
-    "telegram_summary": "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier. Selon nos informations, l’international turc privilégie actuellement une arrivée (…)",
-    "link": "https://www.footmercato.net/a5648053853335475091-mercato-ligue-1-kenan-yildiz-recale-arsenal-et-ne-veut-que-le-psg",
-    "source_url": "https://www.footmercato.net/a5648053853335475091-mercato-ligue-1-kenan-yildiz-recale-arsenal-et-ne-veut-que-le-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b850e1388691def",
-    "published": "2027-01-01T18:06:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2627-6b336b2f4e189.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2627-6b336b2f4e189.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "eab917d3dacd25fb",
     "title": "Mercato - Lille : un renfort surprise en vue pour Ancelotti ?",
     "summary": "Ignacio Miramón pourrait faire son retour au LOSC cet hiver, faute d'accord entre les Dogues et Gimnasia La Plata pour son transfert définitif.",
@@ -674,7 +639,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T22:41:47.343279+00:00"
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -859,6 +824,243 @@
     "quality_score": 83
   },
   {
+    "slug": "cdd8c31d52d0211e",
+    "title": "Mercato - Nice : le message très fort envoyé par Pantaloni à ses dirigeants",
+    "summary": "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe. Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants.",
+    "summary_short": "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe. Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants.",
+    "content": "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe. Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants.",
+    "paragraphs": [
+      "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe. Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants."
+    ],
+    "key_points": [
+      "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe.",
+      "Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants."
+    ],
+    "telegram_summary": "Olivier Pantaloni, l'entraîneur de l'OGC Nice, a évoqué le Mercato hivernal à venir de son équipe. Le technicien de 60 ans n'a pas manqué d'envoyer un message assez fort à ses dirigeants.",
+    "link": "https://www.onzemondial.com/transferts/mercato-nice-le-message-tres-fort-envoye-par-pantaloni-a-ses-dirigeants-1018435",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-nice-le-message-tres-fort-envoye-par-pantaloni-a-ses-dirigeants-1018435",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdd8c31d52d0211e",
+    "published": "2027-01-01T23:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018435/413389/1200-L-mercato-nice-le-message-trs-fort-envoy-par-pantaloni-ses-dirigeants.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018435/413389/1200-L-mercato-nice-le-message-trs-fort-envoy-par-pantaloni-ses-dirigeants.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ffbde605e08e32bb",
+    "title": "My family received death threats - Calvert-Lewin",
+    "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+    "summary_short": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+    "content": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+    "paragraphs": [
+      "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
+    ],
+    "key_points": [
+      "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
+    ],
+    "telegram_summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ffbde605e08e32bb",
+    "published": "2027-01-01T23:00:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f95e50bc421dc98e",
+    "title": "Bayern : Uli Hoeness persiste et signe pour Jamal Musiala !",
+    "summary": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "summary_short": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "content": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "paragraphs": [
+      "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)"
+    ],
+    "key_points": [
+      "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines.",
+      "En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)"
+    ],
+    "telegram_summary": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "link": "https://www.footmercato.net/a157828935336876113-bayern-uli-hoeness-persiste-et-signe-pour-jamal-musiala",
+    "source_url": "https://www.footmercato.net/a157828935336876113-bayern-uli-hoeness-persiste-et-signe-pour-jamal-musiala",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f95e50bc421dc98e",
+    "published": "2027-01-01T22:58:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50602935",
+      "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich",
+      "published": "2026-11-26T16:21:13Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bayern",
+        "jamal",
+        "musiala"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Germany"
+      ],
+      "athletes": [
+        "Jamal Musiala",
+        "Joshua Kimmich"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "c5b856fc7a19bb88",
+    "title": "Everton have been in more difficult positions before - Moyes",
+    "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+    "summary_short": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+    "content": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+    "paragraphs": [
+      "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past."
+    ],
+    "key_points": [
+      "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past."
+    ],
+    "telegram_summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5b856fc7a19bb88",
+    "published": "2027-01-01T22:55:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "e0ba2eb8a6ef4d77",
+    "title": "I'm happy to have Calvert-Lewin - Farke",
+    "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "summary_short": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "content": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "paragraphs": [
+      "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton."
+    ],
+    "key_points": [
+      "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton."
+    ],
+    "telegram_summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0ba2eb8a6ef4d77",
+    "published": "2027-01-01T22:46:49+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "40469e621c985495",
+    "title": "OM : « C'est deux poids, deux mesures », Nasri et Benatia attaquent l'UEFA après les sanctions",
+    "summary": "Samir Nasri et Medhi Benatia ont vivement critiqué les sanctions de l’UEFA contre l’OM après les incidents face au Levski Sofia.",
+    "summary_short": "Samir Nasri et Medhi Benatia ont vivement critiqué les sanctions de l’UEFA contre l’OM après les incidents face au Levski Sofia.",
+    "content": "Samir Nasri et Medhi Benatia ont vivement critiqué les sanctions de l’UEFA contre l’OM après les incidents face au Levski Sofia.",
+    "paragraphs": [
+      "Samir Nasri et Medhi Benatia ont vivement critiqué les sanctions de l’UEFA contre l’OM après les incidents face au Levski Sofia."
+    ],
+    "key_points": [
+      "Samir Nasri et Medhi Benatia ont vivement critiqué les sanctions de l’UEFA contre l’OM après les incidents face au Levski Sofia."
+    ],
+    "telegram_summary": "Samir Nasri et Medhi Benatia ont vivement critiqué les sanctions de l’UEFA contre l’OM après les incidents face au Levski Sofia.",
+    "link": "https://www.onzemondial.com/europa-league/om-cest-deux-poids-deux-mesures-nasri-et-benatia-attaquent-luefa-apres-les-sanctions-1018446",
+    "source_url": "https://www.onzemondial.com/europa-league/om-cest-deux-poids-deux-mesures-nasri-et-benatia-attaquent-luefa-apres-les-sanctions-1018446",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40469e621c985495",
+    "published": "2027-01-01T22:42:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018446/413392/1200-L-om-c-est-deux-poids-deux-mesures-nasri-et-benatia-attaquent-l-uefa-aprs-les-sanctions.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018446/413392/1200-L-om-c-est-deux-poids-deux-mesures-nasri-et-benatia-attaquent-l-uefa-aprs-les-sanctions.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "9358f173d677dbc5",
     "title": "Leeds beat struggling Everton to jump into top four",
     "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
@@ -981,7 +1183,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T22:41:47.343279+00:00"
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1286,7 +1488,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T22:41:47.343279+00:00"
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1591,7 +1793,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T22:41:47.343279+00:00"
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1997,7 +2199,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T22:41:47.343279+00:00"
+      "checked_at": "2027-01-01T23:10:32.102691+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2040,41 +2242,6 @@
     "quality_score": 80
   },
   {
-    "slug": "1c6e445981bd8e1e",
-    "title": "Mercato - PSG : \"Ici, ce n'est pas Lourdes\" ... La nouvelle sortie fracassante de Luis Enrique sur le choix des recrues !",
-    "summary": "Luis Enrique, l'entraîneur du Paris Saint-Germain, a fait une nouvelle grosse révélation sur la gestion des Mercatos de la part du Paris Saint-Germain. Un travail très minutieux avec des détails qui comptent.",
-    "summary_short": "Luis Enrique, l'entraîneur du Paris Saint-Germain, a fait une nouvelle grosse révélation sur la gestion des Mercatos de la part du Paris Saint-Germain. Un travail très minutieux avec des détails qui comptent.",
-    "content": "Luis Enrique, l'entraîneur du Paris Saint-Germain, a fait une nouvelle grosse révélation sur la gestion des Mercatos de la part du Paris Saint-Germain. Un travail très minutieux avec des détails qui comptent.",
-    "paragraphs": [
-      "Luis Enrique, l'entraîneur du Paris Saint-Germain, a fait une nouvelle grosse révélation sur la gestion des Mercatos de la part du Paris Saint-Germain. Un travail très minutieux avec des détails qui comptent."
-    ],
-    "key_points": [
-      "Luis Enrique, l'entraîneur du Paris Saint-Germain, a fait une nouvelle grosse révélation sur la gestion des Mercatos de la part du Paris Saint-Germain.",
-      "Un travail très minutieux avec des détails qui comptent."
-    ],
-    "telegram_summary": "Luis Enrique, l'entraîneur du Paris Saint-Germain, a fait une nouvelle grosse révélation sur la gestion des Mercatos de la part du Paris Saint-Germain. Un travail très minutieux avec des détails qui comptent.",
-    "link": "https://www.onzemondial.com/transferts/mercato-psg-ici-ce-nest-pas-lourdes-la-nouvelle-sortie-fracassante-de-luis-enrique-sur-le-choix-des-recrues-1018382",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-psg-ici-ce-nest-pas-lourdes-la-nouvelle-sortie-fracassante-de-luis-enrique-sur-le-choix-des-recrues-1018382",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c6e445981bd8e1e",
-    "published": "2027-01-01T16:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018382/413376/1200-L-mercato-psg-ici-ce-n-est-pas-lourdes-la-nouvelle-sortie-fracassante-de-luis-enrique-sur-le-choix-des-recrues.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018382/413376/1200-L-mercato-psg-ici-ce-n-est-pas-lourdes-la-nouvelle-sortie-fracassante-de-luis-enrique-sur-le-choix-des-recrues.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "86da1d6be816aaf3",
     "title": "TFC : Un retour et trois absents dans le groupe toulousain pour affronter Angers SCO",
     "summary": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
@@ -2101,143 +2268,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "505492dc8e8cff9a",
-    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-    "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "summary_short": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "content": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "paragraphs": [
-      "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
-    ],
-    "key_points": [
-      "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
-    ],
-    "telegram_summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=505492dc8e8cff9a",
-    "published": "2027-01-01T15:44:39+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4c230f0042e2748b",
-    "title": "Mercato Nice : La sortie claire d'Olivier Pantaolini sur l'avenir d'Hicham Boudaoui",
-    "summary": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "summary_short": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "content": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "paragraphs": [
-      "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui."
-    ],
-    "key_points": [
-      "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui."
-    ],
-    "telegram_summary": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-la-sortie-claire-d-olivier-pantaolini-sur-l-avenir-d-hicham-boudaoui-550699.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-la-sortie-claire-d-olivier-pantaolini-sur-l-avenir-d-hicham-boudaoui-550699.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c230f0042e2748b",
-    "published": "2027-01-01T15:31:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206222729-2949.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206222729-2949.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "5c1e968cca327b81",
-    "title": "Barça : Flick confirme le retour de Lamine Yamal et une grosse décision sur le Mercato",
-    "summary": "Hansi Flick, l'entraîneur du FC Barcelone, a confirmé que Lamine Yamal sera bien de la partie pour le derby face à l'Espanyol ce samedi (21h). Il en a aussi profité pour sceller une grosse décision Mercato.",
-    "summary_short": "Hansi Flick, l'entraîneur du FC Barcelone, a confirmé que Lamine Yamal sera bien de la partie pour le derby face à l'Espanyol ce samedi (21h). Il en a aussi profité pour sceller une grosse décision Mercato.",
-    "content": "Hansi Flick, l'entraîneur du FC Barcelone, a confirmé que Lamine Yamal sera bien de la partie pour le derby face à l'Espanyol ce samedi (21h). Il en a aussi profité pour sceller une grosse décision Mercato.",
-    "paragraphs": [
-      "Hansi Flick, l'entraîneur du FC Barcelone, a confirmé que Lamine Yamal sera bien de la partie pour le derby face à l'Espanyol ce samedi (21h). Il en a aussi profité pour sceller une grosse décision Mercato."
-    ],
-    "key_points": [
-      "Hansi Flick, l'entraîneur du FC Barcelone, a confirmé que Lamine Yamal sera bien de la partie pour le derby face à l'Espanyol ce samedi (21h).",
-      "Il en a aussi profité pour sceller une grosse décision Mercato."
-    ],
-    "telegram_summary": "Hansi Flick, l'entraîneur du FC Barcelone, a confirmé que Lamine Yamal sera bien de la partie pour le derby face à l'Espanyol ce samedi (21h). Il en a aussi profité pour sceller une grosse décision Mercato.",
-    "link": "https://www.onzemondial.com/transferts/barca-flick-confirme-le-retour-de-lamine-yamal-et-une-grosse-decision-sur-le-mercato-1018387",
-    "source_url": "https://www.onzemondial.com/transferts/barca-flick-confirme-le-retour-de-lamine-yamal-et-une-grosse-decision-sur-le-mercato-1018387",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5c1e968cca327b81",
-    "published": "2027-01-01T15:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018387/413377/1200-L-bara-flick-confirme-le-retour-de-lamine-yamal-et-une-grosse-dcision-sur-le-mercato.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018387/413377/1200-L-bara-flick-confirme-le-retour-de-lamine-yamal-et-une-grosse-dcision-sur-le-mercato.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c8e1cfe4f7b46275",
-    "title": "AJ Auxerre : Will Still annonce un très mauvaise nouvelle concernant Danny Namaso",
-    "summary": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "summary_short": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "content": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "paragraphs": [
-      "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville."
-    ],
-    "key_points": [
-      "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville."
-    ],
-    "telegram_summary": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-will-still-annonce-un-tres-mauvaise-nouvelle-concernant-danny-namaso-550697.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-will-still-annonce-un-tres-mauvaise-nouvelle-concernant-danny-namaso-550697.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8e1cfe4f7b46275",
-    "published": "2027-01-01T15:04:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261011183608-8324.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261011183608-8324.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
