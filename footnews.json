@@ -1,5 +1,75 @@
 [
   {
+    "slug": "c01a24d9cdbe96d4",
+    "title": "Lens : la mauvaise cueillette estivale",
+    "summary": "Le recrutement offensif du RC Lens a tourné au fiasco. Entre Franjo Ivanovic déjà reparti, Thorgan Hazard sur le départ et...",
+    "summary_short": "Le recrutement offensif du RC Lens a tourné au fiasco. Entre Franjo Ivanovic déjà reparti, Thorgan Hazard sur le départ et...",
+    "content": "Le recrutement offensif du RC Lens a tourné au fiasco. Entre Franjo Ivanovic déjà reparti, Thorgan Hazard sur le départ et...",
+    "paragraphs": [
+      "Le recrutement offensif du RC Lens a tourné au fiasco. Entre Franjo Ivanovic déjà reparti, Thorgan Hazard sur le départ et..."
+    ],
+    "key_points": [
+      "Le recrutement offensif du RC Lens a tourné au fiasco.",
+      "Entre Franjo Ivanovic déjà reparti, Thorgan Hazard sur le départ et..."
+    ],
+    "telegram_summary": "Le recrutement offensif du RC Lens a tourné au fiasco. Entre Franjo Ivanovic déjà reparti, Thorgan Hazard sur le départ et...",
+    "link": "https://m.maxifoot.fr/football/article-67034.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-67034.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c01a24d9cdbe96d4",
+    "published": "2027-01-01T18:40:32+00:00",
+    "image": "https://photo.maxifoot.fr/hazard-lens-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/hazard-lens-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "a3a4b27c7705bc81",
+    "title": "Auxerre : \"Des choses vont bouger\" ... Still annonce un Mercato animé et un potentiel énorme coup dur !",
+    "summary": "Will Still, l'entraîneur de l'AJ Auxerre, a évoqué le Mercato hivernal à venir pour son équipe. Il assure que celui-ci va être mouvementé et a annoncé un potentiel gros coup dur pour l'un des cadres de son effectif.",
+    "summary_short": "Will Still, l'entraîneur de l'AJ Auxerre, a évoqué le Mercato hivernal à venir pour son équipe. Il assure que celui-ci va être mouvementé et a annoncé un potentiel gros coup dur pour l'un des cadres de son effectif.",
+    "content": "Will Still, l'entraîneur de l'AJ Auxerre, a évoqué le Mercato hivernal à venir pour son équipe. Il assure que celui-ci va être mouvementé et a annoncé un potentiel gros coup dur pour l'un des cadres de son effectif.",
+    "paragraphs": [
+      "Will Still, l'entraîneur de l'AJ Auxerre, a évoqué le Mercato hivernal à venir pour son équipe. Il assure que celui-ci va être mouvementé et a annoncé un potentiel gros coup dur pour l'un des cadres de son effectif."
+    ],
+    "key_points": [
+      "Will Still, l'entraîneur de l'AJ Auxerre, a évoqué le Mercato hivernal à venir pour son équipe.",
+      "Il assure que celui-ci va être mouvementé et a annoncé un potentiel gros coup dur pour l'un des cadres de son effectif."
+    ],
+    "telegram_summary": "Will Still, l'entraîneur de l'AJ Auxerre, a évoqué le Mercato hivernal à venir pour son équipe. Il assure que celui-ci va être mouvementé et a annoncé un potentiel gros coup dur pour l'un des cadres de son effectif.",
+    "link": "https://www.onzemondial.com/transferts/auxerre-des-choses-vont-bouger-still-annonce-un-mercato-anime-et-un-potentiel-enorme-coup-dur-1018395",
+    "source_url": "https://www.onzemondial.com/transferts/auxerre-des-choses-vont-bouger-still-annonce-un-mercato-anime-et-un-potentiel-enorme-coup-dur-1018395",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a3a4b27c7705bc81",
+    "published": "2027-01-01T18:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018395/413379/1200-L-auxerre-des-choses-vont-bouger-still-annonce-un-mercato-anim-et-un-potentiel-norme-coup-dur.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018395/413379/1200-L-auxerre-des-choses-vont-bouger-still-annonce-un-mercato-anim-et-un-potentiel-norme-coup-dur.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "3b850e1388691def",
     "title": "Kenan Yildiz recale Arsenal et ne veut que le PSG !",
     "summary": "Alors qu’Arsenal cible également Kenan Yıldız pour cet hiver, le PSG dispose d’un argument de poids dans ce dossier. Selon nos informations, l’international turc privilégie actuellement une arrivée (…)",
@@ -334,7 +404,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -434,7 +504,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -542,41 +612,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c8a83f939df1ef8d",
-    "title": "Aston Villa : Modou Kéba Cissé suscite des convoitises",
-    "summary": "Arrivé à Aston Villa en juillet dernier en provenance de LASK contre 5,5 millions d’euros, Modou Kéba Cissé pourrait déjà faire l’objet d’un départ dès cet hiver. Selon nos informations, l’Olympique (…)",
-    "summary_short": "Arrivé à Aston Villa en juillet dernier en provenance de LASK contre 5,5 millions d’euros, Modou Kéba Cissé pourrait déjà faire l’objet d’un départ dès cet hiver. Selon nos informations, l’Olympique (…)",
-    "content": "Arrivé à Aston Villa en juillet dernier en provenance de LASK contre 5,5 millions d’euros, Modou Kéba Cissé pourrait déjà faire l’objet d’un départ dès cet hiver. Selon nos informations, l’Olympique (…)",
-    "paragraphs": [
-      "Arrivé à Aston Villa en juillet dernier en provenance de LASK contre 5,5 millions d’euros, Modou Kéba Cissé pourrait déjà faire l’objet d’un départ dès cet hiver. Selon nos informations, l’Olympique (…)"
-    ],
-    "key_points": [
-      "Arrivé à Aston Villa en juillet dernier en provenance de LASK contre 5,5 millions d’euros, Modou Kéba Cissé pourrait déjà faire l’objet d’un départ dès cet hiver.",
-      "Selon nos informations, l’Olympique (…)"
-    ],
-    "telegram_summary": "Arrivé à Aston Villa en juillet dernier en provenance de LASK contre 5,5 millions d’euros, Modou Kéba Cissé pourrait déjà faire l’objet d’un départ dès cet hiver. Selon nos informations, l’Olympique (…)",
-    "link": "https://www.footmercato.net/a3400550754917999521-aston-villa-modou-keba-cisse-suscite-des-convoitises",
-    "source_url": "https://www.footmercato.net/a3400550754917999521-aston-villa-modou-keba-cisse-suscite-des-convoitises",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8a83f939df1ef8d",
-    "published": "2027-01-01T15:53:36+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour675957-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour675957-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
@@ -897,6 +932,173 @@
     "quality_score": 83
   },
   {
+    "slug": "bd429d094d20db86",
+    "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+    "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+    "summary_short": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+    "content": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+    "paragraphs": [
+      "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
+    ],
+    "key_points": [
+      "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
+    ],
+    "telegram_summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd429d094d20db86",
+    "published": "2027-01-01T19:08:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "5e8b59486f6b6bdd",
+    "title": "Mbappé, Ronaldo, Messi…quelle réussite pour les stars du football devenues actionnaires de clubs ?",
+    "summary": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "summary_short": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "content": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "paragraphs": [
+      "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)"
+    ],
+    "key_points": [
+      "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels.",
+      "Une tendance qui concerne même les joueurs encore en activité et (…)"
+    ],
+    "telegram_summary": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "link": "https://www.footmercato.net/a4115847244417732993-mbappe-ronaldo-messi-quelle-reussite-pour-les-stars-du-football-devenues-actionnaires-de-clubs",
+    "source_url": "https://www.footmercato.net/a4115847244417732993-mbappe-ronaldo-messi-quelle-reussite-pour-les-stars-du-football-devenues-actionnaires-de-clubs",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e8b59486f6b6bdd",
+    "published": "2027-01-01T19:05:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-6b2394c5ee526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-6b2394c5ee526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50734545",
+      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
+      "published": "2026-12-10T01:31:36Z",
+      "score": 0.214,
+      "matched_terms": [
+        "mbappe",
+        "messi",
+        "ronaldo"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "72a69efbe884c05e",
+    "title": "Décès de Diógenes : le pilote du bateau livre sa version des faits",
+    "summary": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "summary_short": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "content": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "paragraphs": [
+      "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)"
+    ],
+    "key_points": [
+      "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence.",
+      "Après avoir été arrêté par la police brésilienne, suite à (…)"
+    ],
+    "telegram_summary": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "link": "https://www.footmercato.net/a4009046518212088528-deces-de-diogenes-le-pilote-du-bateau-livre-sa-version-des-faits",
+    "source_url": "https://www.footmercato.net/a4009046518212088528-deces-de-diogenes-le-pilote-du-bateau-livre-sa-version-des-faits",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=72a69efbe884c05e",
+    "published": "2027-01-01T18:58:45+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "9abc3d21ab17e3c0",
+    "title": "Mercato Lens : Après Franjo Ivanovic, une autre recrue estivale du RC Lens se dirige aussi vers la sortie !",
+    "summary": "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien.",
+    "summary_short": "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien.",
+    "content": "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien.",
+    "paragraphs": [
+      "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien."
+    ],
+    "key_points": [
+      "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien."
+    ],
+    "telegram_summary": "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-apres-franjo-ivanovic-une-autre-recrue-estivale-du-rc-lens-se-dirige-aussi-vers-la-sortie-550713.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-apres-franjo-ivanovic-une-autre-recrue-estivale-du-rc-lens-se-dirige-aussi-vers-la-sortie-550713.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9abc3d21ab17e3c0",
+    "published": "2027-01-01T18:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162825-7671.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227162825-7671.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "8be33acf30b5c9ca",
     "title": "Samir Nasri prend la défense de Rayan Cherki et pointe du doigt la gestion d’Enzo Maresca !",
     "summary": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
@@ -1015,7 +1217,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1110,7 +1312,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1151,40 +1353,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "bd429d094d20db86",
-    "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-    "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-    "summary_short": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-    "content": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-    "paragraphs": [
-      "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
-    ],
-    "key_points": [
-      "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
-    ],
-    "telegram_summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd429d094d20db86",
-    "published": "2027-01-01T17:25:08+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "1845798822d2de73",
@@ -1278,7 +1446,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1512,7 +1680,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1553,41 +1721,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "37565ff3474dbb5d",
-    "title": "Barça : Hansi Flick confirme le retour de Lamine Yamal",
-    "summary": "Hansi Flick a donné des nouvelles rassurantes concernant Lamine Yamal à la veille de la prochaine rencontre du FC Barcelone. L’entraîneur allemand a confirmé, ce vendredi, que son jeune ailier était (…)",
-    "summary_short": "Hansi Flick a donné des nouvelles rassurantes concernant Lamine Yamal à la veille de la prochaine rencontre du FC Barcelone. L’entraîneur allemand a confirmé, ce vendredi, que son jeune ailier était (…)",
-    "content": "Hansi Flick a donné des nouvelles rassurantes concernant Lamine Yamal à la veille de la prochaine rencontre du FC Barcelone. L’entraîneur allemand a confirmé, ce vendredi, que son jeune ailier était (…)",
-    "paragraphs": [
-      "Hansi Flick a donné des nouvelles rassurantes concernant Lamine Yamal à la veille de la prochaine rencontre du FC Barcelone. L’entraîneur allemand a confirmé, ce vendredi, que son jeune ailier était (…)"
-    ],
-    "key_points": [
-      "Hansi Flick a donné des nouvelles rassurantes concernant Lamine Yamal à la veille de la prochaine rencontre du FC Barcelone.",
-      "L’entraîneur allemand a confirmé, ce vendredi, que son jeune ailier était (…)"
-    ],
-    "telegram_summary": "Hansi Flick a donné des nouvelles rassurantes concernant Lamine Yamal à la veille de la prochaine rencontre du FC Barcelone. L’entraîneur allemand a confirmé, ce vendredi, que son jeune ailier était (…)",
-    "link": "https://www.footmercato.net/a4018270887286245355-barca-hansi-flick-confirme-le-retour-de-lamine-yamal",
-    "source_url": "https://www.footmercato.net/a4018270887286245355-barca-hansi-flick-confirme-le-retour-de-lamine-yamal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37565ff3474dbb5d",
-    "published": "2027-01-01T16:12:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamine-69e93d4a493be.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamine-69e93d4a493be.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "1c6e445981bd8e1e",
@@ -2162,114 +2295,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T18:40:15.441010+00:00"
+      "checked_at": "2027-01-01T19:10:44.144789+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "3ecb28489c7911c9",
-    "title": "PSG : Maxwell, Kvara... les belles surprises du mercato hivernal sous QSI",
-    "summary": "Le Paris Saint-Germain devrait sans doute recruter lors du mercato d'hiver pour remplacer les joueurs longuement blessés.",
-    "summary_short": "Le Paris Saint-Germain devrait sans doute recruter lors du mercato d'hiver pour remplacer les joueurs longuement blessés.",
-    "content": "Le Paris Saint-Germain devrait sans doute recruter lors du mercato d'hiver pour remplacer les joueurs longuement blessés.",
-    "paragraphs": [
-      "Le Paris Saint-Germain devrait sans doute recruter lors du mercato d'hiver pour remplacer les joueurs longuement blessés."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain devrait sans doute recruter lors du mercato d'hiver pour remplacer les joueurs longuement blessés."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain devrait sans doute recruter lors du mercato d'hiver pour remplacer les joueurs longuement blessés.",
-    "link": "https://www.onzemondial.com/ligue-1/maxwell-kvara-les-belles-surprises-du-mercato-hivernal-sous-qsi-1014403",
-    "source_url": "https://www.onzemondial.com/ligue-1/maxwell-kvara-les-belles-surprises-du-mercato-hivernal-sous-qsi-1014403",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ecb28489c7911c9",
-    "published": "2027-01-01T12:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1014403/412385/1200-L-psg-maxwell-kvara-les-belles-surprises-du-mercato-hivernal-sous-qsi.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1014403/412385/1200-L-psg-maxwell-kvara-les-belles-surprises-du-mercato-hivernal-sous-qsi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "20f6b7cf95513306",
-    "title": "Droits TV : Mauvaise nouvelle pour les abonnés de Ligue 1+, les prix des abonnements augmentent !",
-    "summary": "Les prix des abonnements à Ligue 1+ vont augmenter.",
-    "summary_short": "Les prix des abonnements à Ligue 1+ vont augmenter.",
-    "content": "Les prix des abonnements à Ligue 1+ vont augmenter.",
-    "paragraphs": [
-      "Les prix des abonnements à Ligue 1+ vont augmenter."
-    ],
-    "key_points": [
-      "Les prix des abonnements à Ligue 1+ vont augmenter."
-    ],
-    "telegram_summary": "Les prix des abonnements à Ligue 1+ vont augmenter.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-mauvaise-nouvelle-pour-les-abonnes-de-ligue-1-les-prix-des-abonnements-augmentent-550687.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-mauvaise-nouvelle-pour-les-abonnes-de-ligue-1-les-prix-des-abonnements-augmentent-550687.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=20f6b7cf95513306",
-    "published": "2027-01-01T11:12:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250812111535-5532.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250812111535-5532.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a244db808ea4b5a2",
-    "title": "Onze d'Or, LDC, Ligue 1... les prédictions de la rédaction pour 2027",
-    "summary": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
-    "summary_short": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
-    "content": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
-    "paragraphs": [
-      "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen."
-    ],
-    "key_points": [
-      "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen."
-    ],
-    "telegram_summary": "La rédaction s'est prêté au jeu des prédictions de cette année 2027 du football européen.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/onze-dor-ldc-ligue-1-les-predictions-de-la-redaction-pour-2027-1014396",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/onze-dor-ldc-ligue-1-les-predictions-de-la-redaction-pour-2027-1014396",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a244db808ea4b5a2",
-    "published": "2027-01-01T11:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1014396/412383/1200-L-onze-d-or-ldc-ligue-1-les-prdictions-de-la-rdaction-pour-2027.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1014396/412383/1200-L-onze-d-or-ldc-ligue-1-les-prdictions-de-la-rdaction-pour-2027.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
