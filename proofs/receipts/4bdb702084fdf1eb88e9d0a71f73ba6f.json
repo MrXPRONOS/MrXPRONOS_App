@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-915306d03416cf7b:UNDER_35",
+    "recorded_at_utc": "2027-01-01T00:16:49+00:00",
+    "kickoff_utc": "2027-01-02T16:30:00+00:00",
+    "fixture": {
+      "home_team": "Pineto Calcio",
+      "away_team": "Latina Calcio 1932",
+      "league": "Italian Serie C"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.6,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "88e0193e5ff41a4589252e3fd7c5f9bca2170fb3fc23f672370ad7fd5b1c00c4"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-70e8f9551eaac21e:UNDER_35",
+    "recorded_at_utc": "2027-01-01T00:16:49+00:00",
+    "kickoff_utc": "2027-01-02T20:00:00+00:00",
+    "fixture": {
+      "home_team": "Ittihad Tanger",
+      "away_team": "CODM Meknès",
+      "league": "The Botola Pro"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "705f8bb4ea54da9cf0da24b7bdaa6fd6fffedc99ea5dfe23e90943ba56bc7ee6"
+}
