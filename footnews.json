@@ -89,7 +89,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -184,7 +184,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -248,7 +248,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -313,7 +313,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -378,7 +378,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -769,6 +769,40 @@
     "quality_score": 90
   },
   {
+    "slug": "1933b647ed56772b",
+    "title": "OM : Et si Amine Gouiri était le véritable meneur de jeu de Bruno Genesio ?",
+    "summary": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "summary_short": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "content": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "paragraphs": [
+      "Amine Gouiri est très convaincant depuis le début de la saison."
+    ],
+    "key_points": [
+      "Amine Gouiri est très convaincant depuis le début de la saison."
+    ],
+    "telegram_summary": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-et-si-amine-gouiri-etait-le-veritable-meneur-de-jeu-de-bruno-genesio-550606.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-et-si-amine-gouiri-etait-le-veritable-meneur-de-jeu-de-bruno-genesio-550606.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1933b647ed56772b",
+    "published": "2027-01-01T06:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "b3a9595d399cbfe5",
     "title": "Un nouvel ailier pour le PSG, le cas Lucas Chevalier, quels mouvements pour les candidats à l'Europe... Quatre questions sur le mercato d'hiver en Ligue 1",
     "summary": "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire.",
@@ -1128,7 +1162,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1289,7 +1323,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1353,7 +1387,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1412,7 +1446,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1545,7 +1579,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1643,7 +1677,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1702,7 +1736,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1898,7 +1932,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1959,7 +1993,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2090,7 +2124,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2422,7 +2456,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T06:10:32.576147+00:00"
+      "checked_at": "2027-01-01T06:40:49.465689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2463,40 +2497,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "dc2c72da2a0df91c",
-    "title": "Le TOP 20 des buteurs les plus prolifiques d'Europe",
-    "summary": "Quels sont les buteurs les plus prolifiques en Europe depuis le début de la saison ? Maxifoot vous propose de découvrir le Top 20 des jo...",
-    "summary_short": "Quels sont les buteurs les plus prolifiques en Europe depuis le début de la saison ? Maxifoot vous propose de découvrir le Top 20 des jo...",
-    "content": "Quels sont les buteurs les plus prolifiques en Europe depuis le début de la saison ? Maxifoot vous propose de découvrir le Top 20 des jo...",
-    "paragraphs": [
-      "Quels sont les buteurs les plus prolifiques en Europe depuis le début de la saison ? Maxifoot vous propose de découvrir le Top 20 des jo..."
-    ],
-    "key_points": [
-      "Quels sont les buteurs les plus prolifiques en Europe depuis le début de la saison ?",
-      "Maxifoot vous propose de découvrir le Top 20 des jo..."
-    ],
-    "telegram_summary": "Quels sont les buteurs les plus prolifiques en Europe depuis le début de la saison ? Maxifoot vous propose de découvrir le Top 20 des jo...",
-    "link": "https://m.maxifoot.fr/football/article-67025.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-67025.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc2c72da2a0df91c",
-    "published": "2026-12-31T15:08:52+00:00",
-    "image": "https://photo.maxifoot.fr/raphinha-fc-barcelone-71.jpg",
-    "source_image": "https://photo.maxifoot.fr/raphinha-fc-barcelone-71.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
