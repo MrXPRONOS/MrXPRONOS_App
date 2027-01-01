@@ -1,5 +1,39 @@
 [
   {
+    "slug": "5638711dda847c20",
+    "title": "Mercato OM : Un départ d'Emerson Palmieri ne serait pas une priorité, trois joueurs seraient poussés vers la sortie",
+    "summary": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
+    "summary_short": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
+    "content": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
+    "paragraphs": [
+      "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment."
+    ],
+    "key_points": [
+      "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment."
+    ],
+    "telegram_summary": "D'après les informations de la Tribuna, le départ d'Emerson Palmieri n'est pas une priorité pour le moment.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-depart-d-emerson-palmieri-ne-serait-pas-une-priorite-trois-joueurs-seraient-pousses-vers-la-sortie-550683.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-depart-d-emerson-palmieri-ne-serait-pas-une-priorite-trois-joueurs-seraient-pousses-vers-la-sortie-550683.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5638711dda847c20",
+    "published": "2027-01-01T10:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261228163919-2854.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "c38e539e17274915",
     "title": "Malgré sa grave blessure, l’AC Milan ne lâche pas Endrick !",
     "summary": "Victime d’une grave blessure au pied gauche, Endrick a vu son transfert à l’AC Milan tomber à l’eau cet hiver. Mais les dirigeants lombards n’ont pas renoncé à recruter l’attaquant brésilien.Le (…)",
@@ -124,7 +158,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -234,7 +268,7 @@
       "source": "ESPN News API",
       "article_id": "49970964",
       "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "published": "2027-01-01T09:02:39Z",
+      "published": "2027-01-01T10:26:11Z",
       "score": 0.333,
       "matched_terms": [
         "gabriel",
@@ -257,7 +291,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -355,7 +389,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -450,7 +484,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -491,7 +525,7 @@
       "source": "ESPN News API",
       "article_id": "49970964",
       "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "published": "2027-01-01T09:02:39Z",
+      "published": "2027-01-01T10:26:11Z",
       "score": 0.375,
       "matched_terms": [
         "gabriel",
@@ -514,7 +548,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -556,7 +590,7 @@
       "source": "ESPN News API",
       "article_id": "49970964",
       "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "published": "2027-01-01T09:02:39Z",
+      "published": "2027-01-01T10:26:11Z",
       "score": 0.3,
       "matched_terms": [
         "gabriel",
@@ -579,47 +613,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "a228c7c6070dac69",
-    "title": "Mercato Bruges : Tresoldi, 100 M€ ne suffiraient pas",
-    "summary": "Le Club Bruges ferme complètement la porte à un départ de Nicolo Tresoldi (22 ans, 25 matchs et 19 buts toutes compétitio......",
-    "summary_short": "Le Club Bruges ferme complètement la porte à un départ de Nicolo Tresoldi (22 ans, 25 matchs et 19 buts toutes compétitio......",
-    "content": "Le Club Bruges ferme complètement la porte à un départ de Nicolo Tresoldi (22 ans, 25 matchs et 19 buts toutes compétitio......",
-    "paragraphs": [
-      "Le Club Bruges ferme complètement la porte à un départ de Nicolo Tresoldi (22 ans, 25 matchs et 19 buts toutes compétitio......"
-    ],
-    "key_points": [
-      "Le Club Bruges ferme complètement la porte à un départ de Nicolo Tresoldi (22 ans, 25 matchs et 19 buts toutes compétitio......"
-    ],
-    "telegram_summary": "Le Club Bruges ferme complètement la porte à un départ de Nicolo Tresoldi (22 ans, 25 matchs et 19 buts toutes compétitio......",
-    "link": "https://www.maxifoot.fr/bruges/tresoldi-100-m-euro-ne-suffiraient-pas-foot-470501.htm",
-    "source_url": "https://www.maxifoot.fr/bruges/tresoldi-100-m-euro-ne-suffiraient-pas-foot-470501.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a228c7c6070dac69",
-    "published": "2026-12-31T16:27:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470501.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470501.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "cb3695d40708371e",
@@ -729,8 +729,70 @@
     "quality_score": 83
   },
   {
+    "slug": "e21f146959e57c1f",
+    "title": "Premier League : les vraies raisons du blackout TV du samedi en Angleterre",
+    "summary": "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)",
+    "summary_short": "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)",
+    "content": "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)",
+    "paragraphs": [
+      "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)"
+    ],
+    "key_points": [
+      "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)"
+    ],
+    "telegram_summary": "Malgré des droits TV domestiques vertigineux, près de 1,9 milliard d’euros par an pour la Premier League et 200 millions pour le Championship, l’Angleterre continue d’appliquer le « 3 p.m. blackout », (…)",
+    "link": "https://www.footmercato.net/a8405309445639050132-premier-league-les-vraies-raisons-du-blackout-tv-du-samedi-en-angleterre",
+    "source_url": "https://www.footmercato.net/a8405309445639050132-premier-league-les-vraies-raisons-du-blackout-tv-du-samedi-en-angleterre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e21f146959e57c1f",
+    "published": "2027-01-01T10:15:39+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour538031-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour538031-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50925180",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "published": "2027-01-01T08:40:38Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Chelsea",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "e4b14b535211c8b0",
-    "title": "A peine retraité, Yunis Abdelhamid devient déjà entraîneur",
+    "title": "À peine retraité, Yunis Abdelhamid devient déjà entraîneur",
     "summary": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
     "summary_short": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
     "content": "Légende du Stade de Reims, dont il a porté le maillot pendant sept saisons, Yunis Abdelhamid n’aura pas attendu bien longtemps avant de se lancer dans une nouvelle carrière. À peine retraité des (…)",
@@ -761,6 +823,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "9436c6f14358fea6",
+    "title": "Aït-Boudlal, Ganiou, Mbappé... ces jeunes qui vont tout casser en Ligue 1 en 2027",
+    "summary": "La Ligue 1 démarre pour une nouvelle année civile de plus. Certains jeunes cassent déjà la baraque et ont l'occasion de confirmer leur statut en 2027.",
+    "summary_short": "La Ligue 1 démarre pour une nouvelle année civile de plus. Certains jeunes cassent déjà la baraque et ont l'occasion de confirmer leur statut en 2027.",
+    "content": "La Ligue 1 démarre pour une nouvelle année civile de plus. Certains jeunes cassent déjà la baraque et ont l'occasion de confirmer leur statut en 2027.",
+    "paragraphs": [
+      "La Ligue 1 démarre pour une nouvelle année civile de plus. Certains jeunes cassent déjà la baraque et ont l'occasion de confirmer leur statut en 2027."
+    ],
+    "key_points": [
+      "La Ligue 1 démarre pour une nouvelle année civile de plus.",
+      "Certains jeunes cassent déjà la baraque et ont l'occasion de confirmer leur statut en 2027."
+    ],
+    "telegram_summary": "La Ligue 1 démarre pour une nouvelle année civile de plus. Certains jeunes cassent déjà la baraque et ont l'occasion de confirmer leur statut en 2027.",
+    "link": "https://www.onzemondial.com/ligue-1/ait-boudlal-ganiou-mbappe-ces-jeunes-qui-vont-tout-casser-en-ligue-1-en-2027-1014859",
+    "source_url": "https://www.onzemondial.com/ligue-1/ait-boudlal-ganiou-mbappe-ces-jeunes-qui-vont-tout-casser-en-ligue-1-en-2027-1014859",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9436c6f14358fea6",
+    "published": "2027-01-01T10:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1014859/412500/1200-L-at-boudlal-ganiou-mbapp-ces-jeunes-qui-vont-tout-casser-en-ligue-1-en-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1014859/412500/1200-L-at-boudlal-ganiou-mbapp-ces-jeunes-qui-vont-tout-casser-en-ligue-1-en-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c799c8b48c6fa441",
@@ -798,7 +895,7 @@
   },
   {
     "slug": "3a089187b83ef132",
-    "title": "Europe's overperformers - who will last the pace?",
+    "title": "The surprise contenders in Europe's top leagues",
     "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
     "summary_short": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
     "content": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
@@ -824,11 +921,40 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50309811",
+      "url": "https://www.espn.com/soccer/story/_/id/50309811/man-city-bayern-munich-como-sunderland-good-bad-lucky-european-soccer",
+      "published": "2026-10-29T16:26:42Z",
+      "score": 0.222,
+      "matched_terms": [
+        "europe",
+        "leagues"
+      ],
+      "topics": [],
+      "teams": [
+        "Bayern Munich",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "German Bundesliga",
+        "Italian Serie A",
+        "Soccer",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "4e608e10d63be41f",
@@ -936,17 +1062,17 @@
   {
     "slug": "73a32a5614a34bfd",
     "title": "Abderrazak Hamdallah devient le meilleur buteur de l’histoire de la Saudi Pro League",
-    "summary": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)",
-    "summary_short": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)",
-    "content": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)",
+    "summary": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
+    "summary_short": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
+    "content": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
     "paragraphs": [
-      "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)"
+      "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)"
     ],
     "key_points": [
       "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien.",
-      "En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)"
+      "En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)"
     ],
-    "telegram_summary": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)",
+    "telegram_summary": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain (29 sélections) est (…)",
     "link": "https://www.footmercato.net/a5931565352156425169-abderrazak-hamdallah-devient-le-meilleur-buteur-de-lhistoire-de-la-saudi-pro-league",
     "source_url": "https://www.footmercato.net/a5931565352156425169-abderrazak-hamdallah-devient-le-meilleur-buteur-de-lhistoire-de-la-saudi-pro-league",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=73a32a5614a34bfd",
@@ -1105,7 +1231,7 @@
       "source": "ESPN News API",
       "article_id": "49970964",
       "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "published": "2027-01-01T09:02:39Z",
+      "published": "2027-01-01T10:26:11Z",
       "score": 0.3,
       "matched_terms": [
         "gabriel",
@@ -1128,7 +1254,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1227,7 +1353,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1341,17 +1467,17 @@
   {
     "slug": "c61718ed521dbb93",
     "title": "Quel mercato hivernal pour le PSG ?",
-    "summary": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
-    "summary_short": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
-    "content": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
+    "summary": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernández pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
+    "summary_short": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernández pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
+    "content": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernández pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
     "paragraphs": [
-      "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)"
+      "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernández pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)"
     ],
     "key_points": [
-      "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€.",
+      "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernández pour 8 M€.",
       "En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)"
     ],
-    "telegram_summary": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
+    "telegram_summary": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernández pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
     "link": "https://www.footmercato.net/a2639351232033409698-quel-mercato-hivernal-pour-le-psg",
     "source_url": "https://www.footmercato.net/a2639351232033409698-quel-mercato-hivernal-pour-le-psg",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c61718ed521dbb93",
@@ -1425,7 +1551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1485,7 +1611,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1955,7 +2081,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2116,7 +2242,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2180,7 +2306,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2239,7 +2365,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2280,40 +2406,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "b52ffc63dc0d0c8b",
-    "title": "Ligue 1 : Les joueurs les plus décisifs de l'année 2026 en L1",
-    "summary": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
-    "summary_short": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
-    "content": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
-    "paragraphs": [
-      "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026."
-    ],
-    "key_points": [
-      "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026."
-    ],
-    "telegram_summary": "Voici le classement des joueurs de Ligue 1 les plus décisifs de l'année 2026.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-joueurs-les-plus-decisifs-de-l-annee-2026-en-l1-550588.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-joueurs-les-plus-decisifs-de-l-annee-2026-en-l1-550588.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b52ffc63dc0d0c8b",
-    "published": "2026-12-31T19:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "f71746d7535ed075",
@@ -2436,7 +2528,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2495,47 +2587,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-01T10:10:59.291757+00:00"
+      "checked_at": "2027-01-01T10:40:45.162542+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "f9b2aaca989a6f95",
-    "title": "Ronaldo et Roberto Carlos rachètent un club ensemble",
-    "summary": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
-    "summary_short": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
-    "content": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
-    "paragraphs": [
-      "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)"
-    ],
-    "key_points": [
-      "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien.",
-      "Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)"
-    ],
-    "telegram_summary": "L’Inter de Limeira passe sous le contrôle d’un groupe d’investisseurs qui compte deux grands noms du football brésilien. Ronaldo et Roberto Carlos font partie de l’Inter Holding Ltda, qui a (…)",
-    "link": "https://www.footmercato.net/a1991345710415468309-ronaldo-et-roberto-carlos-rachetent-un-club-ensemble",
-    "source_url": "https://www.footmercato.net/a1991345710415468309-ronaldo-et-roberto-carlos-rachetent-un-club-ensemble",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9b2aaca989a6f95",
-    "published": "2026-12-31T17:32:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ronaldo-bra.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ronaldo-bra.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
