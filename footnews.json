@@ -290,7 +290,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -493,7 +493,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -884,6 +884,74 @@
     "quality_score": 90
   },
   {
+    "slug": "f5300daa21009d8c",
+    "title": "Mercato PSG : La Juventus fixe un nouveau tarif vertigineux pour Kenan Yildiz !",
+    "summary": "Alors que le PSG devait transmettre sa première offre officielle à la Juventus pour Kenan Yildiz, ce samedi 2 janvier, le club turinois a décidé de changer son tarif pour son ailier turc, et attend…",
+    "summary_short": "Alors que le PSG devait transmettre sa première offre officielle à la Juventus pour Kenan Yildiz, ce samedi 2 janvier, le club turinois a décidé de changer son tarif pour son ailier turc, et attend…",
+    "content": "Alors que le PSG devait transmettre sa première offre officielle à la Juventus pour Kenan Yildiz, ce samedi 2 janvier, le club turinois a décidé de changer son tarif pour son ailier turc, et attend…",
+    "paragraphs": [
+      "Alors que le PSG devait transmettre sa première offre officielle à la Juventus pour Kenan Yildiz, ce samedi 2 janvier, le club turinois a décidé de changer son tarif pour son ailier turc, et attend…"
+    ],
+    "key_points": [
+      "Alors que le PSG devait transmettre sa première offre officielle à la Juventus pour Kenan Yildiz, ce samedi 2 janvier, le club turinois a décidé de changer son tarif pour son ailier turc, et attend…"
+    ],
+    "telegram_summary": "Alors que le PSG devait transmettre sa première offre officielle à la Juventus pour Kenan Yildiz, ce samedi 2 janvier, le club turinois a décidé de changer son tarif pour son ailier turc, et attend…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-juventus-fixe-un-nouveau-tarif-vertigineux-pour-kenan-yildiz-550732.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-juventus-fixe-un-nouveau-tarif-vertigineux-pour-kenan-yildiz-550732.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5300daa21009d8c",
+    "published": "2027-01-02T08:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224336-3156.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261227224336-3156.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1933b647ed56772b",
+    "title": "OM : Et si Amine Gouiri était le véritable meneur de jeu de Bruno Genesio ?",
+    "summary": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "summary_short": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "content": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "paragraphs": [
+      "Amine Gouiri est très convaincant depuis le début de la saison."
+    ],
+    "key_points": [
+      "Amine Gouiri est très convaincant depuis le début de la saison."
+    ],
+    "telegram_summary": "Amine Gouiri est très convaincant depuis le début de la saison.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-et-si-amine-gouiri-etait-le-veritable-meneur-de-jeu-de-bruno-genesio-550606.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-et-si-amine-gouiri-etait-le-veritable-meneur-de-jeu-de-bruno-genesio-550606.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1933b647ed56772b",
+    "published": "2027-01-02T08:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "3c3d65435431c023",
     "title": "Les dessous de la brouille de Grégory Lorenzi à Brest",
     "summary": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
@@ -1108,7 +1176,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1628,7 +1696,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1725,7 +1793,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1860,7 +1928,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2059,7 +2127,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T08:27:17.239299+00:00"
+      "checked_at": "2027-01-02T08:40:54.361761+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2204,73 +2272,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "51cd39c754d2b2bc",
-    "title": "Mercato PSG : L'avenir proche de cette pépite parisienne est déjà tout tracé !",
-    "summary": "Khalil Ayari, prêté par le PSG à l'USL Dunkerque lors du dernier mercato estival, devrait terminer la saison avec les Maritimes.",
-    "summary_short": "Khalil Ayari, prêté par le PSG à l'USL Dunkerque lors du dernier mercato estival, devrait terminer la saison avec les Maritimes.",
-    "content": "Khalil Ayari, prêté par le PSG à l'USL Dunkerque lors du dernier mercato estival, devrait terminer la saison avec les Maritimes.",
-    "paragraphs": [
-      "Khalil Ayari, prêté par le PSG à l'USL Dunkerque lors du dernier mercato estival, devrait terminer la saison avec les Maritimes."
-    ],
-    "key_points": [
-      "Khalil Ayari, prêté par le PSG à l'USL Dunkerque lors du dernier mercato estival, devrait terminer la saison avec les Maritimes."
-    ],
-    "telegram_summary": "Khalil Ayari, prêté par le PSG à l'USL Dunkerque lors du dernier mercato estival, devrait terminer la saison avec les Maritimes.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-l-avenir-proche-de-cette-pepite-parisienne-est-deja-tout-trace-550717.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-l-avenir-proche-de-cette-pepite-parisienne-est-deja-tout-trace-550717.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51cd39c754d2b2bc",
-    "published": "2027-01-01T20:38:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220717-3649.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220717-3649.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "69b1d3823b81d189",
-    "title": "OM : Ce changement de dernière minute ne devrait pas (trop) affecter l'OM avant son match face au Stade Brestois",
-    "summary": "L'OM n'a pas pu rejoindre la Bretagne et Brest ce vendredi.",
-    "summary_short": "L'OM n'a pas pu rejoindre la Bretagne et Brest ce vendredi.",
-    "content": "L'OM n'a pas pu rejoindre la Bretagne et Brest ce vendredi.",
-    "paragraphs": [
-      "L'OM n'a pas pu rejoindre la Bretagne et Brest ce vendredi."
-    ],
-    "key_points": [
-      "L'OM n'a pas pu rejoindre la Bretagne et Brest ce vendredi."
-    ],
-    "telegram_summary": "L'OM n'a pas pu rejoindre la Bretagne et Brest ce vendredi.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-ce-changement-de-derniere-minute-ne-devrait-pas-trop-affecter-l-om-avant-son-match-face-au-stade-brestois-550716.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-ce-changement-de-derniere-minute-ne-devrait-pas-trop-affecter-l-om-avant-son-match-face-au-stade-brestois-550716.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69b1d3823b81d189",
-    "published": "2027-01-01T20:18:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114230-1700.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114230-1700.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
