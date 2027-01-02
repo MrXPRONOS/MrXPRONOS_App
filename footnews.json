@@ -1,5 +1,166 @@
 [
   {
+    "slug": "72d8a8b0bba444b5",
+    "title": "Mercato PSG : Luis Enrique répond à la rumeur Kenan Yildiz",
+    "summary": "En conférence de presse ce samedi 2 janvier, Luis Enrique a répondu à la rumeur Kenan Yildiz.",
+    "summary_short": "En conférence de presse ce samedi 2 janvier, Luis Enrique a répondu à la rumeur Kenan Yildiz.",
+    "content": "En conférence de presse ce samedi 2 janvier, Luis Enrique a répondu à la rumeur Kenan Yildiz.",
+    "paragraphs": [
+      "En conférence de presse ce samedi 2 janvier, Luis Enrique a répondu à la rumeur Kenan Yildiz."
+    ],
+    "key_points": [
+      "En conférence de presse ce samedi 2 janvier, Luis Enrique a répondu à la rumeur Kenan Yildiz."
+    ],
+    "telegram_summary": "En conférence de presse ce samedi 2 janvier, Luis Enrique a répondu à la rumeur Kenan Yildiz.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-repond-a-la-rumeur-kenan-yildiz-550759.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-repond-a-la-rumeur-kenan-yildiz-550759.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=72d8a8b0bba444b5",
+    "published": "2027-01-02T13:07:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164312-9506.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164312-9506.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "a08737c48f7c5f93",
+    "title": "OL : Openda, Mata, Abner, Bidstrup... Carlos Vicens donne des nouvelles des nombreux absents lyonnais",
+    "summary": "En conférence de presse, à la veille du premier match de l'année 2027 au Mans (03/01 à 15 heures, J15 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, a fait le point sur les nombreuses absences à…",
+    "summary_short": "En conférence de presse, à la veille du premier match de l'année 2027 au Mans (03/01 à 15 heures, J15 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, a fait le point sur les nombreuses absences à…",
+    "content": "En conférence de presse, à la veille du premier match de l'année 2027 au Mans (03/01 à 15 heures, J15 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, a fait le point sur les nombreuses absences à…",
+    "paragraphs": [
+      "En conférence de presse, à la veille du premier match de l'année 2027 au Mans (03/01 à 15 heures, J15 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, a fait le point sur les nombreuses absences à…"
+    ],
+    "key_points": [
+      "En conférence de presse, à la veille du premier match de l'année 2027 au Mans (03/01 à 15 heures, J15 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, a fait le point sur les nombreuses absences à…"
+    ],
+    "telegram_summary": "En conférence de presse, à la veille du premier match de l'année 2027 au Mans (03/01 à 15 heures, J15 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, a fait le point sur les nombreuses absences à…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-openda-mata-abner-bidstrup-carlos-vicens-donne-des-nouvelles-des-nombreux-absents-lyonnais-550758.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-openda-mata-abner-bidstrup-carlos-vicens-donne-des-nouvelles-des-nombreux-absents-lyonnais-550758.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a08737c48f7c5f93",
+    "published": "2027-01-02T12:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143023-3153.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143023-3153.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e5fb75c10572793c",
+    "title": "LOSC : Davide Ancelotti annonce les retours d’Hamza Igamane et Tanguy Nianzou",
+    "summary": "Le LOSC débute l’année 2027 avec deux excellentes nouvelles. Présent en conférence de presse avant la réception du RC Strasbourg ce dimanche (17h15), Davide Ancelotti a annoncé que Hamza Igamane et (…)",
+    "summary_short": "Le LOSC débute l’année 2027 avec deux excellentes nouvelles. Présent en conférence de presse avant la réception du RC Strasbourg ce dimanche (17h15), Davide Ancelotti a annoncé que Hamza Igamane et (…)",
+    "content": "Le LOSC débute l’année 2027 avec deux excellentes nouvelles. Présent en conférence de presse avant la réception du RC Strasbourg ce dimanche (17h15), Davide Ancelotti a annoncé que Hamza Igamane et (…)",
+    "paragraphs": [
+      "Le LOSC débute l’année 2027 avec deux excellentes nouvelles. Présent en conférence de presse avant la réception du RC Strasbourg ce dimanche (17h15), Davide Ancelotti a annoncé que Hamza Igamane et (…)"
+    ],
+    "key_points": [
+      "Le LOSC débute l’année 2027 avec deux excellentes nouvelles.",
+      "Présent en conférence de presse avant la réception du RC Strasbourg ce dimanche (17h15), Davide Ancelotti a annoncé que Hamza Igamane et (…)"
+    ],
+    "telegram_summary": "Le LOSC débute l’année 2027 avec deux excellentes nouvelles. Présent en conférence de presse avant la réception du RC Strasbourg ce dimanche (17h15), Davide Ancelotti a annoncé que Hamza Igamane et (…)",
+    "link": "https://www.footmercato.net/a5221695546529612146-losc-davide-ancelotti-annonce-les-retours-dhamza-igamane-et-tanguy-nianzou",
+    "source_url": "https://www.footmercato.net/a5221695546529612146-losc-davide-ancelotti-annonce-les-retours-dhamza-igamane-et-tanguy-nianzou",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5fb75c10572793c",
+    "published": "2027-01-02T12:54:35+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "dd0d4c126dc1cb39",
+    "title": "PSG : Luis Enrique laisse la porte ouverte à Kenan Yildiz mais…",
+    "summary": "Interrogé sur la possibilité de renforcer son secteur offensif cet hiver, Luis Enrique n’a pas fermé la porte à une arrivée au PSG. Sans évoquer directement Kenan Yildiz, le technicien espagnol a (…)",
+    "summary_short": "Interrogé sur la possibilité de renforcer son secteur offensif cet hiver, Luis Enrique n’a pas fermé la porte à une arrivée au PSG. Sans évoquer directement Kenan Yildiz, le technicien espagnol a (…)",
+    "content": "Interrogé sur la possibilité de renforcer son secteur offensif cet hiver, Luis Enrique n’a pas fermé la porte à une arrivée au PSG. Sans évoquer directement Kenan Yildiz, le technicien espagnol a (…)",
+    "paragraphs": [
+      "Interrogé sur la possibilité de renforcer son secteur offensif cet hiver, Luis Enrique n’a pas fermé la porte à une arrivée au PSG. Sans évoquer directement Kenan Yildiz, le technicien espagnol a (…)"
+    ],
+    "key_points": [
+      "Interrogé sur la possibilité de renforcer son secteur offensif cet hiver, Luis Enrique n’a pas fermé la porte à une arrivée au PSG.",
+      "Sans évoquer directement Kenan Yildiz, le technicien espagnol a (…)"
+    ],
+    "telegram_summary": "Interrogé sur la possibilité de renforcer son secteur offensif cet hiver, Luis Enrique n’a pas fermé la porte à une arrivée au PSG. Sans évoquer directement Kenan Yildiz, le technicien espagnol a (…)",
+    "link": "https://www.footmercato.net/a158681360311436979-psg-luis-enrique-laisse-la-porte-ouverte-a-kenan-yildiz-mais",
+    "source_url": "https://www.footmercato.net/a158681360311436979-psg-luis-enrique-laisse-la-porte-ouverte-a-kenan-yildiz-mais",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd0d4c126dc1cb39",
+    "published": "2027-01-02T12:46:10+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "0d5c6a18940cdc7f",
     "title": "Algérie : le Qatar menace de faire capoter l’arrivée de Leonardo Jardim",
     "summary": "Après avoir vu Roberto Martinez lui échapper au profit des États-Unis, l’Algérie pourrait connaître une autre déconvenue dans sa quête d’un sélectionneur. Alors que Leonardo Jardim semblait se (…)",
@@ -158,7 +319,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -411,74 +572,6 @@
     "quality_score": 88
   },
   {
-    "slug": "e5b35b35032c5dc2",
-    "title": "Ligue 2 : MHSC - EA Guingamp : les compos probables",
-    "summary": "Les compositions probables du match entre le MHSC et Guingamp (J16 L2).",
-    "summary_short": "Les compositions probables du match entre le MHSC et Guingamp (J16 L2).",
-    "content": "Les compositions probables du match entre le MHSC et Guingamp (J16 L2).",
-    "paragraphs": [
-      "Les compositions probables du match entre le MHSC et Guingamp (J16 L2)."
-    ],
-    "key_points": [
-      "Les compositions probables du match entre le MHSC et Guingamp (J16 L2)."
-    ],
-    "telegram_summary": "Les compositions probables du match entre le MHSC et Guingamp (J16 L2).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-mhsc-ea-guingamp-les-compos-probables-550729.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-mhsc-ea-guingamp-les-compos-probables-550729.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5b35b35032c5dc2",
-    "published": "2027-01-02T08:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261106212905-8004.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261106212905-8004.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "37f79423256fa63b",
-    "title": "Ligue 1 : FC Lorient - AJ Auxerre : les compos probables",
-    "summary": "Les compositions probables du match entre le FC Lorient et l'AJ Auxerre (J15 L1).",
-    "summary_short": "Les compositions probables du match entre le FC Lorient et l'AJ Auxerre (J15 L1).",
-    "content": "Les compositions probables du match entre le FC Lorient et l'AJ Auxerre (J15 L1).",
-    "paragraphs": [
-      "Les compositions probables du match entre le FC Lorient et l'AJ Auxerre (J15 L1)."
-    ],
-    "key_points": [
-      "Les compositions probables du match entre le FC Lorient et l'AJ Auxerre (J15 L1)."
-    ],
-    "telegram_summary": "Les compositions probables du match entre le FC Lorient et l'AJ Auxerre (J15 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-fc-lorient-aj-auxerre-les-compos-probables-550728.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-fc-lorient-aj-auxerre-les-compos-probables-550728.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37f79423256fa63b",
-    "published": "2027-01-02T07:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261218231139-1989.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261218231139-1989.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "dc95968a7da34164",
     "title": "Kvaratskhelia, Depay, Evra, Everton Santos : les meilleurs coups et les plus gros flops du Mercato d'hiver en Ligue 1",
     "summary": "Depuis la première introduction du mercato d'hiver lors de la saison 1997-1998, les clubs de Ligue 1 (appelée Division 1 auparavant) ont pris l'habitude d'ajuster leurs effectifs, en fonction de leurs moyens mais aussi de leurs envies.",
@@ -565,49 +658,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "cf5a7b551a65831d",
-    "title": "Lorient-Auxerre : chaîne TV, streaming… À quelle heure et où suivre ce match de la 15ème journée de Ligue 1 ?",
-    "summary": "Le FC Lorient accueille l'AJ Auxerre ce samedi soir, dans le cadre de la 15ème journée de Ligue 1. 8èmes, les Merlus réalisent une première partie de saison enthousiasmante et restent sur une victoire face à Lille.",
-    "summary_short": "Le FC Lorient accueille l'AJ Auxerre ce samedi soir, dans le cadre de la 15ème journée de Ligue 1. 8èmes, les Merlus réalisent une première partie de saison enthousiasmante et restent sur une victoire face à Lille.",
-    "content": "Le FC Lorient accueille l'AJ Auxerre ce samedi soir, dans le cadre de la 15ème journée de Ligue 1. 8èmes, les Merlus réalisent une première partie de saison enthousiasmante et restent sur une victoire face à Lille. En face, Auxerre est actuellement barragiste et a concédé un match nul à domicile contre Toulouse, lors de sa dernière sortie de l’année 2026.",
-    "paragraphs": [
-      "Le FC Lorient accueille l'AJ Auxerre ce samedi soir, dans le cadre de la 15ème journée de Ligue 1. 8èmes, les Merlus réalisent une première partie de saison enthousiasmante et restent sur une victoire face à Lille. En face, Auxerre est actuellement barragiste et a concédé un match nul à domicile contre Toulouse, lors de sa dernière sortie de l’année 2026."
-    ],
-    "key_points": [
-      "Le FC Lorient accueille l'AJ Auxerre ce samedi soir, dans le cadre de la 15ème journée de Ligue 1.",
-      "8èmes, les Merlus réalisent une première partie de saison enthousiasmante et restent sur une victoire face à Lille.",
-      "En face, Auxerre est actuellement barragiste et a concédé un match nul à domicile contre Toulouse, lors de sa dernière sortie de l’année 2026."
-    ],
-    "telegram_summary": "Le FC Lorient accueille l'AJ Auxerre ce samedi soir, dans le cadre de la 15ème journée de Ligue 1. 8èmes, les Merlus réalisent une première partie de saison enthousiasmante et restent sur une victoire face à Lille.",
-    "link": "https://www.onzemondial.com/ligue-1/lorient-auxerre-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-15eme-journee-de-ligue-1-1016970",
-    "source_url": "https://www.onzemondial.com/ligue-1/lorient-auxerre-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-15eme-journee-de-ligue-1-1016970",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf5a7b551a65831d",
-    "published": "2027-01-02T05:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1016970/413021/1200-L-lorient-auxerre-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-15me-journe-de-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1016970/413021/1200-L-lorient-auxerre-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-15me-journe-de-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "348f68c09ca80a43",
@@ -749,34 +806,34 @@
     "quality_score": 90
   },
   {
-    "slug": "14b44dc615f6a185",
-    "title": "«On verra qui a trop mangé à Noël» : la blague de Luis Enrique à ses joueurs avant la reprise",
-    "summary": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
-    "summary_short": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
-    "content": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "slug": "748dd5ff4cc912fb",
+    "title": "Pise : Ichem Ferrah en partance, des clubs de L1 et étrangers à l’affût !",
+    "summary": "Le pari italien n’a pas porté ses fruits pour Ichem Ferrah. Transféré à Pise l’été dernier contre un chèque de 2,5 millions d’euros en provenance du LOSC — son club formateur qu’il avait rejoint en (…)",
+    "summary_short": "Le pari italien n’a pas porté ses fruits pour Ichem Ferrah. Transféré à Pise l’été dernier contre un chèque de 2,5 millions d’euros en provenance du LOSC — son club formateur qu’il avait rejoint en (…)",
+    "content": "Le pari italien n’a pas porté ses fruits pour Ichem Ferrah. Transféré à Pise l’été dernier contre un chèque de 2,5 millions d’euros en provenance du LOSC — son club formateur qu’il avait rejoint en (…)",
     "paragraphs": [
-      "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)"
+      "Le pari italien n’a pas porté ses fruits pour Ichem Ferrah. Transféré à Pise l’été dernier contre un chèque de 2,5 millions d’euros en provenance du LOSC — son club formateur qu’il avait rejoint en (…)"
     ],
     "key_points": [
-      "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027.",
-      "Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)"
+      "Le pari italien n’a pas porté ses fruits pour Ichem Ferrah.",
+      "Transféré à Pise l’été dernier contre un chèque de 2,5 millions d’euros en provenance du LOSC — son club formateur qu’il avait rejoint en (…)"
     ],
-    "telegram_summary": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
-    "link": "https://www.footmercato.net/a233643012101967012-on-verra-qui-a-trop-mange-a-noel-la-blague-de-luis-enrique-a-ses-joueurs-avant-la-reprise",
-    "source_url": "https://www.footmercato.net/a233643012101967012-on-verra-qui-a-trop-mange-a-noel-la-blague-de-luis-enrique-a-ses-joueurs-avant-la-reprise",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14b44dc615f6a185",
-    "published": "2027-01-02T12:31:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
+    "telegram_summary": "Le pari italien n’a pas porté ses fruits pour Ichem Ferrah. Transféré à Pise l’été dernier contre un chèque de 2,5 millions d’euros en provenance du LOSC — son club formateur qu’il avait rejoint en (…)",
+    "link": "https://www.footmercato.net/a2078909097758217892-pise-ichem-ferrah-en-partance-des-clubs-de-l1-et-etrangers-a-laffut",
+    "source_url": "https://www.footmercato.net/a2078909097758217892-pise-ichem-ferrah-en-partance-des-clubs-de-l1-et-etrangers-a-laffut",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=748dd5ff4cc912fb",
+    "published": "2027-01-02T12:59:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ferrah.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ferrah.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
     "source_priority": 92,
     "source_region": "international",
     "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
+    "category": "Actualité",
     "category_emoji": "🚨",
-    "editorial_score": 3,
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
@@ -799,7 +856,7 @@
     "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f017d7370652f95b",
-    "published": "2027-01-02T12:17:37+00:00",
+    "published": "2027-01-02T12:48:39+00:00",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
     "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
     "image_origin": "source",
@@ -835,13 +892,116 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "f550539039988ae0",
+    "title": "PSG : \"J'aimerais vous dire la vérité mais...\", Luis Enrique s'amuse des rumeurs sur le mercato",
+    "summary": "À la veille du choc face à Lens, Luis Enrique s'est présenté face aux médias pour sa traditionnelle conférence de presse.",
+    "summary_short": "À la veille du choc face à Lens, Luis Enrique s'est présenté face aux médias pour sa traditionnelle conférence de presse.",
+    "content": "À la veille du choc face à Lens, Luis Enrique s'est présenté face aux médias pour sa traditionnelle conférence de presse.",
+    "paragraphs": [
+      "À la veille du choc face à Lens, Luis Enrique s'est présenté face aux médias pour sa traditionnelle conférence de presse."
+    ],
+    "key_points": [
+      "À la veille du choc face à Lens, Luis Enrique s'est présenté face aux médias pour sa traditionnelle conférence de presse."
+    ],
+    "telegram_summary": "À la veille du choc face à Lens, Luis Enrique s'est présenté face aux médias pour sa traditionnelle conférence de presse.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-j-aimerais-vous-dire-la-verite-mais-luis-enrique-s-amuse-des-rumeurs-sur-le-mercato-1018510",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-j-aimerais-vous-dire-la-verite-mais-luis-enrique-s-amuse-des-rumeurs-sur-le-mercato-1018510",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f550539039988ae0",
+    "published": "2027-01-02T12:34:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018510/413406/1200-L-psg-conf-de-presse-luis-enrique.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018510/413406/1200-L-psg-conf-de-presse-luis-enrique.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "14b44dc615f6a185",
+    "title": "«On verra qui a trop mangé à Noël» : la blague de Luis Enrique à ses joueurs avant la reprise",
+    "summary": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "summary_short": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "content": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "paragraphs": [
+      "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)"
+    ],
+    "key_points": [
+      "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027.",
+      "Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)"
+    ],
+    "telegram_summary": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "link": "https://www.footmercato.net/a233643012101967012-on-verra-qui-a-trop-mange-a-noel-la-blague-de-luis-enrique-a-ses-joueurs-avant-la-reprise",
+    "source_url": "https://www.footmercato.net/a233643012101967012-on-verra-qui-a-trop-mange-a-noel-la-blague-de-luis-enrique-a-ses-joueurs-avant-la-reprise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14b44dc615f6a185",
+    "published": "2027-01-02T12:31:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "9e9da67d71a8786c",
+    "title": "Fleetwood fired Neal for 'discriminatory behaviour'",
+    "summary": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+    "summary_short": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+    "content": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+    "paragraphs": [
+      "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\"."
+    ],
+    "key_points": [
+      "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\"."
+    ],
+    "telegram_summary": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e9da67d71a8786c",
+    "published": "2027-01-02T12:29:50+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33c/live/c3613e80-06a4-11f2-b95c-3b742ce37f43.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33c/live/c3613e80-06a4-11f2-b95c-3b742ce37f43.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "8c1b628af262507f",
@@ -1204,7 +1364,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1373,7 +1533,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1467,7 +1627,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1680,41 +1840,6 @@
     "quality_score": 80
   },
   {
-    "slug": "4ce8e54e782cdaf4",
-    "title": "La Lazio de Gennaro Gattuso veut relancer Valentin Barco",
-    "summary": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
-    "summary_short": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
-    "content": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
-    "paragraphs": [
-      "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)"
-    ],
-    "key_points": [
-      "La Lazio réalise une première partie de saison pleine de prouesses.",
-      "Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)"
-    ],
-    "telegram_summary": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
-    "link": "https://www.footmercato.net/a5956674228000522066-la-lazio-et-gennaro-gattuso-veulent-relancer-valentin-barco",
-    "source_url": "https://www.footmercato.net/a5956674228000522066-la-lazio-et-gennaro-gattuso-veulent-relancer-valentin-barco",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ce8e54e782cdaf4",
-    "published": "2027-01-02T09:00:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/valentin-barco-676299677fe8b.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/valentin-barco-676299677fe8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "e66e6a86f41d32e8",
     "title": "Leeds : l'invité surprise",
     "summary": "En s'installant à la 4e place de la Premier League après avoir dominé Everton (3-1) vendredi, Leeds continue d'incarner l...",
@@ -1781,41 +1906,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "f815af25ee859836",
-    "title": "La disparition de Robinio Vaz intrigue l’Europe",
-    "summary": "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur. En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)",
-    "summary_short": "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur. En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)",
-    "content": "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur. En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)",
-    "paragraphs": [
-      "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur. En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)"
-    ],
-    "key_points": [
-      "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur.",
-      "En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)"
-    ],
-    "telegram_summary": "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur. En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)",
-    "link": "https://www.footmercato.net/a6530745774122640956-le-mystere-robinio-vaz-intrigue-leurope",
-    "source_url": "https://www.footmercato.net/a6530745774122640956-le-mystere-robinio-vaz-intrigue-leurope",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f815af25ee859836",
-    "published": "2027-01-02T08:52:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour726675-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour726675-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "4f20282a44c9953e",
@@ -1954,41 +2044,6 @@
     "quality_score": 88
   },
   {
-    "slug": "3c3d65435431c023",
-    "title": "Les dessous de la brouille de Grégory Lorenzi à Brest",
-    "summary": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
-    "summary_short": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
-    "content": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
-    "paragraphs": [
-      "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)"
-    ],
-    "key_points": [
-      "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée.",
-      "Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)"
-    ],
-    "telegram_summary": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
-    "link": "https://www.footmercato.net/a4504683945853566107-les-dessous-de-la-brouille-de-gregory-lorenzi-a-brest",
-    "source_url": "https://www.footmercato.net/a4504683945853566107-les-dessous-de-la-brouille-de-gregory-lorenzi-a-brest",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c3d65435431c023",
-    "published": "2027-01-02T08:22:15+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667922-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667922-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "00ed423463121886",
     "title": "OL : Cet attaquant lyonnais fait son retour à l'entraînement collectif !",
     "summary": "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…",
@@ -2074,7 +2129,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:41:43.312726+00:00"
+      "checked_at": "2027-01-02T13:11:04.306875+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2212,44 +2267,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "a63f359debd702fe",
-    "title": "Espanyol Barcelone-FC Barcelone : chaîne TV, streaming… À quelle heure et où suivre ce derby de la 18ème journée de Liga ?",
-    "summary": "La Liga reprend ses droits avec notamment un derby catalan pour lancer l'année 2027. Ce samedi soir, l'Espanyol Barcelone accueille son voisin et rival du FC Barcelone, dans le cadre de la 18ème journée de Liga.",
-    "summary_short": "La Liga reprend ses droits avec notamment un derby catalan pour lancer l'année 2027. Ce samedi soir, l'Espanyol Barcelone accueille son voisin et rival du FC Barcelone, dans le cadre de la 18ème journée de Liga.",
-    "content": "La Liga reprend ses droits avec notamment un derby catalan pour lancer l'année 2027. Ce samedi soir, l'Espanyol Barcelone accueille son voisin et rival du FC Barcelone, dans le cadre de la 18ème journée de Liga. 10ème, l'Espanyol reste invaincu depuis sept rencontres. En face, le Barça continue d'impressionner et domine largement le championnat. Leader avec 51 points et déjà 71 buts inscrits, le club blaugrana entend bien poursuivre son impressionnante série.",
-    "paragraphs": [
-      "La Liga reprend ses droits avec notamment un derby catalan pour lancer l'année 2027. Ce samedi soir, l'Espanyol Barcelone accueille son voisin et rival du FC Barcelone, dans le cadre de la 18ème journée de Liga. 10ème, l'Espanyol reste invaincu depuis sept rencontres.",
-      "En face, le Barça continue d'impressionner et domine largement le championnat. Leader avec 51 points et déjà 71 buts inscrits, le club blaugrana entend bien poursuivre son impressionnante série."
-    ],
-    "key_points": [
-      "La Liga reprend ses droits avec notamment un derby catalan pour lancer l'année 2027.",
-      "Ce samedi soir, l'Espanyol Barcelone accueille son voisin et rival du FC Barcelone, dans le cadre de la 18ème journée de Liga.",
-      "10ème, l'Espanyol reste invaincu depuis sept rencontres.",
-      "En face, le Barça continue d'impressionner et domine largement le championnat."
-    ],
-    "telegram_summary": "La Liga reprend ses droits avec notamment un derby catalan pour lancer l'année 2027. Ce samedi soir, l'Espanyol Barcelone accueille son voisin et rival du FC Barcelone, dans le cadre de la 18ème journée de Liga.",
-    "link": "https://www.onzemondial.com/liga/espanyol-barcelone-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-derby-de-la-18eme-journee-de-liga-1017094",
-    "source_url": "https://www.onzemondial.com/liga/espanyol-barcelone-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-derby-de-la-18eme-journee-de-liga-1017094",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a63f359debd702fe",
-    "published": "2027-01-02T06:10:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1017094/413050/1200-L-espanyol-barcelone-fc-barcelone-chane-tv-streaming-quelle-heure-et-o-suivre-ce-derby-de-la-18me-journe-de-liga.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1017094/413050/1200-L-espanyol-barcelone-fc-barcelone-chane-tv-streaming-quelle-heure-et-o-suivre-ce-derby-de-la-18me-journe-de-liga.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
