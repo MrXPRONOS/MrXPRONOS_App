@@ -1,4 +1,4 @@
-# Montante BSD V2 — 2027-01-01 (UTC)
+# Montante BSD V2 — 2027-01-02 (UTC)
 
 **Aucun pari retenu.** Les critères de qualité et de cotes réelles sont prioritaires.
 
