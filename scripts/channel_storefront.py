@@ -13,11 +13,13 @@ from urllib.parse import unquote
 
 from pypdf import PdfReader
 if __package__:
+    from .channel_sale_rules import admin, audit
     from .channel_catalogue import code_for,inventory,select,valid
     from .channel_catalogue_pdf import Card,description,safe_title
     from .channel_prices import measure
     from .channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
 else:
+    from channel_sale_rules import admin, audit
     from channel_catalogue import code_for,inventory,select,valid
     from channel_catalogue_pdf import Card,description,safe_title
     from channel_prices import measure
@@ -111,6 +113,7 @@ async def readings(client,api,state,owned,now):
     failed=0
     for item in state['items']:
         ch=by_id.get(item['id'])
+        if item['id'] in state.get('never',[]):continue
         if item['code'] in state['hidden'] or not live_identity(item,ch):continue
         try:
             url=await current_link(client,api,ch,item)
@@ -172,16 +175,20 @@ def equivalent(message,body,parse):
 async def sync(client,api,mode):
     from telethon.extensions.html import parse
     now=datetime.now(timezone.utc)
-    own=[]
+    network=[]
     async for d in client.iter_dialogs():
-        if isinstance(d.entity,api.types.Channel) and d.entity.creator and d.entity.broadcast:
-            own.append(d.entity)
+        if isinstance(d.entity,api.types.Channel) and admin(d.entity):
+            network.append(d.entity)
+    own=[ch for ch in network if ch.creator]
     msg,state=await registry(client)
     if state is None:
         if mode!='launch':raise RuntimeError('MissingStorefrontRegistry')
         items=await approved_items(client,own)
         state=dict(version=1,handle=HANDLE,items=items,hidden=[],pages={},target=None)
     previous=json.dumps(state,sort_keys=True)
+    if mode=='protect':
+        rows,_=await inventory(client)
+        audit(state,network,rows)
     manage(state,mode,os.getenv('CATALOGUE_REFS',''))
     target=next((ch for ch in own if ch.id==state['target']),None)
     if state['target'] is not None and (not target or target.title!=TITLE or
@@ -285,7 +292,7 @@ async def main():
         await client.connect()
         if not await client.is_user_authorized():raise RuntimeError('Unauthorized')
         if mode=='check':await check(client,api)
-        elif mode in ('launch','sync','hide','restore'):await sync(client,api,mode)
+        elif mode in ('launch','sync','hide','restore','protect'):await sync(client,api,mode)
         else:raise ValueError('UnknownOperation')
     except api.errors.FloodWaitError as exc:
         cooldown=min(604800,2*(max(60,exc.seconds or 60)+120))
