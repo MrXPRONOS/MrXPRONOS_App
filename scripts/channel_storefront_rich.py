@@ -1,6 +1,7 @@
 """Edit the stored catalogue posts in place with native rich message buttons."""
 import asyncio
 import html
+import json
 import os
 import re
 from urllib.parse import unquote
@@ -19,7 +20,7 @@ TOKEN_KEYS=('MRXPRONOS_CANAL_BOT_TOKEN',)
 async def request(token,method,**args):
     for attempt in range(3):
         r=await asyncio.to_thread(requests.post,'https://api.telegram.org/bot'+token+'/'+method,
-                                  data={k:(__import__('json').dumps(v,ensure_ascii=False) if isinstance(v,dict) else v) for k,v in args.items()},
+                                  data={k:(json.dumps(v,ensure_ascii=False) if isinstance(v,dict) else v) for k,v in args.items()},
                                   timeout=(10,45),allow_redirects=False)
         obj=r.json()
         if obj.get('ok'):return obj['result']
@@ -59,16 +60,17 @@ async def editor(client,api,target,grant):
         rights=getattr(member,'admin_rights',None)
     except api.errors.UserNotParticipantError:
         member=rights=None
-    if not getattr(rights,'edit_messages',False):
+    if not getattr(rights,'edit_messages',False) or not getattr(rights,'post_messages',False):
         if not grant:raise RuntimeError('EditorPermissionMissing')
         if rights is None:rights=api.types.ChatAdminRights()
         rights.edit_messages=True
+        rights.post_messages=True
         await client(channels.EditAdminRequest(channel=target,user_id=bot,admin_rights=rights,
                                                 rank=getattr(member,'rank',None) or 'Catalogue'))
         print('RICH_EDITOR_GRANTED',flush=True)
         await asyncio.sleep(3)
     check=await request(token,'getChatMember',chat_id=peer,user_id=me['id'])
-    if not check.get('can_edit_messages'):raise RuntimeError('EditRightUnconfirmed')
+    if not check.get('can_edit_messages') or not check.get('can_post_messages'):raise RuntimeError('EditRightUnconfirmed')
     print('RICH_EDITOR_VERIFIED','POST',bool(check.get('can_post_messages')),'EDIT',True,flush=True)
     return token,peer
 
