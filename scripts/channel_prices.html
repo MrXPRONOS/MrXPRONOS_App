@@ -26,6 +26,9 @@ td label{margin-top:5px;font-size:12px}td.ok{color:#066b58}a{color:#125c85}
 #result{margin:14px 0 8px}#rates{margin:12px 0}
 @media(max-width:750px){main{padding:10px}section,details,header{padding:16px}#stats{grid-template-columns:1fr 1fr;gap:8px}#stats article{padding:11px}strong.amount{font-size:21px}thead{display:none}table,tbody,tr,td{display:block;width:100%!important;max-width:none!important}tr{border:1px solid #dce4ee;border-radius:10px;margin:10px 0;overflow:hidden}td{padding:8px 10px;text-align:right}td:before{content:attr(data-label);float:left;color:#566e85;font-weight:400;font-size:12px}td:first-child,td:last-child{text-align:left}td:first-child{background:#f1f6fa}td:last-child{border:none}td:last-child:before,td:first-child:before{display:none}}
 @media print{@page{size:A4 landscape;margin:9mm}body{background:white}main,section,header{padding:0}header,header p,.eyebrow{color:#123}#toolbar,details,button,td label{display:none}section{border:none}tr{break-inside:avoid}td,td:nth-child(5),td small,td select,td:last-child,th{font-size:10px;min-width:0;padding:5px}.wrap{overflow:visible}h1{font-size:20px}}
+#compare td{font-size:14px;color:#17324f;font-weight:400;background:white}#compare td:last-child{min-width:0}
+@media(max-width:750px){#compare td:last-child:before{display:block}#compare td:last-child{text-align:right}}
+@media print{#compare[open]{display:block}#compare td{font-size:10px}}
 </style></head><body><main>
 <header><div class="flex"><span class="eyebrow">RAPPORT PRIVÉ &nbsp; / &nbsp; %%DATE%%</span><button onclick="window.print()">Imprimer en PDF</button></div>
 <h1>Valeur de mes canaux Telegram</h1><p>Prix de cession en FCFA. Annonce le premier prix et garde la cible et le plancher pour négocier. Ce document contient tes marges privées.</p></header>
@@ -38,12 +41,17 @@ td label{margin-top:5px;font-size:12px}td.ok{color:#066b58}a{color:#125c85}
 <p>Les annonces du même vendeur pour des canaux de divertissement à 10 000 abonnés indiquaient <a href="https://t.me/s/chicago_med_vf?before=18">25 000 F</a> et <a href="https://telemetr.io/uz/channels/1978460999-films_chretiens_vf/posts?cursor=IBQ%3D">30 000 F</a>. Aucune transaction conclue n’est confirmée. Les primes foot et crypto, les décotes et les marges sont des hypothèses commerciales à tester. Les revenus, les coûts et les droits sur les contenus ne sont pas valorisés.</p>
 <p>Une estimation est provisoire tant que des contrôles restent ouverts. Vérifie la propriété, les restrictions, les droits, la possibilité de céder le canal et l’origine de l’audience. Un canal administré pour autrui reste exclu. Une forte portée peut venir de partages. Vérifie aussi la rentabilité avant d’accepter une offre.</p>
 </details>
+<details id="compare"><summary>Comparer les trois thèmes pour mes canaux</summary>
+<p>Ces montants sont les prix cibles selon le thème choisi. Les lignes « Vues observées » reprennent l’activité et les vues mesurées. Si les vues sont absentes ou nulles, la ligne « Simulation à 10 % » montre uniquement ce que le canal pourrait valoir après reprise, avec une portée hypothétique de 10 % et une activité récente. Ne propose pas ce montant à un acheteur sans le vérifier.</p>
+<p>Ce tableau comprend aussi les canaux gardés à part. Pour corriger un thème ou vérifier la vente, utilise le tableau principal en dessous.</p>
+<div class="wrap"><table><thead><tr><th>Canal</th><th>Base du calcul</th><th>Films</th><th>Actu foot</th><th>Crypto</th></tr></thead><tbody id="scenarios"><!--SCENARIOS--></tbody></table></div>
+</details>
 <section><div id="toolbar" class="fields">
 <input id="search" type="search" placeholder="Chercher un canal" aria-label="Chercher un canal">
 <select id="theme" aria-label="Thématique"><option value="">Tous les thèmes</option><option>Films</option><option>Actu foot</option><option>Crypto</option><option>À classer</option></select>
 <select id="filter" aria-label="État"><option value="">Tous les statuts</option><option value="owner">Mes canaux</option><option value="price">Estimés hors réserve et tiers</option><option value="ok">Contrôles validés</option><option value="check">À vérifier</option><option value="missing">Sans estimation</option></select>
 </div><small id="result"></small>
-<div class="wrap"><table><thead><tr><th>Canal</th><th>Thème</th><th>Abonnés</th><th>Vues médianes</th><th>Annonce</th><th>Cible</th><th>Plancher</th><th>Contrôles</th></tr></thead><tbody id="list"><!--STATIC--></tbody></table></div>
+<div class="wrap"><table id="principal"><thead><tr><th>Canal</th><th>Thème</th><th>Abonnés</th><th>Vues médianes</th><th>Annonce</th><th>Cible</th><th>Plancher</th><th>Contrôles</th></tr></thead><tbody id="list"><!--STATIC--></tbody></table></div>
 </section></main>
 <script>
 /*MODEL*/
@@ -71,7 +79,16 @@ function render(){
   subset.sort((a,b)=>b.c.owner-a.c.owner||a.c.reserve-b.c.reserve||(b.q.target||0)-(a.q.target||0));
   $('result').textContent=subset.length+' sur '+rows.length+' · Tri par propriété, réserve et prix cible. Les totaux portent sur tous les canaux.';
   $('list').replaceChildren();
-  const headers=[...document.querySelectorAll('th')];
+  const headers=[...document.querySelectorAll('#principal th')];
+  $('scenarios').replaceChildren();
+  const labels=['Canal','Base','Films','Actu foot','Crypto'];
+  for(const {c,q} of all.filter(x=>x.c.owner).sort((a,b)=>(a.q.target!=null)-(b.q.target!=null)||(b.c.n||0)-(a.c.n||0))){
+    const model=comparison(c,rates), tr=el('tr');
+    const basis=!model?'Abonnés manquants':model.measured?'Vues observées':'Simulation à 10 %';
+    const cols=[c.title+(c.reserve?' · Réserve':''),basis,...(model?model.targets.map(fmt):['—','—','—'])];
+    cols.forEach((v,i)=>{const td=el('td',v);td.dataset.label=labels[i];tr.append(td)});
+    $('scenarios').append(tr);
+  }
   for(const {c,q} of subset){
     const tr=el('tr'),cells=headers.map(h=>{const t=el('td');t.dataset.label=h.textContent;tr.append(t);return t});
     cells[0].append(el('b',c.title),el('small',(c.handle||'Privé')+' · '+(c.owner?'Propriétaire':'Administration seule')));

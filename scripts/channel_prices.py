@@ -77,19 +77,70 @@ def report(rows,day):
     pairs=sorted(zip(rows,estimates), key=lambda pair: (not pair[0]['owner'],pair[0]['reserve'],-(pair[1]['target'] or 0)))
     priced=[(r,q) for r,q in pairs if q['target'] is not None and r['owner'] and not r['reserve']]
     fallback=[]
+    scenarios=[]
     for r,q in pairs:
         cells=[r['title'],r['cat'],money(r['n']),money(q['v']),money(q['ask']),money(q['target']),money(q['low']),', '.join(q['flags'])]
         fallback.append('<tr>'+''.join('<td>'+html.escape(str(v))+'</td>' for v in cells)+'</tr>')
+        if r['owner']:
+            model=q['comparison']
+            basis='Abonnés manquants' if not model else 'Vues observées' if model['measured'] else 'Simulation à 10 %'
+            values=[r['title']+(' · Réserve' if r['reserve'] else ''),basis,*[money(v) for v in (model['targets'] if model else [None]*3)]]
+            scenarios.append('<tr>'+''.join('<td>'+html.escape(v)+'</td>' for v in values)+'</tr>')
     page=(HERE/'channel_prices.html').read_text(encoding='utf-8')
     page=page.replace('%%DATE%%',day).replace('/*MODEL*/',(HERE/'channel_prices.cjs').read_text(encoding='utf-8'))
     page=page.replace('/*DATA*/[]',payload.replace('<',r'\u003c').replace('>',r'\u003e').replace('&',r'\u0026'))
     page=page.replace('<!--STATIC-->',''.join(fallback))
+    page=page.replace('<!--SCENARIOS-->',''.join(scenarios))
     caption=[f'ESTIMATION PRIVÉE • {day}',f'{len(rows)} canaux examinés · {len(priced)} estimations hors réserve avec propriété détectée.',
+             'Comparatif films, foot et crypto inclus. Les simulations à 10 % restent hypothétiques.',
              'FCFA · Annonce / Cible / Plancher']
     for r,q in priced[:5]:
         caption.append(f"{r['title'][:36]} · {money(q['ask'])} / {money(q['target'])} / {money(q['low'])}")
     caption.append('Prix indicatifs. Ouvre le fichier dans ton navigateur pour vérifier les thèmes, les droits et les conditions de transfert. Garde le plancher confidentiel.')
     return page,'\n'.join(caption),len(priced)
+
+def load_report(content, day):
+    if '<title>Valeur des canaux • '+day+'</title>' not in content:
+        raise ValueError('UnexpectedDocument')
+    match=re.search(r'^const rows=(\[.*?\]);$',content,flags=re.M)
+    if not match:
+        raise ValueError('NoInventory')
+    data=json.loads(match.group(1))
+    required={'title','handle','n','cat','age','views','review','owner','reserve','error','confirmed'}
+    if not isinstance(data,list) or not data or not all(isinstance(r,dict) and set(r)==required for r in data):
+        raise ValueError('UnexpectedInventory')
+    return data
+
+async def refresh_document(client, day):
+    name=f'Estimation_canaux_{day}.html'
+    matches=[]
+    async for msg in client.iter_messages('me',search='ESTIMATION PRIVÉE',limit=10):
+        if (msg.out and not msg.fwd_from and msg.file and msg.file.name==name and msg.file.size<4000000
+            and (msg.raw_text or '').startswith(f'ESTIMATION PRIVÉE • {day}\n')):
+            matches.append(msg)
+    if len(matches)!=1:
+        raise RuntimeError('ReportNotUnique')
+    msg=matches[0]
+    rows=load_report((await msg.download_media(file=bytes)).decode('utf-8'),day)
+    page,caption,total=report(rows,day)
+    old=caption.replace('Comparatif films, foot et crypto inclus. Les simulations à 10 % restent hypothétiques.\n','')
+    if msg.raw_text!=old:
+        raise RuntimeError('ReportAlreadyChanged')
+    doc=io.BytesIO(page.encode('utf-8'))
+    doc.name=name
+    edited=await client.edit_message('me',msg.id,caption,file=doc,parse_mode=None,force_document=True)
+    if not edited or edited.id!=msg.id or edited.file.size!=len(page.encode('utf-8')):
+        raise RuntimeError('EditUnconfirmed')
+    audit_counts(rows)
+    print('PRIVATE_COMPARISON_UPDATED',total)
+
+def audit_counts(rows):
+    owned=[r for r in rows if r['owner']]
+    model=[r for r in owned if r['n'] and r['n']>0]
+    observed=[r for r in model if sum(v>0 for v in r['views'])*2>=len(r['views']) and r['views']]
+    print('COMPARISONS',len(model),'MEASURED',len(observed),'SIMULATED',len(model)-len(observed),
+          'MISSING_COUNT',len(owned)-len(model),'RESERVED',sum(r['reserve'] for r in owned),
+          'OWNER_UNCLASSIFIED',sum(r['cat'] not in PATTERNS for r in owned))
 
 async def main():
     from telegram_channel_monitor_v2 import DB,env,TelegramClient,StringSession,Channel,GetFullChannelRequest,errors
@@ -106,6 +157,11 @@ async def main():
         await client.connect()
         if not await client.is_user_authorized():
             raise RuntimeError('Unauthorized')
+        if os.getenv('GITHUB_EVENT_NAME')=='push':
+            trigger=(HERE.parent/'.github/telegram-triggers/channel-prices.txt').read_text().strip()
+            if re.fullmatch(r'render-saved \d{4}-\d{2}-\d{2}',trigger):
+                await refresh_document(client,trigger.split()[1])
+                return
         channels={}
         async for dialog in client.iter_dialogs():
             ch=dialog.entity
@@ -145,6 +201,7 @@ async def main():
         doc=io.BytesIO(page.encode('utf-8'))
         doc.name=f'Estimation_canaux_{day}.html'
         await client.send_file('me',doc,caption=caption,parse_mode=None,force_document=True)
+        audit_counts(rows)
         print('PRIVATE_REPORT_SENT',len(rows),'OWNER',sum(r['owner'] for r in rows),'PRICED_OWNER_NONRESERVED',total,
               'UNCLASSIFIED',sum(r['cat'] not in PATTERNS for r in rows),'READ_ERRORS',sum(r['error'] for r in rows),flush=True)
         for cat in PATTERNS:

@@ -1,7 +1,7 @@
 import unittest
 from types import SimpleNamespace as Obj
 from datetime import datetime, timezone, timedelta
-from scripts.channel_prices import measure, report
+from scripts.channel_prices import measure, report, load_report
 
 class ChannelPricing(unittest.TestCase):
     def setUp(self):
@@ -23,6 +23,7 @@ class ChannelPricing(unittest.TestCase):
         self.ch.title='Films </script><script>alert(12)</script>'
         row=measure(self.ch,self.msgs,10000,self.now)
         page,caption,total=report([row],'2027-01-02')
+        self.assertEqual(load_report(page,"2027-01-02"),[row])
         self.assertNotIn('<script>alert',page)
         self.assertIn('30 000 / 25 000 / 20 000',caption)
         self.assertEqual(total,1)

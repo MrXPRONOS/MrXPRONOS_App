@@ -13,3 +13,9 @@ for(const change of [{n:0},{n:null},{cat:'Autre'},{views:[]},{views:[0,0]},{age:
 assert.equal(quote(c,{Films:5}).target,50000);
 assert.ok(quote({...c,views:[100,100,100]}).target<quote(c).target);
 assert.equal(quote({...c,views:[800,950,1000,1200,99999]}).target,25000);
+const {comparison}=require('../scripts/channel_prices.cjs');
+assert.deepEqual(comparison({...c,cat:'À classer'}),{measured:true,targets:[25000,30000,40000]});
+assert.equal(comparison({...c,views:[]}).measured,false);
+assert.equal(comparison({...c,views:[0,0]}).measured,false);
+assert.equal(comparison({...c,n:null}),null);
+assert.equal(comparison({...c,owner:false}),null);

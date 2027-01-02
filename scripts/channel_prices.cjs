@@ -31,10 +31,17 @@ function quote(c,rates=baseRates){
   const round=x=>Math.max(1,Math.round(x/step)*step);
   return {...empty,ask:round(raw*1.2),target:round(raw),low:round(raw*.8),ok:flags.length===0};
 }
+function comparison(c,rates=baseRates){
+  const measured=c.age!=null&&c.age<=30&&median(c.views)>0;
+  if(!c.owner||!Number.isSafeInteger(c.n)||c.n<=0)return null;
+  const data=measured?c:{...c,age:1,views:[c.n*.1]};
+  const targets=Object.keys(baseRates).map(cat=>quote({...data,cat},rates).target);
+  return {measured,targets};
+}
 if(typeof module!=='undefined'&&module.exports){
-  module.exports={quote,median,baseRates};
+  module.exports={quote,median,baseRates,comparison};
   if(require.main===module){
     const input=JSON.parse(require('node:fs').readFileSync(0,'utf8'));
-    process.stdout.write(JSON.stringify(input.map(c=>quote(c))));
+    process.stdout.write(JSON.stringify(input.map(c=>({...quote(c),comparison:comparison(c)}))));
   }
 }
