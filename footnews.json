@@ -1,5 +1,39 @@
 [
   {
+    "slug": "81303cd414739850",
+    "title": "Mercato Monaco : Denis Zakaria évoque les lourdes conséquences d'un éventuel départ de Lamine Camara",
+    "summary": "Denis Zakaria a été interrogé concernant l'avenir de Lamine Camara.",
+    "summary_short": "Denis Zakaria a été interrogé concernant l'avenir de Lamine Camara.",
+    "content": "Denis Zakaria a été interrogé concernant l'avenir de Lamine Camara.",
+    "paragraphs": [
+      "Denis Zakaria a été interrogé concernant l'avenir de Lamine Camara."
+    ],
+    "key_points": [
+      "Denis Zakaria a été interrogé concernant l'avenir de Lamine Camara."
+    ],
+    "telegram_summary": "Denis Zakaria a été interrogé concernant l'avenir de Lamine Camara.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-denis-zakaria-evoque-les-lourdes-consequences-d-un-eventuel-depart-de-lamine-camara-550740.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-denis-zakaria-evoque-les-lourdes-consequences-d-un-eventuel-depart-de-lamine-camara-550740.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=81303cd414739850",
+    "published": "2027-01-02T10:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113611-8149.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113611-8149.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "afdef050cced3a0f",
     "title": "« Il veut rester » : le coach de Roberto Fernandez croise les doigts",
     "summary": "Auteur de 9 buts en Liga cette saison avec l’Espanyol Barcelone, Roberto Fernandez attire des clubs de Premier League en quête d’attaquant. Il a même été cité un temps du côté de Manchester United (…)",
@@ -361,7 +395,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T09:40:52.167735+00:00"
+      "checked_at": "2027-01-02T10:10:27.613831+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -528,7 +562,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T09:40:52.167735+00:00"
+      "checked_at": "2027-01-02T10:10:27.613831+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -569,40 +603,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "836fb0691c96ae17",
-    "title": "Mercato PSG : Les dirigeants parisiens connaissent le prix à payer pour Amad Diallo !",
-    "summary": "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG.",
-    "summary_short": "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG.",
-    "content": "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG.",
-    "paragraphs": [
-      "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG."
-    ],
-    "key_points": [
-      "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG."
-    ],
-    "telegram_summary": "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-connaissent-le-prix-a-payer-pour-amad-diallo-550720.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-connaissent-le-prix-a-payer-pour-amad-diallo-550720.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=836fb0691c96ae17",
-    "published": "2027-01-01T21:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261228105323-6507.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "1842709b491a5b2e",
@@ -779,6 +779,100 @@
     "quality_score": 90
   },
   {
+    "slug": "acde200e37ba090c",
+    "title": "Real Madrid : \"La saison d'Endrick est terminée\", la terrible annonce de Mourinho sur le Brésilien",
+    "summary": "Avant la réception de Getafe en Liga, José Mourinho a de nouveau fait le show en conférence de presse en ciblant l'arbitrage.",
+    "summary_short": "Avant la réception de Getafe en Liga, José Mourinho a de nouveau fait le show en conférence de presse en ciblant l'arbitrage.",
+    "content": "Avant la réception de Getafe en Liga, José Mourinho a de nouveau fait le show en conférence de presse en ciblant l'arbitrage.",
+    "paragraphs": [
+      "Avant la réception de Getafe en Liga, José Mourinho a de nouveau fait le show en conférence de presse en ciblant l'arbitrage."
+    ],
+    "key_points": [
+      "Avant la réception de Getafe en Liga, José Mourinho a de nouveau fait le show en conférence de presse en ciblant l'arbitrage."
+    ],
+    "telegram_summary": "Avant la réception de Getafe en Liga, José Mourinho a de nouveau fait le show en conférence de presse en ciblant l'arbitrage.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-la-saison-dendrick-est-terminee-la-terrible-annonce-de-mourinho-sur-le-bresilien-1018505",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-la-saison-dendrick-est-terminee-la-terrible-annonce-de-mourinho-sur-le-bresilien-1018505",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=acde200e37ba090c",
+    "published": "2027-01-02T09:45:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018505/413405/1200-L-real-madrid-la-saison-d-endrick-est-termine-la-terrible-annonce-de-mourinho-sur-le-brsilien.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018505/413405/1200-L-real-madrid-la-saison-d-endrick-est-termine-la-terrible-annonce-de-mourinho-sur-le-brsilien.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50852684",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "published": "2026-12-22T00:18:19Z",
+      "score": 0.25,
+      "matched_terms": [
+        "endrick",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish Copa del Rey",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-02T10:10:27.613831+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "37205496a81c0bcb",
+    "title": "OM : Un retour et trois absences dans le groupe de Bruno Genesio pour affronter le Stade Brestois",
+    "summary": "Le groupe de l'OM pour affronter le Stade Brestois (J15 L1).",
+    "summary_short": "Le groupe de l'OM pour affronter le Stade Brestois (J15 L1).",
+    "content": "Le groupe de l'OM pour affronter le Stade Brestois (J15 L1).",
+    "paragraphs": [
+      "Le groupe de l'OM pour affronter le Stade Brestois (J15 L1)."
+    ],
+    "key_points": [
+      "Le groupe de l'OM pour affronter le Stade Brestois (J15 L1)."
+    ],
+    "telegram_summary": "Le groupe de l'OM pour affronter le Stade Brestois (J15 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-un-retour-et-trois-absences-dans-le-groupe-de-bruno-genesio-pour-affronter-le-stade-brestois-550737.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-un-retour-et-trois-absences-dans-le-groupe-de-bruno-genesio-pour-affronter-le-stade-brestois-550737.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37205496a81c0bcb",
+    "published": "2027-01-02T09:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164225-7103.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164225-7103.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "5e36e7e77981d367",
     "title": "Côme : Fabregas convoite Mastantuono et deux ex-serial buteurs de Ligue 1",
     "summary": "Attraction de cette première partie de saison, Côme envisage de se renforcer et ciblerait deux anciens attaquants passés par la Ligue 1, en plus de Franco Mastantuono.4e de la phase régulière de Ligue (…)",
@@ -811,6 +905,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "fa4cfbd71d08222f",
+    "title": "OL, Lens, Rennes : un duel à trois européens pour Ajorque sur le mercato ?",
+    "summary": "Ludovic Ajorque agite les convoitises en France et trois écuries jouant une Coupe d'Europe réfléchissent à passer à l'action sur le mercato.",
+    "summary_short": "Ludovic Ajorque agite les convoitises en France et trois écuries jouant une Coupe d'Europe réfléchissent à passer à l'action sur le mercato.",
+    "content": "Ludovic Ajorque agite les convoitises en France et trois écuries jouant une Coupe d'Europe réfléchissent à passer à l'action sur le mercato.",
+    "paragraphs": [
+      "Ludovic Ajorque agite les convoitises en France et trois écuries jouant une Coupe d'Europe réfléchissent à passer à l'action sur le mercato."
+    ],
+    "key_points": [
+      "Ludovic Ajorque agite les convoitises en France et trois écuries jouant une Coupe d'Europe réfléchissent à passer à l'action sur le mercato."
+    ],
+    "telegram_summary": "Ludovic Ajorque agite les convoitises en France et trois écuries jouant une Coupe d'Europe réfléchissent à passer à l'action sur le mercato.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-lens-rennes-un-duel-a-trois-europeens-pour-ajorque-sur-le-mercato-1018472",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-lens-rennes-un-duel-a-trois-europeens-pour-ajorque-sur-le-mercato-1018472",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa4cfbd71d08222f",
+    "published": "2027-01-02T09:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018472/413398/1200-L-ol-lens-rennes-un-duel-trois-europens-pour-ajorque-sur-le-mercato.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018472/413398/1200-L-ol-lens-rennes-un-duel-trois-europens-pour-ajorque-sur-le-mercato.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1652808bd476432f",
@@ -916,7 +1044,7 @@
   },
   {
     "slug": "4ce8e54e782cdaf4",
-    "title": "La Lazio et Gennaro Gattuso veulent relancer Valentin Barco",
+    "title": "La Lazio de Gennaro Gattuso veut relancer Valentin Barco",
     "summary": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
     "summary_short": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
     "content": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
@@ -1413,7 +1541,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T09:40:52.167735+00:00"
+      "checked_at": "2027-01-02T10:10:27.613831+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1876,72 +2004,6 @@
     "quality_score": 80
   },
   {
-    "slug": "6660093a0d923250",
-    "title": "Brighton-Manchester United : chaîne TV, streaming… À quelle heure et où suivre cette affiche de la 19ème journée de Premier League ?",
-    "summary": "La Premier League nous réserve une affiche aux enjeux bien différents dans le cadre de la 19ème journée, ce samedi en début d'après-midi. 3ème, la sensation Brighton accueille Manchester United avec l'ambition de conclure en beauté son excellente première moitié de saison.",
-    "summary_short": "La Premier League nous réserve une affiche aux enjeux bien différents dans le cadre de la 19ème journée, ce samedi en début d'après-midi. 3ème, la sensation Brighton accueille Manchester United avec l'ambition de conclure en beauté son excellente première moitié de saison.",
-    "content": "La Premier League nous réserve une affiche aux enjeux bien différents dans le cadre de la 19ème journée, ce samedi en début d'après-midi. 3ème, la sensation Brighton accueille Manchester United avec l'ambition de conclure en beauté son excellente première moitié de saison. En face, les Red Devils semblent enfin avoir retrouvé quelques couleurs après plusieurs mois en enfer. Une dynamique à confirmer pour les Mancuniens, toujours dans une situation délicate.",
-    "paragraphs": [
-      "La Premier League nous réserve une affiche aux enjeux bien différents dans le cadre de la 19ème journée, ce samedi en début d'après-midi. 3ème, la sensation Brighton accueille Manchester United avec l'ambition de conclure en beauté son excellente première moitié de saison. En face, les Red Devils semblent enfin avoir retrouvé quelques couleurs après plusieurs mois en enfer.",
-      "Une dynamique à confirmer pour les Mancuniens, toujours dans une situation délicate."
-    ],
-    "key_points": [
-      "La Premier League nous réserve une affiche aux enjeux bien différents dans le cadre de la 19ème journée, ce samedi en début d'après-midi.",
-      "3ème, la sensation Brighton accueille Manchester United avec l'ambition de conclure en beauté son excellente première moitié de saison.",
-      "En face, les Red Devils semblent enfin avoir retrouvé quelques couleurs après plusieurs mois en enfer.",
-      "Une dynamique à confirmer pour les Mancuniens, toujours dans une situation délicate."
-    ],
-    "telegram_summary": "La Premier League nous réserve une affiche aux enjeux bien différents dans le cadre de la 19ème journée, ce samedi en début d'après-midi. 3ème, la sensation Brighton accueille Manchester United avec l'ambition de conclure en beauté son excellente première moitié de saison.",
-    "link": "https://www.onzemondial.com/premier-league/brighton-manchester-united-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-19eme-journee-de-premier-league-1018261",
-    "source_url": "https://www.onzemondial.com/premier-league/brighton-manchester-united-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-19eme-journee-de-premier-league-1018261",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6660093a0d923250",
-    "published": "2027-01-02T03:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018261/413345/1200-L-brighton-manchester-united-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-19me-journe-de-premier-league.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018261/413345/1200-L-brighton-manchester-united-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-19me-journe-de-premier-league.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.222,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-02T09:40:52.167735+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "5f8a8a50c5087315",
     "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
     "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
@@ -2030,7 +2092,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T09:40:52.167735+00:00"
+      "checked_at": "2027-01-02T10:10:27.613831+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2130,7 +2192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T09:40:52.167735+00:00"
+      "checked_at": "2027-01-02T10:10:27.613831+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2166,74 +2228,6 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "e0ba2eb8a6ef4d77",
-    "title": "I'm happy to have Calvert-Lewin - Farke",
-    "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
-    "summary_short": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
-    "content": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
-    "paragraphs": [
-      "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton."
-    ],
-    "key_points": [
-      "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton."
-    ],
-    "telegram_summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0ba2eb8a6ef4d77",
-    "published": "2027-01-01T22:46:49+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "9358f173d677dbc5",
-    "title": "Leeds beat struggling Everton to jump into top four",
-    "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-    "summary_short": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-    "content": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-    "paragraphs": [
-      "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes."
-    ],
-    "key_points": [
-      "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes."
-    ],
-    "telegram_summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9358f173d677dbc5",
-    "published": "2027-01-01T22:39:12+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
