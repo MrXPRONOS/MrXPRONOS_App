@@ -1,1 +1,1 @@
-catalogue100 2027-01-02 v1
+sync 2027-01-02 catalogue-manager-v1

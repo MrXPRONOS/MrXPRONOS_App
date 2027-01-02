@@ -1,3 +1,4 @@
+import {handleCatalogue} from "./cinex-catalogue.ts";
 import { guarded, TelegramFailure, isOwner } from "./cinex-control.ts";
 import { setupActuRelay,upgradeFilmButtons,handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
@@ -130,6 +131,7 @@ serve(async (req) => {
   }
   if (!update?.chat_join_request) {
     try {
+      if (await handleCatalogue(update, telegram)) return json({ok:true,catalogue:true});
       try {
         if (await handlePublish(update, mediaApi)) return json({ ok: true, publish: true });
       } catch (error) {
@@ -224,3 +226,4 @@ serve(async (req) => {
 
   return json({ ok: true, approved: true, channel: label });
 });
+

@@ -31,7 +31,7 @@ export async function setSetting(k:string,value:string){
  const result=await request({key:"eq."+k},"PATCH",{value});
  if(result.length!==1)throw new Hold("Paramètre de sécurité absent.");
 }
-async function compareSetting(k:string,previous:string,value:string){
+export async function compareSetting(k:string,previous:string,value:string){
  const result=await request({key:"eq."+k,value:"eq."+previous},"PATCH",{value});return result.length===1;
 }
 export function leaseAvailable(raw:string,clock:number){
@@ -155,7 +155,7 @@ export async function drainNotices(api:Api,clock=Date.now()){
  const rs=await request({key:"like."+NOTICE_PREFIX+"*",value:"like.pending:*",order:"value.asc,key.asc",limit:3});
  for(const r of rs){const p=decodeNotice(r.value);if(!p||p.at>clock)continue;await deliverNotice(api,r.key,r.value,clock);}
 }
-export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📢 Campagnes"},{text:"📋 Mes listes"}],[{text:"📊 Activité"},{text:"⚙️ Outils"}],[{text:"🏠 Menu"}]],resize_keyboard:true,is_persistent:true};
+export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📢 Campagnes"},{text:"📋 Mes listes"}],[{text:"📊 Activité"},{text:"⚙️ Outils"}],[{text:"🛍 Gestion du catalogue"}],[{text:"🏠 Menu"}]],resize_keyboard:true,is_persistent:true};
 export async function bootstrapOwner(api:Api){
  const saved=await setting("manager_owner_id");
  if(saved&&/^[1-9]\d{3,15}$/.test(saved))return true;
@@ -175,3 +175,4 @@ export async function isOwner(api:Api,uid:number){
  const me=await api("getMe",{});
  return me?.id===8586885516&&String(me.username||"").toLowerCase()==="mrxpronos_canal_bot";
 }
+

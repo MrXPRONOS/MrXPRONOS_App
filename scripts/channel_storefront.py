@@ -224,7 +224,7 @@ def equivalent(message,body,parse):
         return [(e.offset,e.length,e.url) for e in es or [] if getattr(e,'url',None)]
     return bool(message and message.raw_text==text and urls(message.entities)==urls(entities))
 
-async def sync(client,api,mode):
+async def sync(client,api,mode,db=None,owner_id=None,request=None):
     if __package__:
         from .channel_storefront_rich import editor,edit_posts,published_snapshot
     else:
@@ -245,12 +245,17 @@ async def sync(client,api,mode):
         rows,_=await inventory(client)
         audit(state,network,rows)
     manage(state,mode,os.getenv('CATALOGUE_REFS',''))
+    if request and request[1]['action']!='sync':
+        manage(state,request[1]['action'],request[1]['code'])
     target=next((ch for ch in own if ch.id==state['target']),None)
     if state['target'] is not None and (not target or target.title!=TITLE or
             (target.username or '').lower() not in ('',HANDLE.lower())):
         raise RuntimeError('TargetIdentityChanged')
     if (not target or not target.username) and mode!='launch':
         raise RuntimeError('LaunchRequired')
+    if request and previous!=json.dumps(state,sort_keys=True):
+        msg=await persist(client,msg,state)
+        previous=json.dumps(state,sort_keys=True)
     if mode=='expand':
         await include_admins(client,api,state,network,rows)
     if mode=='expand' and previous!=json.dumps(state,sort_keys=True):
@@ -318,6 +323,9 @@ async def sync(client,api,mode):
     print('STOREFRONT_VERIFIED',HANDLE,'MENU',ids['Menu'],'MESSAGES',len(posts),'CHANGED',changed,
           'LISTINGS',len(cards),'PRIVATE',sum(i['private'] and i['code'] in cards for i in items),flush=True)
 
+    if db is not None:
+        from channel_storefront_manager import finish
+        finish(db,state,cards,network,owner_id,request)
     if mode in ('expand','catalogue100') and cards:
         await refresh_pdf(client,list(cards.values()),now)
 
@@ -382,7 +390,17 @@ async def main():
         await client.connect()
         if not await client.is_user_authorized():raise RuntimeError('Unauthorized')
         if mode=='check':await check(client,api)
-        elif mode in ('launch','sync','hide','restore','protect','expand','restyle','catalogue100'):await sync(client,api,mode)
+        elif mode in ('launch','sync','hide','restore','protect','expand','restyle','catalogue100','manager'):
+            from channel_storefront_manager import ensure,read,pending
+            me=await client.get_me()
+            owner_id=read(db,'manager_owner_id')
+            if owner_id!=str(me.id):raise RuntimeError('CatalogueOwnerMismatch')
+            ensure(db)
+            request=pending(db,owner_id) if mode in ('manager','sync') else None
+            if mode=='manager' and not request:
+                print('CATALOGUE_MANAGER_IDLE',flush=True)
+            else:
+                await sync(client,api,mode,db,owner_id,request)
         else:raise ValueError('UnknownOperation')
     except api.errors.FloodWaitError as exc:
         cooldown=min(604800,2*(max(60,exc.seconds or 60)+120))
@@ -402,3 +420,4 @@ if __name__=='__main__':
     except Exception as exc:
         print('STOREFRONT_FAILED',type(exc).__name__)
         raise SystemExit(1) from None
+

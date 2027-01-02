@@ -12,6 +12,7 @@ EXPECTED_NAME = "mrxpronos_canal_bot"
 URL = "https://nhwafcpndlufzzxexikh.supabase.co/functions/v1/telegram-membership"
 COMMANDS = [
     {"command":"menu","description":"Menu principal Mr XPRONOS"},
+    {"command":"catalogue","description":"Gestion du catalogue de vente"},
     {"command":"listes","description":"Mes listes de diffusion"},
     {"command":"canaux","description":"Inventaire et permissions des canaux"},
     {"command":"liste_rapide","description":"Créer une liste avec sélection groupée"},
@@ -139,3 +140,4 @@ def main():
     print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True,"publish_ready":report.get("publish_ready"),"publish_channels":report.get("publish_channel_count"),"publish_archives":report.get("publish_archive_count"),"radar_stock_ready":report.get("radar_stock_ready"),"scheduler_configured":report.get("scheduler_configured")},ensure_ascii=False))
 if __name__=="__main__":
     main()
+
