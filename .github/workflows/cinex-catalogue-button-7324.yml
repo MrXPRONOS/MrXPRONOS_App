@@ -1,0 +1,167 @@
+name: CineX - Bouton catalogue 7324
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cinex-catalogue-button-7324.yml']
+permissions: {}
+concurrency:
+  group: cinex-catalogue-button-7324
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.repository == 'MrXPRONOS/MrXPRONOS_App' && github.run_attempt == 1 && github.event.before == '1ee76d69d895af13d5c41daeb40a3f0901204263' && github.event.head_commit.message == 'Point the existing Telegram sale relay posters and scheduled button to the pinned catalogue - v1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Vérifier le sommaire et modifier uniquement les boutons des affiches du relais de vente
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
+        run: |
+          python3 -u - <<'PYTHON'
+          import json, os, sys, time, urllib.request, urllib.error
+
+          def require(ok,label):
+              if not ok: raise SystemExit('SALE_STOP '+label)
+
+          def call(url,data,auth=None):
+              headers={'Content-Type':'application/json','User-Agent':'CineX-production'}
+              if auth: headers['Authorization']='Bearer '+auth
+              request=urllib.request.Request(url,json.dumps(data).encode(),headers)
+              try:
+                  with urllib.request.urlopen(request,timeout=35) as response:
+                      return json.loads(response.read() or b'[]')
+              except urllib.error.HTTPError as exc:
+                  msg=exc.read().decode(errors='ignore').lower()
+                  if auth:
+                      for label in ('cx_busy','cx_scope','cx_schedule','cx_targets','cx_updated','cx_running','cx_format','syntax error','does not exist','no rows','ambiguous'):
+                          if label in msg:return label
+                      return 'db_'+str(exc.code)
+                  if 'message is not modified' in msg:return 'unchanged'
+                  if 'message to edit not found' in msg:return 'missing'
+                  if 'not enough rights' in msg or 'need administrator' in msg:return 'rights'
+                  if exc.code==429:return 'slow'
+                  return 'tg_'+str(exc.code)
+
+          def query(sql,readonly=True):
+              return call('https://api.supabase.com/v1/projects/nhwafcpndlufzzxexikh/database/query',
+                          {'query':sql,'read_only':readonly},os.environ['SUPABASE_ACCESS_TOKEN'])
+
+          def tg(method,**args):
+              for _ in range(3):
+                  result=call('https://api.telegram.org/bot'+os.environ['MRXPRONOS_CANAL_BOT_TOKEN']+'/'+method,args)
+                  if result=='slow':
+                      time.sleep(25)
+                      continue
+                  if type(result)==dict and result.get('ok'):return result['result']
+                  return result if type(result)==str else 'error'
+              return 'ratelimit'
+
+          button={'text':'Voir le catalogue','url':'https://t.me/CanauxMrXpronos/11','style':'primary'}
+          buttons=json.dumps([button],ensure_ascii=False)
+          keyboard={'inline_keyboard':[[button]]}
+          scope="""with sale as (
+              select value::jsonb->>'id' id from public.cinex_publish_settings where key='deployment:sale:1838:v1'
+                and value::jsonb->>'state'='finished' and value::jsonb->>'message'='7324'
+          ), approved as (
+              select s.id, m.value::jsonb meta, p.value::jsonb payload from sale s
+              join public.cinex_publish_settings m on m.key='campaign_meta:'||s.id
+              join public.cinex_publish_settings p on p.key='campaign_payload:'||s.id
+          ) """
+          receipts=scope+"""
+          select r.chat_id::text dest, r.message_id mid, r.proof->>'unique' photo,
+            jsonb_array_length(a.meta->'target_ids') as total, a.payload#>'{items,0,custom_buttons}'='BUTTONS'::jsonb as ready,
+            a.meta->>'next_at' as due
+          from approved a
+          join public.cinex_publish_jobs j on j.stats->>'campaign_id'=a.id and j.state='complete'
+            and j.owner_id::text=a.meta->>'owner_id' and j.stats->>'campaign_extra'='true'
+          join public.cinex_publish_receipts r on r.job_id=j.id and r.stage='confirmed' and r.message_id>0
+          join public.cinex_publish_channels ch on ch.chat_id=r.chat_id and ch.role='distribution'
+          where a.meta->>'status'='active' and a.meta->>'rights_ack'='true' and a.meta->>'id'=a.id
+            and a.payload->>'id'=a.id and a.payload->>'owner_id'=a.meta->>'owner_id'
+            and j.id::text=a.meta->>'last_job' and (a.meta->'target_ids') ? (r.chat_id::text)
+            and jsonb_array_length(j.items)=1 and j.items#>>'{0,kind}'='poster'
+            and j.items#>>'{0,raw}' like 'VENTE DE CANAUX TELEGRAM%'
+            and j.items#>>'{0,custom_buttons,0,text}' in ('Voir les canaux et les prix','Demander les tarifs','💬 Demander les tarifs')
+            and r.proof->>'unique'=j.items#>>'{0,unique}' and r.proof->>'unique'=a.payload#>>'{items,0,unique}'
+            and r.proof#>>'{urls,0}'=j.items#>>'{0,custom_buttons,0,url}'
+            and starts_with(r.proof#>>'{urls,0}','https://t.me/mr_xpronos?text=')
+            and regexp_replace(lower(normalize(coalesce(ch.title,'')||' '||coalesce(ch.username,''),NFKD)),'[^a-z0-9]','','g') !~ '(master|fast)deal|mrxpronosfr|canauxmrxpronos'
+          order by r.chat_id""".replace('BUTTONS',buttons)
+
+          update="""do $sale$
+          declare
+            campaign text; c jsonb; p jsonb; b jsonb:='BUTTONS'::jsonb; revised text; stamp text;
+          begin
+            perform 1 from public.cinex_publish_settings where key='manager_lease' for update;
+            if exists(select 1 from public.cinex_publish_settings where key='manager_lease' and (value::jsonb->>'until')::numeric > extract(epoch from clock_timestamp())*1000) then raise exception 'CX_BUSY'; end if;
+            select value::jsonb->>'id' into strict campaign from public.cinex_publish_settings
+              where key='deployment:sale:1838:v1' and value::jsonb->>'state'='finished' and value::jsonb->>'message'='7324';
+            select value::jsonb into strict c from public.cinex_publish_settings where key='campaign_meta:'||campaign for update;
+            select value::jsonb into strict p from public.cinex_publish_settings where key='campaign_payload:'||campaign for update;
+            if (c->>'id'=campaign and p->>'id'=campaign and p->>'owner_id'=c->>'owner_id'
+                and c->>'status'='active' and c->>'rights_ack'='true' and c->>'content_revision' is not null
+                and p#>>'{config,mode}'='simple' and jsonb_array_length(p->'items')=1
+                and p#>>'{items,0,kind}'='poster' and p#>>'{items,0,raw}' like 'VENTE DE CANAUX TELEGRAM%'
+                and jsonb_array_length(p#>'{items,0,custom_buttons}')=1
+                and (select jsonb_agg(v order by n) from jsonb_array_elements_text(p#>'{config,targets}') with ordinality t(v,n))=c->'target_ids'
+                and exists(select 1 from public.cinex_publish_jobs j where j.id::text=c->>'last_job' and j.stats->>'campaign_id'=campaign and j.state='complete' and j.items#>>'{0,unique}'=p#>>'{items,0,unique}')) is not true then raise exception 'CX_SCOPE'; end if;
+            if (c#>'{schedule,days}'='[1,3,5]'::jsonb and c#>'{schedule,times}'='["19:30"]'::jsonb
+                and c#>>'{schedule,frequency}'='weekly' and c#>>'{schedule,rotation}'='fixed'
+                and (c->>'next_at')::timestamptz>now()+interval '15 minutes') is not true then raise exception 'CX_SCHEDULE'; end if;
+            if exists(select 1 from public.cinex_publish_jobs where stats->>'campaign_id'=campaign and state in ('queued','running')) then raise exception 'CX_RUNNING'; end if;
+            if p#>'{items,0,custom_buttons}'=b then return; end if;
+            if (p#>>'{items,0,custom_buttons,0,text}' in ('Voir les canaux et les prix','Demander les tarifs','💬 Demander les tarifs')
+                and starts_with(p#>>'{items,0,custom_buttons,0,url}','https://t.me/mr_xpronos?text=')) is not true then raise exception 'CX_FORMAT'; end if;
+            stamp:=to_char(clock_timestamp() at time zone 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"');
+            revised:=(c||jsonb_build_object('content_revision',gen_random_uuid()::text,'updated_at',stamp))::text;
+            revised:=replace(replace(revised,'"status": "active"','"status":"active"'),'"next_at": "','"next_at":"');
+            if (revised::jsonb-'content_revision'-'updated_at') is distinct from (c-'content_revision'-'updated_at') then raise exception 'CX_SCHEDULE'; end if;
+            update public.cinex_publish_settings set value=jsonb_set(p,'{items,0,custom_buttons}',b,false)::text where key='campaign_payload:'||campaign;
+            update public.cinex_publish_settings set value=revised where key='campaign_meta:'||campaign;
+            if not exists(select 1 from public.cinex_publish_settings where key='campaign_payload:'||campaign and value::jsonb=jsonb_set(p,'{items,0,custom_buttons}',b,false)) then raise exception 'CX_UPDATED'; end if;
+          end $sale$;""".replace('BUTTONS',buttons)
+
+          def verify(rows):
+              if isinstance(rows,str):sys.exit('SALE_STOP '+rows)
+              require(rows and 0<len(rows)<=100,'scope')
+              require(len({int(row['dest']) for row in rows})==len(rows) and all(
+                  row['total']==len(rows) and int(row['dest'])<0 and int(row['mid'])>0 and row['photo'] for row in rows),'targets')
+              return [(r['dest'],r['mid'],r['photo'],r['due']) for r in rows]
+
+          def main():
+              me=tg('getMe')
+              require(type(me)==dict and me.get('username','').lower()=='mrxpronos_canal_bot' and me['id']==8586885516,'bot')
+              dest=tg('getChat',chat_id='@CanauxMrXpronos')
+              require(type(dest)==dict and dest['type']=='channel' and dest['username'].lower()=='canauxmrxpronos'
+                  and dest.get('pinned_message',{}).get('message_id')==11,'pinned_menu')
+              previous=verify(query(receipts))
+              print('SALE_SCOPE',len(previous),'MENU_VERIFIED',11)
+              for attempt in range(18):
+                  result=query(update,False)
+                  if result!='cx_busy':break
+                  time.sleep(5)
+              if type(result)==str:sys.exit('SALE_STOP '+result)
+              rows=query(receipts)
+              require(verify(rows)==previous and all(r['ready'] for r in rows),'campaign check')
+              print('SALE_SCHEDULE_VERIFIED',rows[0]['due'])
+              from collections import Counter
+              counts=Counter()
+              for r in rows:
+                  require(int(r['dest'])!=dest['id'],'target')
+                  edited=tg('editMessageReplyMarkup',chat_id=int(r['dest']),message_id=int(r['mid']),reply_markup=keyboard)
+                  if isinstance(edited,str):
+                      counts[edited]+=1
+                  else:
+                      require(edited.get('message_id')==int(r['mid']) and edited['chat']['id']==int(r['dest']) and
+                          edited.get('caption','').startswith('VENTE DE CANAUX TELEGRAM') and
+                          any(p['file_unique_id']==r['photo'] for p in edited.get('photo',[])) and edited.get('reply_markup')==keyboard,'message')
+                      counts['verified']+=1
+                  time.sleep(1.1)
+              print('SALE_POSTERS',dict(counts))
+              require(counts['verified']+counts['unchanged']==len(previous),'partial')
+              print('SALE_OK',len(previous))
+          if __name__=='__main__':
+              try:main()
+              except Exception as exc:sys.exit('SALE_STOP '+type(exc).__name__)
+          PYTHON
