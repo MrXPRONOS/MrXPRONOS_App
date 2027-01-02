@@ -1,12 +1,246 @@
-"""Daily public storefront. Only the owner session may manage this channel."""
+"""Sync only the approved Telegram buyer catalogue. Fail closed on identity changes."""
 import asyncio
+import hashlib
+import json
 import os
+import re
 import secrets
+import subprocess
+from datetime import datetime, timedelta, timezone
+from io import BytesIO
 from pathlib import Path
+from urllib.parse import unquote
+
+from pypdf import PdfReader
+if __package__:
+    from .channel_catalogue import code_for,inventory,select,valid
+    from .channel_catalogue_pdf import Card,description,safe_title
+    from .channel_prices import measure
+    from .channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
+else:
+    from channel_catalogue import code_for,inventory,select,valid
+    from channel_catalogue_pdf import Card,description,safe_title
+    from channel_prices import measure
+    from channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
 
 HERE=Path(__file__).resolve().parent
-HANDLES=('CanauxMrXpronos','MarcheCanauxTG','CanauxAVendreTG')
-TITLE='Canaux Telegram à vendre | MR XPRONOS'
+HANDLES=(HANDLE,)
+TAG='MXVITRINE2027'
+DOC='registre-vitrine-mrx.json'
+NOTE=(TAG+' · Registre privé du catalogue public\n'
+      'Conserve ce fichier pour les actualisations quotidiennes. Ne le transfère pas.\nhttps://t.me/'+HANDLE)
+
+def digest(value):
+    return hashlib.sha256(value.encode()).hexdigest()
+
+async def registry(client):
+    found=[]
+    async for msg in client.iter_messages('me',search=TAG,limit=12):
+        if (msg.out and not msg.fwd_from and msg.file and msg.file.name==DOC and
+                msg.file.size<200000 and (msg.raw_text or '').startswith(TAG+' ·')):
+            found.append(msg)
+    if len(found)>1:raise ValueError('DuplicateRegistry')
+    if not found:return None,None
+    state=json.loads(await found[0].download_media(file=bytes))
+    if state['handle']!=HANDLE or state['version']!=1:raise ValueError('InvalidRegistry')
+    return found[0],state
+
+async def persist(client,msg,state):
+    payload=json.dumps(state,ensure_ascii=False,sort_keys=True).encode()
+    doc=BytesIO(payload)
+    doc.name=DOC
+    if msg:
+        sent=await client.edit_message('me',msg.id,NOTE,file=doc,parse_mode=None,force_document=True)
+    else:
+        sent=await client.send_file('me',doc,caption=NOTE,parse_mode=None,force_document=True,silent=True)
+    if not sent or await sent.download_media(file=bytes)!=payload:
+        raise RuntimeError('RegistryWriteFailed')
+    return sent
+
+async def approved_items(client,owned):
+    rows,day=await inventory(client)
+    selected,_=select(rows,owned,set())
+    expected='Catalogue_Telegram_'+day.isoformat()+'.pdf'
+    file=None
+    async for m in client.iter_messages('me',search='CANAUX TELEGRAM À VENDRE',limit=20):
+        if m.out and not m.fwd_from and m.file and m.file.name==expected and m.file.size<5000000:
+            file=m
+            break
+    if not file:raise RuntimeError('CataloguePDFNotFound')
+    reader=PdfReader(BytesIO(await file.download_media(file=bytes)))
+    links={}
+    for page in reader.pages:
+        urls=[str(ref.get_object()['/A']['/URI']) for ref in page.get('/Annots',[]) if '/A' in ref.get_object()]
+        for i,url in enumerate(urls):
+            if not url.startswith('https://t.me/mr_xpronos?text='):continue
+            match=re.search(r'\((C-[A-F0-9]{6})\), affiché',unquote(url))
+            if match and i>0:links[match.group(1)]=urls[i-1]
+    items=[]
+    for ch,fields in selected:
+        code=fields['code']
+        if code not in links:continue
+        visit=links[code]
+        if ch.username:
+            if visit.lower()!=('https://t.me/'+ch.username).lower():raise RuntimeError('PublicLinkMismatch')
+        elif not re.fullmatch(r'https://t.me/(?:\+|joinchat/)[A-Za-z0-9_-]+',visit):raise RuntimeError('InviteMismatch')
+        items.append(dict(code=code,theme=fields['theme'],id=ch.id,private=not bool(ch.username),
+                          title=digest(ch.title),visit=digest(visit)))
+    if len(items)!=34 or len(links)!=34 or sum(item['private'] for item in items)!=30:
+        raise RuntimeError('UnexpectedInitialInventory')
+    return items
+
+def live_identity(row,ch):
+    return bool(ch and ch.creator and ch.broadcast and not getattr(ch,'left',False) and
+                row['id']==ch.id and code_for(ch)==row['code'] and digest(ch.title)==row['title']
+                and row['private']==(not bool(ch.username)))
+
+async def current_link(client,api,ch,row):
+    if ch.username:
+        url='https://t.me/'+ch.username
+        return url if digest(url)==row['visit'] else None
+    page=await client(api.functions.messages.GetExportedChatInvitesRequest(
+        peer=ch,admin_id=api.types.InputUserSelf(),limit=100))
+    for invite in page.invites:
+        if valid(invite,'Catalogue '+row['code']) and digest(invite.link)==row['visit']:
+            return invite.link
+    return None
+
+async def readings(client,api,state,owned,now):
+    by_id={ch.id:ch for ch in owned}
+    records=[]
+    failed=0
+    for item in state['items']:
+        ch=by_id.get(item['id'])
+        if item['code'] in state['hidden'] or not live_identity(item,ch):continue
+        try:
+            url=await current_link(client,api,ch,item)
+            if not url:continue
+            n=getattr(ch,'participants_count',None)
+            if not n:
+                info=await client(api.functions.channels.GetFullChannelRequest(ch))
+                n=info.full_chat.participants_count
+            msgs=await client.get_messages(ch,limit=60)
+            if len(msgs)>=60 and sum(m.date<=now-timedelta(days=1) for m in msgs if getattr(m,'date',None))<20:
+                await asyncio.sleep(.7)
+                older=await client.get_messages(ch,limit=40,offset_date=now-timedelta(days=1))
+                msgs=list(msgs)+list(older)
+            r=measure(ch,msgs,n,now)
+            if r['reserve'] or not r['owner']:continue
+            r['cat']=item['theme']
+            records.append((item['code'],url,r))
+        except api.errors.FloodWaitError:raise
+        except (api.errors.RPCError,ValueError):
+            failed+=1
+        finally:
+            await asyncio.sleep(1.4)
+    if failed>max(3,len(state['items'])//4):raise RuntimeError('TooManyFailedReadings')
+    print('DAILY_READINGS',len(records),'UNAVAILABLE',failed,flush=True)
+    prices=json.loads(subprocess.run(['node',str(HERE/'channel_prices.cjs')],input=json.dumps([r for _,_,r in records]),
+                        capture_output=True,text=True,timeout=25,check=True).stdout)
+    cards={}
+    for (code,url,r),q in zip(records,prices,strict=True):
+        if q['ask'] is None:continue
+        name=safe_title(r['title'])
+        cards[code]=Card(code,r['cat'],name,description(r['cat'],name),r['n'],round(q['v']),q['ask'],url)
+    return cards
+
+def manage(state,mode,refs):
+    if mode not in ('hide','restore'):return
+    codes=set(refs.upper().replace(',',' ').split())
+    if not codes or not codes.issubset({i['code'] for i in state['items']}):
+        raise ValueError('UnknownReference')
+    prior=set(state['hidden'])
+    state['hidden']=sorted(prior|codes if mode=='hide' else prior-codes)
+
+async def create(client,api,owned):
+    if any(ch.title==TITLE or (ch.username or '').lower()==HANDLE.lower() for ch in owned):
+        raise RuntimeError('ExistingChannelWithoutRegistry')
+    await client(api.functions.channels.GetAdminedPublicChannelsRequest(check_limit=True))
+    if not await client(api.functions.channels.CheckUsernameRequest(channel=api.types.InputChannelEmpty(),username=HANDLE)):
+        raise RuntimeError('HandleUnavailable')
+    res=await client(api.functions.channels.CreateChannelRequest(title=TITLE,about=ABOUT,broadcast=True))
+    ch=next(c for c in res.chats if isinstance(c,api.types.Channel) and c.creator and c.broadcast and c.title==TITLE)
+    print('STOREFRONT_CREATED',flush=True)
+    return ch
+
+def equivalent(message,body,parse):
+    text,entities=parse(body)
+    def urls(es):
+        return [(e.offset,e.length,e.url) for e in es or [] if getattr(e,'url',None)]
+    return bool(message and message.raw_text==text and urls(message.entities)==urls(entities))
+
+async def sync(client,api,mode):
+    from telethon.extensions.html import parse
+    now=datetime.now(timezone.utc)
+    own=[]
+    async for d in client.iter_dialogs():
+        if isinstance(d.entity,api.types.Channel) and d.entity.creator and d.entity.broadcast:
+            own.append(d.entity)
+    msg,state=await registry(client)
+    if state is None:
+        if mode!='launch':raise RuntimeError('MissingStorefrontRegistry')
+        items=await approved_items(client,own)
+        state=dict(version=1,handle=HANDLE,items=items,hidden=[],pages={},target=None)
+    previous=json.dumps(state,sort_keys=True)
+    manage(state,mode,os.getenv('CATALOGUE_REFS',''))
+    target=next((ch for ch in own if ch.id==state['target']),None)
+    if state['target'] is not None and (not target or target.title!=TITLE or
+            (target.username or '').lower() not in ('',HANDLE.lower())):
+        raise RuntimeError('TargetIdentityChanged')
+    if (not target or not target.username) and mode!='launch':
+        raise RuntimeError('LaunchRequired')
+    items=state['items']
+    keys=[*slots(items),'Pub','Menu']
+    cards=await readings(client,api,state,own,now)
+    if not target and not cards:raise RuntimeError('NoOffers')
+    day=now.strftime('%d/%m/%Y')
+    for body in render(items,cards,{k:999999 for k in keys},day).values():guard(body)
+    if not target:
+        target=await create(client,api,own)
+        state['target']=target.id
+        msg=await persist(client,msg,state)
+    ids=state['pages']
+    existing={}
+    async for m in client.iter_messages(target,limit=100):
+        if m.fwd_from or not m.raw_text:continue
+        for key in keys:
+            if re.search(re.escape(start(key))+r'(?!\w)',m.raw_text):
+                if key not in ids or m.id==ids[key]:
+                    existing[key]=m
+                    ids[key]=m.id
+    for key in keys:
+        if key not in existing:
+            if key in ids:raise RuntimeError('MissingManagedPost')
+            post=await client.send_message(target,'Actualisation du catalogue…  '+start(key),silent=True,link_preview=False)
+            ids[key]=post.id
+            existing[key]=post
+            await asyncio.sleep(1.2)
+    if previous!=json.dumps(state,sort_keys=True):msg=await persist(client,msg,state)
+    posts=render(items,cards,ids,day)
+    changed=0
+    for key,body in posts.items():
+        guard(body)
+        if not equivalent(existing[key],body,parse):
+            try:
+                await client.edit_message(target,ids[key],body,parse_mode='html',link_preview=False)
+                changed+=1
+            except api.errors.MessageNotModifiedError:pass
+            await asyncio.sleep(1.3)
+    saved=await client.get_messages(target,ids=[ids[k] for k in keys])
+    for key,post in zip(keys,saved,strict=True):
+        if not equivalent(post,posts[key],parse):raise RuntimeError('PostVerificationFailed')
+    info=await client(api.functions.channels.GetFullChannelRequest(target))
+    if getattr(info.full_chat,'pinned_msg_id',None)!=ids['Menu']:
+        await client.pin_message(target,ids['Menu'],notify=False)
+    if not target.username:
+        await client(api.functions.channels.UpdateUsernameRequest(channel=target,username=HANDLE))
+        await asyncio.sleep(2)
+    entity=await client.get_entity('@'+HANDLE)
+    info=await client(api.functions.channels.GetFullChannelRequest(entity))
+    if entity.id!=target.id or not entity.creator or not entity.broadcast or info.full_chat.pinned_msg_id!=ids['Menu']:
+        raise RuntimeError('PublicChannelVerificationFailed')
+    print('STOREFRONT_VERIFIED',HANDLE,'MENU',ids['Menu'],'MESSAGES',len(posts),'CHANGED',changed,
+          'LISTINGS',len(cards),'PRIVATE',sum(i['private'] and i['code'] in cards for i in items),flush=True)
 
 async def check(client,api):
     own=[]
@@ -50,7 +284,9 @@ async def main():
                               request_retries=0,connection_retries=2,flood_sleep_threshold=0,receive_updates=False)
         await client.connect()
         if not await client.is_user_authorized():raise RuntimeError('Unauthorized')
-        await check(client,api)
+        if mode=='check':await check(client,api)
+        elif mode in ('launch','sync','hide','restore'):await sync(client,api,mode)
+        else:raise ValueError('UnknownOperation')
     except api.errors.FloodWaitError as exc:
         cooldown=min(604800,2*(max(60,exc.seconds or 60)+120))
         failure='FloodWaitError'
