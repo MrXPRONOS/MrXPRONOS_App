@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'bsd/bsd_v2_telegram.py'
+      - 'bsd/test_bsd_coupon_delivery.py'
       - 'scripts/telegram_ledger_gateway.py'
       - '.github/workflows/bsd-v2-telegram-hourly.yml'
   # cron-job.org is the sole recurring scheduler; keep manual dispatch.
@@ -92,9 +93,26 @@ jobs:
         run: |
           python -m py_compile bsd/bsd_v2_telegram.py scripts/telegram_ledger_gateway.py
           python -m unittest discover -s tests -p test_telegram_ledger_gateway.py -v
+          python -m unittest discover -s bsd -p test_bsd_coupon_delivery.py -v
+      - name: Check recent production history without reserving or sending
+        if: github.event_name == 'push'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PROD_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PYTHONPATH: bsd
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import datetime, timezone
+          from bsd_v2_telegram import used_fixtures
+          assert os.environ["PROD_CHAT_ID"]
+          used_fixtures(None, os.environ["PROD_CHAT_ID"], datetime.now(timezone.utc))
+          print("BSD_COUPON_HISTORY_READ_OK")
+          PY
       - name: Send single picks and combinations around one hour before kickoff
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ github.event_name == 'workflow_dispatch' && secrets.TELEGRAM_BOT_TOKEN || '' }}
+          CLOUDFLARE_API_TOKEN: ${{ github.event_name == 'workflow_dispatch' && secrets.CLOUDFLARE_API_TOKEN || '' }}
         shell: bash
         run: |
           set -euo pipefail

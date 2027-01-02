@@ -775,9 +775,12 @@ def main():
     if not isinstance(historic,list) or not historic:
         p.error("Archive BSD absente ou invalide")
     existing=_read_json(Path(args.output),{})
-    client=BSDClient(max_requests=args.max_requests)
+    # Full event pages can exceed 20s. Keep the existing two retries and
+    # per-run request budget. Restore the short timeout for individual odds.
+    client=BSDClient(max_requests=args.max_requests, timeout=45)
     fixtures=fetch_date_range(client,(now-timedelta(days=HISTORY_DAYS)).date(),
                               (now+timedelta(days=FUTURE_DAYS)).date())
+    client.timeout=20
     index=V2History(historic)
     rho,_=fit_rho_2024(index)
     btts_model,btts_info=fit_btts_model(index,rho=rho)

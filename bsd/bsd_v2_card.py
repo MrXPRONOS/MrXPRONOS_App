@@ -16,6 +16,7 @@ from bsd_h2h import _utc
 from bsd_v2_stakes import single_stake,gain_potentiel,money
 from bsd_v2_labels import market_label
 from bsd_v2_assets import bsd_logo_url
+from bsd_v2_estimated_odds import VERIFIED_SOURCES, ESTIMATED_SOURCE
 
 ROOT=Path(__file__).resolve().parent.parent
 ASSETS=ROOT/"assets/images"
@@ -25,7 +26,7 @@ BRAND_TWO=ASSETS/"melbet.webp"
 TEAM_ICON_CACHE={}
 INK="#12334c"; MUTED="#6a8ba2"; GREEN="#34b466"; BORDER="#dde3e8"
 W,H=1080,1300
-ALLOWED_ODD_SOURCES=("bsd_consensus","bsd_bookmaker","mrxpronos_model")
+ALLOWED_ODD_SOURCES=VERIFIED_SOURCES | {ESTIMATED_SOURCE}
 
 def font(size,bold=False):
     for p in (["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",

@@ -106,7 +106,7 @@ def expand_tickets(match):
     for idx,p in enumerate(picks):
         odds=p.get("odds")
         if (match.get("recommendation_eligible") is not True or
-                not eligible_feed_selection(match,p) or
+                p.get("do_not_send_to_telegram") or not eligible_feed_selection(match,p) or
                 p.get("recommendation_eligible") is not True or
                 not valid_standalone_prediction(p,False) or p["odds"]<=1.50):
             continue
@@ -150,18 +150,129 @@ def release_failed_claim(session,base,key,match,chat_id):
     r.raise_for_status()
 
 
+# A second chance after a late scheduler tick. Never add a fixture in play.
+MIN_LEAD = timedelta(minutes=15)
+LOW_WINDOW = timedelta(minutes=65)
+
+
+def used_fixtures(history, chat, now):
+    """Include reservations as well as deliveries. A timeout is not a rejection."""
+    from bsd_v2_combos import parse_combo_ledger_ref
+    if history is None:
+        from d1_publication_ledger import D1Ledger
+        history = D1Ledger()
+    result = history.query(
+        "SELECT kind,ref_id FROM telegram_sent WHERE kind IN (?,?) "
+        "AND ref_date BETWEEN ? AND ? AND substr(ref_id,1,length(?))=? LIMIT 1001",
+        (KIND, COMBO_KIND, (now.date()-timedelta(days=1)).isoformat(),
+         (now.date()+timedelta(days=2)).isoformat(), chat+":", chat+":"))
+    rows = result["results"]
+    if not isinstance(rows, list) or len(rows) > 1000:
+        raise RuntimeError("Incomplete coupon history")
+    used = set()
+    for row in rows:
+        ref = row["ref_id"]
+        if row["kind"] == COMBO_KIND:
+            parsed = parse_combo_ledger_ref(ref)
+            if not parsed or not parsed["legs"] or parsed["chat"] != chat:
+                raise RuntimeError("Unknown recent combo identity")
+            used.update(leg["id"] for leg in parsed["legs"])
+        else:
+            prefix = chat + ":bsd:"
+            ident = ref.removeprefix(prefix).split(":")[0]
+            if not ref.startswith(prefix) or not ident.isdigit():
+                raise RuntimeError("Unknown recent single identity")
+            used.add("bsd:" + ident)
+    return used
+
+
+def low_pool(matches, now):
+    """Only approved picks can enter the pair-first or fallback paths."""
+    from bsd_v2_combos import choose_leg, match_selections
+    pool = []
+    for match in matches:
+        if match.get("source") != "bsd" or match.get("status") not in ("notstarted", "upcoming"):
+            continue
+        if not eligible_feed_match(match) or match.get("recommendation_eligible") is not True:
+            continue
+        if expand_tickets(match):  # Already covered by a regular standalone pick.
+            continue
+        try:
+            kickoff = _utc(match["event_date"])
+        except (KeyError, ValueError, TypeError):
+            continue
+        if kickoff - now < MIN_LEAD:
+            continue
+        if is_night_match(match) and batch_date(now) is None:
+            continue
+        picks = [p for p in match_selections(match)
+                 if p.get("recommendation_eligible") is True and not p.get("do_not_send_to_telegram")]
+        if not picks or match.get("do_not_send_to_telegram"):
+            continue
+        leg = choose_leg({**match, "prediction": picks[0], "predictions": picks})
+        if leg is None:
+            continue
+        # Retain the original market identity for the later results workflow.
+        if leg["prediction"]["selection_key"] != match["prediction"].get("selection_key"):
+            leg["_telegram_selection_ref"] = match["id"] + ":" + leg["prediction"]["selection_key"]
+        pool.append(leg)
+    return pool
+
+
+def low_plan(pool, now, used):
+    """Pair first across the full horizon, then send one unpaired pick per fixture."""
+    from bsd_v2_combos import build_combos, due_combos
+    remaining = [m for m in pool if m["id"] not in used]
+    day = [m for m in remaining if not is_night_match(m)]
+    night = matches_for_night(remaining, now)
+    pairs = build_combos(day)
+    night_pairs = build_combos(night)
+    paired = {leg["id"] for pair in pairs + night_pairs for leg in pair["legs"]}
+    combos = due_combos(pairs, now, min_minutes=15) + night_pairs
+    singles = []
+    for leg in day + night:
+        if leg["id"] in paired or leg.get("combo_only"):
+            continue
+        if not is_night_match(leg) and _utc(leg["event_date"]) - now >= LOW_WINDOW:
+            continue
+        if valid_standalone_prediction(leg["prediction"], False):
+            singles.append(leg)
+    return singles, combos
+
+
+class PreparationFailed(Exception):
+    """No Telegram request was made."""
+
+
+def confirmed_rejection(exc):
+    if isinstance(exc, PreparationFailed):
+        return True
+    response = exc.response
+    if response is None or response.status_code not in (400, 401, 403, 404, 429):
+        return False
+    try:
+        body = response.json()
+    except ValueError:
+        return False
+    return (isinstance(body, dict) and body.get("ok") is False
+            and body.get("error_code") == response.status_code)
+
+
 def send_one(session,token,chat_id,match,*,night=False):
     # Telegram envoie la photo générée depuis le PNG du ballon et des données BSD.
     # Pas de capture de ticket de bookmaker et aucune cote inventée.
     from tempfile import TemporaryDirectory
     with TemporaryDirectory() as directory:
-        image=render_card(match,Path(directory)/"coupon.png")
-        from bsd_v2_telegram_banner import attach_banner
-        pack=partner_pack()
-        image=attach_banner(image,pack=pack)
-        tier=str((match.get("prediction") or {}).get("signal_tier") or match.get("signal_tier") or "QUALIFIE")
-        caption=("🏅 " + tier + "\n" + single_caption(match,night=night))
-        markup=prediction_action_buttons(pack)
+        try:
+            image=render_card(match,Path(directory)/"coupon.png")
+            from bsd_v2_telegram_banner import attach_banner
+            pack=partner_pack()
+            image=attach_banner(image,pack=pack)
+            tier=str((match.get("prediction") or {}).get("signal_tier") or match.get("signal_tier") or "QUALIFIE")
+            caption=("🏅 " + tier + "\n" + single_caption(match,night=night))
+            markup=prediction_action_buttons(pack)
+        except Exception as exc:
+            raise PreparationFailed from exc
         return post_photo(session,token,chat_id,image,caption,markup,timeout=60)
 
 def combo_ledger_match(combo):
@@ -172,71 +283,97 @@ def send_combo(session,token,chat,combo,*,night=False):
     from tempfile import TemporaryDirectory
     from bsd_v2_combo_card import render_combo
     with TemporaryDirectory() as directory:
-        photo=render_combo(combo,Path(directory)/"combine.png",session=session)
-        from bsd_v2_telegram_banner import attach_banner
-        pack=partner_pack()
-        photo=attach_banner(photo,pack=pack)
-        caption=combo_caption(combo,night=night)
-        return post_photo(session,token,chat,photo,caption,prediction_action_buttons(pack),timeout=60)
+        try:
+            photo=render_combo(combo,Path(directory)/"combine.png",session=session)
+            from bsd_v2_telegram_banner import attach_banner
+            pack=partner_pack()
+            photo=attach_banner(photo,pack=pack)
+            caption=combo_caption(combo,night=night)
+            markup=prediction_action_buttons(pack)
+        except Exception as exc:
+            raise PreparationFailed from exc
+        return post_photo(session,token,chat,photo,caption,markup,timeout=60)
 
-def process(data,now,*,session,token,chat_ids,ledger):
-    """Publish BSD photos using the same historical D1 keys as Supabase.
-
-    Reservation is atomic. On ambiguous Telegram or D1 errors the claim is
-    deliberately retained; automatically releasing it could duplicate posts.
-    """
-    if data.get("source")!="bsd" or data.get("model_version")!="bsd-v2-isolated":
+def process(data, now, *, session, token, chat_ids, ledger, history=None, dry_run=False):
+    """A single planner for simulations and live runs. Only real runs reserve keys."""
+    if data.get("source") != "bsd" or data.get("model_version") != "bsd-v2-isolated":
         raise ValueError("Production JSON is not BSD V2")
-    safe_matches, blocked = quarantine_ambiguous(data["matches"])
-    night_matches=[m for m in matches_for_night(safe_matches,now) if eligible_feed_match(m)]
-    night_mode=batch_date(now) is not None
-    selections=[pick for m in due(safe_matches,now) for pick in expand_tickets(m)]
-    selections += [pick for m in night_matches for pick in expand_tickets(m)]
-    report={"due":len(selections),"sent":0,"already_claimed":0,"errors":0,
-            "cross_native_fixture_ids_quarantined":len(blocked),
-            "night_matches":len(night_matches),"night_picks_sent":0,"night_combos_sent":0}
-    for match in selections:
-        for chat in chat_ids:
-            event_id=str(match.get("_telegram_selection_ref") or match["id"])
-            ref=str(chat)+":"+event_id
+    safe, blocked = quarantine_ambiguous(data["matches"])
+    safe = [m for m in safe if isinstance(m, dict) and not m.get("do_not_send_to_telegram")
+            and not m.get("is_finished")]
+    night = [m for m in matches_for_night(safe, now)
+             if eligible_feed_match(m) and _utc(m["event_date"]) - now >= MIN_LEAD]
+    regular = [p for m in due(safe, now, min_minutes=15) + night for p in expand_tickets(m)]
+    pool = low_pool(safe, now)
+    ready = any(is_night_match(m) or _utc(m["event_date"]) - now < LOW_WINDOW for m in pool)
+    today = [m for m in safe if m.get("date") == now.date().isoformat()]
+    report = dict(due=0, sent=0, already_claimed=0, errors=0,
+                  cross_native_fixture_ids_quarantined=len(blocked), night_matches=len(night),
+                  night_picks_sent=0, night_combos_sent=0, combos_due=0, combos_sent=0,
+                  combos_claimed=0, fallback_due=0, fallback_sent=0, released=0,
+                  feed_today=len(today), previously_used=0)
+    if dry_run:
+        report["preview"] = []
+    for chat in chat_ids:
+        extra, combos = [], []
+        if ready:
             try:
-                if not ledger.claim(KIND,ref,str(match["date"])):
-                    report["already_claimed"]+=1
-                    continue
-                night=is_night_match(match)
-                message_id=send_one(session,token,chat,match,night=night)
-                ledger.mark(KIND,ref,str(match["date"]),message_id=message_id)
-                report["sent"]+=1
-                if night:report["night_picks_sent"]+=1
-                time.sleep(.3)
+                used = set() if dry_run else used_fixtures(history, chat, now)
+                report["previously_used"] += len({m["id"] for m in pool} & used)
+                extra, combos = low_plan(pool, now, used)
             except Exception as exc:
-                report["errors"]+=1
-                print("TELEGRAM_BSD_ERROR:",match["id"],type(exc).__name__)
-                # Uncertain network errors retain the D1 reservation.
-    combo_picks=combos_due(safe_matches,now)
-    from bsd_v2_combos import build_combos
-    from bsd_v2_night import night_date
-    if night_mode:
-        combo_picks += [c for c in build_combos(night_matches)
-                        if night_date(c["event_date"])==batch_date(now)]
-    report["combos_due"]=len(combo_picks)
-    report["combos_sent"]=0
-    report["combos_claimed"]=0
-    for combo in combo_picks:
-        for chat in chat_ids:
-            try:
-                ref=combo_ledger_ref(chat,combo)
-                if not ledger.claim(COMBO_KIND,ref,str(combo["date"])):
-                    report["combos_claimed"]+=1
+                report["errors"] += 1
+                print("BSD_COUPON_HISTORY_ERROR", type(exc).__name__)
+        report["due"] += len(regular) + len(extra)
+        report["fallback_due"] += len(extra)
+        report["combos_due"] += len(combos)
+        for kind, tickets in ((COMBO_KIND, combos), (KIND, regular + extra)):
+            combo = kind == COMBO_KIND
+            for ticket in tickets:
+                is_night = is_night_match(ticket["legs"][0] if combo else ticket)
+                fallback = not combo and ticket["prediction"]["odds"] <= 1.50
+                if dry_run:
+                    report["preview"].append({"id": ticket["id"], "kickoff": ticket["event_date"],
+                                              "type": "combo" if combo else "fallback" if fallback else "single"})
                     continue
-                night=night_mode and is_night_match(combo["legs"][0])
-                message_id=send_combo(session,token,chat,combo,night=night)
-                ledger.mark(COMBO_KIND,ref,str(combo["date"]),message_id=message_id)
-                report["combos_sent"]+=1
-                if night:report["night_combos_sent"]+=1
-            except Exception as exc:
-                report["errors"]+=1
-                print("BSD_COMBO_ERROR",combo["id"],type(exc).__name__)
+                try:
+                    event = ticket.get("_telegram_selection_ref") or ticket["id"]
+                    ref = combo_ledger_ref(chat, ticket) if combo else chat + ":" + str(event)
+                    key = (kind, ref, str(ticket["date"]))
+                    if not ledger.claim(*key):
+                        report["combos_claimed" if combo else "already_claimed"] += 1
+                        continue
+                    sender = send_combo if combo else send_one
+                    try:
+                        message_id = sender(session, token, chat, ticket, night=is_night)
+                    except (PreparationFailed, requests.HTTPError) as failure:
+                        if confirmed_rejection(failure) and ledger.release(*key):
+                            report["released"] += 1
+                        raise
+                    # Never release after an uncertain send or acknowledgement.
+                    ledger.mark(*key, message_id=message_id)
+                    report["combos_sent" if combo else "sent"] += 1
+                    if fallback:
+                        report["fallback_sent"] += 1
+                    if is_night:
+                        report["night_combos_sent" if combo else "night_picks_sent"] += 1
+                    time.sleep(.3)
+                except Exception as exc:
+                    report["errors"] += 1
+                    print("TELEGRAM_BSD_ERROR", ticket["id"], type(exc).__name__)
+    if report["errors"]:
+        state = "error"
+    elif report["sent"] + report["combos_sent"]:
+        state = "sent"
+    elif report["due"] + report["combos_due"]:
+        state = "preview" if dry_run else "already_reserved"
+    elif not today:
+        state = "no_selection_today"
+    elif report["previously_used"]:
+        state = "no_new_ticket_due"
+    else:
+        state = "outside_window_or_not_eligible"
+    report["state"] = state
     return report
 
 def main():
@@ -249,17 +386,16 @@ def main():
     if data.get('source') != 'bsd' or data.get('model_version') != 'bsd-v2-isolated':
         raise RuntimeError('Le fichier de pronostics du site ne provient pas de BSD V2')
     generated = _utc(str(data.get('generated_at') or ''))
+    if generated > now + timedelta(minutes=5):
+        raise RuntimeError("Date de génération BSD V2 incohérente")
     if now - generated > timedelta(hours=36):
         raise RuntimeError('Pronostics BSD V2 trop anciens: Telegram ne diffuse pas un ancien fichier')
     if args.dry_run:
-        safe_matches, blocked = quarantine_ambiguous(data["matches"])
-        print("BSD_TELEGRAM_DUPLICATE_IDS_QUARANTINED:",len(blocked))
-        print("BSD_TELEGRAM_DRY_RUN:",json.dumps([{"id":m.get("_telegram_selection_ref") or m["id"],"kickoff":m["event_date"]}
-          for match in due(safe_matches,now) for m in expand_tickets(match)]))
-        print("BSD_COMBO_DRY_RUN:",json.dumps([{"id":x["id"],"kickoff":x["event_date"]}
-              for x in combos_due(safe_matches,now)]))
-        print("BSD_NIGHT_DRY_RUN:",json.dumps([{"id":m["id"],"kickoff":m["event_date"]}
-              for m in matches_for_night(safe_matches,now) if eligible_feed_match(m)]))
+        report=process(data, now, session=None, token=None, chat_ids=["preview"],
+                       ledger=None, dry_run=True)
+        print("BSD_TELEGRAM_DRY_RUN:", json.dumps(report))
+        if report["errors"]:
+            raise SystemExit("Coupon simulation failed")
         return
     token=os.getenv("TELEGRAM_BOT_TOKEN")
     chat=os.getenv("TELEGRAM_CHAT_ID")

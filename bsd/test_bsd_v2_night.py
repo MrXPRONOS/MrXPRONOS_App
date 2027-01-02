@@ -68,6 +68,7 @@ class NightScheduleTests(unittest.TestCase):
             def __init__(self):
                 self.claims=[]
                 self.acks=[]
+            def query(self,*args):return {"results":[]}
             def claim(self,kind,ref_id,ref_date):
                 self.claims.append((kind,ref_id,ref_date))
                 return True
@@ -79,14 +80,15 @@ class NightScheduleTests(unittest.TestCase):
              patch("bsd_v2_telegram.send_combo",side_effect=send_combo), \
              patch("bsd_v2_telegram.time.sleep",return_value=None):
             report=process(data,when(8,20,5),session=Session(),token="token",
-                chat_ids=["-100123"],ledger=ledger)
+                chat_ids=["-100123"],ledger=ledger,history=ledger)
         self.assertEqual(report["night_matches"],3)
-        self.assertEqual(report["night_picks_sent"],0)
+        self.assertEqual(report["night_picks_sent"],1)
         self.assertEqual(report["night_combos_sent"],1)
-        self.assertEqual(len(posted),1)
+        self.assertEqual(len(posted),2)
+        self.assertIn(("single","bsd:3",True),posted)
         self.assertTrue(all(item[2] for item in posted))
-        self.assertEqual(len(ledger.claims),1)
-        self.assertEqual(len(ledger.acks),1)
+        self.assertEqual(len(ledger.claims),2)
+        self.assertEqual(len(ledger.acks),2)
         self.assertEqual(ledger.acks[0][0],"bsd_v2_combo_hourly")
         self.assertEqual(ledger.acks[0][-1],2)
 

@@ -440,7 +440,15 @@ def main():
     if not isinstance(public,list):
         parser.error("Public fixture union must be an array")
     clock=datetime.now(timezone.utc)
-    calendars,health=download_schedules(requests.Session(),season="2026-27")
+    # Retry only transient GET failures on the independent calendar host.
+    # Require all eight files as before. No retries on other API calls.
+    from urllib3.util.retry import Retry
+    with requests.Session() as calendar_session:
+        policy = Retry(total=2, backoff_factor=1, allowed_methods={"GET"},
+                       status_forcelist=(500, 502, 503, 504), respect_retry_after_header=False)
+        calendar_session.mount("https://raw.githubusercontent.com/",
+                               requests.adapters.HTTPAdapter(max_retries=policy))
+        calendars,health=download_schedules(calendar_session,season="2026-27")
     if health["files_ok"]!=8:
         raise RuntimeError("Incomplete independent CC0 calendar verification")
     verified,coverage=corroborate(public,calendars,as_of=clock)
