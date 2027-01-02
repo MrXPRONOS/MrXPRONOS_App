@@ -1,0 +1,53 @@
+name: Telegram - Vitrine publique des canaux
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Opération'
+        type: choice
+        options: [sync, check]
+        default: sync
+  push:
+    branches: [main]
+    paths:
+      - '.github/telegram-triggers/channel-storefront.txt'
+permissions:
+  contents: read
+concurrency:
+  group: mrx-telegram-personal-account
+  cancel-in-progress: false
+  queue: max
+jobs:
+  storefront:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests hors ligne
+        run: |
+          python -m pip install --disable-pip-version-check 'telethon==1.45.0' 'requests>=2.31,<3' 'reportlab==4.4.10' 'pypdf==6.2.0'
+          test -e /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf || (sudo apt-get update -qq && sudo apt-get install -y fonts-dejavu-core)
+          python -m unittest discover -s tests -p 'test_channel_*.py'
+          node tests/channel_prices.cjs
+      - name: Vérifier la disponibilité du compte
+        env:
+          TG_PERSONAL_COOLDOWN_UNTIL_UTC: ${{ vars.TG_PERSONAL_COOLDOWN_UNTIL_UTC }}
+        run: python telegram-film-relay/scripts/check_personal_cooldown.py
+      - name: Contrôle et synchronisation de la vitrine
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION_STRING: ${{ secrets.TG_SESSION_STRING }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          CATALOGUE_MODE: ${{ inputs.mode || '' }}
+        run: python scripts/channel_storefront.py
