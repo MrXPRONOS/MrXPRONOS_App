@@ -92,7 +92,8 @@ def report(rows,day):
     page=page.replace('<!--STATIC-->',''.join(fallback))
     page=page.replace('<!--SCENARIOS-->',''.join(scenarios))
     caption=[f'ESTIMATION PRIVÉE • {day}',f'{len(rows)} canaux examinés · {len(priced)} estimations hors réserve avec propriété détectée.',
-             'Comparatif films, foot et crypto inclus. Les simulations à 10 % restent hypothétiques.',
+             'Minimums pour 1 000 abonnés · Films 5 000 F · Actu foot et crypto 7 000 F.',
+             'Les simulations à 10 % restent hypothétiques.',
              'FCFA · Annonce / Cible / Plancher']
     for r,q in priced[:5]:
         caption.append(f"{r['title'][:36]} · {money(q['ask'])} / {money(q['target'])} / {money(q['low'])}")
@@ -121,18 +122,41 @@ async def refresh_document(client, day):
     if len(matches)!=1:
         raise RuntimeError('ReportNotUnique')
     msg=matches[0]
-    rows=load_report((await msg.download_media(file=bytes)).decode('utf-8'),day)
+    original=await msg.download_media(file=bytes)
+    content=original.decode('utf-8')
+    rows=load_report(content,day)
     page,caption,total=report(rows,day)
-    old=caption.replace('Comparatif films, foot et crypto inclus. Les simulations à 10 % restent hypothétiques.\n','')
-    if msg.raw_text!=old:
+    if content==page and msg.raw_text==caption:
+        print('PRIVATE_PRICES_ALREADY_CURRENT',total)
+        return
+    # Verify the existing caption against the original document, as the new prices differ.
+    lines=msg.raw_text.split('\n')
+    expected=caption.split('\n')
+    if (lines[:2]!=expected[:2] or lines[-1]!=expected[-1] or
+        lines[2:4]!=['Comparatif films, foot et crypto inclus. Les simulations à 10 % restent hypothétiques.',
+                     'FCFA · Annonce / Cible / Plancher'] or len(lines)!=5+min(total,5)):
         raise RuntimeError('ReportAlreadyChanged')
+    table=content.split('<tbody id="list">',1)[1].split('</tbody>',1)[0]
+    original_lines=[]
+    indexed=sorted(rows,key=lambda r:(not r['owner'],r['reserve']))
+    # Original table is sorted by owner, reserve and then target.
+    for r,tr in zip(indexed,re.findall(r'<tr>(.*?)</tr>',table,re.S)):
+        if not r['owner'] or r['reserve']:
+            break
+        cells=[html.unescape(x) for x in re.findall(r'<td>(.*?)</td>',tr,re.S)]
+        if cells[5]!='—':
+            original_lines.append(cells[0][:36]+' · '+' / '.join(cells[4:7]))
+    if lines[4:-1]!=original_lines[:5] or len(original_lines)!=total:
+        raise RuntimeError('ReportCaptionMismatch')
     doc=io.BytesIO(page.encode('utf-8'))
     doc.name=name
     edited=await client.edit_message('me',msg.id,caption,file=doc,parse_mode=None,force_document=True)
     if not edited or edited.id!=msg.id or edited.file.size!=len(page.encode('utf-8')):
         raise RuntimeError('EditUnconfirmed')
+    if (await edited.download_media(file=bytes))!=page.encode('utf-8') or edited.raw_text!=caption:
+        raise RuntimeError('ReportVerificationFailed')
     audit_counts(rows)
-    print('PRIVATE_COMPARISON_UPDATED',total)
+    print('PRIVATE_PRICES_UPDATED_AND_VERIFIED',total)
 
 def audit_counts(rows):
     owned=[r for r in rows if r['owner']]
@@ -159,7 +183,7 @@ async def main():
             raise RuntimeError('Unauthorized')
         if os.getenv('GITHUB_EVENT_NAME')=='push':
             trigger=(HERE.parent/'.github/telegram-triggers/channel-prices.txt').read_text().strip()
-            if re.fullmatch(r'render-saved \d{4}-\d{2}-\d{2}',trigger):
+            if re.fullmatch(r'(?:render-saved|reprice-saved) \d{4}-\d{2}-\d{2}',trigger):
                 await refresh_document(client,trigger.split()[1])
                 return
         channels={}

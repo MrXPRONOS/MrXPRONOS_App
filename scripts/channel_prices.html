@@ -31,14 +31,15 @@ td label{margin-top:5px;font-size:12px}td.ok{color:#066b58}a{color:#125c85}
 @media print{#compare[open]{display:block}#compare td{font-size:10px}}
 </style></head><body><main>
 <header><div class="flex"><span class="eyebrow">RAPPORT PRIVÉ &nbsp; / &nbsp; %%DATE%%</span><button onclick="window.print()">Imprimer en PDF</button></div>
-<h1>Valeur de mes canaux Telegram</h1><p>Prix de cession en FCFA. Annonce le premier prix et garde la cible et le plancher pour négocier. Ce document contient tes marges privées.</p></header>
+<h1>Valeur de mes canaux Telegram</h1><p>Minimum pour 1 000 abonnés · Films 5 000 F · Actu foot 7 000 F · Crypto 7 000 F.</p><p>Prix de cession en FCFA. Annonce le premier prix et garde la cible et le plancher pour négocier. Ce document contient tes marges privées.</p></header>
 <noscript><section>Ouvre le fichier dans un navigateur avec JavaScript pour ajuster les prix. Les estimations initiales figurent ci-dessous.</section></noscript>
 <div id="stats"></div>
-<details><summary>Barème et méthode de calcul</summary>
-<p>Les montants de départ en FCFA par abonné correspondent à une portée de 10 %. Modifie-les pour tester tes propres tarifs. Les ajustements valent pour cette session. Imprime une copie privée avant de fermer le fichier.</p><div id="rates" class="fields"></div>
+<details><summary>Prix minimums et méthode de calcul</summary>
+<p>Minimums en FCFA pour 1 000 abonnés. Tu peux tester un prix plus élevé. Le calcul conserve les minimums fixés pour chaque thème. Les ajustements valent pour cette session. Imprime une copie privée avant de fermer le fichier.</p><div id="rates" class="fields"></div>
 <p>La portée est la médiane des vues divisée par le nombre d’abonnés. Le relevé utilise jusqu’à 20 publications de 24 heures à 30 jours et compte chaque album une fois. Les <a href="https://telegram.org/faq_channels">compteurs Telegram</a> incluent les transferts et peuvent compter plusieurs vues d’une personne.</p>
-<p>La cible est le nombre d’abonnés multiplié par le tarif, puis par la racine carrée du rapport entre la portée et 10 %, limitée entre 0,25 et 1,8. L’activité réduit la cible de 15 % après 7 jours sans post et de 35 % après 14 jours. L’annonce ajoute 20 % et le plancher retire 20 % avant arrondi. Sans vues positives ou sans activité depuis 30 jours, l’estimation reste vide.</p>
-<p>Les annonces du même vendeur pour des canaux de divertissement à 10 000 abonnés indiquaient <a href="https://t.me/s/chicago_med_vf?before=18">25 000 F</a> et <a href="https://telemetr.io/uz/channels/1978460999-films_chretiens_vf/posts?cursor=IBQ%3D">30 000 F</a>. Aucune transaction conclue n’est confirmée. Les primes foot et crypto, les décotes et les marges sont des hypothèses commerciales à tester. Les revenus, les coûts et les droits sur les contenus ne sont pas valorisés.</p>
+<p>Le plancher est proportionnel au nombre d’abonnés. Par exemple, pour 1 500 abonnés, il vaut 1,5 fois le minimum choisi. Il reste affiché sans vues exploitables, mais dans ce cas la cible et l’annonce restent vides.</p>
+<p>À 10 % de portée et avec une publication dans les 7 derniers jours, le plancher représente 80 % de la cible avant arrondi. La cible varie ensuite selon la racine carrée du rapport entre la portée et 10 %, limitée entre 0,25 et 1,8. Après 7 jours sans publication, la cible baisse de 15 %, puis de 35 % au total après 14 jours. Elle reste au moins égale au plancher. Le prix à annoncer ajoute 20 % à la cible avant arrondi.</p>
+<p>Les minimums sont les conditions du vendeur. Les revenus, les coûts et les droits sur les contenus ne sont pas valorisés.</p>
 <p>Une estimation est provisoire tant que des contrôles restent ouverts. Vérifie la propriété, les restrictions, les droits, la possibilité de céder le canal et l’origine de l’audience. Un canal administré pour autrui reste exclu. Une forte portée peut venir de partages. Vérifie aussi la rentabilité avant d’accepter une offre.</p>
 </details>
 <details id="compare"><summary>Comparer les trois thèmes pour mes canaux</summary>
@@ -63,8 +64,8 @@ function checkbox(parent,text,c,key){
   inp.onchange=()=>{c[key]=inp.checked;render()};label.append(inp,document.createTextNode(' '+text));parent.append(label)
 }
 for(const key in rates){
-  const lab=el('label',key),box=el('input');box.type='number';box.min='.01';box.max='10000';box.step='.01';box.value=rates[key];box.required=true;
-  box.onchange=()=>{if(box.checkValidity())rates[key]=Number(box.value);else box.value=rates[key];render()};lab.append(box);$('rates').append(lab)
+  const lab=el('label',key),box=el('input');box.type='number';box.min=String(baseRates[key]);box.max='100000000';box.step='1';box.value=rates[key];box.required=true;
+  box.onchange=()=>{if(box.checkValidity()&&Number(box.value)>=baseRates[key])rates[key]=Number(box.value);box.value=rates[key];render()};lab.append(box);$('rates').append(lab)
 }
 function render(){
   const all=rows.map(c=>({c,q:quote(c,rates)}));

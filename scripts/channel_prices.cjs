@@ -1,5 +1,6 @@
 // Same model in the private report and its offline editor. Amounts in XOF.
-const baseRates = {Films:2.5, 'Actu foot':3, Crypto:4};
+// Seller's minimum per 1,000 subscribers. Apply proportionally, without rounding down.
+const baseRates = Object.freeze({Films:5000, 'Actu foot':7000, Crypto:7000});
 const fmt = n=>n==null?'—':n.toLocaleString('fr-FR',{maximumFractionDigits:1});
 function median(a){
   const s=a.slice().sort((a,b)=>a-b), n=s.length;
@@ -23,13 +24,17 @@ function quote(c,rates=baseRates){
   if(c.reserve)flags.push('Canal à part');
   if(!c.confirmed)flags.push('Droits et transfert à vérifier');
   const empty={v,k,reach,flags,ask:null,target:null,low:null,ok:false};
-  if(!Object.hasOwn(baseRates,c.cat)||!Number.isFinite(rate)||rate<=0||!Number.isSafeInteger(n)||n<=0||!k||v<=0||c.age==null||c.age>30)return empty;
+  if(!Object.hasOwn(baseRates,c.cat)||!Number.isFinite(rate)||rate<=0||!Number.isSafeInteger(n)||n<=0)return empty;
+  const low=Math.ceil(n*Math.max(rate,baseRates[c.cat])/1000);
+  if(!k||v<=0||c.age==null||c.age>30)return {...empty,low};
   const factor=Math.max(.25,Math.min(1.8,Math.sqrt(reach/.10)));
   const activity=c.age<=7?1:c.age<=14?.85:.65;
-  const raw=n*rate*factor*activity;
-  const step=raw>=10000?500:raw>=1000?100:raw>=100?10:1;
-  const round=x=>Math.max(1,Math.round(x/step)*step);
-  return {...empty,ask:round(raw*1.2),target:round(raw),low:round(raw*.8),ok:flags.length===0};
+  // Reference target keeps a 20% discount down to the seller's minimum.
+  const raw=Math.max(low,low/.8*factor*activity);
+  const step=raw>=10000?500:raw>=1000?50:raw>=100?10:1;
+  const round=x=>Math.round(x/step)*step;
+  const target=Math.max(low,round(raw));
+  return {...empty,ask:Math.max(target,round(target*1.2)),target,low,ok:flags.length===0};
 }
 function comparison(c,rates=baseRates){
   const measured=c.age!=null&&c.age<=30&&median(c.views)>0;

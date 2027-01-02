@@ -25,7 +25,7 @@ class ChannelPricing(unittest.TestCase):
         page,caption,total=report([row],'2027-01-02')
         self.assertEqual(load_report(page,"2027-01-02"),[row])
         self.assertNotIn('<script>alert',page)
-        self.assertIn('30 000 / 25 000 / 20 000',caption)
+        self.assertIn('75 000 / 62 500 / 50 000',caption)
         self.assertEqual(total,1)
         row['owner']=False
         self.assertEqual(report([row],'2027-01-02')[2],0)
