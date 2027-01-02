@@ -158,7 +158,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -565,7 +565,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -749,38 +749,39 @@
     "quality_score": 90
   },
   {
-    "slug": "541fe5995cf30b52",
-    "title": "PSG : la décision mature de Yildiz face à un possible bras de fer avec la Juventus",
-    "summary": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
-    "summary_short": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
-    "content": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
+    "slug": "14b44dc615f6a185",
+    "title": "«On verra qui a trop mangé à Noël» : la blague de Luis Enrique à ses joueurs avant la reprise",
+    "summary": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "summary_short": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "content": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
     "paragraphs": [
-      "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision."
+      "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)"
     ],
     "key_points": [
-      "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision."
+      "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027.",
+      "Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)"
     ],
-    "telegram_summary": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-la-decision-mature-de-yildiz-face-a-un-possible-bras-de-fer-avec-la-juventus-1018501",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-decision-mature-de-yildiz-face-a-un-possible-bras-de-fer-avec-la-juventus-1018501",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=541fe5995cf30b52",
-    "published": "2027-01-02T12:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018501/413404/1200-L-psg-la-dcision-mature-de-yildiz-face-un-possible-bras-de-fer-avec-la-juventus.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018501/413404/1200-L-psg-la-dcision-mature-de-yildiz-face-un-possible-bras-de-fer-avec-la-juventus.jpg",
+    "telegram_summary": "À quelques heures de retrouver la compétition, le Paris Saint-Germain s’apprête à passer un premier gros test pour lancer son année 2027. Ce dimanche soir (20h45), les hommes de Luis Enrique se (…)",
+    "link": "https://www.footmercato.net/a233643012101967012-on-verra-qui-a-trop-mange-a-noel-la-blague-de-luis-enrique-a-ses-joueurs-avant-la-reprise",
+    "source_url": "https://www.footmercato.net/a233643012101967012-on-verra-qui-a-trop-mange-a-noel-la-blague-de-luis-enrique-a-ses-joueurs-avant-la-reprise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14b44dc615f6a185",
+    "published": "2027-01-02T12:31:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
+    "source": "Foot Mercato",
+    "source_priority": 92,
     "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 2,
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "Onze Mondial"
+      "Foot Mercato"
     ],
-    "quality_score": 80
+    "quality_score": 92
   },
   {
     "slug": "f017d7370652f95b",
@@ -798,7 +799,7 @@
     "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f017d7370652f95b",
-    "published": "2027-01-02T11:50:34+00:00",
+    "published": "2027-01-02T12:17:37+00:00",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
     "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
     "image_origin": "source",
@@ -834,13 +835,82 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "8c1b628af262507f",
+    "title": "Rennes fonce sur King Manu",
+    "summary": "Si la priorité de Rennes est de réduire son effectif cet hiver, pas question de laisser filer une bonne affaire. Dans cette optique, les dirigeants bretons auraient accéléré leurs démarches pour King (…)",
+    "summary_short": "Si la priorité de Rennes est de réduire son effectif cet hiver, pas question de laisser filer une bonne affaire. Dans cette optique, les dirigeants bretons auraient accéléré leurs démarches pour King (…)",
+    "content": "Si la priorité de Rennes est de réduire son effectif cet hiver, pas question de laisser filer une bonne affaire. Dans cette optique, les dirigeants bretons auraient accéléré leurs démarches pour King (…)",
+    "paragraphs": [
+      "Si la priorité de Rennes est de réduire son effectif cet hiver, pas question de laisser filer une bonne affaire. Dans cette optique, les dirigeants bretons auraient accéléré leurs démarches pour King (…)"
+    ],
+    "key_points": [
+      "Si la priorité de Rennes est de réduire son effectif cet hiver, pas question de laisser filer une bonne affaire.",
+      "Dans cette optique, les dirigeants bretons auraient accéléré leurs démarches pour King (…)"
+    ],
+    "telegram_summary": "Si la priorité de Rennes est de réduire son effectif cet hiver, pas question de laisser filer une bonne affaire. Dans cette optique, les dirigeants bretons auraient accéléré leurs démarches pour King (…)",
+    "link": "https://www.footmercato.net/a5574529191528974812-rennes-fonce-sur-king-manu",
+    "source_url": "https://www.footmercato.net/a5574529191528974812-rennes-fonce-sur-king-manu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c1b628af262507f",
+    "published": "2027-01-02T12:15:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/regragui-67dea5aeb9e49.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/regragui-67dea5aeb9e49.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "541fe5995cf30b52",
+    "title": "PSG : la décision mature de Yildiz face à un possible bras de fer avec la Juventus",
+    "summary": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
+    "summary_short": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
+    "content": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
+    "paragraphs": [
+      "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain devrait envoyer sa première offre pour Kenan Yildiz à la Juventus, mais le joueur a déjà pris une première décision.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-la-decision-mature-de-yildiz-face-a-un-possible-bras-de-fer-avec-la-juventus-1018501",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-decision-mature-de-yildiz-face-a-un-possible-bras-de-fer-avec-la-juventus-1018501",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=541fe5995cf30b52",
+    "published": "2027-01-02T12:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018501/413404/1200-L-psg-la-dcision-mature-de-yildiz-face-un-possible-bras-de-fer-avec-la-juventus.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018501/413404/1200-L-psg-la-dcision-mature-de-yildiz-face-un-possible-bras-de-fer-avec-la-juventus.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "3d9691536d3c3c19",
@@ -1134,7 +1204,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1303,7 +1373,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1397,7 +1467,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1953,76 +2023,6 @@
     "quality_score": 88
   },
   {
-    "slug": "c53f7e948cd1ec88",
-    "title": "Mercato PSG : le nouveau prix fou réclamé par la Juventus pour Kenan Yildiz",
-    "summary": "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz. Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)",
-    "summary_short": "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz. Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)",
-    "content": "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz. Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)",
-    "paragraphs": [
-      "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz. Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)"
-    ],
-    "key_points": [
-      "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz.",
-      "Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)"
-    ],
-    "telegram_summary": "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz. Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)",
-    "link": "https://www.footmercato.net/a8117191267583831647-mercato-psg-le-nouveau-prix-fou-reclame-par-la-juventus-pour-kenan-yildiz",
-    "source_url": "https://www.footmercato.net/a8117191267583831647-mercato-psg-le-nouveau-prix-fou-reclame-par-la-juventus-pour-kenan-yildiz",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c53f7e948cd1ec88",
-    "published": "2027-01-02T08:06:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526-69ba872a14153.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kenan-yildiz-2526-69ba872a14153.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "2b4b1c74fc03c06f",
-    "title": "L’AS Roma passe à l’action pour Alejandro Garnacho",
-    "summary": "L’AS Roma accélère sur le dossier Alejandro Garnacho. Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)",
-    "summary_short": "L’AS Roma accélère sur le dossier Alejandro Garnacho. Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)",
-    "content": "L’AS Roma accélère sur le dossier Alejandro Garnacho. Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)",
-    "paragraphs": [
-      "L’AS Roma accélère sur le dossier Alejandro Garnacho. Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)"
-    ],
-    "key_points": [
-      "L’AS Roma accélère sur le dossier Alejandro Garnacho.",
-      "Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)"
-    ],
-    "telegram_summary": "L’AS Roma accélère sur le dossier Alejandro Garnacho. Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)",
-    "link": "https://www.footmercato.net/a3724023347402728751-las-roma-passe-a-laction-pour-alejandro-garnacho",
-    "source_url": "https://www.footmercato.net/a3724023347402728751-las-roma-passe-a-laction-pour-alejandro-garnacho",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2b4b1c74fc03c06f",
-    "published": "2027-01-02T08:03:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alejandro-garnacho-2526-6900ba92c43c3.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alejandro-garnacho-2526-6900ba92c43c3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "b7556c57c83071ec",
     "title": "Real Madrid : après la blessure d'Endrick, Mourinho a déjà trouvé son remplaçant !",
     "summary": "José Mourinho a d'ores et déjà tranché pour le remplaçant d'Endrick, forfait pour de longs mois, avec un profil bien connu des Merengue.",
@@ -2074,7 +2074,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T12:10:45.562782+00:00"
+      "checked_at": "2027-01-02T12:41:43.312726+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
