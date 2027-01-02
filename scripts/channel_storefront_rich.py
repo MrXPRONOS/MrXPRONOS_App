@@ -14,12 +14,13 @@ else:
     from channel_storefront_posts import HANDLE, TITLE, slots
 
 BOT='mrxpronos_canal_bot'
-TOKEN_KEYS=('MRXPRONOS_CANAL_BOT_TOKEN','CANAL_BOT_TOKEN','FORMATION_BOT_TOKEN','FOOTBALL_NEWS_BOT_TOKEN','TELEGRAM_BOT_TOKEN','EDITORIAL_TELEGRAM_BOT_TOKEN','PARTNERSHIP_BOT_TOKEN','CINEX_BOT_TOKEN')
+TOKEN_KEYS=('MRXPRONOS_CANAL_BOT_TOKEN',)
 
 async def request(token,method,**args):
     for attempt in range(3):
         r=await asyncio.to_thread(requests.post,'https://api.telegram.org/bot'+token+'/'+method,
-                                  json=args,timeout=(10,45),allow_redirects=False)
+                                  data={k:(__import__('json').dumps(v,ensure_ascii=False) if isinstance(v,dict) else v) for k,v in args.items()},
+                                  timeout=(10,45),allow_redirects=False)
         obj=r.json()
         if obj.get('ok'):return obj['result']
         desc=obj.get('description','').lower()
@@ -27,9 +28,9 @@ async def request(token,method,**args):
         if r.status_code==429 and attempt<2:
             await asyncio.sleep(max(1,min(90,obj.get('parameters',{}).get('retry_after',3)))+1)
             continue
-        reason=next((s for s in ['not enough rights','not a member','chat not found','message to edit not found',
-                     "message can't be edited",'too many buttons','too long','parse','button','rich message',
-                     'not found','not allowed','forbidden','invalid','unsupported'] if s in desc),'rejected')
+        # Keep diagnostics free of any message content, URL or secret.
+        reason=re.split(r'http|t\.me/|<|[\'"]|\d{5}',desc)[0][:110]
+        if not re.fullmatch(r"[a-z0-9 .:,_()/-]*",reason):reason='rejected'
         print('RICH_API_ERROR',method,r.status_code,reason,flush=True)
         raise RuntimeError('TelegramRejectedRequest')
 
@@ -123,7 +124,7 @@ async def edit_posts(auth,posts,ids):
     for key,body in posts.items():
         mid=ids[key]
         result=await request(token,'editMessageText',chat_id=peer,message_id=mid,
-                             rich_message={'html':body,'skip_entity_detection':True})
+                             rich_message={'html':body})
         if result is not None:
             count=verify_result(result,peer,mid,body)
             changed+=1

@@ -65,13 +65,6 @@ jobs:
           ACTION_PRIVATE_CHANNEL: ${{ vars.ACTION_PRIVATE_CHANNEL }}
           FOOTBALL_NEWS_CHAT_ID: ${{ secrets.FOOTBALL_NEWS_CHAT_ID }}
           MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
-          CANAL_BOT_TOKEN: ${{ secrets.CANAL_BOT_TOKEN }}
-          FORMATION_BOT_TOKEN: ${{ secrets.FORMATION_BOT_TOKEN }}
-          FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          EDITORIAL_TELEGRAM_BOT_TOKEN: ${{ secrets.EDITORIAL_TELEGRAM_BOT_TOKEN }}
-          PARTNERSHIP_BOT_TOKEN: ${{ secrets.PARTNERSHIP_BOT_TOKEN }}
-          CINEX_BOT_TOKEN: ${{ secrets.CINEX_BOT_TOKEN }}
           CATALOGUE_MODE: ${{ inputs.mode || '' }}
           CATALOGUE_REFS: ${{ inputs.refs || '' }}
         run: python scripts/channel_storefront.py
