@@ -18,13 +18,13 @@ if __package__:
     from .channel_catalogue import code_for,inventory,select,valid,direct_invite
     from .channel_catalogue_pdf import Card,description,safe_title,make_pdf
     from .channel_prices import measure
-    from .channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
+    from .channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard,eligible,MIN_SUBSCRIBERS
 else:
     from channel_sale_rules import admin, audit, role, match_report, retained, topic
     from channel_catalogue import code_for,inventory,select,valid,direct_invite
     from channel_catalogue_pdf import Card,description,safe_title,make_pdf
     from channel_prices import measure
-    from channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
+    from channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard,eligible,MIN_SUBSCRIBERS
 
 HERE=Path(__file__).resolve().parent
 HANDLES=(HANDLE,)
@@ -152,18 +152,24 @@ async def current_link(client,api,ch,row):
 async def readings(client,api,state,owned,now):
     by_id={ch.id:ch for ch in owned}
     records=[]
-    failed=0
+    failed=below=0
     for item in state['items']:
         ch=by_id.get(item['id'])
         if item['id'] in state.get('never',[]):continue
         if item['code'] in state['hidden'] or not live_identity(item,ch):continue
         try:
-            url=await current_link(client,api,ch,item)
-            if not url:continue
             n=getattr(ch,'participants_count',None)
             if not n:
                 info=await client(api.functions.channels.GetFullChannelRequest(ch))
                 n=info.full_chat.participants_count
+            if n is None:
+                failed+=1
+                continue
+            if n<MIN_SUBSCRIBERS:
+                below+=1
+                continue
+            url=await current_link(client,api,ch,item)
+            if not url:continue
             msgs=await client.get_messages(ch,limit=60)
             if len(msgs)>=60 and sum(m.date<=now-timedelta(days=1) for m in msgs if getattr(m,'date',None))<20:
                 await asyncio.sleep(.7)
@@ -179,7 +185,7 @@ async def readings(client,api,state,owned,now):
         finally:
             await asyncio.sleep(1.4)
     if failed>max(3,len(state['items'])//4):raise RuntimeError('TooManyFailedReadings')
-    print('DAILY_READINGS',len(records),'UNAVAILABLE',failed,flush=True)
+    print('DAILY_READINGS',len(records),'UNAVAILABLE',failed,'BELOW_MINIMUM',below,flush=True)
     pricing_inputs=[dict(r,cat='Films') if r['cat']=='Autres' else r for _,_,r in records]
     prices=json.loads(subprocess.run(['node',str(HERE/'channel_prices.cjs')],input=json.dumps(pricing_inputs),
                         capture_output=True,text=True,timeout=25,check=True).stdout)
@@ -271,6 +277,7 @@ async def sync(client,api,mode):
             print('RICH_RELOAD_LIVE',flush=True)
     if cards is None:
         cards=await readings(client,api,state,network,now)
+    cards=eligible(cards)
     if any(i['code'] in cards and i['id'] in state.get('never',[]) for i in items):
         raise RuntimeError('RetainedListing')
     print('AUDIT_ON_SALE',dict(Counter(c.theme for c in cards.values())),
@@ -311,7 +318,7 @@ async def sync(client,api,mode):
     print('STOREFRONT_VERIFIED',HANDLE,'MENU',ids['Menu'],'MESSAGES',len(posts),'CHANGED',changed,
           'LISTINGS',len(cards),'PRIVATE',sum(i['private'] and i['code'] in cards for i in items),flush=True)
 
-    if mode=='expand':
+    if mode in ('expand','catalogue100') and cards:
         await refresh_pdf(client,list(cards.values()),now)
 
 async def refresh_pdf(client,cards,now):
@@ -375,7 +382,7 @@ async def main():
         await client.connect()
         if not await client.is_user_authorized():raise RuntimeError('Unauthorized')
         if mode=='check':await check(client,api)
-        elif mode in ('launch','sync','hide','restore','protect','expand','restyle'):await sync(client,api,mode)
+        elif mode in ('launch','sync','hide','restore','protect','expand','restyle','catalogue100'):await sync(client,api,mode)
         else:raise ValueError('UnknownOperation')
     except api.errors.FloodWaitError as exc:
         cooldown=min(604800,2*(max(60,exc.seconds or 60)+120))

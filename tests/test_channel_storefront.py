@@ -33,8 +33,8 @@ class StorefrontTests(unittest.TestCase):
             self.assertIn('<i>',text)
             self.assertIn('<b>',text)
         body='\n'.join(posts.values())
-        self.assertEqual(body.count('>👀 Visiter le canal</tg-button>'),34)
-        self.assertEqual(body.count('>💬 Faire une offre</tg-button>'),34)
+        self.assertEqual(body.count('>🔵 Visiter le canal</tg-button>'),34)
+        self.assertEqual(body.count('>🟢 Faire une offre</tg-button>'),34)
         self.assertNotIn('<B>',body)
         self.assertNotIn('plancher',body)
         self.assertIn('34 canaux disponibles',posts['Menu'])
@@ -43,3 +43,21 @@ class StorefrontTests(unittest.TestCase):
         self.assertNotIn('C-000000',str(revised))
         self.assertEqual([k for k in posts if posts[k]!=revised[k]],['F1','Menu'])
         self.assertIn('33 canaux disponibles',revised['Menu'])
+
+    def test_minimum_and_colours(self):
+        cards={}
+        for n in (99,100,101):
+            code=f'C-{n:06d}'
+            cards[code]=Card(code,'Films',f'Titre {n}','Film',n,10,5000,'https://t.me/example'+str(n))
+        items=[dict(code=k,theme=v.theme) for k,v in cards.items()]
+        ids={'F1':2,'Menu':11,'Pub':10}
+        pages=render(items,cards,ids,'02/01/2027')
+        self.assertIn('2 canaux disponibles',pages['Menu'])
+        self.assertNotIn('example99',pages['F1'])
+        self.assertIn('example100',pages['F1'])
+        self.assertIn('example101',pages['F1'])
+        self.assertIn('style="primary" url="https://t.me/example100"',pages['F1'])
+        self.assertIn('style="success" url="https://t.me/mr_xpronos?',pages['F1'])
+        empty=render(items,{'C-000099':cards['C-000099']},ids,'02/01/2027')
+        self.assertNotIn('Page 1',empty['Menu'])
+        self.assertNotIn('example99',empty['F1'])

@@ -122,17 +122,21 @@ def verify_result(message,peer,mid,body):
 
 async def edit_posts(auth,posts,ids):
     token,peer=auth
-    changed=buttons=unchanged=0
+    changed=buttons=unchanged=blue=green=0
     for key,body in posts.items():
         mid=ids[key]
         result=await request(token,'editMessageText',chat_id=peer,message_id=mid,
                              rich_message={'html':body})
         if result is not None:
             count=verify_result(result,peer,mid,body)
+            for block in result['rich_message']['blocks']:
+                for b in block.get('buttons',[]):
+                    blue+=b.get('style')=='primary'
+                    green+=b.get('style')=='success'
             changed+=1
             buttons+=count
             if changed==1:print('RICH_FIRST_VERIFIED',mid,'BUTTONS',count,flush=True)
         else:unchanged+=1
         await asyncio.sleep(1.45)
-    print('RICH_POSTS_VERIFIED',len(posts),'UPDATED',changed,'UNCHANGED',unchanged,'NEW_BUTTONS',buttons,flush=True)
+    print('RICH_POSTS_VERIFIED',len(posts),'UPDATED',changed,'UNCHANGED',unchanged,'NEW_BUTTONS',buttons,'PRIMARY',blue,'SUCCESS',green,flush=True)
     return changed
