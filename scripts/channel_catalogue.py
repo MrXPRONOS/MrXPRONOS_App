@@ -84,8 +84,13 @@ def valid(invite,label):
             not any(getattr(invite,key,None) for key in ('revoked','request_needed','expire_date','usage_limit','subscription_pricing')) and
             bool(re.fullmatch(r'https://t\.me/(?:\+|joinchat/)[A-Za-z0-9_-]+',getattr(invite,'link','') or '')))
 
-async def direct_invite(client,ch,code,api):
-    if not ch.creator or not ch.broadcast or ch.username:
+async def direct_invite(client,ch,code,api,allow_admin=False):
+    if __package__:
+        from .channel_sale_rules import admin, retained
+    else:
+        from channel_sale_rules import admin, retained
+    can_invite=ch.creator or (allow_admin and getattr(ch.admin_rights,'invite_users',False))
+    if not admin(ch) or retained(ch) or not can_invite or ch.username:
         raise ValueError('InvalidInviteTarget')
     label='Catalogue '+code
     req=api.functions.messages
@@ -106,33 +111,25 @@ async def direct_invite(client,ch,code,api):
     return invite.link,True
 
 async def publish(client,api):
-    rows,when=await inventory(client)
+    if __package__:
+        from .channel_storefront import registry, readings
+        from .channel_sale_rules import admin
+    else:
+        from channel_storefront import registry, readings
+        from channel_sale_rules import admin
+    _,state=await registry(client)
+    if not state:raise RuntimeError('MissingStorefrontRegistry')
+    now=datetime.now(timezone.utc)
+    when=now.date()
     dialogs=[]
     async for d in client.iter_dialogs():
-        if isinstance(d.entity,api.types.Channel):dialogs.append(d.entity)
+        if isinstance(d.entity,api.types.Channel) and admin(d.entity):dialogs.append(d.entity)
     exclude=set(re.findall(r'\S+',os.getenv('CATALOGUE_EXCLUDE','').upper().replace(',',' ')))
     if not all(re.fullmatch(r'C-[0-9A-F]{6}',x) for x in exclude):raise ValueError('InvalidExclusion')
-    selected,reasons=select(rows,dialogs,exclude)
-    if not selected:raise RuntimeError('NoEligibleChannels')
+    state['hidden']=sorted(set(state['hidden'])|exclude)
+    cards=list((await readings(client,api,state,dialogs,now)).values())
     date_label=when.strftime('%d.%m.%Y')
-    # First check the entire layout without creating a single invitation.
-    make_pdf([Card(**fields,visit='https://t.me/sample_'+fields['code'][2:]) for _,fields in selected],date_label)
-    cards=[]
-    created=private=0
-    for ch,fields in selected:
-        if ch.username:
-            visit='https://t.me/'+ch.username
-        else:
-            try:
-                visit,new=await direct_invite(client,ch,fields['code'],api)
-            except api.errors.FloodWaitError:raise
-            except (api.errors.RPCError,RuntimeError,ValueError):
-                reasons['invite_unavailable']+=1
-                continue
-            private+=1
-            created+=int(new)
-            await asyncio.sleep(2)
-        cards.append(Card(**fields,visit=visit))
+    private=sum('t.me/+' in card.visit or '/joinchat/' in card.visit for card in cards)
     pdf=make_pdf(cards,date_label)
     doc=BytesIO(pdf)
     doc.name=f'Catalogue_Telegram_{when.isoformat()}.pdf'
@@ -144,8 +141,8 @@ async def publish(client,api):
     sent=await client.send_file('me',doc,caption=caption,parse_mode=None,force_document=True)
     if not sent or not sent.file or sent.file.name!=doc.name or await sent.download_media(file=bytes)!=pdf:
         raise RuntimeError('SavedCopyNotVerified')
-    print('CATALOGUE_PDF_VERIFIED',len(cards),'PUBLIC',len(cards)-private,'PRIVATE',private,'NEW_LINKS',created)
-    print('CATEGORY_COUNTS',dict(Counter(a.theme for a in cards)),'SKIPPED',dict(reasons))
+    print('CATALOGUE_PDF_VERIFIED',len(cards),'PUBLIC',len(cards)-private,'PRIVATE',private,'NEW_LINKS',0)
+    print('CATEGORY_COUNTS',dict(Counter(a.theme for a in cards)))
 
 async def main():
     from telethon import errors

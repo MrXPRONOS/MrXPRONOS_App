@@ -1,5 +1,6 @@
 """Sync only the approved Telegram buyer catalogue. Fail closed on identity changes."""
 import asyncio
+from collections import Counter
 import hashlib
 import json
 import os
@@ -13,15 +14,15 @@ from urllib.parse import unquote
 
 from pypdf import PdfReader
 if __package__:
-    from .channel_sale_rules import admin, audit
-    from .channel_catalogue import code_for,inventory,select,valid
-    from .channel_catalogue_pdf import Card,description,safe_title
+    from .channel_sale_rules import admin, audit, role, match_report, retained, topic
+    from .channel_catalogue import code_for,inventory,select,valid,direct_invite
+    from .channel_catalogue_pdf import Card,description,safe_title,make_pdf
     from .channel_prices import measure
     from .channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
 else:
-    from channel_sale_rules import admin, audit
-    from channel_catalogue import code_for,inventory,select,valid
-    from channel_catalogue_pdf import Card,description,safe_title
+    from channel_sale_rules import admin, audit, role, match_report, retained, topic
+    from channel_catalogue import code_for,inventory,select,valid,direct_invite
+    from channel_catalogue_pdf import Card,description,safe_title,make_pdf
     from channel_prices import measure
     from channel_storefront_posts import HANDLE,TITLE,ABOUT,slots,render,start,guard
 
@@ -92,9 +93,50 @@ async def approved_items(client,owned):
     return items
 
 def live_identity(row,ch):
-    return bool(ch and ch.creator and ch.broadcast and not getattr(ch,'left',False) and
+    return bool(admin(ch) and (ch.creator or row.get('admin_approved',False)) and
+                not retained(ch) and
                 row['id']==ch.id and code_for(ch)==row['code'] and digest(ch.title)==row['title']
                 and row['private']==(not bool(ch.username)))
+
+async def include_admins(client,api,state,network,rows):
+    active={x['id'] for x in state['items']}
+    reasons=Counter()
+    for ch in network:
+        prior=match_report(rows,ch)
+        n=prior.get('n') or getattr(ch,'participants_count',None) or 0
+        if ch.id==state['target']:continue
+        if ch.id in state['never'] or retained(ch):
+            reasons[role(ch,n)]+=1
+            continue
+        if ch.id in active:continue
+        cat=topic(ch,prior)
+        code=code_for(ch)
+        if code in state['hidden']:continue
+        if not safe_title(ch.title):
+            reasons['no_title']+=1
+            continue
+        if ch.username:
+            if not re.fullmatch('[A-Za-z0-9_]{1,32}',ch.username):
+                reasons['invalid_handle']+=1
+                continue
+            visit='https://t.me/'+ch.username
+        else:
+            if not ch.creator and not getattr(ch.admin_rights,'invite_users',False):
+                reasons['no_invite_right']+=1
+                continue
+            try:
+                visit,_=await direct_invite(client,ch,code,api,allow_admin=True)
+            except api.errors.FloodWaitError:raise
+            except (api.errors.RPCError,ValueError,RuntimeError):
+                reasons['no_invite']+=1
+                continue
+            await asyncio.sleep(1.4)
+        state['items'].append(dict(code=code,theme=cat,id=ch.id,private=not bool(ch.username),
+                                  title=digest(ch.title),visit=digest(visit),admin_approved=not bool(ch.creator)))
+        active.add(ch.id)
+    counts=Counter(item['code'] for item in state['items'])
+    if any(x>1 for x in counts.values()):raise RuntimeError('AmbiguousReference')
+    print('AUDIT_SKIPPED',dict(reasons),flush=True)
 
 async def current_link(client,api,ch,row):
     if ch.username:
@@ -128,7 +170,7 @@ async def readings(client,api,state,owned,now):
                 older=await client.get_messages(ch,limit=40,offset_date=now-timedelta(days=1))
                 msgs=list(msgs)+list(older)
             r=measure(ch,msgs,n,now)
-            if r['reserve'] or not r['owner']:continue
+            if retained(ch):continue
             r['cat']=item['theme']
             records.append((item['code'],url,r))
         except api.errors.FloodWaitError:raise
@@ -138,13 +180,17 @@ async def readings(client,api,state,owned,now):
             await asyncio.sleep(1.4)
     if failed>max(3,len(state['items'])//4):raise RuntimeError('TooManyFailedReadings')
     print('DAILY_READINGS',len(records),'UNAVAILABLE',failed,flush=True)
-    prices=json.loads(subprocess.run(['node',str(HERE/'channel_prices.cjs')],input=json.dumps([r for _,_,r in records]),
+    pricing_inputs=[dict(r,cat='Films') if r['cat']=='Autres' else r for _,_,r in records]
+    prices=json.loads(subprocess.run(['node',str(HERE/'channel_prices.cjs')],input=json.dumps(pricing_inputs),
                         capture_output=True,text=True,timeout=25,check=True).stdout)
     cards={}
     for (code,url,r),q in zip(records,prices,strict=True):
-        if q['ask'] is None:continue
+        if not q['low']:continue
+        # Keep the 20% asking premium for low-data listings. No invented views.
+        ask=q['ask'] if q['ask'] is not None else ((q['low']*6+4)//5)
+        views=round(q['v']) if q['ask'] is not None else None
         name=safe_title(r['title'])
-        cards[code]=Card(code,r['cat'],name,description(r['cat'],name),r['n'],round(q['v']),q['ask'],url)
+        cards[code]=Card(code,r['cat'],name,description(r['cat'],name),r['n'],views,ask,url)
     return cards
 
 def manage(state,mode,refs):
@@ -186,7 +232,7 @@ async def sync(client,api,mode):
         items=await approved_items(client,own)
         state=dict(version=1,handle=HANDLE,items=items,hidden=[],pages={},target=None)
     previous=json.dumps(state,sort_keys=True)
-    if mode=='protect':
+    if mode in ('protect','expand'):
         rows,_=await inventory(client)
         audit(state,network,rows)
     manage(state,mode,os.getenv('CATALOGUE_REFS',''))
@@ -196,9 +242,23 @@ async def sync(client,api,mode):
         raise RuntimeError('TargetIdentityChanged')
     if (not target or not target.username) and mode!='launch':
         raise RuntimeError('LaunchRequired')
+    if mode=='expand':
+        await include_admins(client,api,state,network,rows)
+    if mode=='expand' and previous!=json.dumps(state,sort_keys=True):
+        msg=await persist(client,msg,state)
+        previous=json.dumps(state,sort_keys=True)
     items=state['items']
     keys=[*slots(items),'Pub','Menu']
-    cards=await readings(client,api,state,own,now)
+    cards=await readings(client,api,state,network,now)
+    if any(i['code'] in cards and i['id'] in state.get('never',[]) for i in items):
+        raise RuntimeError('RetainedListing')
+    print('AUDIT_ON_SALE',dict(Counter(c.theme for c in cards.values())),
+          'ADDITIONAL_ACCOUNTS',sum(i.get('admin_approved',False) and i['code'] in cards for i in items),
+          'LOW_DATA',sum(c.views is None for c in cards.values()),flush=True)
+    for ch in network:
+        tag=role(ch)
+        if tag in ('actufoot','main_handle','live','free','fastdeal','coupons','master') or (tag!='technical' and ch.id in state.get('never',[])):
+            print('AUDIT_FINAL',tag,'BLOCKED',ch.id in state.get('never',[]),'LISTED',code_for(ch) in cards)
     if not target and not cards:raise RuntimeError('NoOffers')
     day=now.strftime('%d/%m/%Y')
     for body in render(items,cards,{k:999999 for k in keys},day).values():guard(body)
@@ -246,8 +306,30 @@ async def sync(client,api,mode):
     info=await client(api.functions.channels.GetFullChannelRequest(entity))
     if entity.id!=target.id or not entity.creator or not entity.broadcast or info.full_chat.pinned_msg_id!=ids['Menu']:
         raise RuntimeError('PublicChannelVerificationFailed')
+    print('AUDIT_NAV', {k:ids[k] for k in slots(items) if k.startswith('A')})
     print('STOREFRONT_VERIFIED',HANDLE,'MENU',ids['Menu'],'MESSAGES',len(posts),'CHANGED',changed,
           'LISTINGS',len(cards),'PRIVATE',sum(i['private'] and i['code'] in cards for i in items),flush=True)
+
+    if mode=='expand':
+        await refresh_pdf(client,list(cards.values()),now)
+
+async def refresh_pdf(client,cards,now):
+    day=now.date().isoformat()
+    name='Catalogue_Telegram_'+day+'.pdf'
+    file=None
+    async for m in client.iter_messages('me',search='CANAUX TELEGRAM À VENDRE',limit=20):
+        if m.out and not m.fwd_from and m.file and m.file.name==name and (m.raw_text or '').startswith('CANAUX TELEGRAM À VENDRE'):
+            file=m
+            break
+    if not file:
+        print('AUDIT_PDF_NO_SAME_DAY_COPY')
+        return
+    pdf=make_pdf(cards,now.strftime('%d.%m.%Y'))
+    data=BytesIO(pdf)
+    data.name=name
+    sent=await client.edit_message('me',file.id,file.raw_text,file=data,force_document=True,parse_mode=None)
+    if not sent or await sent.download_media(file=bytes)!=pdf:raise RuntimeError('PdfNotVerified')
+    print('AUDIT_PDF_UPDATED',len(cards))
 
 async def check(client,api):
     own=[]
@@ -292,7 +374,7 @@ async def main():
         await client.connect()
         if not await client.is_user_authorized():raise RuntimeError('Unauthorized')
         if mode=='check':await check(client,api)
-        elif mode in ('launch','sync','hide','restore','protect'):await sync(client,api,mode)
+        elif mode in ('launch','sync','hide','restore','protect','expand'):await sync(client,api,mode)
         else:raise ValueError('UnknownOperation')
     except api.errors.FloodWaitError as exc:
         cooldown=min(604800,2*(max(60,exc.seconds or 60)+120))

@@ -10,7 +10,7 @@ HANDLE='CanauxMrXpronos'
 TITLE='Canaux Telegram à vendre | MR XPRONOS'
 ABOUT=('Visite les canaux, compare les prix et fais une offre à @'+SELLER+
        '. Prix négociables en FCFA. Promotion après achat sur devis.')
-SECTIONS={'Films':('🎬','F'), 'Actu foot':('⚽','A'), 'Crypto':('🪙','C')}
+SECTIONS={'Films':('🎬','F'), 'Actu foot':('⚽','A'), 'Crypto':('🪙','C'), 'Autres':('📌','D')}
 LIMIT=5
 
 def link(url,text):
@@ -32,9 +32,10 @@ def start(key):
     return '#MX'+key
 
 def line(a):
+    details=(f'{fr(a.views)} vues médianes' if a.views is not None else 'Vues récentes indisponibles')
     return (f'<b>{escape(a.title)}</b>  ·  <code>{a.code}</code>\n'
             f'{escape(a.description)}\n'
-            f'{fr(a.subscribers)} abonnés  ·  {fr(a.views)} vues médianes\n'
+            f'{fr(a.subscribers)} abonnés  ·  {details}\n'
             f'<b>{fr(a.price)} FCFA</b>  ·  À négocier\n'
             +link(a.visit,'Visiter le canal')+'   ›   '+link(offer(a),'Faire une offre'))
 

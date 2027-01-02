@@ -20,7 +20,8 @@ BLUE='#075CD5'
 MINT='#69E5C3'
 THEMES={'Films':('Films et séries','#653BC3','#F1EBFF'),
         'Actu foot':('Actualités foot','#087558','#DDF8EC'),
-        'Crypto':('Cryptomonnaies','#135BC2','#E2EFFF')}
+        'Crypto':('Cryptomonnaies','#135BC2','#E2EFFF'),
+        'Autres':('Autres canaux','#874811','#FFF1DE')}
 FONTS='/usr/share/fonts/truetype/dejavu/'
 for key,suffix in [('R',''),('B','-Bold')]:
     fonts.registerFont(TTFont(key,FONTS+'DejaVuSans'+suffix+'.ttf'))
@@ -32,7 +33,7 @@ class Card:
     title:str
     description:str
     subscribers:int
-    views:int
+    views:int | None
     price:int
     visit:str
 
@@ -54,6 +55,8 @@ def safe_title(raw):
 
 def description(theme,title):
     s=''.join(c for c in unicodedata.normalize('NFKD',title.lower()) if not unicodedata.combining(c))
+    if theme=='Autres':
+        return 'Découvre les publications et le public de ce canal sur Telegram.'
     rules={
         'Films':[
             ('manga|anime|jujutsu|one piece|bleach|jojo|apothicaire|black clover|naruto','Pour les fans de mangas et de séries animées.'),
@@ -170,7 +173,15 @@ def make_pdf(cards,date_label):
     txt(20,292,'Tous les prix sont négociables et exprimés en FCFA.',12,SUB)
     for i,(cat,items) in enumerate(groups.items()):
         label,col,light=THEMES[cat]
-        y=311+i*83
+        y=304+i*64 if len(groups)>3 else 311+i*83
+        if len(groups)>3:
+            rect(16,y,358,59,WHITE,12)
+            icon(50,y+30,cat,col)
+            txt(86,y+24,label,14,INK,True)
+            txt(86,y+44,f'{len(items)} '+('canaux' if len(items)>1 else 'canal')+'  ·  dès '+fr(items[0].price)+' F',11,SUB)
+            txt(352,y+37,'›',24,col,True,right=True)
+            link(16,y,358,59,'#'+cat)
+            continue
         rect(16,y,358,74,WHITE,13)
         rect(29,y+13,48,48,light,13);icon(53,y+37,cat,col)
         txt(91,y+31,label,15,INK,True)
