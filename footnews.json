@@ -86,7 +86,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T06:43:26.781404+00:00"
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -275,6 +275,98 @@
     "quality_score": 80
   },
   {
+    "slug": "ef91c428f3cf7c0e",
+    "title": "Manchester City : Maresca prévient Donnarumma",
+    "summary": "C’est le sujet qui tient en haleine les fans de Manchester City ces derniers jours : faut-il se débarrasser de Gianluigi Donnarumma et introniser définitivement Geronimo Rulli en portier titulaire ? (…)",
+    "summary_short": "C’est le sujet qui tient en haleine les fans de Manchester City ces derniers jours : faut-il se débarrasser de Gianluigi Donnarumma et introniser définitivement Geronimo Rulli en portier titulaire ? (…)",
+    "content": "C’est le sujet qui tient en haleine les fans de Manchester City ces derniers jours : faut-il se débarrasser de Gianluigi Donnarumma et introniser définitivement Geronimo Rulli en portier titulaire ? (…)",
+    "paragraphs": [
+      "C’est le sujet qui tient en haleine les fans de Manchester City ces derniers jours : faut-il se débarrasser de Gianluigi Donnarumma et introniser définitivement Geronimo Rulli en portier titulaire ? (…)"
+    ],
+    "key_points": [
+      "C’est le sujet qui tient en haleine les fans de Manchester City ces derniers jours : faut-il se débarrasser de Gianluigi Donnarumma et introniser définitivement Geronimo Rulli en portier titulaire ? (…)"
+    ],
+    "telegram_summary": "C’est le sujet qui tient en haleine les fans de Manchester City ces derniers jours : faut-il se débarrasser de Gianluigi Donnarumma et introniser définitivement Geronimo Rulli en portier titulaire ? (…)",
+    "link": "https://www.footmercato.net/a6710998563175802883-manchester-city-maresca-previent-donnarumma",
+    "source_url": "https://www.footmercato.net/a6710998563175802883-manchester-city-maresca-previent-donnarumma",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ef91c428f3cf7c0e",
+    "published": "2027-01-01T22:25:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine524440-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine524440-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50941311",
+      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+      "published": "2027-01-01T23:28:02Z",
+      "score": 0.222,
+      "matched_terms": [
+        "city",
+        "maresca"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester City",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "114745d8708afc2d",
+    "title": "Nantes : Dupé pas convoqué après sa bourde contre Versailles",
+    "summary": "Le 18 décembre dernier, Nantes se faisait éliminer dès les 32es de finale de Coupe de France par Versailles, avec en point d’orgue un CSC hallucinant inscrit par son gardien Maxime Dupé.",
+    "summary_short": "Le 18 décembre dernier, Nantes se faisait éliminer dès les 32es de finale de Coupe de France par Versailles, avec en point d’orgue un CSC hallucinant inscrit par son gardien Maxime Dupé.",
+    "content": "Le 18 décembre dernier, Nantes se faisait éliminer dès les 32es de finale de Coupe de France par Versailles, avec en point d’orgue un CSC hallucinant inscrit par son gardien Maxime Dupé. Les images de (…)",
+    "paragraphs": [
+      "Le 18 décembre dernier, Nantes se faisait éliminer dès les 32es de finale de Coupe de France par Versailles, avec en point d’orgue un CSC hallucinant inscrit par son gardien Maxime Dupé. Les images de (…)"
+    ],
+    "key_points": [
+      "Le 18 décembre dernier, Nantes se faisait éliminer dès les 32es de finale de Coupe de France par Versailles, avec en point d’orgue un CSC hallucinant inscrit par son gardien Maxime Dupé."
+    ],
+    "telegram_summary": "Le 18 décembre dernier, Nantes se faisait éliminer dès les 32es de finale de Coupe de France par Versailles, avec en point d’orgue un CSC hallucinant inscrit par son gardien Maxime Dupé.",
+    "link": "https://www.footmercato.net/a8003456086764198964-nantes-dupe-pas-convoque-apres-sa-bourde-contre-versailles",
+    "source_url": "https://www.footmercato.net/a8003456086764198964-nantes-dupe-pas-convoque-apres-sa-bourde-contre-versailles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=114745d8708afc2d",
+    "published": "2027-01-01T21:39:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree281609.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree281609.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "836fb0691c96ae17",
     "title": "Mercato PSG : Les dirigeants parisiens connaissent le prix à payer pour Amad Diallo !",
     "summary": "Manchester United aurait fixé son tarif pour un départ hivernal de son ailier, Amad Diallo, annoncé dans le viseur du PSG.",
@@ -342,6 +434,181 @@
       "Maxifoot"
     ],
     "quality_score": 78
+  },
+  {
+    "slug": "1842709b491a5b2e",
+    "title": "Manchester City : Rayan Aït-Nouri dans le viseur de la Juventus",
+    "summary": "L’avenir de Rayan Aït-Nouri pourrait s’écrire loin de Manchester City. En difficulté pour obtenir du temps de jeu depuis son arrivée chez les Skyblues, l’international algérien n’a disputé que cinq (…)",
+    "summary_short": "L’avenir de Rayan Aït-Nouri pourrait s’écrire loin de Manchester City. En difficulté pour obtenir du temps de jeu depuis son arrivée chez les Skyblues, l’international algérien n’a disputé que cinq (…)",
+    "content": "L’avenir de Rayan Aït-Nouri pourrait s’écrire loin de Manchester City. En difficulté pour obtenir du temps de jeu depuis son arrivée chez les Skyblues, l’international algérien n’a disputé que cinq (…)",
+    "paragraphs": [
+      "L’avenir de Rayan Aït-Nouri pourrait s’écrire loin de Manchester City. En difficulté pour obtenir du temps de jeu depuis son arrivée chez les Skyblues, l’international algérien n’a disputé que cinq (…)"
+    ],
+    "key_points": [
+      "L’avenir de Rayan Aït-Nouri pourrait s’écrire loin de Manchester City.",
+      "En difficulté pour obtenir du temps de jeu depuis son arrivée chez les Skyblues, l’international algérien n’a disputé que cinq (…)"
+    ],
+    "telegram_summary": "L’avenir de Rayan Aït-Nouri pourrait s’écrire loin de Manchester City. En difficulté pour obtenir du temps de jeu depuis son arrivée chez les Skyblues, l’international algérien n’a disputé que cinq (…)",
+    "link": "https://www.footmercato.net/a8217317991567962067-manchester-city-rayan-ait-nouri-dans-le-viseur-de-la-juventus",
+    "source_url": "https://www.footmercato.net/a8217317991567962067-manchester-city-rayan-ait-nouri-dans-le-viseur-de-la-juventus",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1842709b491a5b2e",
+    "published": "2027-01-01T20:34:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-08-23t135601-614.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-08-23t135601-614.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1255590aea4dae38",
+    "title": "Benatia défend encore son bilan à l’OM et assume son départ",
+    "summary": "Medhi Benatia a vivement défendu son bilan à l’Olympique de Marseille lors d’un échange tendu avec Walid Acherchour dans l’émission Les Affranchis. Alors que le consultant lui reprochait certaines (…)",
+    "summary_short": "Medhi Benatia a vivement défendu son bilan à l’Olympique de Marseille lors d’un échange tendu avec Walid Acherchour dans l’émission Les Affranchis. Alors que le consultant lui reprochait certaines (…)",
+    "content": "Medhi Benatia a vivement défendu son bilan à l’Olympique de Marseille lors d’un échange tendu avec Walid Acherchour dans l’émission Les Affranchis. Alors que le consultant lui reprochait certaines (…)",
+    "paragraphs": [
+      "Medhi Benatia a vivement défendu son bilan à l’Olympique de Marseille lors d’un échange tendu avec Walid Acherchour dans l’émission Les Affranchis. Alors que le consultant lui reprochait certaines (…)"
+    ],
+    "key_points": [
+      "Medhi Benatia a vivement défendu son bilan à l’Olympique de Marseille lors d’un échange tendu avec Walid Acherchour dans l’émission Les Affranchis.",
+      "Alors que le consultant lui reprochait certaines (…)"
+    ],
+    "telegram_summary": "Medhi Benatia a vivement défendu son bilan à l’Olympique de Marseille lors d’un échange tendu avec Walid Acherchour dans l’émission Les Affranchis. Alors que le consultant lui reprochait certaines (…)",
+    "link": "https://www.footmercato.net/a8774576928446710958-benatia-defend-encore-son-bilan-a-lom-et-assume-son-depart",
+    "source_url": "https://www.footmercato.net/a8774576928446710958-benatia-defend-encore-son-bilan-a-lom-et-assume-son-depart",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1255590aea4dae38",
+    "published": "2027-01-01T20:14:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/benatia-rdz.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/benatia-rdz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "b59479836735eedc",
+    "title": "Deux clubs sont déjà prêts à relancer Robinio Vaz !",
+    "summary": "Pointé du doigt par son entraîneur à Hull City, Robinio Vaz n’a pas eu le coup de projecteur rêvé pour un jeune attaquant de 19 ans. Mais puisque son prêt va toucher à sa fin, il suscite déjà (…)",
+    "summary_short": "Pointé du doigt par son entraîneur à Hull City, Robinio Vaz n’a pas eu le coup de projecteur rêvé pour un jeune attaquant de 19 ans. Mais puisque son prêt va toucher à sa fin, il suscite déjà (…)",
+    "content": "Pointé du doigt par son entraîneur à Hull City, Robinio Vaz n’a pas eu le coup de projecteur rêvé pour un jeune attaquant de 19 ans. Mais puisque son prêt va toucher à sa fin, il suscite déjà (…)",
+    "paragraphs": [
+      "Pointé du doigt par son entraîneur à Hull City, Robinio Vaz n’a pas eu le coup de projecteur rêvé pour un jeune attaquant de 19 ans. Mais puisque son prêt va toucher à sa fin, il suscite déjà (…)"
+    ],
+    "key_points": [
+      "Pointé du doigt par son entraîneur à Hull City, Robinio Vaz n’a pas eu le coup de projecteur rêvé pour un jeune attaquant de 19 ans.",
+      "Mais puisque son prêt va toucher à sa fin, il suscite déjà (…)"
+    ],
+    "telegram_summary": "Pointé du doigt par son entraîneur à Hull City, Robinio Vaz n’a pas eu le coup de projecteur rêvé pour un jeune attaquant de 19 ans. Mais puisque son prêt va toucher à sa fin, il suscite déjà (…)",
+    "link": "https://www.footmercato.net/a439199501205351739-deux-clubs-sont-deja-prets-a-relancer-robinio-vaz",
+    "source_url": "https://www.footmercato.net/a439199501205351739-deux-clubs-sont-deja-prets-a-relancer-robinio-vaz",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b59479836735eedc",
+    "published": "2027-01-01T20:00:39+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robinio-vaz.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robinio-vaz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "12f703899138b793",
+    "title": "Mercato : le PSG est ultra sollicité pour Khalil Ayari",
+    "summary": "Prêté cette saison à Dunkerque par le PSG, Khalil Ayari s’est affirmé comme l’un des joueurs frissons de cette première partie de championnat en Ligue 2. L’ailier tunisien de 21 ans a inscrit 4 buts, (…)",
+    "summary_short": "Prêté cette saison à Dunkerque par le PSG, Khalil Ayari s’est affirmé comme l’un des joueurs frissons de cette première partie de championnat en Ligue 2. L’ailier tunisien de 21 ans a inscrit 4 buts, (…)",
+    "content": "Prêté cette saison à Dunkerque par le PSG, Khalil Ayari s’est affirmé comme l’un des joueurs frissons de cette première partie de championnat en Ligue 2. L’ailier tunisien de 21 ans a inscrit 4 buts, (…)",
+    "paragraphs": [
+      "Prêté cette saison à Dunkerque par le PSG, Khalil Ayari s’est affirmé comme l’un des joueurs frissons de cette première partie de championnat en Ligue 2. L’ailier tunisien de 21 ans a inscrit 4 buts, (…)"
+    ],
+    "key_points": [
+      "Prêté cette saison à Dunkerque par le PSG, Khalil Ayari s’est affirmé comme l’un des joueurs frissons de cette première partie de championnat en Ligue 2.",
+      "L’ailier tunisien de 21 ans a inscrit 4 buts, (…)"
+    ],
+    "telegram_summary": "Prêté cette saison à Dunkerque par le PSG, Khalil Ayari s’est affirmé comme l’un des joueurs frissons de cette première partie de championnat en Ligue 2. L’ailier tunisien de 21 ans a inscrit 4 buts, (…)",
+    "link": "https://www.footmercato.net/a6963777312168584008-mercato-le-psg-est-ultra-sollicite-pour-khalil-ayari",
+    "source_url": "https://www.footmercato.net/a6963777312168584008-mercato-le-psg-est-ultra-sollicite-pour-khalil-ayari",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12f703899138b793",
+    "published": "2027-01-01T19:37:25+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo810163-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo810163-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "011ca50809d2e93e",
+    "title": "L’AC Milan lance les négociations pour Amad Diallo",
+    "summary": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
+    "summary_short": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
+    "content": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
+    "paragraphs": [
+      "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)"
+    ],
+    "key_points": [
+      "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir.",
+      "Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)"
+    ],
+    "telegram_summary": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
+    "link": "https://www.footmercato.net/a2099223341609631871-lac-milan-lance-les-negociations-pour-amad-diallo",
+    "source_url": "https://www.footmercato.net/a2099223341609631871-lac-milan-lance-les-negociations-pour-amad-diallo",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=011ca50809d2e93e",
+    "published": "2027-01-01T19:19:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2122.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2122.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "c01a24d9cdbe96d4",
@@ -588,6 +855,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "a92b9df05ff9c7b7",
+    "title": "PSG : \"L'assaut final\", la presse italienne fait sa grande annonce pour Yildiz",
+    "summary": "Alors que le mercato a officiellement ouvert ses portes hier, le Paris Saint-Germain ne compte plus perdre de temps dans le dossier Kenan Yildiz.",
+    "summary_short": "Alors que le mercato a officiellement ouvert ses portes hier, le Paris Saint-Germain ne compte plus perdre de temps dans le dossier Kenan Yildiz.",
+    "content": "Alors que le mercato a officiellement ouvert ses portes hier, le Paris Saint-Germain ne compte plus perdre de temps dans le dossier Kenan Yildiz.",
+    "paragraphs": [
+      "Alors que le mercato a officiellement ouvert ses portes hier, le Paris Saint-Germain ne compte plus perdre de temps dans le dossier Kenan Yildiz."
+    ],
+    "key_points": [
+      "Alors que le mercato a officiellement ouvert ses portes hier, le Paris Saint-Germain ne compte plus perdre de temps dans le dossier Kenan Yildiz."
+    ],
+    "telegram_summary": "Alors que le mercato a officiellement ouvert ses portes hier, le Paris Saint-Germain ne compte plus perdre de temps dans le dossier Kenan Yildiz.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-lassaut-final-la-presse-italienne-fait-sa-grande-annonce-pour-yildiz-1018450",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-lassaut-final-la-presse-italienne-fait-sa-grande-annonce-pour-yildiz-1018450",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a92b9df05ff9c7b7",
+    "published": "2027-01-02T06:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018450/413393/1200-L-psg-l-assaut-final-la-presse-italienne-fait-sa-grande-annonce-pour-yildiz.jpg",
+    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018450/413393/1200-L-psg-l-assaut-final-la-presse-italienne-fait-sa-grande-annonce-pour-yildiz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1a7a580603465943",
@@ -964,7 +1265,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T06:43:26.781404+00:00"
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1061,7 +1362,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T06:43:26.781404+00:00"
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1137,6 +1438,72 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "f95e50bc421dc98e",
+    "title": "Bayern : Uli Hoeness persiste et signe pour Jamal Musiala !",
+    "summary": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "summary_short": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "content": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "paragraphs": [
+      "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)"
+    ],
+    "key_points": [
+      "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines.",
+      "En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)"
+    ],
+    "telegram_summary": "Le sujet a fait couler beaucoup d’encre en Allemagne ces dernières semaines. En laissant entendre que Musiala ne reviendrait jamais à son niveau et que cela nuisait au Bayern Munich, l’ancien (…)",
+    "link": "https://www.footmercato.net/a157828935336876113-bayern-uli-hoeness-persiste-et-signe-pour-jamal-musiala",
+    "source_url": "https://www.footmercato.net/a157828935336876113-bayern-uli-hoeness-persiste-et-signe-pour-jamal-musiala",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f95e50bc421dc98e",
+    "published": "2027-01-01T22:58:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50602935",
+      "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich",
+      "published": "2026-11-26T16:21:13Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bayern",
+        "jamal",
+        "musiala"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Germany"
+      ],
+      "athletes": [
+        "Jamal Musiala",
+        "Joshua Kimmich"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "c5b856fc7a19bb88",
@@ -1309,39 +1676,136 @@
     "quality_score": 80
   },
   {
-    "slug": "8856cca6c8d19b9b",
-    "title": "Equipe de France : \"Je lui trouve toutes les excuses du monde\" ... La nouvelle sortie XXL de Nasri pour défendre Cherki",
-    "summary": "Rayan Cherki a un fervent soutien en la personne de Samir Nasri. Ce dernier n'a pas manqué de défendre une nouvelle fois l'international français, qui ne jouit pas d'une cote énorme à l'instant T chez son entraîneur, Enzo Maresca.",
-    "summary_short": "Rayan Cherki a un fervent soutien en la personne de Samir Nasri. Ce dernier n'a pas manqué de défendre une nouvelle fois l'international français, qui ne jouit pas d'une cote énorme à l'instant T chez son entraîneur, Enzo Maresca.",
-    "content": "Rayan Cherki a un fervent soutien en la personne de Samir Nasri. Ce dernier n'a pas manqué de défendre une nouvelle fois l'international français, qui ne jouit pas d'une cote énorme à l'instant T chez son entraîneur, Enzo Maresca.",
+    "slug": "c226048bc0f98084",
+    "title": "Premier League : Leeds déroule face à Everton",
+    "summary": "Le premier match de l’année 2027 a bien évidemment eu lieu en Angleterre, du côté de Leeds qui recevait Everton en ouverture de la 19e journée de Premier League. De match, il n’y en a pas vraiment eu (…)",
+    "summary_short": "Le premier match de l’année 2027 a bien évidemment eu lieu en Angleterre, du côté de Leeds qui recevait Everton en ouverture de la 19e journée de Premier League. De match, il n’y en a pas vraiment eu (…)",
+    "content": "Le premier match de l’année 2027 a bien évidemment eu lieu en Angleterre, du côté de Leeds qui recevait Everton en ouverture de la 19e journée de Premier League. De match, il n’y en a pas vraiment eu (…)",
     "paragraphs": [
-      "Rayan Cherki a un fervent soutien en la personne de Samir Nasri. Ce dernier n'a pas manqué de défendre une nouvelle fois l'international français, qui ne jouit pas d'une cote énorme à l'instant T chez son entraîneur, Enzo Maresca."
+      "Le premier match de l’année 2027 a bien évidemment eu lieu en Angleterre, du côté de Leeds qui recevait Everton en ouverture de la 19e journée de Premier League. De match, il n’y en a pas vraiment eu (…)"
     ],
     "key_points": [
-      "Rayan Cherki a un fervent soutien en la personne de Samir Nasri.",
-      "Ce dernier n'a pas manqué de défendre une nouvelle fois l'international français, qui ne jouit pas d'une cote énorme à l'instant T chez son entraîneur, Enzo Maresca."
+      "Le premier match de l’année 2027 a bien évidemment eu lieu en Angleterre, du côté de Leeds qui recevait Everton en ouverture de la 19e journée de Premier League.",
+      "De match, il n’y en a pas vraiment eu (…)"
     ],
-    "telegram_summary": "Rayan Cherki a un fervent soutien en la personne de Samir Nasri. Ce dernier n'a pas manqué de défendre une nouvelle fois l'international français, qui ne jouit pas d'une cote énorme à l'instant T chez son entraîneur, Enzo Maresca.",
-    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-je-lui-trouve-toutes-les-excuses-du-monde-la-nouvelle-sortie-xxl-de-nasri-pour-defendre-cherki-1018429",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-je-lui-trouve-toutes-les-excuses-du-monde-la-nouvelle-sortie-xxl-de-nasri-pour-defendre-cherki-1018429",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8856cca6c8d19b9b",
-    "published": "2027-01-01T21:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2027/01/photo_article/1018429/413387/1200-L-equipe-de-france-je-lui-trouve-toutes-les-excuses-du-monde-la-nouvelle-sortie-xxl-de-nasri-pour-dfendre-cherki.jpg",
-    "source_image": "https://static.onzemondial.com/8/2027/01/photo_article/1018429/413387/1200-L-equipe-de-france-je-lui-trouve-toutes-les-excuses-du-monde-la-nouvelle-sortie-xxl-de-nasri-pour-dfendre-cherki.jpg",
+    "telegram_summary": "Le premier match de l’année 2027 a bien évidemment eu lieu en Angleterre, du côté de Leeds qui recevait Everton en ouverture de la 19e journée de Premier League. De match, il n’y en a pas vraiment eu (…)",
+    "link": "https://www.footmercato.net/a5637445402191367544-premier-league-leeds-deroule-face-a-everton",
+    "source_url": "https://www.footmercato.net/a5637445402191367544-premier-league-leeds-deroule-face-a-everton",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c226048bc0f98084",
+    "published": "2027-01-01T21:54:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine403455.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine403455.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
+    "source": "Foot Mercato",
+    "source_priority": 92,
     "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50925180",
+      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+      "published": "2027-01-01T08:40:38Z",
+      "score": 0.222,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Chelsea",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "52e1755467815122",
+    "title": "Serge Aurier revient sur son passage mouvementé au PSG",
+    "summary": "Dix ans après son aventure parisienne, Serge Aurier est revenu sur son passage au Paris Saint-Germain dans un entretien accordé au Parisien. Interrogé sur l’éventuel impact de cet épisode sur la suite (…)",
+    "summary_short": "Dix ans après son aventure parisienne, Serge Aurier est revenu sur son passage au Paris Saint-Germain dans un entretien accordé au Parisien. Interrogé sur l’éventuel impact de cet épisode sur la suite (…)",
+    "content": "Dix ans après son aventure parisienne, Serge Aurier est revenu sur son passage au Paris Saint-Germain dans un entretien accordé au Parisien. Interrogé sur l’éventuel impact de cet épisode sur la suite (…)",
+    "paragraphs": [
+      "Dix ans après son aventure parisienne, Serge Aurier est revenu sur son passage au Paris Saint-Germain dans un entretien accordé au Parisien. Interrogé sur l’éventuel impact de cet épisode sur la suite (…)"
+    ],
+    "key_points": [
+      "Dix ans après son aventure parisienne, Serge Aurier est revenu sur son passage au Paris Saint-Germain dans un entretien accordé au Parisien.",
+      "Interrogé sur l’éventuel impact de cet épisode sur la suite (…)"
+    ],
+    "telegram_summary": "Dix ans après son aventure parisienne, Serge Aurier est revenu sur son passage au Paris Saint-Germain dans un entretien accordé au Parisien. Interrogé sur l’éventuel impact de cet épisode sur la suite (…)",
+    "link": "https://www.footmercato.net/a325384248168668156-serge-aurier-revient-sur-son-passage-mouvemente-au-psg",
+    "source_url": "https://www.footmercato.net/a325384248168668156-serge-aurier-revient-sur-son-passage-mouvemente-au-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52e1755467815122",
+    "published": "2027-01-01T21:23:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/serge-aurier-civ.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/serge-aurier-civ.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 2,
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "Onze Mondial"
+      "Foot Mercato"
     ],
-    "quality_score": 80
+    "quality_score": 92
+  },
+  {
+    "slug": "c5244203c1cebf71",
+    "title": "Ligue 1 : la saison 2026-2027 est-elle vraiment la pire depuis des années ?",
+    "summary": "Alors que le championnat français est régulièrement critiqué pour son manque de spectacle et son déficit d’attractivité, les chiffres de cette saison 2026-2027 racontent une histoire plus nuancée. (…)",
+    "summary_short": "Alors que le championnat français est régulièrement critiqué pour son manque de spectacle et son déficit d’attractivité, les chiffres de cette saison 2026-2027 racontent une histoire plus nuancée. (…)",
+    "content": "Alors que le championnat français est régulièrement critiqué pour son manque de spectacle et son déficit d’attractivité, les chiffres de cette saison 2026-2027 racontent une histoire plus nuancée. (…)",
+    "paragraphs": [
+      "Alors que le championnat français est régulièrement critiqué pour son manque de spectacle et son déficit d’attractivité, les chiffres de cette saison 2026-2027 racontent une histoire plus nuancée. (…)"
+    ],
+    "key_points": [
+      "Alors que le championnat français est régulièrement critiqué pour son manque de spectacle et son déficit d’attractivité, les chiffres de cette saison 2026-2027 racontent une histoire plus nuancée. (…)"
+    ],
+    "telegram_summary": "Alors que le championnat français est régulièrement critiqué pour son manque de spectacle et son déficit d’attractivité, les chiffres de cette saison 2026-2027 racontent une histoire plus nuancée. (…)",
+    "link": "https://www.footmercato.net/a5841062266773120687-ligue-1-la-saison-2026-2027-est-elle-vraiment-la-pire-depuis-des-annees",
+    "source_url": "https://www.footmercato.net/a5841062266773120687-ligue-1-la-saison-2026-2027-est-elle-vraiment-la-pire-depuis-des-annees",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5244203c1cebf71",
+    "published": "2027-01-01T21:01:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo603725-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo603725-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "6d0ebc8dc2c0a1c5",
@@ -1376,6 +1840,41 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "4d955ff5c603bc09",
+    "title": "PSG : une première offre à venir pour Kenan Yildiz ?",
+    "summary": "Le PSG a décidé de passer à l’action sur Kenan Yildiz, et a effectué tout le travail préparatoire auprès du joueur et son entourage pour baliser le terrain. Reste désormais à convaincre la Juventus de (…)",
+    "summary_short": "Le PSG a décidé de passer à l’action sur Kenan Yildiz, et a effectué tout le travail préparatoire auprès du joueur et son entourage pour baliser le terrain. Reste désormais à convaincre la Juventus de (…)",
+    "content": "Le PSG a décidé de passer à l’action sur Kenan Yildiz, et a effectué tout le travail préparatoire auprès du joueur et son entourage pour baliser le terrain. Reste désormais à convaincre la Juventus de (…)",
+    "paragraphs": [
+      "Le PSG a décidé de passer à l’action sur Kenan Yildiz, et a effectué tout le travail préparatoire auprès du joueur et son entourage pour baliser le terrain. Reste désormais à convaincre la Juventus de (…)"
+    ],
+    "key_points": [
+      "Le PSG a décidé de passer à l’action sur Kenan Yildiz, et a effectué tout le travail préparatoire auprès du joueur et son entourage pour baliser le terrain.",
+      "Reste désormais à convaincre la Juventus de (…)"
+    ],
+    "telegram_summary": "Le PSG a décidé de passer à l’action sur Kenan Yildiz, et a effectué tout le travail préparatoire auprès du joueur et son entourage pour baliser le terrain. Reste désormais à convaincre la Juventus de (…)",
+    "link": "https://www.footmercato.net/a1921846971318180750-psg-une-premiere-offre-a-venir-pour-kenan-yildiz",
+    "source_url": "https://www.footmercato.net/a1921846971318180750-psg-une-premiere-offre-a-venir-pour-kenan-yildiz",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d955ff5c603bc09",
+    "published": "2027-01-01T20:51:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yildiz.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yildiz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "51cd39c754d2b2bc",
@@ -1480,6 +1979,41 @@
     "quality_score": 85
   },
   {
+    "slug": "17ef272c8059d79d",
+    "title": "Manchester United : Lisandro Martínez veut rejoindre l’Atlético de Madrid",
+    "summary": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
+    "summary_short": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
+    "content": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
+    "paragraphs": [
+      "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)"
+    ],
+    "key_points": [
+      "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid.",
+      "Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)"
+    ],
+    "telegram_summary": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
+    "link": "https://www.footmercato.net/a5959098673255264948-manchester-united-lisandro-martinez-veut-rejoindre-latletico-de-madrid",
+    "source_url": "https://www.footmercato.net/a5959098673255264948-manchester-united-lisandro-martinez-veut-rejoindre-latletico-de-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17ef272c8059d79d",
+    "published": "2027-01-01T19:56:14+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lisandro-martinez-2627-4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lisandro-martinez-2627-4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "c33346d95b4da058",
     "title": "Mercato : Deux clubs français veulent rapatrier ce talent offensif bien connu de la Ligue 1 !",
     "summary": "Zakaria Aboukhlal, l'ailier du Torino FC, pourrait faire son retour en Ligue 1 cet hiver.",
@@ -1548,6 +2082,105 @@
     "quality_score": 85
   },
   {
+    "slug": "5e8b59486f6b6bdd",
+    "title": "Mbappé, Ronaldo, Messi…quelle réussite pour les stars du football devenues actionnaires de clubs ?",
+    "summary": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "summary_short": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "content": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "paragraphs": [
+      "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)"
+    ],
+    "key_points": [
+      "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels.",
+      "Une tendance qui concerne même les joueurs encore en activité et (…)"
+    ],
+    "telegram_summary": "Depuis plusieurs années, les grands noms du football mondial n’hésitent pas à prendre le contrôle majoritaire de clubs professionnels. Une tendance qui concerne même les joueurs encore en activité et (…)",
+    "link": "https://www.footmercato.net/a4115847244417732993-mbappe-ronaldo-messi-quelle-reussite-pour-les-stars-du-football-devenues-actionnaires-de-clubs",
+    "source_url": "https://www.footmercato.net/a4115847244417732993-mbappe-ronaldo-messi-quelle-reussite-pour-les-stars-du-football-devenues-actionnaires-de-clubs",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e8b59486f6b6bdd",
+    "published": "2027-01-01T19:05:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-6b2394c5ee526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-6b2394c5ee526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50734545",
+      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
+      "published": "2026-12-10T01:31:36Z",
+      "score": 0.214,
+      "matched_terms": [
+        "mbappe",
+        "messi",
+        "ronaldo"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2027-01-02T07:10:22.579794+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "72a69efbe884c05e",
+    "title": "Décès de Diógenes : le pilote du bateau livre sa version des faits",
+    "summary": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "summary_short": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "content": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "paragraphs": [
+      "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)"
+    ],
+    "key_points": [
+      "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence.",
+      "Après avoir été arrêté par la police brésilienne, suite à (…)"
+    ],
+    "telegram_summary": "Trois jours après le terrible drame survenu au Brésil, ayant causé la mort de Diógenes, le pilote du bateau accidenté est sorti du silence. Après avoir été arrêté par la police brésilienne, suite à (…)",
+    "link": "https://www.footmercato.net/a4009046518212088528-deces-de-diogenes-le-pilote-du-bateau-livre-sa-version-des-faits",
+    "source_url": "https://www.footmercato.net/a4009046518212088528-deces-de-diogenes-le-pilote-du-bateau-livre-sa-version-des-faits",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=72a69efbe884c05e",
+    "published": "2027-01-01T18:58:45+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/santos-6b34ab18c7b22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "9abc3d21ab17e3c0",
     "title": "Mercato Lens : Après Franjo Ivanovic, une autre recrue estivale du RC Lens se dirige aussi vers la sortie !",
     "summary": "Revenu cet été au RC Lens, Thorgan Hazard pourrait déjà quitter le club artésien.",
@@ -1582,6 +2215,41 @@
     "quality_score": 88
   },
   {
+    "slug": "8be33acf30b5c9ca",
+    "title": "Samir Nasri prend la défense de Rayan Cherki et pointe du doigt la gestion d’Enzo Maresca !",
+    "summary": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "summary_short": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "content": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "paragraphs": [
+      "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)"
+    ],
+    "key_points": [
+      "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki.",
+      "Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)"
+    ],
+    "telegram_summary": "Samir Nasri n’a pas mâché ses mots pour prendre la défense de Rayan Cherki. Dans l’émission Les Affranchis, l’ancien international français a d’abord dénoncé le traitement médiatique réservé au joueur (…)",
+    "link": "https://www.footmercato.net/a6228352929781241145-samir-nasri-prend-la-defense-de-rayan-cherki-et-pointe-du-doigt-la-gestion-denzo-maresca",
+    "source_url": "https://www.footmercato.net/a6228352929781241145-samir-nasri-prend-la-defense-de-rayan-cherki-et-pointe-du-doigt-la-gestion-denzo-maresca",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8be33acf30b5c9ca",
+    "published": "2027-01-01T18:34:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "ff4cce031545b0a2",
     "title": "Mercato SCO : Angers SCO s'offre (déjà) sa deuxième recrue de l'hiver ! (officiel)",
     "summary": "Faitout Maouassa a signé avec Angers SCO.",
@@ -1614,635 +2282,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d92ee274be17fb5b",
-    "title": "FC Barcelone : Hansi Flick : \"Commencer la nouvelle année avec la même énergie et la même attitude\"",
-    "summary": "Le FC Barcelone disputera sa première journée de 2027 face à l'Espanyol et pour Hansi Flick, rien ne change pour son équipe, il faut continuer \"avec la même énergie et la même attitude.",
-    "summary_short": "Le FC Barcelone disputera sa première journée de 2027 face à l'Espanyol et pour Hansi Flick, rien ne change pour son équipe, il faut continuer \"avec la même énergie et la même attitude.",
-    "content": "Le FC Barcelone disputera sa première journée de 2027 face à l'Espanyol et pour Hansi Flick, rien ne change pour son équipe, il faut continuer \"avec la même énergie et la même attitude.",
-    "paragraphs": [
-      "Le FC Barcelone disputera sa première journée de 2027 face à l'Espanyol et pour Hansi Flick, rien ne change pour son équipe, il faut continuer \"avec la même énergie et la même attitude."
-    ],
-    "key_points": [
-      "Le FC Barcelone disputera sa première journée de 2027 face à l'Espanyol et pour Hansi Flick, rien ne change pour son équipe, il faut continuer \"avec la même énergie et la même attitude."
-    ],
-    "telegram_summary": "Le FC Barcelone disputera sa première journée de 2027 face à l'Espanyol et pour Hansi Flick, rien ne change pour son équipe, il faut continuer \"avec la même énergie et la même attitude.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-hansi-flick-commencer-la-nouvelle-annee-avec-la-meme-energie-et-la-meme-attitude-550708.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-hansi-flick-commencer-la-nouvelle-annee-avec-la-meme-energie-et-la-meme-attitude-550708.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d92ee274be17fb5b",
-    "published": "2027-01-01T17:45:00+00:00",
-    "image": "https://s2.dmcdn.net/v/iILsk1hD-9ET19RKj/x1080",
-    "source_image": "https://s2.dmcdn.net/v/iILsk1hD-9ET19RKj/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f7b6475e7b96ce3f",
-    "title": "Manchester City : Enzo Maresca va-t-il préférer Geronimo Rulli à Gianluigi Donnarumma face aux Spurs ?",
-    "summary": "Gerónimo Rulli a fait forte impression avec Manchester City face à Everton, mais Enzo Maresca pourrait-il revenir à Gianluigi Donnarumma ? Regarder la vidéo",
-    "summary_short": "Gerónimo Rulli a fait forte impression avec Manchester City face à Everton, mais Enzo Maresca pourrait-il revenir à Gianluigi Donnarumma ? Regarder la vidéo",
-    "content": "Gerónimo Rulli a fait forte impression avec Manchester City face à Everton, mais Enzo Maresca pourrait-il revenir à Gianluigi Donnarumma ? Regarder la vidéo",
-    "paragraphs": [
-      "Gerónimo Rulli a fait forte impression avec Manchester City face à Everton, mais Enzo Maresca pourrait-il revenir à Gianluigi Donnarumma ? Regarder la vidéo"
-    ],
-    "key_points": [
-      "Gerónimo Rulli a fait forte impression avec Manchester City face à Everton, mais Enzo Maresca pourrait-il revenir à Gianluigi Donnarumma ?"
-    ],
-    "telegram_summary": "Gerónimo Rulli a fait forte impression avec Manchester City face à Everton, mais Enzo Maresca pourrait-il revenir à Gianluigi Donnarumma ? Regarder la vidéo",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-enzo-maresca-va-t-il-preferer-geronimo-rulli-a-gianluigi-donnarumma-face-aux-spurs-550704.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-enzo-maresca-va-t-il-preferer-geronimo-rulli-a-gianluigi-donnarumma-face-aux-spurs-550704.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f7b6475e7b96ce3f",
-    "published": "2027-01-01T17:30:00+00:00",
-    "image": "https://s1.dmcdn.net/v/iIGxg1hDzIJIgKOFQ/x1080",
-    "source_image": "https://s1.dmcdn.net/v/iIGxg1hDzIJIgKOFQ/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "7c074cba8f693a58",
-    "title": "Comment Luis Enrique peut-il continuer de faire évoluer le PSG pour gagner encore en 2027 ?",
-    "summary": "Le changement, c'est tout le temps.",
-    "summary_short": "Le changement, c'est tout le temps.",
-    "content": "Le changement, c'est tout le temps.",
-    "paragraphs": [
-      "Le changement, c'est tout le temps."
-    ],
-    "key_points": [
-      "Le changement, c'est tout le temps."
-    ],
-    "telegram_summary": "Le changement, c'est tout le temps.",
-    "link": "https://www.sofoot.com/articles/comment-luis-enrique-peut-il-continuer-de-faire-evoluer-le-psg-pour-gagner-encore-en-2027",
-    "source_url": "https://www.sofoot.com/articles/comment-luis-enrique-peut-il-continuer-de-faire-evoluer-le-psg-pour-gagner-encore-en-2027",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c074cba8f693a58",
-    "published": "2027-01-01T17:00:38+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20093225/15623028.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20093225/15623028.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "bad793297bc01c7e",
-    "title": "AJ Auxerre : Des retours importants dans le groupe auxerrois pour affronter le FC Lorient",
-    "summary": "Le groupe de l'AJ Auxerre pour le match face au FC Lorient (J15 Ligue 1).",
-    "summary_short": "Le groupe de l'AJ Auxerre pour le match face au FC Lorient (J15 Ligue 1).",
-    "content": "Le groupe de l'AJ Auxerre pour le match face au FC Lorient (J15 Ligue 1).",
-    "paragraphs": [
-      "Le groupe de l'AJ Auxerre pour le match face au FC Lorient (J15 Ligue 1)."
-    ],
-    "key_points": [
-      "Le groupe de l'AJ Auxerre pour le match face au FC Lorient (J15 Ligue 1)."
-    ],
-    "telegram_summary": "Le groupe de l'AJ Auxerre pour le match face au FC Lorient (J15 Ligue 1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-des-retours-importants-dans-le-groupe-auxerrois-pour-affronter-le-fc-lorient-550705.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-des-retours-importants-dans-le-groupe-auxerrois-pour-affronter-le-fc-lorient-550705.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bad793297bc01c7e",
-    "published": "2027-01-01T16:57:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820141307-8081.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820141307-8081.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e3d0beeebea1c8a2",
-    "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-    "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-    "summary_short": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-    "content": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-    "paragraphs": [
-      "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership."
-    ],
-    "key_points": [
-      "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership."
-    ],
-    "telegram_summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e3d0beeebea1c8a2",
-    "published": "2027-01-01T16:52:59+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "e3c8ae00000c7cb4",
-    "title": "Mercato : L'OL et le TFC lorgnent ce défenseur de Premier League",
-    "summary": "L’Olympique Lyonnais et le TFC s’intéressent à Modou Kéba Cissé, mais Aston Villa ne semble pas disposé à laisser partir son jeune défenseur cet hiver.",
-    "summary_short": "L’Olympique Lyonnais et le TFC s’intéressent à Modou Kéba Cissé, mais Aston Villa ne semble pas disposé à laisser partir son jeune défenseur cet hiver.",
-    "content": "L’Olympique Lyonnais et le TFC s’intéressent à Modou Kéba Cissé, mais Aston Villa ne semble pas disposé à laisser partir son jeune défenseur cet hiver.",
-    "paragraphs": [
-      "L’Olympique Lyonnais et le TFC s’intéressent à Modou Kéba Cissé, mais Aston Villa ne semble pas disposé à laisser partir son jeune défenseur cet hiver."
-    ],
-    "key_points": [
-      "L’Olympique Lyonnais et le TFC s’intéressent à Modou Kéba Cissé, mais Aston Villa ne semble pas disposé à laisser partir son jeune défenseur cet hiver."
-    ],
-    "telegram_summary": "L’Olympique Lyonnais et le TFC s’intéressent à Modou Kéba Cissé, mais Aston Villa ne semble pas disposé à laisser partir son jeune défenseur cet hiver.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-l-ol-et-le-tfc-lorgnent-ce-defenseur-de-premier-league-550703.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-l-ol-et-le-tfc-lorgnent-ce-defenseur-de-premier-league-550703.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e3c8ae00000c7cb4",
-    "published": "2027-01-01T16:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2027/une/pl-20270101172811-6136.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2027/une/pl-20270101172811-6136.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50925180",
-      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
-      "published": "2027-01-01T08:40:38Z",
-      "score": 0.286,
-      "matched_terms": [
-        "league",
-        "premier"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Chelsea",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2027-01-02T06:43:26.781404+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "86da1d6be816aaf3",
-    "title": "TFC : Un retour et trois absents dans le groupe toulousain pour affronter Angers SCO",
-    "summary": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "summary_short": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "content": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "paragraphs": [
-      "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier."
-    ],
-    "key_points": [
-      "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier."
-    ],
-    "telegram_summary": "Le groupe du Toulouse FC pour le match face à Angers SCO, prévu ce samedi 2 janvier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-tfc-un-retour-et-trois-absents-dans-le-groupe-toulousain-pour-affronter-angers-sco-550701.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-tfc-un-retour-et-trois-absents-dans-le-groupe-toulousain-pour-affronter-angers-sco-550701.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=86da1d6be816aaf3",
-    "published": "2027-01-01T15:47:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816113422-8196.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816113422-8196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "505492dc8e8cff9a",
-    "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-    "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "summary_short": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "content": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "paragraphs": [
-      "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
-    ],
-    "key_points": [
-      "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
-    ],
-    "telegram_summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=505492dc8e8cff9a",
-    "published": "2027-01-01T15:44:39+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4c230f0042e2748b",
-    "title": "Mercato Nice : La sortie claire d'Olivier Pantaolini sur l'avenir d'Hicham Boudaoui",
-    "summary": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "summary_short": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "content": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "paragraphs": [
-      "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui."
-    ],
-    "key_points": [
-      "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui."
-    ],
-    "telegram_summary": "En conférence de presse ce jeudi, Olivier Pantaloni s'est exprimé sur la situation d'Hicham Boudaoui.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-la-sortie-claire-d-olivier-pantaolini-sur-l-avenir-d-hicham-boudaoui-550699.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-la-sortie-claire-d-olivier-pantaolini-sur-l-avenir-d-hicham-boudaoui-550699.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c230f0042e2748b",
-    "published": "2027-01-01T15:31:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206222729-2949.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206222729-2949.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c8e1cfe4f7b46275",
-    "title": "AJ Auxerre : Will Still annonce un très mauvaise nouvelle concernant Danny Namaso",
-    "summary": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "summary_short": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "content": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "paragraphs": [
-      "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville."
-    ],
-    "key_points": [
-      "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville."
-    ],
-    "telegram_summary": "L’AJ Auxerre pourrait perdre Danny Namaso pendant plusieurs mois à cause d'une blessure à la cheville.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-will-still-annonce-un-tres-mauvaise-nouvelle-concernant-danny-namaso-550697.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-will-still-annonce-un-tres-mauvaise-nouvelle-concernant-danny-namaso-550697.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8e1cfe4f7b46275",
-    "published": "2027-01-01T15:04:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261011183608-8324.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261011183608-8324.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "944b9977a80d7834",
-    "title": "Mercato PSG : Luis Enrique révèle avoir recalé des joueurs pour une raison bien précise",
-    "summary": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
-    "summary_short": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
-    "content": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
-    "paragraphs": [
-      "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée."
-    ],
-    "key_points": [
-      "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée."
-    ],
-    "telegram_summary": "Dans une interview au podcast espagnol Ozone, Luis Enrique a révélé avoir recalé certains joueurs en raison de leur vie privée.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-revele-avoir-recale-des-joueurs-pour-une-raison-bien-precise-550696.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-revele-avoir-recale-des-joueurs-pour-une-raison-bien-precise-550696.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=944b9977a80d7834",
-    "published": "2027-01-01T14:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "0fe7adbdd4d31847",
-    "title": "Quinze événements sportifs à ne pas manquer en 2027",
-    "summary": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
-    "summary_short": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
-    "content": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
-    "paragraphs": [
-      "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif."
-    ],
-    "key_points": [
-      "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer."
-    ],
-    "telegram_summary": "L’année 2026 vient tout juste de s’achever qu’il faut déjà se projeter sur le cru 2027 qui s’annonce réjouissant avec des rendez-vous à ne surtout pas manquer. Tour d’horizon non exhaustif.",
-    "link": "https://www.rfi.fr/fr/sports/20270101-quinze-%C3%A9v%C3%A9nements-sportifs-%C3%A0-ne-pas-manquer-en-2027",
-    "source_url": "https://www.rfi.fr/fr/sports/20270101-quinze-%C3%A9v%C3%A9nements-sportifs-%C3%A0-ne-pas-manquer-en-2027",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0fe7adbdd4d31847",
-    "published": "2027-01-01T07:10:10+00:00",
-    "image": "https://s.rfi.fr/media/display/81a70f54-f18e-11f1-a0ab-39135063a4e7/w:1024/p:16x9/AP23279678835518.jpg",
-    "source_image": "https://s.rfi.fr/media/display/81a70f54-f18e-11f1-a0ab-39135063a4e7/w:1024/p:16x9/AP23279678835518.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "b3a9595d399cbfe5",
-    "title": "Un nouvel ailier pour le PSG, le cas Lucas Chevalier, quels mouvements pour les candidats à l'Europe... Quatre questions sur le mercato d'hiver en Ligue 1",
-    "summary": "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire.",
-    "summary_short": "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire.",
-    "content": "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire.",
-    "paragraphs": [
-      "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire."
-    ],
-    "key_points": [
-      "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire."
-    ],
-    "telegram_summary": "Le marché des transferts hivernal s'ouvre vendredi, pour se conclure le 1er février avec, comme souvent, bonnes affaires et ajustements à faire.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/un-nouvel-ailier-pour-le-psg-le-cas-lucas-chevalier-quels-mouvements-pour-les-candidats-a-l-europe-quatre-questions-sur-le-mercato-d-hiver-en-ligue-1_8348699.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/un-nouvel-ailier-pour-le-psg-le-cas-lucas-chevalier-quels-mouvements-pour-les-candidats-a-l-europe-quatre-questions-sur-le-mercato-d-hiver-en-ligue-1_8348699.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b3a9595d399cbfe5",
-    "published": "2027-01-01T06:00:02+00:00",
-    "image": "https://www.franceinfo.fr/pictures/CjWsmJggASIPrD19dsGswVz-8ZE/0x0:2000x1125/432x243/filters:format(jpg)/2026/12/30/6b3529f74ea09159319882.png",
-    "source_image": "https://www.franceinfo.fr/pictures/CjWsmJggASIPrD19dsGswVz-8ZE/0x0:2000x1125/432x243/filters:format(jpg)/2026/12/30/6b3529f74ea09159319882.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "4c7644d5e9e22cd7",
-    "title": "The men's footballers who could be on the move in January",
-    "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-    "summary_short": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-    "content": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-    "paragraphs": [
-      "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
-    ],
-    "key_points": [
-      "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
-    ],
-    "telegram_summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c7644d5e9e22cd7",
-    "published": "2026-12-31T19:07:30+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50852684",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "published": "2026-12-22T00:18:19Z",
-      "score": 0.25,
-      "matched_terms": [
-        "could",
-        "january"
-      ],
-      "topics": [],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish Copa del Rey",
-        "Spanish LALIGA",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-02T06:43:26.781404+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "69ce6da19af2b933",
-    "title": "Ces sportives et sportifs français les plus attendus en 2027",
-    "summary": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
-    "summary_short": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
-    "content": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
-    "paragraphs": [
-      "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas."
-    ],
-    "key_points": [
-      "L'année 2027 sera riche en événements sportifs.",
-      "Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas."
-    ],
-    "telegram_summary": "L'année 2027 sera riche en événements sportifs. Et les Tricolores, que ce soit dans l’Hexagone ou en dehors, ont bien l’intention de s’illustrer, à l’image du nageur Léon Marchand ou du cycliste Paul Seixas.",
-    "link": "https://www.rfi.fr/fr/sports/20261231-ces-sportives-et-sportifs-fran%C3%A7ais-les-plus-attendus-en-2027",
-    "source_url": "https://www.rfi.fr/fr/sports/20261231-ces-sportives-et-sportifs-fran%C3%A7ais-les-plus-attendus-en-2027",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69ce6da19af2b933",
-    "published": "2026-12-31T12:20:52+00:00",
-    "image": "https://s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg",
-    "source_image": "https://s.rfi.fr/media/display/16b0a8c8-f0c0-11f1-8aa3-3d6b480227b1/w:1024/p:16x9/AP26339463580873.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "0c77c7873a9d0404",
-    "title": "Premier League : Arsenal reprend le large après sa victoire à Fulham",
-    "summary": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis.",
-    "summary_short": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis.",
-    "content": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis. Ils comptent désormais six points d'avance sur Manchester City.",
-    "paragraphs": [
-      "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis. Ils comptent désormais six points d'avance sur Manchester City."
-    ],
-    "key_points": [
-      "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League.",
-      "Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis.",
-      "Ils comptent désormais six points d'avance sur Manchester City."
-    ],
-    "telegram_summary": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis.",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c77c7873a9d0404",
-    "published": "2026-12-31T07:05:22+00:00",
-    "image": "https://s.france24.com/media/display/d9aaf2ec-04c6-11f2-83c9-c96e65c7c051/w:1024/p:16x9/arsenal1.jpg",
-    "source_image": "https://s.france24.com/media/display/d9aaf2ec-04c6-11f2-83c9-c96e65c7c051/w:1024/p:16x9/arsenal1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50922932",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "published": "2026-12-30T22:50:43Z",
-      "score": 0.267,
-      "matched_terms": [
-        "arsenal",
-        "fulham",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "athletes": [
-        "David Raya"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2027-01-02T06:43:26.781404+00:00"
-    },
-    "quality_sources": [
-      "France 24",
-      "ESPN"
-    ],
-    "quality_score": 91
   }
 ]
