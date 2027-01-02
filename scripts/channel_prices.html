@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Valeur des canaux • %%DATE%%</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#142b43;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1320px;padding:26px;margin:auto}header,section,details{border-radius:16px;background:white;padding:20px 24px;margin-bottom:16px;border:1px solid #dde5ed}
+header{background:#102b47;color:white;border:none;padding:28px}
+h1{margin:6px 0;font-size:clamp(26px,4vw,38px);letter-spacing:-1px;line-height:1.15}
+p{margin:6px 0 12px;max-width:880px}header p{color:#d4e4f3;margin-bottom:0}
+.eyebrow{letter-spacing:1.5px;font-size:12px;color:#71e2c8;font-weight:bold}
+.flex,.fields{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.flex{justify-content:space-between}
+input,select,button{max-width:100%;font:inherit;padding:9px 11px;background:#fff;color:#153457;border:1px solid #cad7e2;border-radius:8px}
+button,summary,select{cursor:pointer}button{background:#153c61;border:0;color:white;font-weight:600}header button{background:#7ee3c5;color:#112d49}label,small{display:block;font-size:13px;color:#45607b}
+label input,label select{display:block;margin:4px 0;color:#0d5483;font-size:15px}
+.fields input[type=number]{width:114px}input[type=checkbox]{accent-color:#137865}summary{font-weight:700}details p{margin-top:13px}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+#stats article{padding:16px;background:white;border:1px solid #dde5ed;border-radius:13px}
+strong.amount{font-size:25px;display:block;font-variant-numeric:tabular-nums}#stats article:last-child{background:#dcf6ee}
+.wrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:13px 10px;border-bottom:1px solid #e1e9f0}
+th{color:#506981;background:#eef4fa;font-size:12px}td{vertical-align:top;font-size:14px}td:first-child{width:24%;overflow-wrap:anywhere}
+td:nth-child(5){font-size:16px;color:#113654;font-weight:bold}td:nth-child(6){background:#ecfaf6;color:#065d50;font-weight:bold}
+td:nth-child(n+3):nth-child(-n+7),th:nth-child(n+3):nth-child(-n+7){text-align:right;white-space:nowrap}
+td:last-child{min-width:180px;max-width:256px;font-size:12px;color:#8d4b14}td select{font-size:13px;padding:6px}td small{font-size:12px;margin-top:4px}
+td label{margin-top:5px;font-size:12px}td.ok{color:#066b58}a{color:#125c85}
+#result{margin:14px 0 8px}#rates{margin:12px 0}
+@media(max-width:750px){main{padding:10px}section,details,header{padding:16px}#stats{grid-template-columns:1fr 1fr;gap:8px}#stats article{padding:11px}strong.amount{font-size:21px}thead{display:none}table,tbody,tr,td{display:block;width:100%!important;max-width:none!important}tr{border:1px solid #dce4ee;border-radius:10px;margin:10px 0;overflow:hidden}td{padding:8px 10px;text-align:right}td:before{content:attr(data-label);float:left;color:#566e85;font-weight:400;font-size:12px}td:first-child,td:last-child{text-align:left}td:first-child{background:#f1f6fa}td:last-child{border:none}td:last-child:before,td:first-child:before{display:none}}
+@media print{@page{size:A4 landscape;margin:9mm}body{background:white}main,section,header{padding:0}header,header p,.eyebrow{color:#123}#toolbar,details,button,td label{display:none}section{border:none}tr{break-inside:avoid}td,td:nth-child(5),td small,td select,td:last-child,th{font-size:10px;min-width:0;padding:5px}.wrap{overflow:visible}h1{font-size:20px}}
+</style></head><body><main>
+<header><div class="flex"><span class="eyebrow">RAPPORT PRIVÉ &nbsp; / &nbsp; %%DATE%%</span><button onclick="window.print()">Imprimer en PDF</button></div>
+<h1>Valeur de mes canaux Telegram</h1><p>Prix de cession en FCFA. Annonce le premier prix et garde la cible et le plancher pour négocier. Ce document contient tes marges privées.</p></header>
+<noscript><section>Ouvre le fichier dans un navigateur avec JavaScript pour ajuster les prix. Les estimations initiales figurent ci-dessous.</section></noscript>
+<div id="stats"></div>
+<details><summary>Barème et méthode de calcul</summary>
+<p>Les montants de départ en FCFA par abonné correspondent à une portée de 10 %. Modifie-les pour tester tes propres tarifs. Les ajustements valent pour cette session. Imprime une copie privée avant de fermer le fichier.</p><div id="rates" class="fields"></div>
+<p>La portée est la médiane des vues divisée par le nombre d’abonnés. Le relevé utilise jusqu’à 20 publications de 24 heures à 30 jours et compte chaque album une fois. Les <a href="https://telegram.org/faq_channels">compteurs Telegram</a> incluent les transferts et peuvent compter plusieurs vues d’une personne.</p>
+<p>La cible est le nombre d’abonnés multiplié par le tarif, puis par la racine carrée du rapport entre la portée et 10 %, limitée entre 0,25 et 1,8. L’activité réduit la cible de 15 % après 7 jours sans post et de 35 % après 14 jours. L’annonce ajoute 20 % et le plancher retire 20 % avant arrondi. Sans vues positives ou sans activité depuis 30 jours, l’estimation reste vide.</p>
+<p>Les annonces du même vendeur pour des canaux de divertissement à 10 000 abonnés indiquaient <a href="https://t.me/s/chicago_med_vf?before=18">25 000 F</a> et <a href="https://telemetr.io/uz/channels/1978460999-films_chretiens_vf/posts?cursor=IBQ%3D">30 000 F</a>. Aucune transaction conclue n’est confirmée. Les primes foot et crypto, les décotes et les marges sont des hypothèses commerciales à tester. Les revenus, les coûts et les droits sur les contenus ne sont pas valorisés.</p>
+<p>Une estimation est provisoire tant que des contrôles restent ouverts. Vérifie la propriété, les restrictions, les droits, la possibilité de céder le canal et l’origine de l’audience. Un canal administré pour autrui reste exclu. Une forte portée peut venir de partages. Vérifie aussi la rentabilité avant d’accepter une offre.</p>
+</details>
+<section><div id="toolbar" class="fields">
+<input id="search" type="search" placeholder="Chercher un canal" aria-label="Chercher un canal">
+<select id="theme" aria-label="Thématique"><option value="">Tous les thèmes</option><option>Films</option><option>Actu foot</option><option>Crypto</option><option>À classer</option></select>
+<select id="filter" aria-label="État"><option value="">Tous les statuts</option><option value="owner">Mes canaux</option><option value="price">Estimés hors réserve et tiers</option><option value="ok">Contrôles validés</option><option value="check">À vérifier</option><option value="missing">Sans estimation</option></select>
+</div><small id="result"></small>
+<div class="wrap"><table><thead><tr><th>Canal</th><th>Thème</th><th>Abonnés</th><th>Vues médianes</th><th>Annonce</th><th>Cible</th><th>Plancher</th><th>Contrôles</th></tr></thead><tbody id="list"><!--STATIC--></tbody></table></div>
+</section></main>
+<script>
+/*MODEL*/
+const rows=/*DATA*/[];
+const rates={...baseRates}, $=id=>document.getElementById(id);
+function el(tag,txt){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;return e}
+function checkbox(parent,text,c,key){
+  const label=el('label'),inp=el('input');inp.type='checkbox';inp.checked=!!c[key];
+  inp.onchange=()=>{c[key]=inp.checked;render()};label.append(inp,document.createTextNode(' '+text));parent.append(label)
+}
+for(const key in rates){
+  const lab=el('label',key),box=el('input');box.type='number';box.min='.01';box.max='10000';box.step='.01';box.value=rates[key];box.required=true;
+  box.onchange=()=>{if(box.checkValidity())rates[key]=Number(box.value);else box.value=rates[key];render()};lab.append(box);$('rates').append(lab)
+}
+function render(){
+  const all=rows.map(c=>({c,q:quote(c,rates)}));
+  const eligible=all.filter(({c,q})=>c.owner&&!c.reserve&&q.target!=null);
+  const valid=all.filter(x=>x.q.ok);
+  $('stats').replaceChildren();
+  for(const [name,value] of [['Canaux examinés',rows.length],['Estimés hors réserve et tiers',eligible.length],['Contrôles validés',valid.length],['Cible des canaux validés',fmt(valid.reduce((s,x)=>s+x.q.target,0))+' F']]){
+    const a=el('article'),b=el('strong',typeof value==='number'?fmt(value):value);b.className='amount';a.append(el('small',name),b);$('stats').append(a)
+  }
+  const subset=all.filter(({c,q})=>(!$('theme').value||c.cat===$('theme').value)&&(c.title+' '+c.handle).toLowerCase().includes($('search').value.trim().toLowerCase())&&
+    ({'':true,owner:c.owner,price:c.owner&&!c.reserve&&q.target!=null,ok:q.ok,check:!q.ok,missing:q.target==null})[$('filter').value]);
+  subset.sort((a,b)=>b.c.owner-a.c.owner||a.c.reserve-b.c.reserve||(b.q.target||0)-(a.q.target||0));
+  $('result').textContent=subset.length+' sur '+rows.length+' · Tri par propriété, réserve et prix cible. Les totaux portent sur tous les canaux.';
+  $('list').replaceChildren();
+  const headers=[...document.querySelectorAll('th')];
+  for(const {c,q} of subset){
+    const tr=el('tr'),cells=headers.map(h=>{const t=el('td');t.dataset.label=h.textContent;tr.append(t);return t});
+    cells[0].append(el('b',c.title),el('small',(c.handle||'Privé')+' · '+(c.owner?'Propriétaire':'Administration seule')));
+    const sel=el('select');sel.setAttribute('aria-label','Thème de '+c.title);
+    for(const cat of ['À classer',...Object.keys(rates)])sel.add(new Option(cat,cat,false,c.cat===cat));
+    sel.onchange=()=>{c.cat=sel.value;c.review=false;render()};cells[1].append(sel);
+    if(c.review&&c.cat!=='À classer'){const b=el('button','Confirmer');b.onclick=()=>{c.review=false;render()};cells[1].append(b)}
+    cells[2].textContent=fmt(c.n);cells[3].append(document.createTextNode(fmt(q.v)),el('small',(q.reach==null?'—':fmt(q.reach*100)+' %')+' · '+q.k+' posts'));
+    [q.ask,q.target,q.low].forEach((v,i)=>cells[i+4].textContent=fmt(v));
+    cells[7].textContent=q.ok?'Contrôles validés':q.flags.join(' · ');if(q.ok)cells[7].className='ok';
+    if(c.owner){checkbox(cells[7],'Droits et transfert vérifiés',c,'confirmed');checkbox(cells[7],'Garder à part',c,'reserve')}
+    $('list').append(tr)
+  }
+}
+for(const id of ['search','theme','filter'])$(id).oninput=render;
+render();
+</script></body></html>
