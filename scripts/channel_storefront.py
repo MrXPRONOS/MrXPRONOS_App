@@ -219,7 +219,10 @@ def equivalent(message,body,parse):
     return bool(message and message.raw_text==text and urls(message.entities)==urls(entities))
 
 async def sync(client,api,mode):
-    from telethon.extensions.html import parse
+    if __package__:
+        from .channel_storefront_rich import editor,edit_posts,published_snapshot
+    else:
+        from channel_storefront_rich import editor,edit_posts,published_snapshot
     now=datetime.now(timezone.utc)
     network=[]
     async for d in client.iter_dialogs():
@@ -249,7 +252,25 @@ async def sync(client,api,mode):
         previous=json.dumps(state,sort_keys=True)
     items=state['items']
     keys=[*slots(items),'Pub','Menu']
-    cards=await readings(client,api,state,network,now)
+    auth=await editor(client,api,target,mode=='restyle')
+    ids=state['pages']
+    if len(set(ids.values()))!=len(ids):
+        raise RuntimeError('DuplicatePageID')
+    existing={}
+    if ids:
+        saved=await client.get_messages(target,ids=list(ids.values()))
+        existing={k:m for k,m in zip(ids,saved,strict=True) if m and m.id==ids[k]}
+        if set(existing)!=set(ids):raise RuntimeError('MissingManagedPost')
+    cards=None
+    day=now.strftime('%d/%m/%Y')
+    if mode=='restyle' and set(keys)==set(existing):
+        try:
+            cards,day=published_snapshot(state,existing)
+            print('RICH_SNAPSHOT_MATCHED',len(cards),flush=True)
+        except (ValueError,KeyError,IndexError,AttributeError,TypeError):
+            print('RICH_RELOAD_LIVE',flush=True)
+    if cards is None:
+        cards=await readings(client,api,state,network,now)
     if any(i['code'] in cards and i['id'] in state.get('never',[]) for i in items):
         raise RuntimeError('RetainedListing')
     print('AUDIT_ON_SALE',dict(Counter(c.theme for c in cards.values())),
@@ -260,21 +281,11 @@ async def sync(client,api,mode):
         if tag in ('actufoot','main_handle','live','free','fastdeal','coupons','master') or (tag!='technical' and ch.id in state.get('never',[])):
             print('AUDIT_FINAL',tag,'BLOCKED',ch.id in state.get('never',[]),'LISTED',code_for(ch) in cards)
     if not target and not cards:raise RuntimeError('NoOffers')
-    day=now.strftime('%d/%m/%Y')
     for body in render(items,cards,{k:999999 for k in keys},day).values():guard(body)
     if not target:
         target=await create(client,api,own)
         state['target']=target.id
         msg=await persist(client,msg,state)
-    ids=state['pages']
-    existing={}
-    async for m in client.iter_messages(target,limit=100):
-        if m.fwd_from or not m.raw_text:continue
-        for key in keys:
-            if re.search(re.escape(start(key))+r'(?!\w)',m.raw_text):
-                if key not in ids or m.id==ids[key]:
-                    existing[key]=m
-                    ids[key]=m.id
     for key in keys:
         if key not in existing:
             if key in ids:raise RuntimeError('MissingManagedPost')
@@ -284,18 +295,8 @@ async def sync(client,api,mode):
             await asyncio.sleep(1.2)
     if previous!=json.dumps(state,sort_keys=True):msg=await persist(client,msg,state)
     posts=render(items,cards,ids,day)
-    changed=0
-    for key,body in posts.items():
-        guard(body)
-        if not equivalent(existing[key],body,parse):
-            try:
-                await client.edit_message(target,ids[key],body,parse_mode='html',link_preview=False)
-                changed+=1
-            except api.errors.MessageNotModifiedError:pass
-            await asyncio.sleep(1.3)
-    saved=await client.get_messages(target,ids=[ids[k] for k in keys])
-    for key,post in zip(keys,saved,strict=True):
-        if not equivalent(post,posts[key],parse):raise RuntimeError('PostVerificationFailed')
+    for body in posts.values():guard(body)
+    changed=await edit_posts(auth,posts,ids)
     info=await client(api.functions.channels.GetFullChannelRequest(target))
     if getattr(info.full_chat,'pinned_msg_id',None)!=ids['Menu']:
         await client.pin_message(target,ids['Menu'],notify=False)
@@ -374,7 +375,7 @@ async def main():
         await client.connect()
         if not await client.is_user_authorized():raise RuntimeError('Unauthorized')
         if mode=='check':await check(client,api)
-        elif mode in ('launch','sync','hide','restore','protect','expand'):await sync(client,api,mode)
+        elif mode in ('launch','sync','hide','restore','protect','expand','restyle'):await sync(client,api,mode)
         else:raise ValueError('UnknownOperation')
     except api.errors.FloodWaitError as exc:
         cooldown=min(604800,2*(max(60,exc.seconds or 60)+120))

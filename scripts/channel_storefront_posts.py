@@ -13,12 +13,17 @@ ABOUT=('Visite les canaux, compare les prix et fais une offre à @'+SELLER+
 SECTIONS={'Films':('🎬','F'), 'Actu foot':('⚽','A'), 'Crypto':('🪙','C'), 'Autres':('📌','D')}
 LIMIT=5
 
-def link(url,text):
-    if not url.startswith('https://t.me/'):raise ValueError('InvalidTelegramLink')
-    return '<a href="'+escape(url,quote=True)+'">'+escape(text)+'</a>'
+def button(url,text,style='primary'):
+    if not re.fullmatch(r'https://t\.me/[^\s<>"]+',url) or style not in ('primary','success'):
+        raise ValueError('InvalidTelegramButton')
+    return f'<tg-button type="url" style="{style}" url="{escape(url,quote=True)}">{escape(text)}</tg-button>'
+
+def row(*buttons):
+    if not 1<=len(buttons)<=3:raise ValueError('ButtonRowSize')
+    return '<tg-button-row align="center">'+''.join(buttons)+'</tg-button-row>'
 
 def jump(mid,label):
-    return link(f'https://t.me/{HANDLE}/{int(mid)}',label)
+    return button(f'https://t.me/{HANDLE}/{int(mid)}',label)
 
 def slots(items):
     result={}
@@ -32,52 +37,61 @@ def start(key):
     return '#MX'+key
 
 def line(a):
-    details=(f'{fr(a.views)} vues médianes' if a.views is not None else 'Vues récentes indisponibles')
-    return (f'<b>{escape(a.title)}</b>  ·  <code>{a.code}</code>\n'
-            f'{escape(a.description)}\n'
-            f'{fr(a.subscribers)} abonnés  ·  {details}\n'
-            f'<b>{fr(a.price)} FCFA</b>  ·  À négocier\n'
-            +link(a.visit,'Visiter le canal')+'   ›   '+link(offer(a),'Faire une offre'))
+    details=f'{fr(a.views)} vues médianes' if a.views is not None else 'Vues récentes indisponibles'
+    return (f'<p><b>{escape(a.title)}</b>  ·  <code>{a.code}</code><br/>'
+            f'<i>{escape(a.description)}</i></p>'
+            f'<blockquote>👥 {fr(a.subscribers)} abonnés   ·   👁 {details}<br/>'
+            f'💰 <b>{fr(a.price)} FCFA</b>  ·  <i>À négocier</i></blockquote>'
+            +row(button(a.visit,'👀 Visiter le canal'),button(offer(a),'💬 Faire une offre','success')))
 
 def render(items,cards,ids,day):
     groups=slots(items)
     result={}
-    entries=[]
-    active=[key for key,(_,codes) in groups.items() if any(code in cards for code in codes)]
+    menu=[]
+    active=[k for k,(_,codes) in groups.items() if any(code in cards for code in codes)]
+    for theme,(icon,prefix) in SECTIONS.items():
+        pages=[k for k in active if k.startswith(prefix)]
+        if not pages:continue
+        available=[cards[c] for k in pages for c in groups[k][1] if c in cards]
+        count=len(available)
+        unit='canal' if count==1 else 'canaux'
+        menu.append(f'<p>{icon} <b>{THEMES[theme][0]}</b><br/>{count} {unit}  ·  dès <b>{fr(min(a.price for a in available))} FCFA</b></p>')
+        for i in range(0,len(pages),3):
+            menu.append(row(*(jump(ids[k],'Page '+k[1:]) for k in pages[i:i+3])))
     for key,(theme,codes) in groups.items():
         available=[cards[x] for x in codes if x in cards]
         icon=SECTIONS[theme][0]
-        label=THEMES[theme][0]
-        head=f'{icon} <b>{label}</b>   ·   {start(key)}\n'
-        nav=[jump(ids['Menu'],'Sommaire')]
+        head=f'<h3>{icon} {THEMES[theme][0]} · Page {int(key[1:])}</h3>'
+        nav=[jump(ids['Menu'],'📋 Sommaire')]
         if available:
             index=active.index(key)
             if index+1<len(active):nav.append(jump(ids[active[index+1]],'Suite →'))
-            entries.append(icon+' '+jump(ids[key],label+' · '+key[1:])+f'   —   {len(available)} offre'+('s' if len(available)>1 else '')+' dès '+fr(min(a.price for a in available))+' F')
-            body='\n\n'.join(line(a) for a in available)
+            body='<hr/>'.join(line(a) for a in available)
         else:
-            body='Aucune offre disponible sur cette page pour le moment.'
-        nav.append(jump(ids['Pub'],'Promotion'))
-        result[key]=head+'\n'+body+'\n\n'+'   •   '.join(nav)
-    result['Pub']=('📣 <b>Faire connaître ton canal après l’achat</b>\n\n'
-        '<b>Une annonce</b>\nUne présentation de ton canal et un lien pour le rejoindre.\n'
-        +link(dm('Bonjour, je souhaite un devis pour une annonce. Mon canal est '),'Demander un devis')+
-        '\n\n<b>Une semaine de promotion</b>\nTrois publications sur sept jours et un lien dédié pour suivre les adhésions.\n'
-        +link(dm('Bonjour, je souhaite un devis pour une campagne de 7 jours. Mon canal est '),'Demander un devis')+
-        '\n\n<b>Une campagne sur mesure</b>\nIndique ton budget, la durée et le public à toucher.\n'
-        +link(dm('Bonjour, je souhaite une promotion sur mesure. Mon budget est de '),'Présenter mon projet')+
-        '\n\nCes services sont facultatifs et facturés séparément. Les abonnés choisissent de rejoindre le canal. Aucun nombre d’adhésions n’est garanti.\n\n'
-        +jump(ids['Menu'],'← Sommaire')+'   ·   '+start('Pub'))
-    result['Menu']=('🛍 <b>Canaux Telegram à vendre</b>\n'
-        +f'<b>{len(cards)} '+('canaux disponibles' if len(cards)!=1 else 'canal disponible')+'</b>   ·   '+day+
-        '\n\nChoisis une page, visite les canaux et appuie sur « Faire une offre ». Complète le montant dans ton message avant de l’envoyer.\n\n'
-        +('\n'.join(entries) or 'Les offres sont momentanément indisponibles.')+
-        '\n\nTous les prix sont négociables, en FCFA. Les vues indiquent la médiane de 20 publications au maximum, âgées de 24 h à 30 jours.\n\n'
-        +jump(ids['Pub'],'📣 Promouvoir mon canal après l’achat')+
-        '\n'+link('https://t.me/'+SELLER,'💬 Écrire à @'+SELLER)+'   ·   '+start('Menu'))
+            body='<blockquote><i>Aucune offre disponible sur cette page pour le moment.</i></blockquote>'
+        result[key]=head+body+'<hr/>'+row(*nav)+row(jump(ids['Pub'],'📣 Promotion après achat'))
+    result['Pub']=('<h3>📣 Promouvoir ton canal après l’achat</h3>'
+        '<blockquote><i>Choisis ta formule et demande un devis avant toute diffusion.</i></blockquote>'
+        '<p>📢 <b>Annonce unique</b><br/>Une publication présente ton canal et invite les lecteurs à le rejoindre.</p>'
+        +row(button(dm('Bonjour, je souhaite un devis pour une annonce. Mon canal est '),'Demander un devis','success'))+
+        '<hr/><p>📅 <b>Campagne de 7 jours</b><br/>Trois publications en une semaine et un lien dédié pour suivre les adhésions.</p>'
+        +row(button(dm('Bonjour, je souhaite un devis pour une campagne de 7 jours. Mon canal est '),'Demander un devis','success'))+
+        '<hr/><p>🎯 <b>Campagne sur mesure</b><br/>Précise ton budget, la durée et le public que tu veux toucher.</p>'
+        +row(button(dm('Bonjour, je souhaite une promotion sur mesure. Mon budget est de '),'Présenter mon projet','success'))+
+        '<p><i>La promotion est facultative et facturée séparément. Les adhésions sont volontaires, sans nombre garanti.</i></p>'
+        +row(jump(ids['Menu'],'← Sommaire')))
+    result['Menu']=('<h2>🛍 Canaux Telegram à vendre</h2>'
+        +f'<p><b>{len(cards)} '+('canaux disponibles' if len(cards)!=1 else 'canal disponible')+'</b>  ·  <i>'+day+'</i></p>'
+        '<blockquote>Choisis une page puis appuie sur <b>Visiter le canal</b>. Pour négocier, appuie sur <b>Faire une offre</b> et ajoute ton montant en FCFA.</blockquote>'
+        +(''.join(menu) or '<p>Les offres sont momentanément indisponibles.</p>')+
+        '<hr/><p>💰 <b>Tous les prix sont négociables.</b><br/><i>Les vues indiquent la médiane de 20 publications au maximum, âgées de 24 h à 30 jours.</i></p>'
+        +row(jump(ids['Pub'],'📣 Promouvoir mon canal après l’achat'))
+        +row(button('https://t.me/'+SELLER,'💬 Écrire à @'+SELLER,'success')))
     return result
 
 def guard(text):
     plain=re.sub(r'<[^>]*>','',text)
-    if len(plain.encode('utf-16-le'))//2>3950 or text.count('<a ')>50:
+    if len(plain.encode('utf-16-le'))//2>3950 or text.count('<tg-button ')>50:
         raise ValueError('PostTooLong')
+    if '<a ' in text or text.count('<tg-button-row')!=text.count('</tg-button-row>'):
+        raise ValueError('InvalidButtons')
