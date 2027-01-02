@@ -84,7 +84,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -635,7 +635,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -908,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1043,7 +1043,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1276,7 +1276,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1581,7 +1581,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1886,7 +1886,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2292,7 +2292,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T02:10:49.463788+00:00"
+      "checked_at": "2027-01-02T02:40:33.696149+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
