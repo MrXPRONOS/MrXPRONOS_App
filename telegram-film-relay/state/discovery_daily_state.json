@@ -7,7 +7,7 @@
           "format": "photo_texte_puis_video",
           "format_verified": true,
           "joined_by_tool": false,
-          "matching_pairs": 12,
+          "matching_pairs": 7,
           "patterns": [
             "photo_text_video",
             "standalone_mkv"
@@ -15,9 +15,9 @@
           "redistribution_rights": "non_verifies",
           "rejected_pairs": 0,
           "sample_post_ids": [
-            11287,
-            11293,
-            11301
+            69759,
+            69770,
+            69798
           ],
           "sampled_messages": 55,
           "source_status": "pending_rights",
@@ -26,40 +26,10 @@
             "min_video_megabytes": 30,
             "min_video_minutes": 10
           },
-          "title": "OTAKU ANIME VOSTFR 🇯🇵",
+          "title": "🎄ANIMES VF/VOSTFR🎄",
           "transfer_restricted": false,
-          "url": "https://t.me/OTAKU_ANIM_VOSTFR",
-          "username": "OTAKU_ANIM_VOSTFR",
-          "verification_method": "public_message_structure"
-        },
-        {
-          "category": "anime",
-          "format": "photo_texte_puis_video",
-          "format_verified": true,
-          "joined_by_tool": false,
-          "matching_pairs": 5,
-          "patterns": [
-            "photo_caption_video",
-            "photo_text_video"
-          ],
-          "redistribution_rights": "non_verifies",
-          "rejected_pairs": 0,
-          "sample_post_ids": [
-            535,
-            539,
-            560
-          ],
-          "sampled_messages": 55,
-          "source_status": "pending_rights",
-          "strict_filters": {
-            "min_verified_pairs": 2,
-            "min_video_megabytes": 30,
-            "min_video_minutes": 10
-          },
-          "title": "🌀🌀",
-          "transfer_restricted": false,
-          "url": "https://t.me/Anime_VOSTFR",
-          "username": "Anime_VOSTFR",
+          "url": "https://t.me/ANIMES_VF_VOSFR",
+          "username": "ANIMES_VF_VOSFR",
           "verification_method": "public_message_structure"
         }
       ],
@@ -67,12 +37,12 @@
         "attempted": 4,
         "checked": 4,
         "found": 12,
-        "next_candidate_offset": 10,
+        "next_candidate_offset": 2,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
         "rate_limited": false,
-        "strict_rejected": 2
+        "strict_rejected": 3
       }
     },
     "comedie": {
@@ -81,7 +51,7 @@
         "attempted": 4,
         "checked": 4,
         "found": 8,
-        "next_candidate_offset": 7,
+        "next_candidate_offset": 3,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
@@ -96,28 +66,87 @@
           "format": "photo_texte_puis_video",
           "format_verified": true,
           "joined_by_tool": false,
-          "matching_pairs": 6,
+          "matching_pairs": 3,
           "patterns": [
             "photo_caption_video"
           ],
           "redistribution_rights": "non_verifies",
-          "rejected_pairs": 0,
+          "rejected_pairs": 1,
           "sample_post_ids": [
-            40,
-            87,
-            89
+            676,
+            758,
+            811
           ],
-          "sampled_messages": 55,
+          "sampled_messages": 24,
           "source_status": "pending_rights",
           "strict_filters": {
             "min_verified_pairs": 2,
             "min_video_megabytes": 150,
             "min_video_minutes": 40
           },
-          "title": "FILM EROTIQUE😍",
+          "title": "ÉROTIQUE",
           "transfer_restricted": false,
-          "url": "https://t.me/Paff_Erotique",
-          "username": "Paff_Erotique",
+          "url": "https://t.me/Filmromatique",
+          "username": "Filmromatique",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "desir",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 5,
+          "patterns": [
+            "photo_text_video"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 0,
+          "sample_post_ids": [
+            5,
+            13,
+            23
+          ],
+          "sampled_messages": 42,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 150,
+            "min_video_minutes": 40
+          },
+          "title": "Film Erotique 👅",
+          "transfer_restricted": false,
+          "url": "https://t.me/Strm_FilmErotique",
+          "username": "Strm_FilmErotique",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "desir",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 5,
+          "patterns": [
+            "photo_caption_video",
+            "standalone_mkv"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 1,
+          "sample_post_ids": [
+            4,
+            6,
+            7
+          ],
+          "sampled_messages": 11,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 150,
+            "min_video_minutes": 40
+          },
+          "title": "F⃠i⃠l⃠m⃠s⃠ E⃠r⃠o⃠t⃠i⃠q⃠u⃠e⃠ 🔞",
+          "transfer_restricted": false,
+          "url": "https://t.me/Erotiqserie",
+          "username": "Erotiqserie",
           "verification_method": "public_message_structure"
         }
       ],
@@ -125,12 +154,12 @@
         "attempted": 4,
         "checked": 4,
         "found": 18,
-        "next_candidate_offset": 13,
+        "next_candidate_offset": 17,
         "not_readable": 0,
         "protected": 0,
         "queries": 3,
         "rate_limited": false,
-        "strict_rejected": 3
+        "strict_rejected": 1
       }
     },
     "films": {
@@ -139,7 +168,7 @@
         "attempted": 4,
         "checked": 4,
         "found": 17,
-        "next_candidate_offset": 13,
+        "next_candidate_offset": 0,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
@@ -160,20 +189,18 @@
           ],
           "redistribution_rights": "non_verifies",
           "rejected_pairs": 0,
-          "sample_post_ids": [
-            15
-          ],
-          "sampled_messages": 20,
+          "sample_post_ids": [],
+          "sampled_messages": 26,
           "source_status": "pending_review",
           "strict_filters": {
             "min_verified_pairs": 2,
             "min_video_megabytes": 70,
             "min_video_minutes": 20
           },
-          "title": "amateur de séries turques en vostfr",
+          "title": "ZEE_MAGIC VIDÉOS",
           "transfer_restricted": false,
-          "url": "https://t.me/series_turques",
-          "username": "series_turques",
+          "url": "https://t.me/SERIE_VOSTFR",
+          "username": "SERIE_VOSTFR",
           "verification_method": "strict_caption_video"
         },
         {
@@ -181,17 +208,16 @@
           "format": "photo_texte_puis_video",
           "format_verified": true,
           "joined_by_tool": false,
-          "matching_pairs": 21,
+          "matching_pairs": 4,
           "patterns": [
-            "photo_caption_video",
-            "standalone_mkv"
+            "photo_caption_video"
           ],
           "redistribution_rights": "non_verifies",
-          "rejected_pairs": 0,
+          "rejected_pairs": 4,
           "sample_post_ids": [
-            315,
-            333,
-            342
+            3554,
+            3576,
+            3591
           ],
           "sampled_messages": 55,
           "source_status": "pending_rights",
@@ -200,10 +226,39 @@
             "min_video_megabytes": 70,
             "min_video_minutes": 20
           },
-          "title": "Boys Love Series Vostfr / Vf 🇫🇷",
+          "title": "𝗗𝗘𝗠𝗢𝗡 𝗦𝗟𝗔𝗬𝗘𝗥 𝗙𝗜𝗟𝗠 𝗩𝗙 🇨🇵",
           "transfer_restricted": false,
-          "url": "https://t.me/boyslovesvostfr",
-          "username": "boyslovesvostfr",
+          "url": "https://t.me/demon_slayer_vffr",
+          "username": "demon_slayer_vffr",
+          "verification_method": "public_message_structure"
+        },
+        {
+          "category": "series",
+          "format": "photo_texte_puis_video",
+          "format_verified": true,
+          "joined_by_tool": false,
+          "matching_pairs": 22,
+          "patterns": [
+            "photo_caption_video"
+          ],
+          "redistribution_rights": "non_verifies",
+          "rejected_pairs": 18,
+          "sample_post_ids": [
+            303,
+            308,
+            311
+          ],
+          "sampled_messages": 55,
+          "source_status": "pending_rights",
+          "strict_filters": {
+            "min_verified_pairs": 2,
+            "min_video_megabytes": 70,
+            "min_video_minutes": 20
+          },
+          "title": "Séries et Films TV. VF🇫🇷",
+          "transfer_restricted": false,
+          "url": "https://t.me/Film_et_serie_TV",
+          "username": "Film_et_serie_TV",
           "verification_method": "public_message_structure"
         }
       ],
@@ -211,12 +266,12 @@
         "attempted": 4,
         "checked": 4,
         "found": 14,
-        "next_candidate_offset": 13,
+        "next_candidate_offset": 3,
         "not_readable": 0,
         "protected": 0,
         "queries": 2,
         "rate_limited": false,
-        "strict_rejected": 3
+        "strict_rejected": 2
       }
     }
   },
@@ -243,6 +298,7 @@
     "collegeromanceallseason",
     "db_films_vf",
     "demon_slayer_vffr",
+    "erotiqserie",
     "film_action2026",
     "film_complet_vf",
     "film_daction_serie_en_francais",
@@ -279,13 +335,13 @@
     "vfnolly",
     "voir_drama_tv"
   ],
-  "last_notification_day": "2027-01-01",
-  "last_scan": "2027-01-01T00:59:38.120232+00:00",
+  "last_notification_day": "2027-01-02",
+  "last_scan": "2027-01-02T01:07:27.178168+00:00",
   "offsets": {
-    "anime": 10,
-    "comedie": 7,
-    "desir": 13,
-    "films": 13,
-    "series": 13
+    "anime": 2,
+    "comedie": 3,
+    "desir": 17,
+    "films": 0,
+    "series": 3
   }
 }
