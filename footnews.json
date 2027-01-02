@@ -1,5 +1,39 @@
 [
   {
+    "slug": "a6c41c6c8f4a7691",
+    "title": "Ligue 2 : Dijon FCO - FC Nantes : les compos probables",
+    "summary": "Les compositions probables du match entre Dijon et le FC Nantes (J16 L2).",
+    "summary_short": "Les compositions probables du match entre Dijon et le FC Nantes (J16 L2).",
+    "content": "Les compositions probables du match entre Dijon et le FC Nantes (J16 L2).",
+    "paragraphs": [
+      "Les compositions probables du match entre Dijon et le FC Nantes (J16 L2)."
+    ],
+    "key_points": [
+      "Les compositions probables du match entre Dijon et le FC Nantes (J16 L2)."
+    ],
+    "telegram_summary": "Les compositions probables du match entre Dijon et le FC Nantes (J16 L2).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-dijon-fco-fc-nantes-les-compos-probables-550731.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-dijon-fco-fc-nantes-les-compos-probables-550731.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a6c41c6c8f4a7691",
+    "published": "2027-01-02T08:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260215103730-7269.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260215103730-7269.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "e5b35b35032c5dc2",
     "title": "Ligue 2 : MHSC - EA Guingamp : les compos probables",
     "summary": "Les compositions probables du match entre le MHSC et Guingamp (J16 L2).",
@@ -256,7 +290,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -459,7 +493,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -711,41 +745,6 @@
     "quality_score": 92
   },
   {
-    "slug": "011ca50809d2e93e",
-    "title": "L’AC Milan lance les négociations pour Amad Diallo",
-    "summary": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
-    "summary_short": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
-    "content": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
-    "paragraphs": [
-      "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)"
-    ],
-    "key_points": [
-      "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir.",
-      "Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)"
-    ],
-    "telegram_summary": "L’AC Milan rêvait d’Endrick et le rêve s’est effondré à l’annonce de la blessure de l’attaquant brésilien jeudi soir. Mais le club italien n’en démord pas, il veut se renforcer offensivement et a (…)",
-    "link": "https://www.footmercato.net/a2099223341609631871-lac-milan-lance-les-negociations-pour-amad-diallo",
-    "source_url": "https://www.footmercato.net/a2099223341609631871-lac-milan-lance-les-negociations-pour-amad-diallo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=011ca50809d2e93e",
-    "published": "2027-01-01T19:19:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2122.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amad-diallo-2122.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "348f68c09ca80a43",
     "title": "Arthur Sales, joueur du Mamelodi Sundowns, est mort deux semaines après un choc violent à l'entraînement",
     "summary": "Le club de football sud-africain du Mamelodi Sundowns se retrouve encore endeuillé. Il a annoncé, vendredi 1er janvier 2027, la mort d'Arthur Sales, qui était hospitalisé depuis deux semaines après un violent choc à la tête lors d'une séance d'entraînement.",
@@ -883,6 +882,75 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "3c3d65435431c023",
+    "title": "Les dessous de la brouille de Grégory Lorenzi à Brest",
+    "summary": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
+    "summary_short": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
+    "content": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
+    "paragraphs": [
+      "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)"
+    ],
+    "key_points": [
+      "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée.",
+      "Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)"
+    ],
+    "telegram_summary": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
+    "link": "https://www.footmercato.net/a4504683945853566107-les-dessous-de-la-brouille-de-gregory-lorenzi-a-brest",
+    "source_url": "https://www.footmercato.net/a4504683945853566107-les-dessous-de-la-brouille-de-gregory-lorenzi-a-brest",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c3d65435431c023",
+    "published": "2027-01-02T08:22:15+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667922-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667922-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "00ed423463121886",
+    "title": "OL : Cet attaquant lyonnais fait son retour à l'entraînement collectif !",
+    "summary": "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…",
+    "summary_short": "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…",
+    "content": "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…",
+    "paragraphs": [
+      "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…"
+    ],
+    "key_points": [
+      "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…"
+    ],
+    "telegram_summary": "Victime d'un pépin à l'ischio-jambier lors du déplacement à Troyes, le 6 décembre dernier, Alejandro Gomes Rodriguez a fait son retour à l'entraînement collectif ce vendredi 1er janvier, à deux jours…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-cet-attaquant-lyonnais-fait-son-retour-a-l-entrainement-collectif-550730.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-cet-attaquant-lyonnais-fait-son-retour-a-l-entrainement-collectif-550730.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=00ed423463121886",
+    "published": "2027-01-02T08:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227160014-9154.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261227160014-9154.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "c53f7e948cd1ec88",
@@ -1040,7 +1108,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1560,7 +1628,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1657,7 +1725,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1792,7 +1860,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1991,7 +2059,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2027-01-02T08:12:29.254154+00:00"
+      "checked_at": "2027-01-02T08:27:17.239299+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2204,74 +2272,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "24fd0fa2da5cb528",
-    "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
-    "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-    "summary_short": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-    "content": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-    "paragraphs": [
-      "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull."
-    ],
-    "key_points": [
-      "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull."
-    ],
-    "telegram_summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24fd0fa2da5cb528",
-    "published": "2027-01-01T20:17:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "17ef272c8059d79d",
-    "title": "Manchester United : Lisandro Martínez veut rejoindre l’Atlético de Madrid",
-    "summary": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
-    "summary_short": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
-    "content": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
-    "paragraphs": [
-      "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)"
-    ],
-    "key_points": [
-      "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid.",
-      "Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)"
-    ],
-    "telegram_summary": "Selon les informations du Times, Lisandro Martínez serait séduit par la perspective de rejoindre l’Atlético de Madrid. Le défenseur argentin, actuellement à Manchester United, envisagerait ainsi de (…)",
-    "link": "https://www.footmercato.net/a5959098673255264948-manchester-united-lisandro-martinez-veut-rejoindre-latletico-de-madrid",
-    "source_url": "https://www.footmercato.net/a5959098673255264948-manchester-united-lisandro-martinez-veut-rejoindre-latletico-de-madrid",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17ef272c8059d79d",
-    "published": "2027-01-01T19:56:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lisandro-martinez-2627-4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lisandro-martinez-2627-4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
