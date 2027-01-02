@@ -841,6 +841,12 @@
       "sent_at": "2027-01-01T15:52:07.670670+00:00",
       "source": "CoinPaprika"
     },
+    "daily:01:2027-01-02:morning": {
+      "message_id": 304,
+      "number": 1,
+      "sent_at": "2027-01-02T14:26:54.306000+00:00",
+      "source": "CoinPaprika"
+    },
     "daily:02:2026-10-19:default": {
       "message_id": 12,
       "number": 2,
@@ -1277,6 +1283,12 @@
       "message_id": 294,
       "number": 5,
       "sent_at": "2027-01-01T15:52:10.816101+00:00",
+      "source": "Alternative.me"
+    },
+    "daily:05:2027-01-02:default": {
+      "message_id": 305,
+      "number": 5,
+      "sent_at": "2027-01-02T14:26:56.310740+00:00",
       "source": "Alternative.me"
     },
     "daily:06:2026-10-19:default": {
